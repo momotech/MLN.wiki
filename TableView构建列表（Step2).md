@@ -47,10 +47,12 @@ window:addView(tableView);
 </table>
 以上最后一步tableView调用adapter(Adapter adapter)为其绑定适配器，adapter对象的初始化我们稍后再讲。至此tableview的初始化操作基本完成。
 <br>
+
 ### 二、Adapter（TableViewAdapter和TableViewAutoFitAdapter）
 列表视图（TableView）可以看做是一组View的集合，但是TableView并不自己控制这些子View的创建以及每个子View中数据的显示，因此，它需要一个中间类来协助他完成对于子View的创建和控制，这个类就是Adapter(适配器)。<br>
 我们尝试来逆向思考，如果Adapter作为TableView管理子View的"管家"，TableView将会向Adapter"索取"什么功能。首先肯定是要获知一共有多少个子View需要显示，其次，每个子View是什么样的，最后，每个子View中的业务数据如何显示。
 围绕这三个要素，我们看以下代码：
+
 ```lua
 -- item类型枚举
 local TYPE_CELL = {
@@ -200,6 +202,7 @@ end);
 同时，在initCellByReuseId中，sdk在参数表中传入了cell变量，这个cell是table类型，其中已经提供了View类型的属性contentView，我们在这个方法中自己创建的view最后要添加到这个原始的cell.contentView中去，sdk最终显示的时候会直接显示cell的contentView，我们的view作为contentView的子View显示。**需要注意**的是，在绑定view与业务数据的时候，fillCellDataByReuseId的回调中再次返回了cell用于让我们为view设置值，此时我们能获取到contentView，但是无法获取到我们要操作的自定义view了，所以在initCellByReuseId的时候，我们不仅要把自己创建的view添加到cell.contentView，也要把自己稍后要操作的view同样委妥到cell，例如上述initCellByReuseId中创建的Label委托给cell.tv，然后再fillCellDataByReuseId中用cell.tv取出后再进行text()赋值操作。
 
 <br>
+
 ### 三、简化
 如果我们的业务中，列表中的所有view都是同一种样式，也就是reuseId(func)只有一种返回值时，我们有相关的一系列方法用来简化上述的代码:
 
@@ -261,6 +264,7 @@ end
 <tr><td> selectedRowByReuseId(string reuseId, function(table cell, number section, number row)) </td><td> selectedRow(function(table cell, number section, number row)) </td></tr> 
 </table>
 <br>
+
 ### 附录
 上述例子datas的数据格式：
 
