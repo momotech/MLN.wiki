@@ -29,7 +29,9 @@ git clone https://github.com/momotech/MLN_Toolkit
 ```
 git clone https://github.com/momotech/MLN
 ```
-2. MLN中的MLN-Android、MLN-iOS分别为Android、iOS热更新包，对应在AndroidStudio、Xcode中运行安装到手机端即可
+2. MLN中的MLN-Android、MLN-iOS分别为Android、iOS热更新包。
+</br>Android切换到android分支，在AndroidStudio中运行安装到手机端即可。
+</br>iOS切换到beta_iOS分支，在Xcode中运行安装到手机端即可。
 #### 四.热更新方式进行开发
 ```
     在第一步中，我们已经安装了LuaNative插件，现在可以正式开始使用热更新方式进行开发了
