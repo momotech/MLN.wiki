@@ -122,8 +122,28 @@ workLb = Label()
 workLb:bgColor(Color(128,8,19,180)):priority(1):height(12):setGravity(Gravity.CENTER_VERTICAL):text("互联网互联网互联网"):fontSize(10):cornerRadius(8):marginLeft(8):textAlign(TextAlign.CENTER)
 baseLabelView:addView(workLb)
 ```
+### **线性布局-weight**
+概念定义：视图计算百分比，即权重。默认为0。当子视图A、B、C的Weight为1、2、3时，则A占容器的1/6，B占容器的2/6，C占容器的3/6。
 
+适用场景：希望按照百分比布局视图时使用。
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo08.jpg)
 
+copy下面代码，运行试试
+```lua
+baseLabelView = LinearLayout(LinearType.HORIZONTAL):height(100):bgColor(Color(220, 220, 220, 1)):marginTop(100)
+ageLb = Label()
+ageLb:bgColor(Color(172, 13, 56, 1)):weight(1):height(12):setGravity(Gravity.CENTER_VERTICAL):text("26岁26岁26岁26岁26岁"):fontSize(10):cornerRadius(8):textAlign(TextAlign.CENTER)
+baseLabelView:addView(ageLb)
+
+starLb = Label()
+starLb:bgColor(Color(28, 80, 199, 18)):weight(2):height(12):setGravity(Gravity.CENTER_VERTICAL):text("白羊座白羊座白羊座"):fontSize(10):cornerRadius(8):marginLeft(8):textAlign(TextAlign.CENTER)
+baseLabelView:addView(starLb)
+
+workLb = Label()
+workLb:bgColor(Color(128, 8, 19, 180)):weight(3):height(12):setGravity(Gravity.CENTER_VERTICAL):text("互联网互联网互联网"):fontSize(10):cornerRadius(8):marginLeft(8):textAlign(TextAlign.CENTER)
+baseLabelView:addView(workLb)
+window:addView(baseLabelView)
+```
 ### **线性布局-注意事项**
 - x, y, bottom, right, centerX, centerY，layoutIfNeed，sizeToFit, autoFit, getcss这些绝对布局方法都设置会引起线性布局关闭
 
