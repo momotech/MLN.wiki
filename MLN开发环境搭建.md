@@ -2,16 +2,15 @@
 ```
 扫码预览是一种简洁的方式，但是在真正的开发过程中，我们需要有更高效的方式来进行编写预览，这个时候就需要有一个完整的开发环境和动态刷新的开发方式。经过以下几步操作，配置我们的开发环境。
 1.安装IDE，并安装相关插件  
-2.下载配置模板工程
-3.本地扫码包环境配置，(Debug包是lua源码,Release包是编译后的包，运行效率更高，建议生产环境使用)
-4.热更新方式进行开发
+2.下载配置模板工程 
+3.热更新方式进行开发
 ```
 #### 一.安装IDE
 1.下载最新的IEEA,推荐社区版本,无需注册码([IEDA](http://www.jetbrains.com/idea/download/#section=mac))
 2.为IDEA安装Lua插件 EmmyLua
 	&emsp;IEDA->Preferences->Plugins, 搜索EmmyLua下载并安装
 3.为IDEA安装热更新插件LuaNative
-	&emsp;3.1.下载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/mln-data/LuaNative.zip)，注意是zip包才能正确安装
+	&emsp;3.1.下载插件[LuaNative]()，注意是zip包才能正确安装
 	&emsp;3.2.IDEA->Preferences->Plugins->⚙->Install plugin from disk, 本地安装
 4. 安装JDK，以便使用Lua的调试工具 [JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)(断点调试用，本文不涉及)
 
