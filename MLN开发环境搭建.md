@@ -1,7 +1,6 @@
 ## 概述 
-
-```
 扫码预览是一种简洁的方式，但是在真正的开发过程中，我们需要有更高效的方式来进行编写预览，这个时候就需要有一个完整的开发环境和动态刷新的开发方式。
+```
 经过以下几步操作，配置我们的开发环境。
 1.安装IDE，并安装相关插件  
 2.下载模板工程
@@ -16,7 +15,6 @@
 	* 3.1. 下载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/LuaNative/MomoLuaNative.zip)，注意是zip包才能正确安装
 	* 3.2. IDEA->Preferences->Plugins->⚙->Install plugin from disk, 本地安装
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w3.png)
-4. 安装JDK，以便使用Lua的调试工具 [JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)(断点调试用，本文不涉及)
 
 #### 二.下载模板工程
 1. 克隆MLN模板工程
