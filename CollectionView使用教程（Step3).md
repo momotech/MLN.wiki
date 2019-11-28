@@ -11,8 +11,7 @@ local H = window:height()
 collectionView = CollectionView(true, true)
         :width(MeasurementType.MATCH_PARENT)
         :height(H - 100)
---:scrollDirection(ScrollDirection.VERTICAL)--竖直方向滑动
-        :scrollDirection(ScrollDirection.HORIZONTAL)--水平方向滑动
+        :scrollDirection(ScrollDirection.VERTICAL)--竖直方向滑动
         :showScrollIndicator(true)--是否显示滑动指示器
         :bgColor(Color(255, 255, 0, 0.5))
 --下拉刷新事件回调
