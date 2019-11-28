@@ -1,11 +1,13 @@
 ## 概述 
 
-扫码预览是一种简洁的方式，但是在真正的开发过程中，我们需要有更高效的方式来进行编写预览，这个时候就需要有一个完整的开发环境和动态刷新的开发方式。经过以下几步操作，配置我们的开发环境。
+```
+扫码预览是一种简洁的方式，但是在真正的开发过程中，我们需要有更高效的方式来进行编写预览，这个时候就需要有一个完整的开发环境和动态刷新的开发方式。
+经过以下几步操作，配置我们的开发环境。
 1.安装IDE，并安装相关插件  
 2.下载模板工程
 3.下载安装app热更新工具
 4.热更新方式进行开发 
-
+```
 #### 一.安装IDE
 1. 下载最新的IEEA,推荐社区版本,无需注册码([IEDA](http://www.jetbrains.com/idea/download/#section=mac))
 2. 为IDEA安装Lua插件 EmmyLua
@@ -42,7 +44,7 @@ git clone https://github.com/momotech/MLN
 ```lua
 label = Label()
 label:setGravity(Gravity.CENTER)
-label:text("Hello HotReload!")
+label:text("Hello MLN!")
 window:addView(label)
 ```
 5. 自动同步功能，开启后，编辑入口lua文件后会实时进行检查，更新。关闭后，手动点击刷新按钮才会进行更新。
