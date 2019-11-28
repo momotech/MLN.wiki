@@ -136,9 +136,9 @@ window:addView(tabLayout)
 <tr><td> tintColor(Color c) </td><td> 字体颜色 </td></tr>
 </table>
 既然TabSegmentView是与ViewPager绑定使用的，下面就介绍一下如何绑定ViewPager
+
 ```lua
 ---先设置好一个ViewPager---
-
 local viewPager = ViewPager()
 viewPager:width(MeasurementType.MATCH_PARENT):height(MeasurementType.MATCH_PARENT):marginTop(50)
 local adapter = ViewPagerAdapter()
