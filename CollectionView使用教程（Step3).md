@@ -155,11 +155,10 @@ end
 **【注】**
 上述代码我们可以看到基本与TableView的adapter使用一样。不同的是，我们网格布局的adapter是需要设置每个单元视图的宽高的，而TableViewAdapter只需设置单元视图高度即可。代码中方法如下：
 
-|   |   |
-| ------ | ------ | ------ |
-| sizeForCellByReuseId(string reuseId, function(number section, number row)) | 设置单元视图宽高，区分reuseId |
-| sizeForCell(function(number section, number row)) | 设置单元视图宽高，不区分reuseId |
-
+<table>
+<tr><td> sizeForCellByReuseId(string reuseId, function(number section, number row)) </td></td> 设置单元视图宽高，区分reuseId </td></tr>
+<tr><td> sizeForCell(function(number section, number row)) </td></td> 设置单元视图宽高，不区分reuseId </td></tr>
+</table>
 在和reuseId相关的方法中，每个方法都可以有多个同名的"重载"方法，当我们在reuseId(func)方法中返回多少种reuseId，与reuseId相关的方法就各自要多少种"重载"，例如代码中返回两种reuseId，那么用来创建子view的方法initCellByReuseId就有两个"重载"（其实不是重载，sdk的底层用委托的方式实现调用）。类似的fillCellDataByReuseId等方法也是如此。
 当然当我们reuseId只有一个时，完全可以使用不区分reuseId的方法去初始化adapter。简化如下：
 
