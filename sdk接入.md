@@ -43,3 +43,40 @@ if (!instance.isValid()) {
 注意：
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
 * 界面上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/HotReload%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
+
+## iOS接入
+
+#### 接入SDK
+1. pod配置：
+```
+pod 'MLN'
+```
+2. 创建一个MLN Lua页面
+```
+//创建一个MLN Lua页面
+MLNKitViewController *kcv = [[MLNKitViewController alloc] initWithEntryFilePath:entryFile];
+// 2.* 注册自定义的bridge
+// [kcv regClasses:@[[MLNTestMe class]];
+// 2.* 设置 Lua bundle
+// [kcv changeCurrentBundlePath:bundle.bundlePath];
+```
+3. push页面
+```
+[self presentViewController:kcv animated:YES completion:nil];
+```
+#### 接入热重载 
+1. pod配置：
+```
+pod 'MLNDevTool'
+```
+2. 创建一个支持的HotReload的MLN Lua页面 
+```  
+// 1. 创建一个Lua页面
+MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc] initWithNavigationBarTransparent:YES] 
+// 1.* 注册自定义的bridge
+// [kcv regClasses:@[[MLNTestMe class]];
+```
+3. push页面
+```
+[self presentViewController:vc animated:YES completion:nil];
+```
