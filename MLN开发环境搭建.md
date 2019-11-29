@@ -5,7 +5,7 @@
 1.安装IDE，并安装相关插件  
 2.下载模板工程
 3.下载安装app热更新工具
-4.热更新方式进行开发 
+4.热重载方式进行开发 
 ```
 #### 一.安装IDE
 1. 下载最新的IEEA,推荐社区版本,无需注册码([IEDA](http://www.jetbrains.com/idea/download/#section=mac))
