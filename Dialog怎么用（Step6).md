@@ -6,8 +6,7 @@
 ```lua
 dialog =  Dialog()
 ---定义一个view用来填充dialog 填充后的其他区域就是蒙层
-baseView = View():setPositionAdjustForKeyboard(true)
-:width(MeasurementType.MATCH_PARENT)
+baseView = View():width(MeasurementType.MATCH_PARENT)
 :height(MeasurementType.WRAP_CONTENT)
 :setGravity(Gravity.CENTER)
 :bgColor(Color(255,255,255,1.0))
@@ -48,6 +47,7 @@ cancelView:onClick(function ()
 dialog:dismiss()
 end)
 baseView:addView(cancelView)
+
 
 ```
 
