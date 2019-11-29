@@ -1,6 +1,6 @@
 Lua Native的 IDEA插件体验版来了~ 
 
-为减少lua调试步骤繁琐，为大家提供HotReload热重载插件，操作简单。
+为减少lua调试步骤繁琐，为大家提供热重载插件，操作简单。
 ## 插件安装步骤：
 1.下载[LuaNative](https://s.momocdn.com/w/u/others/custom/LuaNative/MomoLuaNative.zip)（注：注意是zip包才能正确安装）
 2.打开idea，选择 Preferences -> plugins -> 右上角设置⚙️ -> install plugin from disk。选择步骤1下载好的zip包，安装之后Installed项下便会多出我们新添加的插件Lua Native，之后重启idea即可。
