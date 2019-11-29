@@ -20,9 +20,9 @@ git clone https://github.com/momotech/MLN
 ## 插件使用说明：
 ### 1.设备连接
 Devices Info提供USB和WIFI 2种方式连接设备。⚠️USB连接更稳定
-1.打开扫码包 点击 热重载 看到lua标示即可。点击lua标示，二维码进行wifi扫码连接，⚙️用来设置端口号 
-2.选择被识别的设备即usb连接成功。
-3.pc点击Devices Info的获取本机二维码-->设备扫码二维码-->选择被识别的设备即wifi连接成功。 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/h4.jpg)
+1. 打开扫码包 点击 热重载 看到lua标示即可。点击lua标示，二维码进行wifi扫码连接，⚙️用来设置端口号 
+2. 选择被识别的设备即usb连接成功。
+3. pc点击Devices Info的获取本机二维码-->设备扫码二维码-->选择被识别的设备即wifi连接成功。 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/h4.jpg)
 
 ### 2.入口设置
 -  1.右键想要调试的lua文件 -> Mark as entry file，即可将当前lua文件设置为入口。（取消入口，同样右键 UnMark as entry file）
@@ -34,7 +34,10 @@ Devices Info提供USB和WIFI 2种方式连接设备。⚠️USB连接更稳定
 如：Parameters中输入key=123，然后在我们的lua入口加上以下代码便可获取相应key值。
 ```lua
 window:getExtra():get("key")
-``` ![](https://s.momocdn.com/w/u/others/custom/LuaNative/h3.png)
+``` 
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/h3.png)
+
 -  4.设置端口号port。
 当遇到端口号被占用usb无法连接时，可通过修改pc和设备的端口号，保持一致即可连接成功。
 ### 3.日志打印
@@ -44,15 +47,17 @@ window:getExtra():get("key")
 -  过滤器设置的字符串 需从打印信息开始位置进行筛选。（如图：过滤器输入“window:getE”可成功筛选，输入“dow:getE”是不能筛选出那条信息的）
 
 ## 常见问题
+
 - #### 连接断开
-	1. USB端口占用
- 	这里需要修改客户端和插件端的端口，并保持一致
-2. 长时间后台，iOS或安卓可能会出现连接中断
- 	1》 如果是USB方式， 重新开启就行
- 	2》 如果wifi形式，重新扫码连接就行
-3.若提示AndroidStudioProfile这类错误，先关闭as，然后插件连接成功之后再重新运行as即可。原因是AndroidStudio有时会adb占用，导致插件usb连接失败。
-4.扫码连接不上  
- 	1》 需要检查下PC端和手机端是否在同一网络
- 	2》 查看是否连接VPN，需断开VPN才能连接上
+1. USB端口占用
+* 这里需要修改客户端和插件端的端口，并保持一致
+
+2. 长时间后台，iOS或安卓可能会出现连接中断
+* 如果是USB方式， 重新开启就行</br>
+* 如果wifi形式，重新扫码连接就行
+3. 若提示AndroidStudioProfile这类错误，先关闭as，然后插件连接成功之后再重新运行as即可。原因是AndroidStudio有时会adb占用，导致插件usb连接失败。
+4. 扫码连接不上  
+* 需要检查下PC端和手机端是否在同一网络
+* 查看是否连接VPN，需断开VPN才能连接上
 
 使用过程中有问题或者体验不好的地方，欢迎大家反馈～
