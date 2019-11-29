@@ -25,11 +25,11 @@ git clone https://github.com/momotech/MLN_Toolkit
 	启动IDEA-> 找到模版工程中MLNTemplate目录 -> Open打开模板工程</br>
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w0.png)
 #### 三.下载安装app热重载工具
-1. 克隆热更新工程
+1. 克隆热重载工程
 ```
 git clone https://github.com/momotech/MLN
 ```
-2. MLN中的MLN-Android、MLN-iOS分别为Android、iOS热更新包。
+2. MLN中的MLN-Android、MLN-iOS分别为Android、iOS工程。
 </br>Android切换到android分支，在AndroidStudio中运行安装到手机端即可。
 </br>iOS切换到beta_iOS分支，在Xcode中运行安装到手机端即可。
 #### 四.热重载方式进行开发
