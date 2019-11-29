@@ -1,4 +1,4 @@
-## MLN快速上手
+## MLN入门
 
 * [MLN开发环境搭建](https://github.com/momotech/MLN/wiki/MLN%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
 * [Lua基础布局简介（Step1)](https://github.com/momotech/MLN/wiki/Lua%E5%9F%BA%E7%A1%80%E5%B8%83%E5%B1%80%E7%AE%80%E4%BB%8B%EF%BC%88Step1)
