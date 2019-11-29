@@ -34,9 +34,11 @@ FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
 instance = new MLSInstance(this);
 instance.setContainer(frameLayout);
-InitData initData = new InitData("file://android_asset/"); //MLSBundleUtils.parseFromBundle(bundle); MLSBundleUtils.createBundle(url)
+InitData initData = new InitData("file://android_asset/demo.zip"); //MLSBundleUtils.parseFromBundle(bundle); MLSBundleUtils.createBundle(url)
 instance.setData(initData);
 if (!instance.isValid()) {
    //非法url
 }
 ```
+注意：
+* 可将写好的lua文件压缩为zip格式，添加到assets目录下，按照上述写
