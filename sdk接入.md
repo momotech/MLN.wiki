@@ -34,11 +34,12 @@ FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
 instance = new MLSInstance(this);
 instance.setContainer(frameLayout);
-InitData initData = new InitData("file://android_asset/demo.zip"); //MLSBundleUtils.parseFromBundle(bundle); MLSBundleUtils.createBundle(url)
+InitData initData = new InitData("file://android_asset/demo.lua"); //MLSBundleUtils.parseFromBundle(bundle);MLSBundleUtils.createBundle(url)
 instance.setData(initData);
 if (!instance.isValid()) {
    //非法url
 }
 ```
 注意：
-* 可将写好的lua文件压缩为zip格式，添加到assets目录下，按照上述写
+* 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
+* 界面上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/HotReload%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
