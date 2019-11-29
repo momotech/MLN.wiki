@@ -42,7 +42,7 @@ if (!instance.isValid()) {
 ```
 注意：
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
-* 界面上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/HotReload%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
+* 界面上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
 
 ## iOS接入
 
