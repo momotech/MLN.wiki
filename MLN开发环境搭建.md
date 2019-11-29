@@ -50,3 +50,4 @@ window:addView(label)
 ```
 5. 自动同步功能，开启后，编辑入口lua文件后会实时进行检查，更新。关闭后，手动点击刷新按钮才会进行更新。
 6. 修改一下index.lua中的文件，看一下有没有实时进行更新吧！ 
+更多热重载问题请前往[热重载](https://github.com/momotech/MLN/wiki/HotReload%E7%83%AD%E9%87%8D%E8%BD%BD)
