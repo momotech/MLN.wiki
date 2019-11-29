@@ -11,8 +11,8 @@
 1. 下载最新的IEEA,推荐社区版本,无需注册码([IEDA](http://www.jetbrains.com/idea/download/#section=mac))
 2. 为IDEA安装Lua插件 EmmyLua
 	&emsp;IEDA->Preferences->Plugins, 搜索EmmyLua下载并安装
-3. 为IDEA安装热更新插件LuaNative
-	* 3.1. 下载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/LuaNative/MomoLuaNative.zip)，注意是zip包才能正确安装
+3. 为IDEA安装热重载插件
+	* 3.1. 下载热重载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/LuaNative/MomoLuaNative.zip)，注意是zip包才能正确安装
 	* 3.2. IDEA->Preferences->Plugins->⚙->Install plugin from disk, 本地安装</br>
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w3.png)
 
@@ -24,7 +24,7 @@ git clone https://github.com/momotech/MLN_Toolkit
 2. 使用IDEA打开模板工程
 	启动IDEA-> 找到模版工程中MLNTemplate目录 -> Open打开模板工程</br>
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w0.png)
-#### 三.下载安装app热更新工具
+#### 三.下载安装app热重载工具
 1. 克隆热更新工程
 ```
 git clone https://github.com/momotech/MLN
@@ -32,9 +32,9 @@ git clone https://github.com/momotech/MLN
 2. MLN中的MLN-Android、MLN-iOS分别为Android、iOS热更新包。
 </br>Android切换到android分支，在AndroidStudio中运行安装到手机端即可。
 </br>iOS切换到beta_iOS分支，在Xcode中运行安装到手机端即可。
-#### 四.热更新方式进行开发
+#### 四.热重载方式进行开发
 ```
-    在第一步中，我们已经安装了LuaNative插件，现在可以正式开始使用热更新方式进行开发了
+    在第一步中，我们已经安装了LuaNative插件，现在可以正式开始使用热重载方式进行开发了
 ```
 1. 请先将您的开发设备通过usb连接到电脑，并打开Demo应用进入热重载页面。
 点击IDEA左下角的LuaNative选项卡，如下</br>![](https://s.momocdn.com/w/u/others/custom/LuaNative/w1.png)
