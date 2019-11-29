@@ -10,5 +10,5 @@
 
 ## MLN进阶
 
-* [sdk接入]()
+* [sdk接入](https://github.com/momotech/MLN/wiki/sdk%E6%8E%A5%E5%85%A5)
 * [HotReload热重载](https://github.com/momotech/MLN/wiki/HotReload%E7%83%AD%E9%87%8D%E8%BD%BD)
