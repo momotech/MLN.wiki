@@ -58,7 +58,7 @@ instance.onDestroy();
 #### 接入SDK
 1. pod配置：
 ```
-pod 'MLN', '1.0.1.iOS.beta'
+pod 'MLN'
 ```
 2. 创建一个MLN Lua页面
 ```
