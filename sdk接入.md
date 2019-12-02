@@ -39,11 +39,15 @@ instance.setData(initData);
 if (!instance.isValid()) {
    //非法url
 }
+// instance三个生命周期记得调用:
+instance.onResume();
+instance.onPause();
+instance.onDestroy();
 ```
 注意：
+* instance三个生命周期记得调用
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
 * 屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
-
 ## iOS接入
 
 #### 接入SDK
