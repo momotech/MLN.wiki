@@ -1,6 +1,8 @@
 ## Android接入
 #### 1. gradle配置如下：
+打开build.gradle配置：
 ```
+dependencies {
     // 核心库
     implementation "com.immomo.mlncore:core:1.0.0"
     // view、工具桥接库
@@ -12,8 +14,10 @@
     releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.0"
     // 配合热重载使用
     debugImplementation "com.google.protobuf:protobuf-lite:3.0.1"
+}
 ```
 #### 2.Application中初始化Lua Engine:
+新建一个全局类继承Application，并在onCreate中初始化Lua Engin，如下：
 ```
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
@@ -26,8 +30,9 @@ MLSEngine.init(application, BuildConfig.DEBUG)
                 .build(true);
 ```
 注意：
-* 需正确配置LVConfig中各目录地址
+* 需正确配置LVConfig中各目录地址。
 * ImageProvider需自行定义图片加载类，可参考开源项目中MLN-Android的`GlideImageProvider`类实现。
+* 记得在AndroidManifest.xml中注册该Application。
 #### 3.在Activity、Fragment或任意view中显示LuaView:
 ```
 FrameLayout frameLayout = new FrameLayout(this);
