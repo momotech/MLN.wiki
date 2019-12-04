@@ -20,5 +20,5 @@
 
 将[MLN压缩包](/attach/5dad68282a2f1.zip)解压放入`/Applications/Android\ Studio.app/Contents/plugins/android/lib/templates`中，重启Android Studio。在New选项中，将会看到MLN选项，根据需要做相应选择。建议优先选择带`(Simple)`标记的构建方法。
 如图：
-![例子](/attach/5da033ae0507c.png)
+![aa](/usr/momo/Desktop/android.png)
  
