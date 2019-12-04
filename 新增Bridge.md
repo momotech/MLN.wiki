@@ -1,4 +1,4 @@
-## 一、Android原生bridge编写  
+## 一、Android原生Bridge编写  
 
 ### Bridge分类    
 根据是否需要创建实例分类（面向对象分类）：  
@@ -24,6 +24,6 @@
 如图：  
 ![例子](https://s.momocdn.com/w/u/others/2019/12/04/1575442606617-android.png)  
 
-## 二、iOS原生bridge编写  
+## 二、iOS原生Bridge编写  
 
  
