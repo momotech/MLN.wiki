@@ -19,6 +19,6 @@
 ## Android Studio模板
 
 将[MLN压缩包](https://s.momocdn.com/w/u/others/2019/12/04/1575442519304-5dad68282a2f1.zip)解压放入`/Applications/Android\ Studio.app/Contents/plugins/android/lib/templates`中，重启Android Studio。在New选项中，将会看到MLN选项，根据需要做相应选择。建议优先选择带`(Simple)`标记的构建方法。
-如图：
+如图：  
 ![例子](https://s.momocdn.com/w/u/others/2019/12/04/1575442606617-android.png)
  
