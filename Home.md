@@ -11,5 +11,5 @@
 ## MLN进阶
 
 * [sdk接入](https://github.com/momotech/MLN/wiki/sdk%E6%8E%A5%E5%85%A5)
-* [新增bridge](https://github.com/momotech/MLN/wiki/%E6%96%B0%E5%A2%9Ebrige)
+* [新增Bridge](https://github.com/momotech/MLN/wiki/%E6%96%B0%E5%A2%9Ebrige)
 * [HotReload热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)
