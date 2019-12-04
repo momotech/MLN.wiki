@@ -363,3 +363,4 @@ IOS：clipToBounds只能对View自己生效
  停止View里的画布动画
 ⚠️  非画布动画不会停止
 @version  1.3.0
+
