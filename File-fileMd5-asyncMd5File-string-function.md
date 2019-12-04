@@ -1,7 +1,3 @@
-title: File:asyncMd5File(string a, function b)
-comments: false
----
-
 # 简介
 异步获取文件MD5值
 

@@ -1,7 +1,3 @@
-title: CollectionViewGridLayout:itemSpacing(number a)
-comments: false
----
-
 # 简介
 设置cell之间的横向间隔
 

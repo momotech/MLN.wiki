@@ -1,7 +1,3 @@
-title: Array:replaceObjects(number fromIdx, Array newArray)
-comments: false
----
-
 # 简介
 连续替换当前数组中的多个元素
 

@@ -1,7 +1,3 @@
-title: Navigator:closeToLuaPageFinished(string a)
-comments: false
----
-
 # 简介
 返回到某个指定lua页
 

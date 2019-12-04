@@ -1,7 +1,3 @@
-title: File:isDir(string a)
-comments: false
----
-
 # 简介
 是否是文件夹
 

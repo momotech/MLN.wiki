@@ -1,7 +1,3 @@
-title: View:touchCancelExtension(function a)
-comments: false
----
-
 # 简介
 触摸取消时的回调
 

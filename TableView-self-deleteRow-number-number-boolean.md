@@ -1,7 +1,3 @@
-title: TableView:deleteRow(number row, number section, boolean animated)
-comments: false
----
-
 # 简介
 删除指定位置的cell
 

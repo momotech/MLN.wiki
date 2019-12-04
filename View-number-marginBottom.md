@@ -1,7 +1,3 @@
-title: View:marginBottom()
-comments: false
----
-
 # 简介
 获取视图的下外边距
 

@@ -1,7 +1,3 @@
-title: CollectionView:scrollToCell(number a, number b, boolean c)
-comments: false
----
-
 # 简介
 滚动到指定cell
 

@@ -1,13 +1,3 @@
-title: window:viewDisappear(function a)
-comments: false
----
-
-<div style="width: 160px; float:right;  margin: auto">![window-self-viewDisappear-functionDemo](/pictures/window-self-viewDisappear-functionDemo.png)</div>
-
-# 示例程序
- 可使用[扫码工具](../docs/scanApp.html)，扫描右侧二维码，快速查看Demo效果
- [点击查看window-self-viewDisappear-function的Demo](window-self-viewDisappear-functionDemo.lua.html)
-
 # 简介
 设置页面隐藏时回调
 

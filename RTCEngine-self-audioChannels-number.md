@@ -1,7 +1,3 @@
-title: RTCEngine:audioChannels(number channels)
-comments: false
----
-
 # 简介
 设置声道数
 

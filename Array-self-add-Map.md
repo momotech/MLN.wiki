@@ -1,7 +1,3 @@
-title: Array:add(Map aMap)
-comments: false
----
-
 # 简介
 添加Map类型元素
 

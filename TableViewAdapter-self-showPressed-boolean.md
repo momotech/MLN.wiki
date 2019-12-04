@@ -1,7 +1,3 @@
-title: TableViewAdapter:showPressed(boolean a)
-comments: false
----
-
 # 简介
 点击Cell后高亮
 

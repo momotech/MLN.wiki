@@ -1,7 +1,3 @@
-title: Label:fontNameSize(string a, number b)
-comments: false
----
-
 # 简介
 设置自定义字体
 

@@ -1,7 +1,3 @@
-title: GradientType
-comments: false
----
-
 简介
 渐变色方向
 

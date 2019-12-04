@@ -1,7 +1,3 @@
-title: FrameAnimation:setBgColor(Color a, Color b)
-comments: false
----
-
 # 简介
 to:动画结束背景颜色
 

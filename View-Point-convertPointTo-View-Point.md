@@ -1,7 +1,3 @@
-title: View:convertPointTo(View a, Point b)
-comments: false
----
-
 # 简介
 坐标转换
 

@@ -1,7 +1,3 @@
-title: System:OSVersionInt()
-comments: false
----
-
 # 简介
 获取系统版本，和OSVersion对应，iOS返回大版本数字
 

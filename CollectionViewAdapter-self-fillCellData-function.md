@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:fillCellData(function a)
-comments: false
----
-
 # 简介
 设置初始化cell数据的回调
 

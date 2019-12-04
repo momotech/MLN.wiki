@@ -1,7 +1,3 @@
-title: View:canFocus()
-comments: false
----
-
 # 简介
 判断是否能获取焦点
 

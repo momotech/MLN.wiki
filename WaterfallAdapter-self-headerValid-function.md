@@ -1,7 +1,3 @@
-title: WaterfallAdapter:headerValid(function a)
-comments: false
----
-
 # 简介
 回调header是否有效
 

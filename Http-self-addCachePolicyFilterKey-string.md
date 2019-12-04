@@ -1,7 +1,3 @@
-title: Http:addCachePolicyFilterKey(string filterKey)
-comments: false
----
-
 # 简介
 为缓存策略添加过滤参数
 

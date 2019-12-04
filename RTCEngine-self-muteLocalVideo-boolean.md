@@ -1,7 +1,3 @@
-title: RTCEngine:muteLocalVideo(boolean mute)
-comments: false
----
-
 # 简介
 是否禁止视频上行
 

@@ -1,7 +1,3 @@
-title: LinearLayout:requestLayout()
-comments: false
----
-
 # 简介
 立即请求布局
 

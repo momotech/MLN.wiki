@@ -1,7 +1,3 @@
-title: RTCEngine:businessType(number type)
-comments: false
----
-
 # 简介
 设置业务类型
 

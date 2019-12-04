@@ -1,7 +1,3 @@
-title: Animation:setRotateX(number a, number b)
-comments: false
----
-
 # 简介
 设置X轴旋转动画
 

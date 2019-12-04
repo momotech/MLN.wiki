@@ -1,7 +1,3 @@
-title: RTCEngine:role(number type)
-comments: false
----
-
 # 简介
 设置用户角色
 

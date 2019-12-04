@@ -1,7 +1,3 @@
-title: IMJ:setErrorCallback(callback callback)
-comments: false
----
-
 # 简介
 设置错误回调
 

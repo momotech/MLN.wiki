@@ -1,7 +1,3 @@
-title: Toast(string a, number b)
-comments: false
----
-
 # 简介
 文本提示类方法
 

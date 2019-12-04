@@ -1,7 +1,3 @@
-title: Array:add(Array anArray)
-comments: false
----
-
 # 简介
 添加Array类型元素
 

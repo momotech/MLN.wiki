@@ -1,7 +1,3 @@
-title: Animation:setAlpha(number a, number b)
-comments: false
----
-
 # 简介
 设置透明度动画
 

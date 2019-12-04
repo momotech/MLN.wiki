@@ -1,7 +1,3 @@
-title: RTCEngine:enableAudioEffect(boolean enable)
-comments: false
----
-
 # 简介
 是否开启音效处理
 

@@ -1,7 +1,3 @@
-title: View:removeAllSubviews()
-comments: false
----
-
 # 简介
 移除当前视图所有的子视图
 

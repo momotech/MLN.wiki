@@ -1,7 +1,3 @@
-title: CachePolicy
-comments: false
----
-
 简介
 缓存策略
 

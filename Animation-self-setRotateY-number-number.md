@@ -1,7 +1,3 @@
-title: Animation:setRotateY(number a, number b)
-comments: false
----
-
 # 简介
 设置Y轴旋转动画
 

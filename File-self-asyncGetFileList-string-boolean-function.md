@@ -1,7 +1,3 @@
-title: File:asyncGetFileList(string a, boolean b, function c)
-comments: false
----
-
 # 简介
 获取指定文件夹下所有文件/文件夹
 

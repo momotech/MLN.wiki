@@ -1,7 +1,3 @@
-title: RTCEngine:videoFrameRate()
-comments: false
----
-
 # 简介
 获取视频帧率
 

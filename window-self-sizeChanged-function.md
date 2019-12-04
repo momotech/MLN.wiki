@@ -1,7 +1,3 @@
-title: window:sizeChanged(function a)
-comments: false
----
-
 # 简介
 设置页面宽或高变化时的回调
 

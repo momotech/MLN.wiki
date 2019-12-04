@@ -1,7 +1,3 @@
-title: File:syncWriteFile(string a, string b)
-comments: false
----
-
 # 简介
 同步写文件
 

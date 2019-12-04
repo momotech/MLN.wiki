@@ -1,7 +1,3 @@
-title: View:setMinWidth(number a)
-comments: false
----
-
 # 简介
 设置最小宽度约束
 

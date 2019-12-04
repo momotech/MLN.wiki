@@ -1,7 +1,3 @@
-title: WaterfallView:addHeaderView(View a)
-comments: false
----
-
 # 简介
 添加瀑布流布局的header
 

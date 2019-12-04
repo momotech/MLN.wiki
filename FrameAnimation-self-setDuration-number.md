@@ -1,7 +1,3 @@
-title: FrameAnimation:setDuration(number a)
-comments: false
----
-
 # 简介
 设置动画时长
 

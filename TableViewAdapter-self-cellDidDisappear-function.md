@@ -1,7 +1,3 @@
-title: TableViewAdapter:cellDidDisappear(function a)
-comments: false
----
-
 # 简介
 cell已经消失后的回调
 

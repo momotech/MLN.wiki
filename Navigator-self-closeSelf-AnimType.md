@@ -1,7 +1,3 @@
-title: Navigator:closeSelf(AnimType a)
-comments: false
----
-
 # 简介
 关闭当前页面
 

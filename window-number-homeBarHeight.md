@@ -1,7 +1,3 @@
-title: window:homeBarHeight()
-comments: false
----
-
 # 简介
 获取home虚拟按键高度
 

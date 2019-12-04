@@ -1,7 +1,3 @@
-title: window:tabBarHeight()
-comments: false
----
-
 # 简介
 获取tab bar高度
 

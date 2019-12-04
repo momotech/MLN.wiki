@@ -1,7 +1,3 @@
-title: StringUtil:sizeWithContentFontNameSize(string a, string b, number c)
-comments: false
----
-
 # 简介
 根据字体名字和大小获取字符串尺寸
 

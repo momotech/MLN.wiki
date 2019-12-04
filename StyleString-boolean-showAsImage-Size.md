@@ -1,13 +1,3 @@
-title: StyleString:showAsImage(Size a)
-comments: false
----
-
-<div style="width: 160px; float:right;  margin: auto">![StyleString-boolean-showAsImage-SizeDemo](/pictures/StyleString-boolean-showAsImage-SizeDemo.png)</div>
-
-# 示例程序
- 可使用[扫码工具](../docs/scanApp.html)，扫描右侧二维码，快速查看Demo效果
- [点击查看StyleString-boolean-showAsImage-Size的Demo](StyleString-boolean-showAsImage-SizeDemo.lua.html)
-
 # 简介
 以Image的形式展示，常用于图文混排
 

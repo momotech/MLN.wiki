@@ -1,7 +1,3 @@
-title: Label:setWrapContent(boolean a)
-comments: false
----
-
 # 简介
 包裹内容，即大小按照文本内容自适应, setWrapContent(true)与width(MeasurementType.WRAP_CONTENT) && height(MeasurementType.WRAP_CONTENT)等效
 

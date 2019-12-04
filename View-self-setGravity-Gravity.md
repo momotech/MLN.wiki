@@ -1,7 +1,3 @@
-title: View:setGravity(Gravity a)
-comments: false
----
-
 # 简介
 布局相关
 

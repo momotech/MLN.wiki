@@ -1,7 +1,3 @@
-title: CollectionView:openReuseCell()
-comments: false
----
-
 # 简介
 获取是否打开多虚拟机cell重用
 

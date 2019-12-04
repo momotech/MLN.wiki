@@ -1,7 +1,3 @@
-title: TableView:setStartDeceleratingCallback(function callback)
-comments: false
----
-
 # 简介
 设置开始减速滚动回调
 

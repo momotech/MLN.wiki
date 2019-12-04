@@ -1,7 +1,3 @@
-title: ViewPager:adapter()
-comments: false
----
-
 # 简介
 获取当前控件所绑定的适配器
 

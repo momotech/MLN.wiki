@@ -1,7 +1,3 @@
-title: File:asyncReadArrayFile(string a, function b)
-comments: false
----
-
 # 简介
 异步读取数组文件内容
 

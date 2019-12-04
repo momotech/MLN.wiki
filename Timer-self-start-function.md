@@ -1,7 +1,3 @@
-title: Timer:start(function a)
-comments: false
----
-
 # 简介
 开始计时
 

@@ -1,7 +1,3 @@
-title: EditTextView:setDidChangingCallback(function a)
-comments: false
----
-
 # 简介
 设置文字已经修改的回调
 

@@ -1,7 +1,3 @@
-title: Color:setColor(string a)
-comments: false
----
-
 # 简介
 以字符串设置颜色，透明通道值在末尾
 

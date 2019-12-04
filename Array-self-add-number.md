@@ -1,7 +1,3 @@
-title: Array:add(number aNumber)
-comments: false
----
-
 # 简介
 添加number类型元素
 

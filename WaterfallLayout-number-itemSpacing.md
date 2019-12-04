@@ -1,7 +1,3 @@
-title: WaterfallLayout:itemSpacing()
-comments: false
----
-
 # 简介
 获取列间距
 

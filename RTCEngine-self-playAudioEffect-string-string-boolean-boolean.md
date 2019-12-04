@@ -1,7 +1,3 @@
-title: RTCEngine:playAudioEffect(string audioID, string filePath, boolean loop, boolean publish)
-comments: false
----
-
 # 简介
 播放音效
 

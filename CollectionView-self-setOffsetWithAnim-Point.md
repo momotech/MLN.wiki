@@ -1,7 +1,3 @@
-title: CollectionView:setOffsetWithAnim(Point a)
-comments: false
----
-
 # 简介
 滚动到指定位置
 

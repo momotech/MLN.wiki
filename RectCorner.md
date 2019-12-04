@@ -1,7 +1,3 @@
-title: RectCorner
-comments: false
----
-
 简介
 代表圆角位置的枚举
 

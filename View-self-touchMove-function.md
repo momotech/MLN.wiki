@@ -1,7 +1,3 @@
-title: View:touchMove(function callback)
-comments: false
----
-
 # 简介
 触摸移动中的回调
 

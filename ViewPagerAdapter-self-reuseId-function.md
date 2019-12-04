@@ -1,7 +1,3 @@
-title: ViewPagerAdapter:reuseId(function a)
-comments: false
----
-
 # 简介
 回调某个页面的复用ID
 

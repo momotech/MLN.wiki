@@ -1,13 +1,3 @@
-title: window:viewAppear(function a)
-comments: false
----
-
-<div style="width: 160px; float:right;  margin: auto">![window-self-viewAppear-functionDemo](/pictures/window-self-viewAppear-functionDemo.png)</div>
-
-# 示例程序
- 可使用[扫码工具](../docs/scanApp.html)，扫描右侧二维码，快速查看Demo效果
- [点击查看window-self-viewAppear-function的Demo](window-self-viewAppear-functionDemo.lua.html)
-
 # 简介
 设置页面显示时回调
 

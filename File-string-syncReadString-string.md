@@ -1,7 +1,3 @@
-title: File:syncReadString(string a)
-comments: false
----
-
 # 简介
 从文件中同步读取string
 

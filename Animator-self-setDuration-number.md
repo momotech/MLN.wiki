@@ -1,7 +1,3 @@
-title: Animator:setDuration(number duration)
-comments: false
----
-
 # 简介
 设置动画时长
 

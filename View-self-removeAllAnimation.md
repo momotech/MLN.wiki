@@ -1,7 +1,3 @@
-title: View:removeAllAnimation()
-comments: false
----
-
 # 简介
 移除视图上的帧动画
 

@@ -1,7 +1,3 @@
-title: View:bgImage(string imageName)
-comments: false
----
-
 # 简介
 给视图设置背景图片
 

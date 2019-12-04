@@ -1,7 +1,3 @@
-title: MBit:shr(number a, number b)
-comments: false
----
-
 # 简介
 按位右移, a >> bit
 

@@ -1,7 +1,3 @@
-title: ViewPager:aheadLoad()
-comments: false
----
-
 # 简介
 获取是否开启预加载
 

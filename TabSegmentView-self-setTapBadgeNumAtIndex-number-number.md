@@ -1,7 +1,3 @@
-title: TabSegmentView:setTapBadgeNumAtIndex(number a, number b)
-comments: false
----
-
 # 简介
 设置某个标签的标注数
 

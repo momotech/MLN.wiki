@@ -1,7 +1,3 @@
-title: Label:setMaxHeight(number a)
-comments: false
----
-
 # 简介
 开启自适应时最大高度的限制
 

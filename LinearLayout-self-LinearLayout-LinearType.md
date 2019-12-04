@@ -1,7 +1,3 @@
-title: LinearLayout(LinearType a)
-comments: false
----
-
 # 简介
 创建线性容器控件,默认为横向
 

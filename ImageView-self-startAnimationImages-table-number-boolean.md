@@ -1,7 +1,3 @@
-title: ImageView:startAnimationImages(table a, number b, boolean c)
-comments: false
----
-
 # 简介
 开始播放图片的帧动画，支持本地及网络图片
 

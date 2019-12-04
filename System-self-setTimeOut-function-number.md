@@ -1,7 +1,3 @@
-title: System:setTimeOut(function a, number b)
-comments: false
----
-
 # 简介
 延迟执行任务
 

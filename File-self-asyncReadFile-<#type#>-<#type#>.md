@@ -1,7 +1,3 @@
-title: File:asyncReadFile(<#type#> a, <#type#> b)
-comments: false
----
-
 # 简介
 异步读取文件
 

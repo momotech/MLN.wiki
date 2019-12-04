@@ -1,7 +1,3 @@
-title: Animation:setRotate(number a, number b)
-comments: false
----
-
 # 简介
 设置旋转动画
 

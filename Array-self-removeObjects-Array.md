@@ -1,7 +1,3 @@
-title: Array:removeObjects(Array objects)
-comments: false
----
-
 # 简介
 从数组中移除多个元素
 

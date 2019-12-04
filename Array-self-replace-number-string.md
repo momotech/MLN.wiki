@@ -1,7 +1,3 @@
-title: Array:replace(number index, string newString)
-comments: false
----
-
 # 简介
 将指定索引位置的元素，替换为新的string类型的元素
 

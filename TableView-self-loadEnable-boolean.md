@@ -1,7 +1,3 @@
-title: TableView:loadEnable(boolean a)
-comments: false
----
-
 # 简介
 设置是否开启上拉加载更多
 

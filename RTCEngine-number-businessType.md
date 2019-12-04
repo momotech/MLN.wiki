@@ -1,7 +1,3 @@
-title: RTCEngine:businessType()
-comments: false
----
-
 # 简介
 获取业务类型
 

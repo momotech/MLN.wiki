@@ -1,7 +1,3 @@
-title: ViewPager:autoScroll(boolean enable)
-comments: false
----
-
 # 简介
 控制是否开启自动滚动
 

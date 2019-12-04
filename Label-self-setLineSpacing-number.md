@@ -1,7 +1,3 @@
-title: Label:setLineSpacing(number a)
-comments: false
----
-
 # 简介
 设置多行文本之间行间距
 

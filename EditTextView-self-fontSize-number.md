@@ -1,7 +1,3 @@
-title: EditTextView:fontSize(number a)
-comments: false
----
-
 # 简介
 设置文字大小
 

@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:cellWillAppear(function a)
-comments: false
----
-
 # 简介
 设置cell将要显示的回调
 

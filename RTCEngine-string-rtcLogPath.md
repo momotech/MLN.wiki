@@ -1,7 +1,3 @@
-title: RTCEngine:rtcLogPath()
-comments: false
----
-
 # 简介
 获取SDK日志路径
 

@@ -1,7 +1,3 @@
-title: View:onLongPress(function callback)
-comments: false
----
-
 # 简介
 设置长按回调
 

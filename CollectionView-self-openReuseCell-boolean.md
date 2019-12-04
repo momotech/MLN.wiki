@@ -1,7 +1,3 @@
-title: CollectionView:openReuseCell(boolean a)
-comments: false
----
-
 # 简介
 设置是否打开多虚拟机cell重用
 

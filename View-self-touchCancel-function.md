@@ -1,7 +1,3 @@
-title: View:touchCancel(function a)
-comments: false
----
-
 # 简介
 触摸取消的回调
 

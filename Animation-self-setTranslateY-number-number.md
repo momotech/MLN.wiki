@@ -1,7 +1,3 @@
-title: Animation:setTranslateY(number a, number b)
-comments: false
----
-
 # 简介
 设置Y轴方向动画
 

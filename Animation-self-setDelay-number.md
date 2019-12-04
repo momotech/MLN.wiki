@@ -1,7 +1,3 @@
-title: Animation:setDelay(number a)
-comments: false
----
-
 # 简介
 设置动画延时执行时间
 

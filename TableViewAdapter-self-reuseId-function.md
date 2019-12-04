@@ -1,7 +1,3 @@
-title: TableViewAdapter:reuseId(function a)
-comments: false
----
-
 # 简介
 设置回调复用ID
 

@@ -1,7 +1,3 @@
-title: Label:breakMode(BreakMode a)
-comments: false
----
-
 # 简介
 设置文字截断样式，参见[BreakMode](BreakMode.html)的枚举值
 

@@ -1,7 +1,3 @@
-title: ViewPager:recurrence(boolean enable)
-comments: false
----
-
 # 简介
 设置是否循环滚动，默认为false
 

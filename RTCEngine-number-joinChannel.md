@@ -1,7 +1,3 @@
-title: RTCEngine:joinChannel()
-comments: false
----
-
 # 简介
 加入频道
 

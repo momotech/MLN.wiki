@@ -1,7 +1,3 @@
-title: Array:insert(number index, Map aMap)
-comments: false
----
-
 # 简介
 将Map类型元素插入到指定位置
 

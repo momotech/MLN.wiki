@@ -1,7 +1,3 @@
-title: window:setStatusBarStyle(StatusBarStyle a)
-comments: false
----
-
 # 简介
 设置状态栏样式
 

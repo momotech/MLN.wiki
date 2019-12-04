@@ -1,7 +1,3 @@
-title: Animator:setDelay(number delay)
-comments: false
----
-
 # 简介
 设置动画延时
 

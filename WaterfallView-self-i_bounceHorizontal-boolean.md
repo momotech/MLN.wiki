@@ -1,7 +1,3 @@
-title: WaterfallView:i_bounceHorizontal(boolean bounces)
-comments: false
----
-
 # 简介
 设置是否开启横向弹性效果
 

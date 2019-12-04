@@ -1,7 +1,3 @@
-title: Map(number a)
-comments: false
----
-
 # 简介
 创建Map集合实例
 

@@ -1,7 +1,3 @@
-title: Array:exchange(number aIndex, number bIndex)
-comments: false
----
-
 # 简介
 交换两个元素
 

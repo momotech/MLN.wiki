@@ -1,7 +1,3 @@
-title: View:priority(number a)
-comments: false
----
-
 # 简介
 约束优先级，范围0-1000
 

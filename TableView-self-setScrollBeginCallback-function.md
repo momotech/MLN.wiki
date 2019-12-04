@@ -1,7 +1,3 @@
-title: TableView:setScrollBeginCallback(function callback)
-comments: false
----
-
 # 简介
 设置开始滚动的回调
 

@@ -1,7 +1,3 @@
-title: Animation:setRepeat(number a, number b)
-comments: false
----
-
 # 简介
 设置动画重复方式以及次数
 

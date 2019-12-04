@@ -1,7 +1,3 @@
-title: View:scale(number x, number y, boolean add)
-comments: false
----
-
 # 简介
 缩放视图
 

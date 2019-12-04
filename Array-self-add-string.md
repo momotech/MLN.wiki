@@ -1,7 +1,3 @@
-title: Array:add(string aString)
-comments: false
----
-
 # 简介
 添加string类型元素
 

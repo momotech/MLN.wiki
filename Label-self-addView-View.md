@@ -1,7 +1,3 @@
-title: Label:addView(View a)
-comments: false
----
-
 # 简介
 添加子视图
 

@@ -1,7 +1,3 @@
-title: File:asyncCopyFile(string a, string b, function c)
-comments: false
----
-
 # 简介
 拷贝文件/文件夹
 

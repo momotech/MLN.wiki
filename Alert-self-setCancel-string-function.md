@@ -1,7 +1,3 @@
-title: Alert:setCancel(string a, function b)
-comments: false
----
-
 # 简介
 设置取消按钮文案和回调
 

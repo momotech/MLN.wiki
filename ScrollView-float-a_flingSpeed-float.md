@@ -1,7 +1,3 @@
-title: ScrollView:a_flingSpeed(float speed)
-comments: false
----
-
 # 简介
 设置滚动速度
 

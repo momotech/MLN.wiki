@@ -1,7 +1,3 @@
-title: WaterfallAdapter:heightForCell(function a)
-comments: false
----
-
 # 简介
 回调cell高度
 

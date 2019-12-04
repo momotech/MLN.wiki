@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:selectedRowByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 根据reuseid设置点击cell的回调
 

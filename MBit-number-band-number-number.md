@@ -1,7 +1,3 @@
-title: MBit:band(number a, number b)
-comments: false
----
-
 # 简介
 按位“与”运算, a & b
 

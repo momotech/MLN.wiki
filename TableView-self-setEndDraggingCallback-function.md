@@ -1,7 +1,3 @@
-title: TableView:setEndDraggingCallback(function callback)
-comments: false
----
-
 # 简介
 设置拖拽结束后的回调
 

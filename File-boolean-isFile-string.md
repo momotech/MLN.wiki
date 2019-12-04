@@ -1,7 +1,3 @@
-title: File:isFile(string a)
-comments: false
----
-
 # 简介
 是否是文件
 

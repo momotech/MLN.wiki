@@ -1,7 +1,3 @@
-title: ViewPager:cellDidDisappear(function callback)
-comments: false
----
-
 # 简介
 设置cell已经消失的回调
 

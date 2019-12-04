@@ -1,7 +1,3 @@
-title: CollectionView:scrollDirection(ScrollDirection a)
-comments: false
----
-
 # 简介
 设置滚动方向
 

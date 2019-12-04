@@ -1,7 +1,3 @@
-title: TabSegmentView:setTapBadgeTitleAtIndex(string a, number b)
-comments: false
----
-
 # 简介
 设置标注文本
 

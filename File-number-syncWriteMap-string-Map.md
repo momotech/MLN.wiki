@@ -1,7 +1,3 @@
-title: File:syncWriteMap(string a, Map b)
-comments: false
----
-
 # 简介
 将map内容同步写入文件
 

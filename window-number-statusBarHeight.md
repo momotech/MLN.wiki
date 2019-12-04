@@ -1,7 +1,3 @@
-title: window:statusBarHeight()
-comments: false
----
-
 # 简介
 获取电池栏（状态栏）高度
 

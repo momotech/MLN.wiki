@@ -1,7 +1,3 @@
-title: View:marginTop(number a)
-comments: false
----
-
 # 简介
 设置视图的上外边距
 

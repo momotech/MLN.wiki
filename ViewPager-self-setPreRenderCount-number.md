@@ -1,7 +1,3 @@
-title: ViewPager:setPreRenderCount(number count)
-comments: false
----
-
 # 简介
 设置预加载页面数量
 

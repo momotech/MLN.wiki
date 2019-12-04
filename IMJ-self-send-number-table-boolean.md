@@ -1,7 +1,3 @@
-title: IMJ:send(number type, table msg, boolean sendNow)
-comments: false
----
-
 # 简介
 发送消息，当出错时，将在ErrorCallback回调
 

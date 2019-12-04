@@ -1,7 +1,3 @@
-title: ImageView:blurImage(number a, boolean b)
-comments: false
----
-
 # 简介
 设置ImageView高斯模糊效果
 

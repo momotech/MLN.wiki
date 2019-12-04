@@ -1,7 +1,3 @@
-title: FrameAnimation:repeatCount(number a)
-comments: false
----
-
 # 简介
 设置重复次数
 

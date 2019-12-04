@@ -1,7 +1,3 @@
-title: MBit:shl(number a, number b)
-comments: false
----
-
 # 简介
 按位左移, a << bit
 

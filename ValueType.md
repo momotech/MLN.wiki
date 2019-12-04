@@ -1,7 +1,3 @@
-title: ValueType
-comments: false
----
-
 简介
 属性动画传值类型
 

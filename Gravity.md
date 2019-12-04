@@ -1,7 +1,3 @@
-title: Gravity
-comments: false
----
-
 简介
 视图组件的重力吸附枚举
 

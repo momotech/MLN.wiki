@@ -1,7 +1,3 @@
-title: ViewPager:cellWillAppear(function callback)
-comments: false
----
-
 # 简介
 设置cell将要显示回调
 

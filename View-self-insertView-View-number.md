@@ -1,7 +1,3 @@
-title: View:insertView(View a, number b)
-comments: false
----
-
 # 简介
 将视图插入到当前视图的某一个层级
 

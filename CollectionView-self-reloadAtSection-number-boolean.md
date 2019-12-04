@@ -1,7 +1,3 @@
-title: CollectionView:reloadAtSection(number a, boolean b)
-comments: false
----
-
 # 简介
 重新渲染指定section的cell
 

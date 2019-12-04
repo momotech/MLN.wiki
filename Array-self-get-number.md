@@ -1,7 +1,3 @@
-title: Array:get(number index)
-comments: false
----
-
 # 简介
 根据索引获取元素
 

@@ -1,7 +1,3 @@
-title: ViewPager:onChangeSelected(function callback)
-comments: false
----
-
 # 简介
 滑动后选中具体页面位置回调
 

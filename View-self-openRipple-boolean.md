@@ -1,7 +1,3 @@
-title: View:openRipple(boolean open)
-comments: false
----
-
 # 简介
 设置点击时的效果
 

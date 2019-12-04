@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:cellWillAppearByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 设置指定类型cell将要显示的回调
 

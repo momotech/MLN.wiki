@@ -1,7 +1,3 @@
-title: Array:removeObject(string aString)
-comments: false
----
-
 # 简介
 从数组中移除某个string类型元素
 

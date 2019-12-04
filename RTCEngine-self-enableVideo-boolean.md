@@ -1,7 +1,3 @@
-title: RTCEngine:enableVideo(boolean enable)
-comments: false
----
-
 # 简介
 设置是否开启视频模式
 

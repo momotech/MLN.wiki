@@ -1,7 +1,3 @@
-title: Navigator:gotoAndCloseSelf(string a, Map b, AnimType c)
-comments: false
----
-
 # 简介
 跳转指定界面同时关闭当前页面
 

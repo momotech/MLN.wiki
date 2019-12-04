@@ -1,7 +1,3 @@
-title: RTCEngine:IOAudioUnitMode()
-comments: false
----
-
 # 简介
 微辣属性，获取主播和观众的 I/O AudioUnit 模式配置（仅iOS可用）
 

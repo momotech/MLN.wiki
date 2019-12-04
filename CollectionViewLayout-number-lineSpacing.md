@@ -1,7 +1,3 @@
-title: CollectionViewLayout:lineSpacing()
-comments: false
----
-
 # 简介
 获取cell之间的垂直距离
 

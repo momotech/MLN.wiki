@@ -1,7 +1,3 @@
-title: View:touchMoveExtension(function a)
-comments: false
----
-
 # 简介
 触摸移动时的回调
 

@@ -1,7 +1,3 @@
-title: Label:setMinWidth(number a)
-comments: false
----
-
 # 简介
 开启自适应时最小宽度的限制
 

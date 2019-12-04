@@ -1,7 +1,3 @@
-title: window:getExtra()
-comments: false
----
-
 # 简介
 获取在原生业务中为lua设置的拓展参数
 

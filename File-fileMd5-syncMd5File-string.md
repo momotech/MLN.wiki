@@ -1,7 +1,3 @@
-title: File:syncMd5File(string a)
-comments: false
----
-
 # 简介
 同步获取文件MD5值
 

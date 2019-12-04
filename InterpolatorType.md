@@ -1,7 +1,3 @@
-title: InterpolatorType
-comments: false
----
-
 简介
 动画插值器类型
 

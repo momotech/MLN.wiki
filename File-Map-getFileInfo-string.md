@@ -1,7 +1,3 @@
-title: File:getFileInfo(string a)
-comments: false
----
-
 # 简介
 获取文件属性
 

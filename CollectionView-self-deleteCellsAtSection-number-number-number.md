@@ -1,7 +1,3 @@
-title: CollectionView:deleteCellsAtSection(number a, number b, number c)
-comments: false
----
-
 # 简介
 删除指定位置cell
 

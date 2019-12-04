@@ -1,7 +1,3 @@
-title: Rect:point(Point a)
-comments: false
----
-
 # 简介
 设置坐标位置，即x轴y轴坐标
 

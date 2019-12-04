@@ -1,7 +1,3 @@
-title: WaterfallLayoutFix:layoutInset(number a, number b, number c, number d)
-comments: false
----
-
 # 简介
 设置布局的内边距
 

@@ -1,7 +1,3 @@
-title: RTCEngine:audioProfile(number profile, number scenario)
-comments: false
----
-
 # 简介
 设置音频编码配置
 

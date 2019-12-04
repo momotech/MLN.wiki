@@ -1,7 +1,3 @@
-title: window:keyboardShowing(function a)
-comments: false
----
-
 # 简介
 设置监听键盘的展示和隐藏
 

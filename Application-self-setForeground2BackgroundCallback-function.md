@@ -1,7 +1,3 @@
-title: Application:setForeground2BackgroundCallback(function a)
-comments: false
----
-
 # 简介
 前台切换后台回调
 

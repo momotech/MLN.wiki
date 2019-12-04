@@ -1,7 +1,3 @@
-title: Timer:stop()
-comments: false
----
-
 # 简介
 定时器停止
 

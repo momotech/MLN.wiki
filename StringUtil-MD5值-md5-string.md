@@ -1,7 +1,3 @@
-title: StringUtil:md5(string a)
-comments: false
----
-
 # 简介
 字符串MD5取值
 

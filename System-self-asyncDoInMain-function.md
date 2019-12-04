@@ -1,7 +1,3 @@
-title: System:asyncDoInMain(function a)
-comments: false
----
-
 # 简介
 在主线程下次渲染前执行操作
 

@@ -1,7 +1,3 @@
-title: CollectionView:scrollDirection()
-comments: false
----
-
 # 简介
 获取滚动方向
 

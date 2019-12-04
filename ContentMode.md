@@ -1,7 +1,3 @@
-title: ContentMode
-comments: false
----
-
 简介
 内容显示模式
 

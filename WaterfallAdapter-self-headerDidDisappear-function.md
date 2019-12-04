@@ -1,7 +1,3 @@
-title: WaterfallAdapter:headerDidDisappear(function a)
-comments: false
----
-
 # 简介
 header已经消失的回调
 

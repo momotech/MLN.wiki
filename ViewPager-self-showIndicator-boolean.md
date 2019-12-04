@@ -1,7 +1,3 @@
-title: ViewPager:showIndicator(boolean show)
-comments: false
----
-
 # 简介
 控制是否展示指示器
 

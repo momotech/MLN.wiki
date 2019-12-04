@@ -1,7 +1,3 @@
-title: CollectionView:refreshEnable(boolean a)
-comments: false
----
-
 # 简介
 设置是否支持下拉刷新
 

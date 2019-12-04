@@ -1,7 +1,3 @@
-title: TableViewAdapter:initCell(function a)
-comments: false
----
-
 # 简介
 设置初始化cell的回调
 

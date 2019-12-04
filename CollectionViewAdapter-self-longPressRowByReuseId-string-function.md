@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:longPressRowByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 设置某个reuseID对应cell的长按回调
 

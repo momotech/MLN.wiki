@@ -1,7 +1,3 @@
-title: View:setShadow(Size shadowOffset, float shadowRadius, float opacity)
-comments: false
----
-
 # 简介
 设置视图阴影
 

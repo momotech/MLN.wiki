@@ -1,7 +1,3 @@
-title: FrameAnimation:setScaleWidthTo(number a)
-comments: false
----
-
 # 简介
 直接设置width的值，width从当前宽度动画到to宽度, 数值为ValueType.CURRENT时，代表当前
 

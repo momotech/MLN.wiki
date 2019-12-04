@@ -1,7 +1,3 @@
-title: View:translation(number x, number y, boolean add)
-comments: false
----
-
 # 简介
 位移视图
 

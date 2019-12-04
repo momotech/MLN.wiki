@@ -1,7 +1,3 @@
-title: WaterfallAdapter:initHeader(function a)
-comments: false
----
-
 # 简介
 设置初始化Header的回调
 

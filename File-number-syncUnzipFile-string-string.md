@@ -1,7 +1,3 @@
-title: File:syncUnzipFile(string a, string b)
-comments: false
----
-
 # 简介
 同步解压文件
 

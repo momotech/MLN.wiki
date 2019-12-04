@@ -1,7 +1,3 @@
-title: RTCEngine:musicVolume()
-comments: false
----
-
 # 简介
 获取背景音乐音量
 

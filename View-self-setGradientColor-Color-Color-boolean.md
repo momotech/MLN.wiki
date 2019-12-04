@@ -1,7 +1,3 @@
-title: View:setGradientColor(Color a, Color b, boolean c)
-comments: false
----
-
 # 简介
 设置线性渐变色
 

@@ -1,7 +1,3 @@
-title: ViewPager:adapter(ViewPagerAdapter a)
-comments: false
----
-
 # 简介
 设置数据和事件的适配器
 

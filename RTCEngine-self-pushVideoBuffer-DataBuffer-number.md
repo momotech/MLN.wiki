@@ -1,7 +1,3 @@
-title: RTCEngine:pushVideoBuffer(DataBuffer buffer, number time)
-comments: false
----
-
 # 简介
 将视频数据推到远端（仅iOS可用）
 

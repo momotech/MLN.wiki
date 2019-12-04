@@ -1,7 +1,3 @@
-title: RTCEngine:muteRemoteVideo(boolean mute, number uid)
-comments: false
----
-
 # 简介
 停止拉取指定用户的视频流
 

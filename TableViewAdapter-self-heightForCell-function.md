@@ -1,7 +1,3 @@
-title: TableViewAdapter:heightForCell(function a)
-comments: false
----
-
 # 简介
 设置返回某行的高度的回调
 

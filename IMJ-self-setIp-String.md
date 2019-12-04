@@ -1,7 +1,3 @@
-title: IMJ:setIp(String ip)
-comments: false
----
-
 # 简介
 设置IP
 

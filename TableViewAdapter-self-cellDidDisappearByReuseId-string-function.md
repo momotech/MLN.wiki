@@ -1,7 +1,3 @@
-title: TableViewAdapter:cellDidDisappearByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 cell已经消失后的回调
 

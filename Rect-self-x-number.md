@@ -1,7 +1,3 @@
-title: Rect:x(number a)
-comments: false
----
-
 # 简介
 设置横坐标
 

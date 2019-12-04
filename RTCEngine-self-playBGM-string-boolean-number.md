@@ -1,7 +1,3 @@
-title: RTCEngine:playBGM(string url, boolean publish, number repeat)
-comments: false
----
-
 # 简介
 设置背景音乐播放
 

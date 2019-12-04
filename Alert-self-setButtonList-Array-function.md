@@ -1,7 +1,3 @@
-title: Alert:setButtonList(Array a, function b)
-comments: false
----
-
 # 简介
 设置多按钮文案和回调
 

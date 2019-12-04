@@ -1,7 +1,3 @@
-title: RTCEngine:setAudioEffect(number type, number index, number value)
-comments: false
----
-
 # 简介
 设置音效
 

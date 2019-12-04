@@ -1,7 +1,3 @@
-title: File:asyncCreateDirs(string a, function b)
-comments: false
----
-
 # 简介
 创建文件夹
 

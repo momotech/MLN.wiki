@@ -1,7 +1,3 @@
-title: System:tabBarHeight()
-comments: false
----
-
 # 简介
 获取tabBar高度
 

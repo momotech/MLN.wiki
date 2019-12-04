@@ -1,7 +1,3 @@
-title: ViewPagerAdapter:getCount(function a)
-comments: false
----
-
 # 简介
 回调ViewPager的总页数
 

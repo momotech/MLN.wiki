@@ -1,13 +1,3 @@
-title: View:gone(boolean a)
-comments: false
----
-
-<div style="width: 160px; float:right;  margin: auto">![View-self-gone-booleanDemo](/pictures/View-self-gone-booleanDemo.png)</div>
-
-# 示例程序
- 可使用[扫码工具](../docs/scanApp.html)，扫描右侧二维码，快速查看Demo效果
- [点击查看View-self-gone-boolean的Demo](View-self-gone-booleanDemo.lua.html)
-
 # 简介
 设置视图是否隐藏,开启后，视图在LinearLayout中将不占位置
 

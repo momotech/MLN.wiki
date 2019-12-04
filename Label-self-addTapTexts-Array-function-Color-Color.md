@@ -1,7 +1,3 @@
-title: Label:addTapTexts(Array a, function b, Color c, Color d)
-comments: false
----
-
 # 简介
 设置文本点击回调，可设置点击文本颜色以及高亮背景色
 

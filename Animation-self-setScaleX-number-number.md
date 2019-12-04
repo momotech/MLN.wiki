@@ -1,7 +1,3 @@
-title: Animation:setScaleX(number a, number b)
-comments: false
----
-
 # 简介
 设置X轴缩放动画
 

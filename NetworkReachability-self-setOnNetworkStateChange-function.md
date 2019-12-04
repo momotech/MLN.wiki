@@ -1,7 +1,3 @@
-title: NetworkReachability:setOnNetworkStateChange(function a)
-comments: false
----
-
 # 简介
 设置监听网络状态改变回调
 

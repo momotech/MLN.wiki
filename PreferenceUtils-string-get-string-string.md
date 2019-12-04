@@ -1,7 +1,3 @@
-title: PreferenceUtils:get(string a, string b)
-comments: false
----
-
 # 简介
 获取指定key存储的value
 

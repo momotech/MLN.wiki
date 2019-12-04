@@ -1,7 +1,3 @@
-title: StyleString:fontSize(number a)
-comments: false
----
-
 # 简介
 为字符串设置字体大小
 

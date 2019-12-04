@@ -1,7 +1,3 @@
-title: View:weight(number a)
-comments: false
----
-
 # 简介
 约束权重（百分比），范围0-1000
 

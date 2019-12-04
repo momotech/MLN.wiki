@@ -1,7 +1,3 @@
-title: View:rotation(number rotate, boolean notAdding)
-comments: false
----
-
 # 简介
 旋转视图
 

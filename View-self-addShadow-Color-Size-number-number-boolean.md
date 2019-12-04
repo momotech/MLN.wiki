@@ -1,7 +1,3 @@
-title: View:addShadow(Color shadowColor, Size shadowOffset, number shadowRadius, number opacity, boolean isOval)
-comments: false
----
-
 # 简介
 给视图添加矩形或圆形阴影
 

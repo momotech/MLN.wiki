@@ -1,7 +1,3 @@
-title: ImageView:contentMode()
-comments: false
----
-
 # 简介
 获取图片填充模式
 

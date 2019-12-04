@@ -1,7 +1,3 @@
-title: View:transform(number rotate, boolean add)
-comments: false
----
-
 # 简介
 旋转视图,可以控制绝对旋转还是叠加旋转
 

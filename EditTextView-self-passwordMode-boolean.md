@@ -1,7 +1,3 @@
-title: EditTextView:passwordMode(boolean a)
-comments: false
----
-
 # 简介
 设置密码模式
 

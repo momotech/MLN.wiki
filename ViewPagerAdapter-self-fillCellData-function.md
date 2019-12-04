@@ -1,7 +1,3 @@
-title: ViewPagerAdapter:fillCellData(function a)
-comments: false
----
-
 # 简介
 填充cell数据的回调
 

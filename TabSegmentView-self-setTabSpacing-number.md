@@ -1,7 +1,3 @@
-title: TabSegmentView:setTabSpacing(number a)
-comments: false
----
-
 # 简介
 设置标签之间的间距，单位dp
 

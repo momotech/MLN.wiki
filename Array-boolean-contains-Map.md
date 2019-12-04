@@ -1,7 +1,3 @@
-title: Array:contains(Map aMap)
-comments: false
----
-
 # 简介
 判断是否包含指定的Map类型元素
 

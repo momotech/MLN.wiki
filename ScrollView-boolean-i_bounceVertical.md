@@ -1,7 +1,3 @@
-title: ScrollView:i_bounceVertical()
-comments: false
----
-
 # 简介
 获取是否开启垂直弹性效果
 

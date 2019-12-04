@@ -1,7 +1,3 @@
-title: CollectionViewLayout:itemSpacing(number a)
-comments: false
----
-
 # 简介
 设置cell之间的水平距离
 

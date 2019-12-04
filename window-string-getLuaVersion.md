@@ -1,7 +1,3 @@
-title: window:getLuaVersion()
-comments: false
----
-
 # 简介
 获取当前加载的lua业务的版本号，版本号0为预埋包
 

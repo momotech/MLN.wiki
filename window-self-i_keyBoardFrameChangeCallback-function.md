@@ -1,7 +1,3 @@
-title: window:i_keyBoardFrameChangeCallback(function a)
-comments: false
----
-
 # 简介
 键盘frame改变回调
 

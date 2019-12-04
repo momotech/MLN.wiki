@@ -1,7 +1,3 @@
-title: Animation:setTranslateX(number a, number b)
-comments: false
----
-
 # 简介
 设置X轴方向动画
 

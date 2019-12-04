@@ -1,7 +1,3 @@
-title: TabSegmentView:setRedDotHiddenAtIndex(number a, boolean b)
-comments: false
----
-
 # 简介
 改变红点状态
 

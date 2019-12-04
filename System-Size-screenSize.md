@@ -1,7 +1,3 @@
-title: System:screenSize()
-comments: false
----
-
 # 简介
 获取屏幕大小
 

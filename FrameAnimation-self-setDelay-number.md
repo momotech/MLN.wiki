@@ -1,7 +1,3 @@
-title: FrameAnimation:setDelay(number a)
-comments: false
----
-
 # 简介
 设置动画延时时间
 

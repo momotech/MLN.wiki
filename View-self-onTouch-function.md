@@ -1,7 +1,3 @@
-title: View:onTouch(function callback)
-comments: false
----
-
 # 简介
 设置有坐标的点击回调
 

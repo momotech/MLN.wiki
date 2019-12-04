@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:fillCellDataByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 根据reuseId设置初始化cell数据的回调
 

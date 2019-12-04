@@ -1,7 +1,3 @@
-title: View:borderWidth()
-comments: false
----
-
 # 简介
 获取视图的边框宽度值
 

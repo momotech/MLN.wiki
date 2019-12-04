@@ -1,7 +1,3 @@
-title: ImageButton:padding(number a, number b, number c, number d)
-comments: false
----
-
 # 简介
 内容的填充
 

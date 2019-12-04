@@ -1,7 +1,3 @@
-title: View:setCornerRadiusWithDirection(number a, RectCorner b)
-comments: false
----
-
 # 简介
 设置圆角半径，根据不同的位置
 

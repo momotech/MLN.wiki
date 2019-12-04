@@ -1,7 +1,3 @@
-title: WaterfallView:useAllSpanForLoading(boolean a)
-comments: false
----
-
 # 简介
 设置数据加载指示器是否占用一行，默认不占用
 

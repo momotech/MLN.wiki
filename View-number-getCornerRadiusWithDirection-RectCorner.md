@@ -1,7 +1,3 @@
-title: View:getCornerRadiusWithDirection(RectCorner a)
-comments: false
----
-
 # 简介
 根据不同的方向获取视图圆角半径
 

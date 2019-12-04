@@ -1,7 +1,3 @@
-title: RTCEngine:role()
-comments: false
----
-
 # 简介
 获取用户角色
 

@@ -1,7 +1,3 @@
-title: ImageView:setCornerImage(string a, string b, number c, RectCorner d)
-comments: false
----
-
 # 简介
 设置图片及占位图，并且切割圆角
 

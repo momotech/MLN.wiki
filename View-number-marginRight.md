@@ -1,7 +1,3 @@
-title: View:marginRight()
-comments: false
----
-
 # 简介
 获取视图的右外边距
 

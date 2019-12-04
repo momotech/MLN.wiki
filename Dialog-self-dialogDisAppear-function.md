@@ -1,7 +1,3 @@
-title: Dialog:dialogDisAppear(function callback)
-comments: false
----
-
 # 简介
 dialog消失回调
 

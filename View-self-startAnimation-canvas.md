@@ -1,7 +1,3 @@
-title: View:startAnimation(canvas a)
-comments: false
----
-
 # 简介
 开始画布动画(Canvas)，不会影响布局
 

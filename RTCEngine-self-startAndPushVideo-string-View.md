@@ -1,7 +1,3 @@
-title: RTCEngine:startAndPushVideo(string file, View surfaceView)
-comments: false
----
-
 # 简介
 播放视频并推流
 

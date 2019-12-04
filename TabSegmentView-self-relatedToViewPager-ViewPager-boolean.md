@@ -1,7 +1,3 @@
-title: TabSegmentView:relatedToViewPager(ViewPager a, boolean b)
-comments: false
----
-
 # 简介
 与ViewPager绑定，实现联动效果
 

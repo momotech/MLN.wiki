@@ -1,7 +1,3 @@
-title: TableView:deleteCellAtRow(number row, number section)
-comments: false
----
-
 # 简介
 删除某行cell
 

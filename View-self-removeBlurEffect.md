@@ -1,7 +1,3 @@
-title: View:removeBlurEffect()
-comments: false
----
-
 # 简介
 移除高斯模糊
 

@@ -1,7 +1,3 @@
-title: Point(number a, number b)
-comments: false
----
-
 # 简介
 创建绝对坐标点对象
 

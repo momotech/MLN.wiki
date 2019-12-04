@@ -1,7 +1,3 @@
-title: TableView:setScrollingCallback(function callback)
-comments: false
----
-
 # 简介
 设置滚动中的回调
 

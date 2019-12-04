@@ -1,7 +1,3 @@
-title: FrameAnimation:needRepeat()
-comments: false
----
-
 # 简介
 开启动画无限重复，从开始位置重复动画
 

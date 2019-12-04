@@ -1,7 +1,3 @@
-title: TableView:insertCellsAtSection(number section, number startRow, number endRow)
-comments: false
----
-
 # 简介
 在指定位置插入cell
 

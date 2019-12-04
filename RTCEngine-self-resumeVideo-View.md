@@ -1,7 +1,3 @@
-title: RTCEngine:resumeVideo(View surfaceView)
-comments: false
----
-
 # 简介
 恢复播放视频
 

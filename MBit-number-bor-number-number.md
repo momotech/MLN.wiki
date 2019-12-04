@@ -1,7 +1,3 @@
-title: MBit:bor(number a, number b)
-comments: false
----
-
 # 简介
 按位“或”运算，a | b
 

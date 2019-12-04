@@ -1,7 +1,3 @@
-title: CollectionView:showScrollIndicator(boolean a)
-comments: false
----
-
 # 简介
 设置是否显示滚动指示器
 

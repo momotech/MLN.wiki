@@ -1,7 +1,3 @@
-title: RTCEngine:changeRole(String role)
-comments: false
----
-
 # 简介
 切换角色
 

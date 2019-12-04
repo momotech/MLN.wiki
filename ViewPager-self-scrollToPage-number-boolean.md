@@ -1,7 +1,3 @@
-title: ViewPager:scrollToPage(number position, boolean animated)
-comments: false
----
-
 # 简介
 滚动到某页
 

@@ -1,7 +1,3 @@
-title: Array:subArray(number a, number b)
-comments: false
----
-
 # 简介
 截取子数组
 

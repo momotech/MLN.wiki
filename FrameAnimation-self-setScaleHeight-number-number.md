@@ -1,7 +1,3 @@
-title: FrameAnimation:setScaleHeight(number a, number b)
-comments: false
----
-
 # 简介
 直接设置height的值，height从当前高度动画到to高度, 数值为ValueType.CURRENT时，代表当前
 

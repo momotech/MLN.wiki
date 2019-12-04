@@ -1,7 +1,3 @@
-title: EditTextViewInputMode
-comments: false
----
-
 简介
 编辑框输入方式，提供2种输入模式，默认输入方式和数字输入模式
 

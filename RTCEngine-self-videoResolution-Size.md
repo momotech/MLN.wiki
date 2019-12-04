@@ -1,7 +1,3 @@
-title: RTCEngine:videoResolution(Size resolution)
-comments: false
----
-
 # 简介
 设置视频分辨率
 

@@ -1,7 +1,3 @@
-title: RTCEngine:leaveChannel()
-comments: false
----
-
 # 简介
 离开频道
 

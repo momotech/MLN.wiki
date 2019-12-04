@@ -1,7 +1,3 @@
-title: CollectionView:loadEnable(boolean a)
-comments: false
----
-
 # 简介
 设置是否支持加载更多
 

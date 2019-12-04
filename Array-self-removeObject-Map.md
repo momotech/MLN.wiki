@@ -1,7 +1,3 @@
-title: Array:removeObject(Map aMap)
-comments: false
----
-
 # 简介
 从数组中移除某个Map类型元素
 

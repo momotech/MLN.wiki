@@ -1,7 +1,3 @@
-title: Label:textColor()
-comments: false
----
-
 # 简介
 获取文字颜色
 

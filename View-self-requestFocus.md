@@ -1,7 +1,3 @@
-title: View:requestFocus()
-comments: false
----
-
 # 简介
 获取焦点
 

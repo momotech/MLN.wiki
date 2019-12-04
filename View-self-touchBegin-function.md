@@ -1,7 +1,3 @@
-title: View:touchBegin(function callback)
-comments: false
----
-
 # 简介
 触摸开始的回调
 

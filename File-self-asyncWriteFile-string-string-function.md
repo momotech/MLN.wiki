@@ -1,7 +1,3 @@
-title: File:asyncWriteFile(string a, string b, function c)
-comments: false
----
-
 # 简介
 异步写string到文件中
 

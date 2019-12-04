@@ -1,7 +1,3 @@
-title: TabSegmentAlignment
-comments: false
----
-
 简介
 TabSegmentView的标签布局样式
 

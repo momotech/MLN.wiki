@@ -1,7 +1,3 @@
-title: View:marginBottom(number a)
-comments: false
----
-
 # 简介
 设置视图的下外边距
 

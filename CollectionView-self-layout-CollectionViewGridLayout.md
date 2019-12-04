@@ -1,7 +1,3 @@
-title: CollectionView:layout(CollectionViewGridLayout a)
-comments: false
----
-
 # 简介
 设置layout
 

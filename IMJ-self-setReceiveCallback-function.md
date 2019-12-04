@@ -1,7 +1,3 @@
-title: IMJ:setReceiveCallback(function callback)
-comments: false
----
-
 # 简介
 设置收到消息后的回调
 

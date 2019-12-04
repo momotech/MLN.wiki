@@ -1,7 +1,3 @@
-title: WaterfallLayout:itemSpacing(number a)
-comments: false
----
-
 # 简介
 设置列间距
 

@@ -1,7 +1,3 @@
-title: WaterfallAdapter:headerWillAppear(function a)
-comments: false
----
-
 # 简介
 header视图将要显示的回调
 

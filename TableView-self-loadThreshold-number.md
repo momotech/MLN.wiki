@@ -1,7 +1,3 @@
-title: TableView:loadThreshold(number threshold)
-comments: false
----
-
 # 简介
 设置加载更多的阈值，默认为0，取值范围0~1
 

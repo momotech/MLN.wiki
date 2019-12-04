@@ -1,7 +1,3 @@
-title: ScrollDirection
-comments: false
----
-
 简介
 ScrollView滚动方向
 

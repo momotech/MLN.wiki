@@ -1,7 +1,3 @@
-title: TableViewAdapter:initCellByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 设置初始化cell的回调
 

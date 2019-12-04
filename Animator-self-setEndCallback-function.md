@@ -1,7 +1,3 @@
-title: Animator:setEndCallback(function callback)
-comments: false
----
-
 # 简介
 设置动画结束回调
 

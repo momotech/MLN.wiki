@@ -1,7 +1,3 @@
-title: View:setMaxHeight(number a)
-comments: false
----
-
 # 简介
 设置最大高度约束
 

@@ -1,7 +1,3 @@
-title: GlobalEvent:postEvent(string a, Map b)
-comments: false
----
-
 # 简介
 在lua中发送事件通知
 

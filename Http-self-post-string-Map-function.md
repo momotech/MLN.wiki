@@ -1,7 +1,3 @@
-title: Http:post(string url, Map param, function callback)
-comments: false
----
-
 # 简介
 发起POST请求
 

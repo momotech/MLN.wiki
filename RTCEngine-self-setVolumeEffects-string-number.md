@@ -1,7 +1,3 @@
-title: RTCEngine:setVolumeEffects(string id, number volume)
-comments: false
----
-
 # 简介
 实时调整播放音效文件音量
 

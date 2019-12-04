@@ -1,7 +1,3 @@
-title: CollectionView:deleteCellAtRow(number a, number b)
-comments: false
----
-
 # 简介
 删除指定位置的cell
 

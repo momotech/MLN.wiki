@@ -1,7 +1,3 @@
-title: Array:size()
-comments: false
----
-
 # 简介
 获取元素个数
 

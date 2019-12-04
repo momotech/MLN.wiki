@@ -1,7 +1,3 @@
-title: View:priority()
-comments: false
----
-
 # 简介
 获取约束优先级,范围0-1000
 

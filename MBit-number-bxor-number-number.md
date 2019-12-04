@@ -1,7 +1,3 @@
-title: MBit:bxor(number a, number b)
-comments: false
----
-
 # 简介
 按位“异或”运算, a ^ b
 

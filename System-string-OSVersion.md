@@ -1,7 +1,3 @@
-title: System:OSVersion()
-comments: false
----
-
 # 简介
 获取系统版本
 

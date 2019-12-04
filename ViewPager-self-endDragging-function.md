@@ -1,7 +1,3 @@
-title: ViewPager:endDragging(function callback)
-comments: false
----
-
 # 简介
 page页结束滚动时回调
 

@@ -1,7 +1,3 @@
-title: View:clearAnimation()
-comments: false
----
-
 # 简介
 停止View里的画布动画
 

@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:sizeForCellByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 根据reuseid设置cell大小的回调
 

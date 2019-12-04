@@ -1,7 +1,3 @@
-title: TabSegmentView:setAlignment(TabSegmentAlignment a)
-comments: false
----
-
 # 简介
 设置控件的布局样式，默认居左
 

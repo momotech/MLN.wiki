@@ -1,7 +1,3 @@
-title: Navigator:closeSelfWithCallback(AnimType a, function b)
-comments: false
----
-
 # 简介
 关闭自己
 

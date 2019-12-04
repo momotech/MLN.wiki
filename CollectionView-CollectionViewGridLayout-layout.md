@@ -1,7 +1,3 @@
-title: CollectionView:layout()
-comments: false
----
-
 # 简介
 获取和CollectionView绑定的layout
 

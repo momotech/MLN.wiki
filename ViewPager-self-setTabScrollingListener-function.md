@@ -1,7 +1,3 @@
-title: ViewPager:setTabScrollingListener(function callback)
-comments: false
----
-
 # 简介
 设置滚动百分比回调
 

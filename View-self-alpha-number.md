@@ -1,7 +1,3 @@
-title: View:alpha(number a)
-comments: false
----
-
 # 简介
 设置视图透明度，范围 0 ~ 1
 

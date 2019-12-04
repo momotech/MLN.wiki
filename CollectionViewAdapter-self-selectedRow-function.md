@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:selectedRow(function a)
-comments: false
----
-
 # 简介
 设置点击cell的回调
 

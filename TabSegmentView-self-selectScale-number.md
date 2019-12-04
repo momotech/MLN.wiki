@@ -1,7 +1,3 @@
-title: TabSegmentView:selectScale(number a)
-comments: false
----
-
 # 简介
 设置选中时放大比例
 

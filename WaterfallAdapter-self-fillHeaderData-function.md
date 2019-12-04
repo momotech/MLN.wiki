@@ -1,7 +1,3 @@
-title: WaterfallAdapter:fillHeaderData(function a)
-comments: false
----
-
 # 简介
 设置初始化header数据的回调
 

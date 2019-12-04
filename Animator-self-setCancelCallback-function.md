@@ -1,7 +1,3 @@
-title: Animator:setCancelCallback(function callback)
-comments: false
----
-
 # 简介
 设置动画取消的回调
 

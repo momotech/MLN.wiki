@@ -1,7 +1,3 @@
-title: StyleString:setFontStyleForRange(number a, number b, number c)
-comments: false
----
-
 # 简介
 给部分内容设置字体样式
 

@@ -1,7 +1,3 @@
-title: IMJ:setConnectCallback(function callback)
-comments: false
----
-
 # 简介
 设置连接状态回调
 

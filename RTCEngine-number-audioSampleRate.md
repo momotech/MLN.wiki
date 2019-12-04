@@ -1,7 +1,3 @@
-title: RTCEngine:audioSampleRate()
-comments: false
----
-
 # 简介
 获取音频采样率
 

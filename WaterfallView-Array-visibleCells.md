@@ -1,7 +1,3 @@
-title: WaterfallView:visibleCells()
-comments: false
----
-
 # 简介
 返回当前屏幕展示的所有cell
 

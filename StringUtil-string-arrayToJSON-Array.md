@@ -1,7 +1,3 @@
-title: StringUtil:arrayToJSON(Array a)
-comments: false
----
-
 # 简介
 array转json字符串
 

@@ -1,7 +1,3 @@
-title: Array:insert(number index, string aString)
-comments: false
----
-
 # 简介
 将string类型元素插入到指定位置
 

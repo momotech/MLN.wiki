@@ -1,7 +1,3 @@
-title: View:width()
-comments: false
----
-
 # 简介
 获取视图宽度
 

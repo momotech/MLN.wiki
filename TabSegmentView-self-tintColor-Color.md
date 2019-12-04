@@ -1,7 +1,3 @@
-title: TabSegmentView:tintColor(Color a)
-comments: false
----
-
 # 简介
 设置字体颜色
 

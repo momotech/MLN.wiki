@@ -1,7 +1,3 @@
-title: RTCEngine:enableEchoCancellation(boolean enable)
-comments: false
----
-
 # 简介
 是否启用回声消除（仅iOS可用）
 

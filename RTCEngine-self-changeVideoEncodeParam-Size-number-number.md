@@ -1,7 +1,3 @@
-title: RTCEngine:changeVideoEncodeParam(Size resolution, number frameRate, number bitrate)
-comments: false
----
-
 # 简介
 修改推流视频数据的编码参数
 

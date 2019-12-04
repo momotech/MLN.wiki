@@ -1,7 +1,3 @@
-title: EditTextView:dismissKeyboard()
-comments: false
----
-
 # 简介
 取消键盘显示
 

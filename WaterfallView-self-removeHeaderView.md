@@ -1,7 +1,3 @@
-title: WaterfallView:removeHeaderView()
-comments: false
----
-
 # 简介
 移除已经添加的header视图
 

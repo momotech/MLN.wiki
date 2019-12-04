@@ -1,7 +1,3 @@
-title: TableView:showScrollIndicator(boolean show)
-comments: false
----
-
 # 简介
 设置是否展示滚动指示器
 

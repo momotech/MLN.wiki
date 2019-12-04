@@ -1,7 +1,3 @@
-title: TableView:deleteRowsAtSection(number section, number startRow, number endRow, boolean animated)
-comments: false
----
-
 # 简介
 在指定位置范围删除cell
 

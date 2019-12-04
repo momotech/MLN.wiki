@@ -1,7 +1,3 @@
-title: ViewPager:setScrollEnable(boolean enable)
-comments: false
----
-
 # 简介
 设置是否开可滚动
 

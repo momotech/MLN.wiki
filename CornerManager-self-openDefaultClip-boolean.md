@@ -1,7 +1,3 @@
-title: CornerManager:openDefaultClip(boolean a)
-comments: false
----
-
 # 简介
 开启默认切割
 

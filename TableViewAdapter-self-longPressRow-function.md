@@ -1,7 +1,3 @@
-title: TableViewAdapter:longPressRow(function a)
-comments: false
----
-
 # 简介
 设置cell的长按回调
 

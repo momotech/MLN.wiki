@@ -1,7 +1,3 @@
-title: System:getBright()
-comments: false
----
-
 # 简介
 获取当前窗口屏幕亮度值，介于 1 至 255 之间
 

@@ -1,7 +1,3 @@
-title: GlobalEvent:addListener(string a, function b)
-comments: false
----
-
 # 简介
 在lua中添加对某个事件的监听
 

@@ -1,7 +1,3 @@
-title: View:hasFocus()
-comments: false
----
-
 # 简介
 获取是否有焦点
 

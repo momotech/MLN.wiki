@@ -1,7 +1,3 @@
-title: ImageView:image(string a)
-comments: false
----
-
 # 简介
 可以设置网络或本地图片
 

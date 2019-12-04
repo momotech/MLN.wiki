@@ -1,7 +1,3 @@
-title: System:homeIndicatorHeight()
-comments: false
----
-
 # 简介
 获取homeIndicator高度
 

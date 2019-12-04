@@ -1,7 +1,3 @@
-title: RTCEngine:setChannelKey(String key)
-comments: false
----
-
 # 简介
 更新动态key
 

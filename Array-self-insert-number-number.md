@@ -1,7 +1,3 @@
-title: Array:insert(number index, number aNumber)
-comments: false
----
-
 # 简介
 将number类型元素插入到指定位置
 

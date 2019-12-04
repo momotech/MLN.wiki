@@ -1,7 +1,3 @@
-title: FrameAnimation:setAlphaTo(number a)
-comments: false
----
-
 # 简介
 设置透明度动画
 

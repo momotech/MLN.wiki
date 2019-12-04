@@ -1,7 +1,3 @@
-title: CollectionView:insertCellsAtSection(number a, number b, number c)
-comments: false
----
-
 # 简介
 在指定位置插入cell
 

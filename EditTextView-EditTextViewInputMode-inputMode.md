@@ -1,7 +1,3 @@
-title: EditTextView:inputMode()
-comments: false
----
-
 # 简介
 获取输入模式
 

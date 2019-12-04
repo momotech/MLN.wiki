@@ -1,7 +1,3 @@
-title: View:notClip(boolean a)
-comments: false
----
-
 # 简介
 设置圆角后，是否切割，默认切割false；优化性能使用
 

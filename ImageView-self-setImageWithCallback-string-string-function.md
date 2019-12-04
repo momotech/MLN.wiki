@@ -1,7 +1,3 @@
-title: ImageView:setImageWithCallback(string a, string b, function c)
-comments: false
----
-
 # 简介
 设置图片、占位图及回调
 

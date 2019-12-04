@@ -1,7 +1,3 @@
-title: WaterfallAdapter:heightForHeader(function a)
-comments: false
----
-
 # 简介
 回调header高度
 

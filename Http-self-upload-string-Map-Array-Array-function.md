@@ -1,7 +1,3 @@
-title: Http:upload(string url, Map param, Array filePaths, Array fileNames, function callback)
-comments: false
----
-
 # 简介
 上传数据请求
 

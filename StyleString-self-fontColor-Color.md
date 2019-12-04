@@ -1,7 +1,3 @@
-title: StyleString:fontColor(Color a)
-comments: false
----
-
 # 简介
 字体颜色
 

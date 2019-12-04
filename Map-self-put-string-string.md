@@ -1,7 +1,3 @@
-title: Map:put(string a, string b)
-comments: false
----
-
 # 简介
 将Value为string的键值对存入集合
 

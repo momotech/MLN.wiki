@@ -1,7 +1,3 @@
-title: CollectionViewGridLayout:lineSpacing(number a)
-comments: false
----
-
 # 简介
 设置cell之间的纵向间隔
 

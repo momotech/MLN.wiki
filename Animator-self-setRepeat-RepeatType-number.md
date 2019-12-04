@@ -1,7 +1,3 @@
-title: Animator:setRepeat(RepeatType type, number count)
-comments: false
----
-
 # 简介
 设置动画重复方式以及次数
 

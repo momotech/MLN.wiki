@@ -1,7 +1,3 @@
-title: RTCEngine:rtcType()
-comments: false
----
-
 # 简介
 获取服务商类型
 

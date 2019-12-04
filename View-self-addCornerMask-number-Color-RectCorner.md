@@ -1,7 +1,3 @@
-title: View:addCornerMask(number cornerRadius, Color maskColor, RectCorner corners)
-comments: false
----
-
 # 简介
 以覆盖一张中间透明周边含有指定颜色圆角的图片的方式实现圆角效果
 

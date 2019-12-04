@@ -1,7 +1,3 @@
-title: System:AppVersion()
-comments: false
----
-
 # 简介
 获取App版本字符串
 

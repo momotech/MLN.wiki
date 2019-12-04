@@ -1,7 +1,3 @@
-title: View:addBlurEffect()
-comments: false
----
-
 # 简介
 添加高斯模糊
 

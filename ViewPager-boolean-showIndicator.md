@@ -1,7 +1,3 @@
-title: ViewPager:showIndicator()
-comments: false
----
-
 # 简介
 获取指示器的状态
 

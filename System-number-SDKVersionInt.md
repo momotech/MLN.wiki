@@ -1,7 +1,3 @@
-title: System:SDKVersionInt()
-comments: false
----
-
 # 简介
 获取sdk版本，和SDKVersion对应
 

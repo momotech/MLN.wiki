@@ -1,7 +1,3 @@
-title: Label:setTextBold()
-comments: false
----
-
 # 简介
 设置文字粗体
 

@@ -1,7 +1,3 @@
-title: CollectionView:loadThreshold(number a)
-comments: false
----
-
 # 简介
 设置回调加载更多方法的阈值
 

@@ -1,7 +1,3 @@
-title: ScrollView:getContentInset(function a)
-comments: false
----
-
 # 简介
 获取内边距回调
 

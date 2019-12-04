@@ -1,7 +1,3 @@
-title: TableViewAdapter:fillCellDataByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 设置进行数据赋值的回调
 

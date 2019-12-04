@@ -1,7 +1,3 @@
-title: StyleString:calculateSize(number a)
-comments: false
----
-
 # 简介
 计算显示该内容需要的最小尺寸
 

@@ -1,7 +1,3 @@
-title: EditTextView:fontNameSize(string a, number b)
-comments: false
----
-
 # 简介
 设置字体及大小
 

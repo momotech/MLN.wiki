@@ -1,7 +1,3 @@
-title: View:touchEnd(function callback)
-comments: false
----
-
 # 简介
 触摸结束后的回调
 

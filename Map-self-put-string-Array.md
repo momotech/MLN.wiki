@@ -1,7 +1,3 @@
-title: Map:put(string a, Array b)
-comments: false
----
-
 # 简介
 将Value为Array的键值对存入集合
 

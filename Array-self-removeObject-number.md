@@ -1,7 +1,3 @@
-title: Array:removeObject(number aNumber)
-comments: false
----
-
 # 简介
 从数组中移除某个number类型元素
 

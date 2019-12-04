@@ -1,7 +1,3 @@
-title: View:setMinHeight(number a)
-comments: false
----
-
 # 简介
 设置最小高度约束
 

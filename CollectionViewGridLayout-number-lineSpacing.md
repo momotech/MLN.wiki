@@ -1,7 +1,3 @@
-title: CollectionViewGridLayout:lineSpacing()
-comments: false
----
-
 # 简介
 获取cell之间的纵向间隔
 

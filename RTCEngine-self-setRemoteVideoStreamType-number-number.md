@@ -1,7 +1,3 @@
-title: RTCEngine:setRemoteVideoStreamType(number uid, number type)
-comments: false
----
-
 # 简介
 设置指定用户视频流的大小
 

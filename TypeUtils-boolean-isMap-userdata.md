@@ -1,7 +1,3 @@
-title: TypeUtils:isMap(userdata a)
-comments: false
----
-
 # 简介
 是否是字典
 

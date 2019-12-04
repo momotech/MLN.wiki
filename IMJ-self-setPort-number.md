@@ -1,7 +1,3 @@
-title: IMJ:setPort(number port)
-comments: false
----
-
 # 简介
 设置端口
 

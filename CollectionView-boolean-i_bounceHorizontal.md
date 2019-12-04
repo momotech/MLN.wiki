@@ -1,7 +1,3 @@
-title: CollectionView:i_bounceHorizontal()
-comments: false
----
-
 # 简介
 获取是否开启横向弹性效果
 

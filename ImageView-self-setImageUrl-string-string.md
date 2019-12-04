@@ -1,7 +1,3 @@
-title: ImageView:setImageUrl(string a, string b)
-comments: false
----
-
 # 简介
 设置图片及占位图
 

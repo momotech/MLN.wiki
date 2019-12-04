@@ -1,7 +1,3 @@
-title: Map:removeObjects(Array a)
-comments: false
----
-
 # 简介
 移除多个键值对
 

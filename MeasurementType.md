@@ -1,7 +1,3 @@
-title: MeasurementType
-comments: false
----
-
 简介
 视图宽高的测量模式
 

@@ -1,7 +1,3 @@
-title: TextAlign
-comments: false
----
-
 简介
 提供三种设置文本的展示样式
 

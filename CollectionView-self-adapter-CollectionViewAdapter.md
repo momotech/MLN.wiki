@@ -1,7 +1,3 @@
-title: CollectionView:adapter(CollectionViewAdapter a)
-comments: false
----
-
 # 简介
 设置adapter
 

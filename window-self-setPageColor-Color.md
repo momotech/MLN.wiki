@@ -1,7 +1,3 @@
-title: window:setPageColor(Color a)
-comments: false
----
-
 # 简介
 设置window的背景颜色
 

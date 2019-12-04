@@ -1,7 +1,3 @@
-title: CollectionViewAutoFitAdapter:sizeForCell(function a)
-comments: false
----
-
 # 简介
 设置cell大小的回调
 

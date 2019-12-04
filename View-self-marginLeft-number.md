@@ -1,7 +1,3 @@
-title: View:marginLeft(number a)
-comments: false
----
-
 # 简介
 设置视图的左外边距
 

@@ -1,7 +1,3 @@
-title: LinearType
-comments: false
----
-
 简介
 线性布局容器的布局方向枚举值
 

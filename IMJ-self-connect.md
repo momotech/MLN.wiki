@@ -1,7 +1,3 @@
-title: IMJ:connect()
-comments: false
----
-
 # 简介
 进行接连
 

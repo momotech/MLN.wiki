@@ -1,7 +1,3 @@
-title: TabSegmentView:setTapTitleAtIndex(string a, number b)
-comments: false
----
-
 # 简介
 修改某个标签索引的标题
 

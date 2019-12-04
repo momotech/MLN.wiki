@@ -1,7 +1,3 @@
-title: ScrollView(boolean a, boolean b)
-comments: false
----
-
 # 简介
 2个参数构造方法
 

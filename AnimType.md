@@ -1,7 +1,3 @@
-title: AnimType
-comments: false
----
-
 简介
 动画类型
 

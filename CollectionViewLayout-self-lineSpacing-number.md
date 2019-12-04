@@ -1,7 +1,3 @@
-title: CollectionViewLayout:lineSpacing(number a)
-comments: false
----
-
 # 简介
 设置cell之间的垂直距离
 

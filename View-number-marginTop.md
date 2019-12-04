@@ -1,7 +1,3 @@
-title: View:marginTop()
-comments: false
----
-
 # 简介
 获取视图的上外边距
 

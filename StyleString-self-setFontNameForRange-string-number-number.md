@@ -1,7 +1,3 @@
-title: StyleString:setFontNameForRange(string a, number b, number c)
-comments: false
----
-
 # 简介
 给指定内容设置字体
 

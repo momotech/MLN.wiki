@@ -1,7 +1,3 @@
-title: MBit:neg(number a)
-comments: false
----
-
 # 简介
 按位“非”运算, ~a
 

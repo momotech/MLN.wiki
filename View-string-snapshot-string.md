@@ -1,7 +1,3 @@
-title: View:snapshot(string filename)
-comments: false
----
-
 # 简介
 视图截屏
 

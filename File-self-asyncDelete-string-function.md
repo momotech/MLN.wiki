@@ -1,7 +1,3 @@
-title: File:asyncDelete(string a, function b)
-comments: false
----
-
 # 简介
 删除文件/文件夹
 

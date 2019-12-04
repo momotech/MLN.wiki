@@ -1,7 +1,3 @@
-title: Map:remove(string a)
-comments: false
----
-
 # 简介
 移除指定Key对应的键值对
 

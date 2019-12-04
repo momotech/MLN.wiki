@@ -1,7 +1,3 @@
-title: View:setGradientColorWithDirection(Color start, Color end, GradientType type)
-comments: false
----
-
 # 简介
 设置线性渐变色，支持正向反向
 

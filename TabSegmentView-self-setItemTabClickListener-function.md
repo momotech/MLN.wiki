@@ -1,7 +1,3 @@
-title: TabSegmentView:setItemTabClickListener(function a)
-comments: false
----
-
 # 简介
 设置标签点击的回调
 

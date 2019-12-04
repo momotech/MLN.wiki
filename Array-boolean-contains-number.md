@@ -1,7 +1,3 @@
-title: Array:contains(number aNumber)
-comments: false
----
-
 # 简介
 判断是否包含指定的number类型元素
 

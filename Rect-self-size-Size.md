@@ -1,7 +1,3 @@
-title: Rect:size(Size a)
-comments: false
----
-
 # 简介
 设置宽高
 

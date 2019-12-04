@@ -1,7 +1,3 @@
-title: TableView:refreshEnable(boolean enable)
-comments: false
----
-
 # 简介
 设置是否开启下拉刷新功能
 

@@ -1,7 +1,3 @@
-title: Animator:setStartCallback(function callback)
-comments: false
----
-
 # 简介
 设置动画开始回调
 

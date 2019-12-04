@@ -1,7 +1,3 @@
-title: System:stateBarHeight()
-comments: false
----
-
 # 简介
 获取状态栏高度
 

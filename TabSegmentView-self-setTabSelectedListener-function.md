@@ -1,7 +1,3 @@
-title: TabSegmentView:setTabSelectedListener(function a)
-comments: false
----
-
 # 简介
 设置标签切换后的回调
 

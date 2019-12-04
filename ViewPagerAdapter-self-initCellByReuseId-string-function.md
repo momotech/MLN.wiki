@@ -1,7 +1,3 @@
-title: ViewPagerAdapter:initCellByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 初始化一个cell，根据复用ID
 

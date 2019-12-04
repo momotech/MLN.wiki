@@ -1,7 +1,3 @@
-title: NetworkReachability:networkState()
-comments: false
----
-
 # 简介
 获取网络状态
 

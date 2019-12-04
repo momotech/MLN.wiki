@@ -1,7 +1,3 @@
-title: WaterfallLayoutFix:spanCount()
-comments: false
----
-
 # 简介
 获取列数
 

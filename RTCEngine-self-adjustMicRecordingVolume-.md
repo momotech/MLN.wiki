@@ -1,7 +1,3 @@
-title: RTCEngine:adjustMicRecordingVolume( volume)
-comments: false
----
-
 # 简介
 调节麦克风音量
 

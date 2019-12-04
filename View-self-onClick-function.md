@@ -1,7 +1,3 @@
-title: View:onClick(function callback)
-comments: false
----
-
 # 简介
 设置点击事件回调
 

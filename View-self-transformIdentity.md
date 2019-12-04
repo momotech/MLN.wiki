@@ -1,7 +1,3 @@
-title: View:transformIdentity()
-comments: false
----
-
 # 简介
 重置Transform
 

@@ -1,7 +1,3 @@
-title: RTCEngine:muteAllRemoteVideo(boolean mute)
-comments: false
----
-
 # 简介
 停止拉取所有远端的视频流
 

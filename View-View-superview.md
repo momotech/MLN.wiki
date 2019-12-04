@@ -1,7 +1,3 @@
-title: View:superview()
-comments: false
----
-
 # 简介
 返回该视图的父视图对象
 

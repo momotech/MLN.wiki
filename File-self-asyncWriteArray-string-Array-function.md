@@ -1,7 +1,3 @@
-title: File:asyncWriteArray(string a, Array b, function c)
-comments: false
----
-
 # 简介
 异步写Array到文件中
 

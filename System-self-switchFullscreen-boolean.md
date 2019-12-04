@@ -1,7 +1,3 @@
-title: System:switchFullscreen(boolean a)
-comments: false
----
-
 # 简介
 Android切换全屏或非全屏
 

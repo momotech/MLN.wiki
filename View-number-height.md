@@ -1,7 +1,3 @@
-title: View:height()
-comments: false
----
-
 # 简介
 获取视图高度
 

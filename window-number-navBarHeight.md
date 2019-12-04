@@ -1,7 +1,3 @@
-title: window:navBarHeight()
-comments: false
----
-
 # 简介
 获取导航条高度
 

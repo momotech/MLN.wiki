@@ -1,7 +1,3 @@
-title: Array:insertObjects(number fromIdx, Array subArray)
-comments: false
----
-
 # 简介
 向当前数组连续插入多个元素
 

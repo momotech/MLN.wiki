@@ -1,7 +1,3 @@
-title: FrameAnimation:setBgColorTo(Color a)
-comments: false
----
-
 # 简介
 设置背景动画
 

@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:cellDidDisappearByReuseId(string a, function b)
-comments: false
----
-
 # 简介
 设置指定类型cell消失回调
 

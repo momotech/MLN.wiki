@@ -1,7 +1,3 @@
-title: TypeUtils:isArray(userdata a)
-comments: false
----
-
 # 简介
 是否是数组
 

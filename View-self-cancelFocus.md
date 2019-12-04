@@ -1,7 +1,3 @@
-title: View:cancelFocus()
-comments: false
----
-
 # 简介
 取消焦点
 

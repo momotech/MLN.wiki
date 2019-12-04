@@ -1,7 +1,3 @@
-title: ViewPagerAdapter:initCell(function a)
-comments: false
----
-
 # 简介
 初始化cell的回调
 

@@ -1,7 +1,3 @@
-title: Array:remove(number index)
-comments: false
----
-
 # 简介
 移除指定位置的元素
 

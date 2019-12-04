@@ -1,7 +1,3 @@
-title: Array(number capacity)
-comments: false
----
-
 # 简介
 构造方法
 

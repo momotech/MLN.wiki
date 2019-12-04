@@ -1,7 +1,3 @@
-title: TableView(boolean refreshEnable, boolean loadEnable)
-comments: false
----
-
 # 简介
 构造方法
 

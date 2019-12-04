@@ -1,7 +1,3 @@
-title: TabSegmentView:setCurrentIndexAnimated(number a, boolean b)
-comments: false
----
-
 # 简介
 切换选中的标签索引
 

@@ -1,7 +1,3 @@
-title: WaterfallView:i_bounces()
-comments: false
----
-
 # 简介
 获取是否开启弹性效果
 

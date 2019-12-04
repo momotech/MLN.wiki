@@ -1,7 +1,3 @@
-title: Dialog:setContent(View content)
-comments: false
----
-
 # 简介
 设置内容View
 

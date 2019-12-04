@@ -1,7 +1,3 @@
-title: ImageView:setNineImage(string a)
-comments: false
----
-
 # 简介
 加载.9图
 

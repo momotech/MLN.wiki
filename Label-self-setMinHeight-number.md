@@ -1,7 +1,3 @@
-title: Label:setMinHeight(number a)
-comments: false
----
-
 # 简介
 开启自适应时最小高度的限制
 

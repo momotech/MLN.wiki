@@ -1,7 +1,3 @@
-title: Alert:dismiss()
-comments: false
----
-
 # 简介
 销毁弹框
 

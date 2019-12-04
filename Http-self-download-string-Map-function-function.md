@@ -1,7 +1,3 @@
-title: Http:download(string url, Map param, function progressCallback, function finishedCallback)
-comments: false
----
-
 # 简介
 下载数据请求
 

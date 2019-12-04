@@ -1,7 +1,3 @@
-title: Animation:repeatCount(number a)
-comments: false
----
-
 # 简介
 设置动画重复次数
 

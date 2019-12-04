@@ -1,7 +1,3 @@
-title: File:asyncMoveFile(string a, string b, function c)
-comments: false
----
-
 # 简介
 移动文件/文件夹
 

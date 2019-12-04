@@ -1,7 +1,3 @@
-title: Label:setAutoFit(boolean a)
-comments: false
----
-
 # 简介
 是否使用文本自适应
 

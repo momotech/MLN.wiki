@@ -1,13 +1,3 @@
-title: window:backKeyPressed(function a)
-comments: false
----
-
-<div style="width: 160px; float:right;  margin: auto">![window-self-backKeyPressed-functionDemo](/pictures/window-self-backKeyPressed-functionDemo.png)</div>
-
-# 示例程序
- 可使用[扫码工具](../docs/scanApp.html)，扫描右侧二维码，快速查看Demo效果
- [点击查看window-self-backKeyPressed-function的Demo](window-self-backKeyPressed-functionDemo.lua.html)
-
 # 简介
 设置返回键监听方法
 

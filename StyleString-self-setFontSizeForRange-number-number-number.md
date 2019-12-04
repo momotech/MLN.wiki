@@ -1,7 +1,3 @@
-title: StyleString:setFontSizeForRange(number a, number b, number c)
-comments: false
----
-
 # 简介
 为指定范围内的字符设置字体大小
 

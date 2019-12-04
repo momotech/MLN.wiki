@@ -1,7 +1,3 @@
-title: EditTextView:singleLine(boolean a)
-comments: false
----
-
 # 简介
 单行模式
 

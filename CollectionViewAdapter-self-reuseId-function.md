@@ -1,7 +1,3 @@
-title: CollectionViewAdapter:reuseId(function a)
-comments: false
----
-
 # 简介
 设置不同类型cell的id回调
 

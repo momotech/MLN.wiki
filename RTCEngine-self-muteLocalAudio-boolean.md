@@ -1,7 +1,3 @@
-title: RTCEngine:muteLocalAudio(boolean mute)
-comments: false
----
-
 # 简介
 是否发送静音数据
 

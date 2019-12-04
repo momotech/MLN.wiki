@@ -1,7 +1,3 @@
-title: TableViewAdapter:cellWillAppear(function a)
-comments: false
----
-
 # 简介
 cell将要展示的回调
 

@@ -1,7 +1,3 @@
-title: StyleString:setUnderlineForRange(UnderlineStyle a, number b, number c)
-comments: false
----
-
 # 简介
 给部分内容设置下划线
 

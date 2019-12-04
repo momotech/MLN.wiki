@@ -1,7 +1,3 @@
-title: RepeatType
-comments: false
----
-
 简介
 动画重复类型
 

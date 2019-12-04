@@ -1,7 +1,3 @@
-title: Array:removeObjectsAtRange(number fromIndex, number toIndex)
-comments: false
----
-
 # 简介
 从数组中移除多个元素
 

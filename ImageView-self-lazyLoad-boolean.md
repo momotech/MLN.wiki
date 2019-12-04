@@ -1,7 +1,3 @@
-title: ImageView:lazyLoad(boolean a)
-comments: false
----
-
 # 简介
 设置在滚动控件中，滚动时是否加载图片，默认为true不加载
 

@@ -1,7 +1,3 @@
-title: Array:insert(number index, Array anArray)
-comments: false
----
-
 # 简介
 将Array类型元素插入到指定位置
 

@@ -1,7 +1,3 @@
-title: View:touchEndExtension(function a)
-comments: false
----
-
 # 简介
 触摸结束时的回调
 

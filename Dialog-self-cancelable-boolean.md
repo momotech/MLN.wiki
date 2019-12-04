@@ -1,7 +1,3 @@
-title: Dialog:cancelable(boolean cancelable)
-comments: false
----
-
 # 简介
 设置点击蒙版是否可取消
 

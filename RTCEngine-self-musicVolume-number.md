@@ -1,7 +1,3 @@
-title: RTCEngine:musicVolume(number volume)
-comments: false
----
-
 # 简介
 设置背景音乐音量
 

@@ -1,7 +1,3 @@
-title: Http:get(string url, Map param, function callback)
-comments: false
----
-
 # 简介
 发起GET请求
 

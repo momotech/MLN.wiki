@@ -1,7 +1,3 @@
-title: View:borderColor(Color a)
-comments: false
----
-
 # 简介
 设置视图的边框颜色
 

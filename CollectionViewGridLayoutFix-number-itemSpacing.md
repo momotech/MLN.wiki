@@ -1,7 +1,3 @@
-title: CollectionViewGridLayoutFix:itemSpacing()
-comments: false
----
-
 # 简介
 获取cell之间的横向间隔
 

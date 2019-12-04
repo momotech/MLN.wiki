@@ -1,7 +1,3 @@
-title: StringUtil:length(number a)
-comments: false
----
-
 # 简介
 获取字符串长
 

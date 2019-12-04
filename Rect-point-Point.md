@@ -1,7 +1,3 @@
-title: Rect:point()
-comments: false
----
-
 # 简介
 获取横竖坐标，即x轴y轴坐标
 

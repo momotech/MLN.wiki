@@ -1,7 +1,3 @@
-title: Array:contains(Array anArray)
-comments: false
----
-
 # 简介
 判断是否包含指定的Array类型元素
 

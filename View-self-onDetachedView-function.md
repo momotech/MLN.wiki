@@ -1,7 +1,3 @@
-title: View:onDetachedView(function a)
-comments: false
----
-
 # 简介
 子视图从父视图移除时的回调
 

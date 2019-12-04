@@ -1,7 +1,3 @@
-title: TableViewAdapter:fillCellData(function a)
-comments: false
----
-
 # 简介
 设置cell赋值的回调
 

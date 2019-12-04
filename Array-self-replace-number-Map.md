@@ -1,7 +1,3 @@
-title: Array:replace(number index, Map newMap)
-comments: false
----
-
 # 简介
 将指定索引位置的元素，替换为新的Map类型的元素
 

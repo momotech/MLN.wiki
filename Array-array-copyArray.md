@@ -1,7 +1,3 @@
-title: Array:copyArray()
-comments: false
----
-
 # 简介
 复制数组
 

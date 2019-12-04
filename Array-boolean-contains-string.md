@@ -1,7 +1,3 @@
-title: Array:contains(string aString)
-comments: false
----
-
 # 简介
 判断是否包含指定的string类型元素
 

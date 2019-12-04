@@ -1,7 +1,3 @@
-title: ViewPager:setPageClickListener(function callback)
-comments: false
----
-
 # 简介
 设置点击了某一页的回调
 

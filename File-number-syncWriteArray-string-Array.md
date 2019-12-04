@@ -1,7 +1,3 @@
-title: File:syncWriteArray(string a, Array b)
-comments: false
----
-
 # 简介
 将array内容同步写入文件
 

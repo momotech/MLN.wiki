@@ -1,7 +1,3 @@
-title: TableViewAdapter:rowCount(function a)
-comments: false
----
-
 # 简介
 设置行数回调
 

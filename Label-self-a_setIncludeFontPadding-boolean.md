@@ -1,7 +1,3 @@
-title: Label:a_setIncludeFontPadding(boolean a)
-comments: false
----
-
 # 简介
 设置是否在文字上面和下面添加一点额外的padding
 

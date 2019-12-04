@@ -1,7 +1,3 @@
-title: Http:setBaseUrl(string baseURL)
-comments: false
----
-
 # 简介
 配置根地址，可以避免每次都拼接重复的基础地址,[自定义设置BaseUrl的实现](../docs/自定义设置BaseUrl的实现.html)
 

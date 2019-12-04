@@ -1,7 +1,3 @@
-title: File:asyncWriteMap(string a, Map b, function c)
-comments: false
----
-
 # 简介
 异步写Map到文件中
 

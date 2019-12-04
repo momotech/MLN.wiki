@@ -1,7 +1,3 @@
-title: window:getLuaSource()
-comments: false
----
-
 # 简介
 获取当前加载的lua文件来源
 

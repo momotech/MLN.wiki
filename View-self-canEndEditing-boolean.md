@@ -1,7 +1,3 @@
-title: View:canEndEditing(boolean open)
-comments: false
----
-
 # 简介
 设置是否开启点击收起键盘功能
 

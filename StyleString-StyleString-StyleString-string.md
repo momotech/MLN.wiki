@@ -1,7 +1,3 @@
-title: StyleString(string a)
-comments: false
----
-
 # 简介
 创建富文本字符串
 

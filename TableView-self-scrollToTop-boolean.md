@@ -1,7 +1,3 @@
-title: TableView:scrollToTop(boolean animated)
-comments: false
----
-
 # 简介
 滚动到控件的顶部
 

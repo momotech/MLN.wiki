@@ -1,7 +1,3 @@
-title: EditTextView:textAlign()
-comments: false
----
-
 # 简介
 获取文本对其方式
 

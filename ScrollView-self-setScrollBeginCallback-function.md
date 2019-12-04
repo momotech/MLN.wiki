@@ -1,7 +1,3 @@
-title: ScrollView:setScrollBeginCallback(function a)
-comments: false
----
-
 # 简介
 设置开始滚动回调
 

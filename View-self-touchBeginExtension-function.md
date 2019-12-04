@@ -1,7 +1,3 @@
-title: View:touchBeginExtension(function a)
-comments: false
----
-
 # 简介
 触摸开始时的回调
 

@@ -1,7 +1,3 @@
-title: CollectionViewLayout:itemSpacing()
-comments: false
----
-
 # 简介
 获取cell之间的水平距离
 

@@ -1,7 +1,3 @@
-title: Rect(number a, number b, number c, number d)
-comments: false
----
-
 # 简介
 创建Rect对象
 
