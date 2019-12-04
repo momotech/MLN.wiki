@@ -1,8 +1,18 @@
 ## Android接入
 #### 1. gradle配置如下：
 打开build.gradle配置：
-```
-dependencies {
+```  
+android {  
+    defaultConfig {
+        ndk {
+            abiFilters "armeabi-v7a"
+        }
+    }
+}  
+dependencies {  
+    implementation 'androidx.appcompat:appcompat:1.1.0+' //引入包的版本需在1.1.0以上  
+    implementation "androidx.recyclerview:recyclerview:1.1.0+" //引入包的版本需在1.1.0以上  
+
     // 核心库
     implementation "com.immomo.mlncore:core:1.0.0"
     // view、工具桥接库
