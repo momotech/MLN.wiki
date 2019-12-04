@@ -13,10 +13,10 @@
 * 静态调用型，可分为两类，一类为单例，一类为静态方法。  
 * 单例：即有状态（虚拟机销毁时通知），调用和静态类型相同（不需要创建对象）  
 
-##   单例创建方法  
+## 单例创建方法  
 和**实例类型**相同，注册时在`MLSBuilder#registerSingleInsance`方法中，使用`new MLSBuilder.SIHolder(Class.LUA_CLASS_NAME, Class.class)`注册。  
 
-## 
+## Android Studio模板
 
 将[MLN压缩包](/attach/5dad68282a2f1.zip)解压放入`/Applications/Android\ Studio.app/Contents/plugins/android/lib/templates`中，重启Android Studio。在New选项中，将会看到MLN选项，根据需要做相应选择。建议优先选择带`(Simple)`标记的构建方法。
 如图：
