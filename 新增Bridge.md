@@ -9,7 +9,7 @@
 根据Lua调用方式分类：  
 * 静态调用型: BridgeName:methodName()
 * 实例调用型: object = BridgeName() object:methodName()
-* 枚举调用型: BridgeName.name ----待确认  
+* 枚举调用型: BridgeName.name   
 
 **特殊说明：**  
 * 静态调用型，可分为两类，一类为单例，一类为静态方法。  
