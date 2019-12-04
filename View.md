@@ -11,7 +11,7 @@
  构造方法
 
 # API
-#### [width(number a)](View-self-width-number.md)
+#### [width(number a)](https://github.com/momotech/MLN/wiki/View-self-width-number)
  设置视图宽度
 
 #### [width()](View-number-width.html)
