@@ -7,4 +7,11 @@
 根据Lua调用方式分类：  
 * 静态调用型: BridgeName:methodName()
 * 实例调用型: object = BridgeName() object:methodName()
-* 枚举调用型: BridgeName.name ----待确认
+* 枚举调用型: BridgeName.name ----待确认  
+
+**特殊说明：**  
+* 静态调用型，可分为两类，一类为单例，一类为静态方法。  
+* 单例：即有状态（虚拟机销毁时通知），调用和静态类型相同（不需要创建对象）  
+
+
+ 
