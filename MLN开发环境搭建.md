@@ -9,8 +9,7 @@
 ```
 #### 一.安装IDE
 1. 下载最新的IEEA,推荐社区版本,无需注册码([IEDA](http://www.jetbrains.com/idea/download/#section=mac))
-2. 为IDEA安装Lua插件 EmmyLua
-	&emsp;IEDA->Preferences->Plugins, 搜索EmmyLua下载并安装
+2. 为IDEA安装Lua插件 下载[EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)，进入IDEA->Preferences->Plugins->⚙->Install plugin from disk本地安装
 3. 为IDEA安装热重载插件
 	* 3.1. 下载热重载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/LuaNative/MomoLuaNative.zip)，注意是zip包才能正确安装
 	* 3.2. IDEA->Preferences->Plugins->⚙->Install plugin from disk, 本地安装</br>
