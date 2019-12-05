@@ -11,6 +11,8 @@
 ## MLN进阶
 
 * [sdk接入](https://github.com/momotech/MLN/wiki/sdk接入)
+    * [Android接入](https://github.com/momotech/MLN/wiki/sdk接入#Android接入)
+    * [iOS接入](https://github.com/momotech/MLN/wiki/sdk接入#iOS接入)
 * [新增Bridge](https://github.com/momotech/MLN/wiki/新增Bridge)
 * [热重载](https://github.com/momotech/MLN/wiki/热重载)
 
