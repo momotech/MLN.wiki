@@ -14,7 +14,7 @@ git clone https://github.com/momotech/MLN
 | 4. | **MLN-iOS/MLN** | iOS SDK Core |
 | 5. | **MLN-iOS/MLNDevTool** | iOS Develop Tool |
 3. 使用Xcode或者Android Studio，打开示例工程
-4. iOS工程需要在Example目录执行pod初始化操作
+4. iOS工程需要在Example目录执行pod初始化操作（CocoaPods版本需要1.7.5及以上）
 ``` 
 $ pod install
 ```  
