@@ -8,12 +8,12 @@
 ⚠️  该视图目前只支持单行
 
 # 构造方法
- [LinearLayout([LinearType](https://github.com/momotech/MLN/wiki/LinearType) a)](https://github.com/momotech/MLN/wiki/LinearLayout-self-LinearLayout-LinearType)
+ [LinearLayout](https://github.com/momotech/MLN/wiki/LinearLayout-self-LinearLayout-LinearType)([LinearType](https://github.com/momotech/MLN/wiki/LinearType) a)
  创建线性容器控件,默认为横向
 ⚠️  布局方向参见[LinearType](LinearType.html)
 
 # API
-#### [requestLayout()](https://github.com/momotech/MLN/wiki/LinearLayout-self-requestLayout)
+#### [requestLayout](https://github.com/momotech/MLN/wiki/LinearLayout-self-requestLayout)()
  立即请求布局
 ⚠️  请谨慎使用该方法
 

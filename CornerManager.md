@@ -5,6 +5,6 @@
 全局圆角切割相关控制
 
 # API
-#### [openDefaultClip([boolean](https://github.com/momotech/MLN/wiki/boolean) a)](https://github.com/momotech/MLN/wiki/CornerManager-self-openDefaultClip-boolean)
+#### [openDefaultClip](https://github.com/momotech/MLN/wiki/CornerManager-self-openDefaultClip-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  开启默认切割
 

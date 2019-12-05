@@ -6,88 +6,88 @@ File工具类
 
 ⚠️  静态类
 # API
-#### [exist(string a)](https://github.com/momotech/MLN/wiki/File-boolean-exist-string)
+#### [exist](https://github.com/momotech/MLN/wiki/File-boolean-exist-string)(string a)
  文件是否存在
 
-#### [rootPath()](https://github.com/momotech/MLN/wiki/File-string-rootPath)
+#### [rootPath](https://github.com/momotech/MLN/wiki/File-string-rootPath)()
  获取客户端根目录
 
-#### [isDir(string a)](https://github.com/momotech/MLN/wiki/File-boolean-isDir-string)
+#### [isDir](https://github.com/momotech/MLN/wiki/File-boolean-isDir-string)(string a)
  是否是文件夹
 
-#### [isFile(string a)](https://github.com/momotech/MLN/wiki/File-boolean-isFile-string)
+#### [isFile](https://github.com/momotech/MLN/wiki/File-boolean-isFile-string)(string a)
  是否是文件
 
-#### [syncReadString(string a)](https://github.com/momotech/MLN/wiki/File-string-syncReadString-string)
+#### [syncReadString](https://github.com/momotech/MLN/wiki/File-string-syncReadString-string)(string a)
  从文件中同步读取string
 
-#### [syncWriteFile(string a, string b)](https://github.com/momotech/MLN/wiki/File-number-syncWriteFile-string-string)
+#### [syncWriteFile](https://github.com/momotech/MLN/wiki/File-number-syncWriteFile-string-string)(string a, string b)
  同步写文件
 
-#### [syncWriteMap(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b)](https://github.com/momotech/MLN/wiki/File-number-syncWriteMap-string-Map)
+#### [syncWriteMap](https://github.com/momotech/MLN/wiki/File-number-syncWriteMap-string-Map)(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b)
  将map内容同步写入文件
 
-#### [syncWriteArray(string a, [Array](https://github.com/momotech/MLN/wiki/Array) b)](https://github.com/momotech/MLN/wiki/File-number-syncWriteArray-string-Array)
+#### [syncWriteArray](https://github.com/momotech/MLN/wiki/File-number-syncWriteArray-string-Array)(string a, [Array](https://github.com/momotech/MLN/wiki/Array) b)
  将array内容同步写入文件
 
-#### [syncUnzipFile(string a, string b)](https://github.com/momotech/MLN/wiki/File-number-syncUnzipFile-string-string)
+#### [syncUnzipFile](https://github.com/momotech/MLN/wiki/File-number-syncUnzipFile-string-string)(string a, string b)
  同步解压文件
 
-#### [asyncUnzipFile(string a, string b, function c)](https://github.com/momotech/MLN/wiki/File-self-asyncUnzipFile-string-string-function)
+#### [asyncUnzipFile](https://github.com/momotech/MLN/wiki/File-self-asyncUnzipFile-string-string-function)(string a, string b, function c)
  异步解压文件
 
-#### [asyncWriteArray(string a, [Array](https://github.com/momotech/MLN/wiki/Array) b, function c)](https://github.com/momotech/MLN/wiki/File-self-asyncWriteArray-string-Array-function)
+#### [asyncWriteArray](https://github.com/momotech/MLN/wiki/File-self-asyncWriteArray-string-Array-function)(string a, [Array](https://github.com/momotech/MLN/wiki/Array) b, function c)
  异步写Array到文件中
 
-#### [asyncWriteMap(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b, function c)](https://github.com/momotech/MLN/wiki/File-self-asyncWriteMap-string-Map-function)
+#### [asyncWriteMap](https://github.com/momotech/MLN/wiki/File-self-asyncWriteMap-string-Map-function)(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b, function c)
  异步写Map到文件中
 
-#### [asyncWriteFile(string a, string b, function c)](https://github.com/momotech/MLN/wiki/File-self-asyncWriteFile-string-string-function)
+#### [asyncWriteFile](https://github.com/momotech/MLN/wiki/File-self-asyncWriteFile-string-string-function)(string a, string b, function c)
  异步写string到文件中
 
-#### [asyncReadFile([<#type#>](https://github.com/momotech/MLN/wiki/<#type#>) a, [<#type#>](https://github.com/momotech/MLN/wiki/<#type#>) b)](https://github.com/momotech/MLN/wiki/File-self-asyncReadFile-<#type#>-<#type#>)
+#### [asyncReadFile](https://github.com/momotech/MLN/wiki/File-self-asyncReadFile-<#type#>-<#type#>)([<#type#>](https://github.com/momotech/MLN/wiki/<#type#>) a, [<#type#>](https://github.com/momotech/MLN/wiki/<#type#>) b)
  异步读取文件
 
-#### [asyncReadArrayFile(string a, function b)](https://github.com/momotech/MLN/wiki/File-self-asyncReadArrayFile-string-function)
+#### [asyncReadArrayFile](https://github.com/momotech/MLN/wiki/File-self-asyncReadArrayFile-string-function)(string a, function b)
  异步读取数组文件内容
 
 #### ~~getStorageDir()~~ [❌](https://github.com/momotech/MLN/wiki/File-self-getStorageDir)
  获取MLN存储主目录
 @version  1.2.11
 
-#### [asyncCreateFile(string a, function b)](https://github.com/momotech/MLN/wiki/File-self-asyncCreateFile-string-function)
+#### [asyncCreateFile](https://github.com/momotech/MLN/wiki/File-self-asyncCreateFile-string-function)(string a, function b)
  创建文件
 @version  1.2.11
 
-#### [asyncCreateDirs(string a, function b)](https://github.com/momotech/MLN/wiki/File-self-asyncCreateDirs-string-function)
+#### [asyncCreateDirs](https://github.com/momotech/MLN/wiki/File-self-asyncCreateDirs-string-function)(string a, function b)
  创建文件夹
 @version  1.2.11
 
-#### [asyncDelete(string a, function b)](https://github.com/momotech/MLN/wiki/File-self-asyncDelete-string-function)
+#### [asyncDelete](https://github.com/momotech/MLN/wiki/File-self-asyncDelete-string-function)(string a, function b)
  删除文件/文件夹
 @version  1.2.11
 
-#### [asyncMoveFile(string a, string b, function c)](https://github.com/momotech/MLN/wiki/File-self-asyncMoveFile-string-string-function)
+#### [asyncMoveFile](https://github.com/momotech/MLN/wiki/File-self-asyncMoveFile-string-string-function)(string a, string b, function c)
  移动文件/文件夹
 @version  1.2.11
 
-#### [asyncCopyFile(string a, string b, function c)](https://github.com/momotech/MLN/wiki/File-self-asyncCopyFile-string-string-function)
+#### [asyncCopyFile](https://github.com/momotech/MLN/wiki/File-self-asyncCopyFile-string-string-function)(string a, string b, function c)
  拷贝文件/文件夹
 @version  1.2.11
 
-#### [asyncGetFileList(string a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b, function c)](https://github.com/momotech/MLN/wiki/File-self-asyncGetFileList-string-boolean-function)
+#### [asyncGetFileList](https://github.com/momotech/MLN/wiki/File-self-asyncGetFileList-string-boolean-function)(string a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b, function c)
  获取指定文件夹下所有文件/文件夹
 @version  1.2.11
 
-#### [getFileInfo(string a)](https://github.com/momotech/MLN/wiki/File-Map-getFileInfo-string)
+#### [getFileInfo](https://github.com/momotech/MLN/wiki/File-Map-getFileInfo-string)(string a)
  获取文件属性
 @version  1.2.11
 
-#### [syncMd5File(string a)](https://github.com/momotech/MLN/wiki/File-fileMd5-syncMd5File-string)
+#### [syncMd5File](https://github.com/momotech/MLN/wiki/File-fileMd5-syncMd5File-string)(string a)
  同步获取文件MD5值
 @version  1.2.11
 
-#### [asyncMd5File(string a, function b)](https://github.com/momotech/MLN/wiki/File-fileMd5-asyncMd5File-string-function)
+#### [asyncMd5File](https://github.com/momotech/MLN/wiki/File-fileMd5-asyncMd5File-string-function)(string a, function b)
  异步获取文件MD5值
 @version  1.2.11
 

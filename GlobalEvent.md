@@ -10,13 +10,13 @@
  在lua中添加一个事件监听回调
 ⚠️  该方法已弃用，用addListener代替
 
-#### [removeEventListener(string a)](https://github.com/momotech/MLN/wiki/GlobalEvent-self-removeEventListener-string)
+#### [removeEventListener](https://github.com/momotech/MLN/wiki/GlobalEvent-self-removeEventListener-string)(string a)
  在lua中移除对某个事件的监听
 
-#### [postEvent(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b)](https://github.com/momotech/MLN/wiki/GlobalEvent-self-postEvent-string-Map)
+#### [postEvent](https://github.com/momotech/MLN/wiki/GlobalEvent-self-postEvent-string-Map)(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b)
  在lua中发送事件通知
 
-#### [addListener(string a, function b)](https://github.com/momotech/MLN/wiki/GlobalEvent-self-addListener-string-function)
+#### [addListener](https://github.com/momotech/MLN/wiki/GlobalEvent-self-addListener-string-function)(string a, function b)
  在lua中添加对某个事件的监听
 ⚠️  建议使用该方法，两端数据结构一致
 

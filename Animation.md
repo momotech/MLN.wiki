@@ -7,73 +7,73 @@ layer动画,作用于视图的layer层,可以用来缩放，位移，旋转等�
 ⚠️  在iOS端，Animation执行完毕后，不是真实改变尺寸，透明度和位置，若有动画后响应交互事件的需求，需要将alpha或者尺寸调整到终值
 
 # 构造方法
- [Animation()](https://github.com/momotech/MLN/wiki/Animation-self-Animation)
+ [Animation](https://github.com/momotech/MLN/wiki/Animation-self-Animation)()
  构造方法
 
 # API
-#### [setTranslateX(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setTranslateX-number-number)
+#### [setTranslateX](https://github.com/momotech/MLN/wiki/Animation-self-setTranslateX-number-number)(number a, number b)
  设置X轴方向动画
 
-#### [setTranslateY(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setTranslateY-number-number)
+#### [setTranslateY](https://github.com/momotech/MLN/wiki/Animation-self-setTranslateY-number-number)(number a, number b)
  设置Y轴方向动画
 
-#### [setRotate(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setRotate-number-number)
+#### [setRotate](https://github.com/momotech/MLN/wiki/Animation-self-setRotate-number-number)(number a, number b)
  设置旋转动画
 ⚠️  toDegree > fromDegree：顺时针，单位：°
 
-#### [setRotateY(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setRotateY-number-number)
+#### [setRotateY](https://github.com/momotech/MLN/wiki/Animation-self-setRotateY-number-number)(number a, number b)
  设置Y轴旋转动画
 ⚠️  toDegree > fromDegree：顺时针，单位：°
 
-#### [setRotateX(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setRotateX-number-number)
+#### [setRotateX](https://github.com/momotech/MLN/wiki/Animation-self-setRotateX-number-number)(number a, number b)
  设置X轴旋转动画
 ⚠️  toDegree > fromDegree：顺时针，单位：°
 
-#### [setScaleX(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setScaleX-number-number)
+#### [setScaleX](https://github.com/momotech/MLN/wiki/Animation-self-setScaleX-number-number)(number a, number b)
  设置X轴缩放动画
 ⚠️  1表示默认大小
 
-#### [setScaleY(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setScaleY-number-number)
+#### [setScaleY](https://github.com/momotech/MLN/wiki/Animation-self-setScaleY-number-number)(number a, number b)
  设置Y轴缩放动画
 ⚠️  1表示默认大小
 
-#### [setAlpha(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setAlpha-number-number)
+#### [setAlpha](https://github.com/momotech/MLN/wiki/Animation-self-setAlpha-number-number)(number a, number b)
  设置透明度动画
 ⚠️  from, to取值范围:0 ~ 1
 
-#### [repeatCount(number a)](https://github.com/momotech/MLN/wiki/Animation-self-repeatCount-number)
+#### [repeatCount](https://github.com/momotech/MLN/wiki/Animation-self-repeatCount-number)(number a)
  设置动画重复次数
 
-#### [setRepeat(number a, number b)](https://github.com/momotech/MLN/wiki/Animation-self-setRepeat-number-number)
+#### [setRepeat](https://github.com/momotech/MLN/wiki/Animation-self-setRepeat-number-number)(number a, number b)
  设置动画重复方式以及次数
 
-#### [setAutoBack([boolean](https://github.com/momotech/MLN/wiki/boolean) a)](https://github.com/momotech/MLN/wiki/Animation-self-setAutoBack-boolean)
+#### [setAutoBack](https://github.com/momotech/MLN/wiki/Animation-self-setAutoBack-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置动画完成自动复原
 
-#### [setDuration(number a)](https://github.com/momotech/MLN/wiki/Animation-self-setDuration-number)
+#### [setDuration](https://github.com/momotech/MLN/wiki/Animation-self-setDuration-number)(number a)
  设置动画时长
 
-#### [setDelay(number a)](https://github.com/momotech/MLN/wiki/Animation-self-setDelay-number)
+#### [setDelay](https://github.com/momotech/MLN/wiki/Animation-self-setDelay-number)(number a)
  设置动画延时执行时间
 
-#### [setInterpolator(number a)](https://github.com/momotech/MLN/wiki/Animation-self-setInterpolator-number)
+#### [setInterpolator](https://github.com/momotech/MLN/wiki/Animation-self-setInterpolator-number)(number a)
  设置InterpolatorType
 
-#### [start([View](https://github.com/momotech/MLN/wiki/View) a)](https://github.com/momotech/MLN/wiki/Animation-self-start-View)
+#### [start](https://github.com/momotech/MLN/wiki/Animation-self-start-View)([View](https://github.com/momotech/MLN/wiki/View) a)
  开始动画
 
-#### [pause()](https://github.com/momotech/MLN/wiki/Animation-self-pause)
+#### [pause](https://github.com/momotech/MLN/wiki/Animation-self-pause)()
  暂停动画
 
-#### [resume()](https://github.com/momotech/MLN/wiki/Animation-self-resume)
+#### [resume](https://github.com/momotech/MLN/wiki/Animation-self-resume)()
  恢复动画
 
-#### [stop()](https://github.com/momotech/MLN/wiki/Animation-self-stop)
+#### [stop](https://github.com/momotech/MLN/wiki/Animation-self-stop)()
  停止动画
 
-#### [setStartCallback(function a)](https://github.com/momotech/MLN/wiki/Animation-self-setStartCallback-function)
+#### [setStartCallback](https://github.com/momotech/MLN/wiki/Animation-self-setStartCallback-function)(function a)
  设置动画开始回调
 
-#### [setEndCallback(function a)](https://github.com/momotech/MLN/wiki/Animation-self-setEndCallback-function)
+#### [setEndCallback](https://github.com/momotech/MLN/wiki/Animation-self-setEndCallback-function)(function a)
  设置动画结束回调
 

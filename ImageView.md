@@ -8,56 +8,56 @@
 ⚠️  非容器视图，不可以添加子视图
 
 # 构造方法
- [ImageView()](https://github.com/momotech/MLN/wiki/ImageView-self-ImageView)
+ [ImageView](https://github.com/momotech/MLN/wiki/ImageView-self-ImageView)()
  创建图片展示控件实例
 
 # API
-#### [contentMode([ContentMode](https://github.com/momotech/MLN/wiki/ContentMode) a)](https://github.com/momotech/MLN/wiki/ImageView-self-contentMode-ContentMode)
+#### [contentMode](https://github.com/momotech/MLN/wiki/ImageView-self-contentMode-ContentMode)([ContentMode](https://github.com/momotech/MLN/wiki/ContentMode) a)
  设置图片的填充模式
 ⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode.html)；模式要在设置图片前设置，不建议动态修改
 
-#### [contentMode()](https://github.com/momotech/MLN/wiki/ImageView-number-contentMode)
+#### [contentMode](https://github.com/momotech/MLN/wiki/ImageView-number-contentMode)()
  获取图片填充模式
 ⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode.html)
 
-#### [lazyLoad([boolean](https://github.com/momotech/MLN/wiki/boolean) a)](https://github.com/momotech/MLN/wiki/ImageView-self-lazyLoad-boolean)
+#### [lazyLoad](https://github.com/momotech/MLN/wiki/ImageView-self-lazyLoad-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置在滚动控件中，滚动时是否加载图片，默认为true不加载
 ⚠️  该属性为Android端特性，iOS设置时无效果
 
-#### [lazyLoad()](https://github.com/momotech/MLN/wiki/ImageView-boolean-lazyLoad)
+#### [lazyLoad](https://github.com/momotech/MLN/wiki/ImageView-boolean-lazyLoad)()
  获取在滚动控件中，滚动时是否加载图片，默认为true不加载
 ⚠️  该属性为Android端特性，iOS设置时无效果
 
-#### [startAnimationImages([table](https://github.com/momotech/MLN/wiki/table) a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)](https://github.com/momotech/MLN/wiki/ImageView-self-startAnimationImages-table-number-boolean)
+#### [startAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-startAnimationImages-table-number-boolean)([table](https://github.com/momotech/MLN/wiki/table) a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  开始播放图片的帧动画，支持本地及网络图片
 
-#### [stopAnimationImages()](https://github.com/momotech/MLN/wiki/ImageView-self-stopAnimationImages)
+#### [stopAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-stopAnimationImages)()
  停止播放图片的帧动画
 
-#### [isAnimating()](https://github.com/momotech/MLN/wiki/ImageView-boolean-isAnimating)
+#### [isAnimating](https://github.com/momotech/MLN/wiki/ImageView-boolean-isAnimating)()
  是否正在播放图片帧动画
 
-#### [image(string a)](https://github.com/momotech/MLN/wiki/ImageView-self-image-string)
+#### [image](https://github.com/momotech/MLN/wiki/ImageView-self-image-string)(string a)
  可以设置网络或本地图片
 
-#### [setImageUrl(string a, string b)](https://github.com/momotech/MLN/wiki/ImageView-self-setImageUrl-string-string)
+#### [setImageUrl](https://github.com/momotech/MLN/wiki/ImageView-self-setImageUrl-string-string)(string a, string b)
  设置图片及占位图
 
-#### [setCornerImage(string a, string b, number c, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) d)](https://github.com/momotech/MLN/wiki/ImageView-self-setCornerImage-string-string-number-RectCorner)
+#### [setCornerImage](https://github.com/momotech/MLN/wiki/ImageView-self-setCornerImage-string-string-number-RectCorner)(string a, string b, number c, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) d)
  设置图片及占位图，并且切割圆角
 ⚠️  用于改善图片圆角切割带来的性能问题，多图片圆角推荐使用
 @version  1.1.0
 
-#### [setImageWithCallback(string a, string b, function c)](https://github.com/momotech/MLN/wiki/ImageView-self-setImageWithCallback-string-string-function)
+#### [setImageWithCallback](https://github.com/momotech/MLN/wiki/ImageView-self-setImageWithCallback-string-string-function)(string a, string b, function c)
  设置图片、占位图及回调
 @version  1.2.4
 
-#### [setNineImage(string a)](https://github.com/momotech/MLN/wiki/ImageView-self-setNineImage-string)
+#### [setNineImage](https://github.com/momotech/MLN/wiki/ImageView-self-setNineImage-string)(string a)
  加载.9图
 ⚠️  Android为drawable目录下相对路径，无后缀，iOS需要使用带.9名称后缀图片
 @version  1.2.3
 
-#### [blurImage(number a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)](https://github.com/momotech/MLN/wiki/ImageView-self-blurImage-number-boolean)
+#### [blurImage](https://github.com/momotech/MLN/wiki/ImageView-self-blurImage-number-boolean)(number a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  设置ImageView高斯模糊效果
 ⚠️  iOS下为全ImageView模糊，提高效率，故需要ImageView设置填充模式
 @version  sdkVersion >= 1.2.4 支持第一个参数, 第2个参数 sdkVersion >= 1.5.0 可用

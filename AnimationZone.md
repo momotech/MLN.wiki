@@ -6,7 +6,7 @@
 
 
 # 构造方法
- [AnimationZone([Rect](https://github.com/momotech/MLN/wiki/Rect) a)](https://github.com/momotech/MLN/wiki/AnimationZone-self-AnimationZone-Rect)
+ [AnimationZone](https://github.com/momotech/MLN/wiki/AnimationZone-self-AnimationZone-Rect)([Rect](https://github.com/momotech/MLN/wiki/Rect) a)
  构造方法
 
 # API

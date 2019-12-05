@@ -8,14 +8,14 @@
 非容器视图，不可以添加子视图
 
 # 构造方法
- [ImageButton()](https://github.com/momotech/MLN/wiki/ImageButton-self-ImageButton)
+ [ImageButton](https://github.com/momotech/MLN/wiki/ImageButton-self-ImageButton)()
  创建图片按钮实例
 
 # API
-#### [setImage(string a, string b)](https://github.com/momotech/MLN/wiki/ImageButton-self-setImage-string-string)
+#### [setImage](https://github.com/momotech/MLN/wiki/ImageButton-self-setImage-string-string)(string a, string b)
  为控件设置图片，支持本地及网络图片
 
-#### [padding(number a, number b, number c, number d)](https://github.com/momotech/MLN/wiki/ImageButton-self-padding-number-number-number-number)
+#### [padding](https://github.com/momotech/MLN/wiki/ImageButton-self-padding-number-number-number-number)(number a, number b, number c, number d)
  内容的填充
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/ImageButton-self-addView-View)

@@ -7,89 +7,89 @@
 - @version  1.1.2
 
 # 构造方法
- [FrameAnimation()](https://github.com/momotech/MLN/wiki/FrameAnimation-self-FrameAnimation)
+ [FrameAnimation](https://github.com/momotech/MLN/wiki/FrameAnimation-self-FrameAnimation)()
  构造方法
 @version  1.1.2
 
 # API
-#### [setTranslateXTo(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateXTo-number)
+#### [setTranslateXTo](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateXTo-number)(number a)
  直接设置x的值，x从from点移动到to点, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setTranslateX(number a, number b)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateX-number-number)
+#### [setTranslateX](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateX-number-number)(number a, number b)
  直接设置x的值，x从from点移动到to点, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setTranslateYTo(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateYTo-number)
+#### [setTranslateYTo](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateYTo-number)(number a)
  直接设置y的值，y从from点移动到to点, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setTranslateY(number a, number b)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateY-number-number)
+#### [setTranslateY](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setTranslateY-number-number)(number a, number b)
  直接设置y的值，y从from点移动到to点, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setScaleWidthTo(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleWidthTo-number)
+#### [setScaleWidthTo](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleWidthTo-number)(number a)
  直接设置width的值，width从当前宽度动画到to宽度, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setScaleWidth(number a, number b)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleWidth-number-number)
+#### [setScaleWidth](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleWidth-number-number)(number a, number b)
  直接设置width的值，width从当前宽度动画到to宽度, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setScaleHeightTo(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleHeightTo-number)
+#### [setScaleHeightTo](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleHeightTo-number)(number a)
  直接设置height的值，height从当前高度动画到to高度, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setScaleHeight(number a, number b)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleHeight-number-number)
+#### [setScaleHeight](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setScaleHeight-number-number)(number a, number b)
  直接设置height的值，height从当前高度动画到to高度, 数值为ValueType.CURRENT时，代表当前
 @version  1.1.2
 
-#### [setAlphaTo(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setAlphaTo-number)
+#### [setAlphaTo](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setAlphaTo-number)(number a)
  设置透明度动画
 @version  1.1.2
 
-#### [setAlpha(number a, number b)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setAlpha-number-number)
+#### [setAlpha](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setAlpha-number-number)(number a, number b)
  设置透明度动画
 @version  1.1.2
 
-#### [setBgColorTo([Color](https://github.com/momotech/MLN/wiki/Color) a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setBgColorTo-Color)
+#### [setBgColorTo](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setBgColorTo-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置背景动画
 @version  1.1.2
 
-#### [setBgColor([Color](https://github.com/momotech/MLN/wiki/Color) a, [Color](https://github.com/momotech/MLN/wiki/Color) b)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setBgColor-Color-Color)
+#### [setBgColor](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setBgColor-Color-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a, [Color](https://github.com/momotech/MLN/wiki/Color) b)
  to:动画结束背景颜色
 @version  1.1.2
 
-#### [setDuration(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setDuration-number)
+#### [setDuration](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setDuration-number)(number a)
  设置动画时长
 
-#### [setDelay(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setDelay-number)
+#### [setDelay](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setDelay-number)(number a)
  设置动画延时时间
 @version  1.1.2
 
-#### [repeatCount(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-repeatCount-number)
+#### [repeatCount](https://github.com/momotech/MLN/wiki/FrameAnimation-self-repeatCount-number)(number a)
  设置重复次数
 @version  1.2.1
 
-#### [needRepeat()](https://github.com/momotech/MLN/wiki/FrameAnimation-self-needRepeat)
+#### [needRepeat](https://github.com/momotech/MLN/wiki/FrameAnimation-self-needRepeat)()
  开启动画无限重复，从开始位置重复动画
 ⚠️  开启后无法停止
 @version  1.1.2
 
-#### [needAutoreverseRepeat()](https://github.com/momotech/MLN/wiki/FrameAnimation-self-needAutoreverseRepeat)
+#### [needAutoreverseRepeat](https://github.com/momotech/MLN/wiki/FrameAnimation-self-needAutoreverseRepeat)()
  开启动画无限重复，从结束位置反向重复动画
 ⚠️  开启后无法停止
 @version  1.1.2
 
-#### [setInterpolator(number a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setInterpolator-number)
+#### [setInterpolator](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setInterpolator-number)(number a)
  设置InterpolatorType
 @version  1.1.2
 
-#### [start([View](https://github.com/momotech/MLN/wiki/View) a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-start-View)
+#### [start](https://github.com/momotech/MLN/wiki/FrameAnimation-self-start-View)([View](https://github.com/momotech/MLN/wiki/View) a)
  开始动画
 @version  1.1.2
 
-#### [setEndCallback(function a)](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setEndCallback-function)
+#### [setEndCallback](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setEndCallback-function)(function a)
  设置动画结束回调
 @version  1.1.2
 

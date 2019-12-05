@@ -6,9 +6,9 @@
 
 ⚠️  对应iOS原生UIActivityIndicatorView控件
 # API
-#### [show()](https://github.com/momotech/MLN/wiki/Loading-self-show)
+#### [show](https://github.com/momotech/MLN/wiki/Loading-self-show)()
  显示加载指示器
 
-#### [hide()](https://github.com/momotech/MLN/wiki/Loading-self-hide)
+#### [hide](https://github.com/momotech/MLN/wiki/Loading-self-hide)()
  隐藏加载指示器
 

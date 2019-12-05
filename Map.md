@@ -9,50 +9,50 @@
 需要与原生交互传递数据时使用，其余场景建议使用lua的table
 
 # 构造方法
- [Map(number a)](https://github.com/momotech/MLN/wiki/Map-self-Map-number)
+ [Map](https://github.com/momotech/MLN/wiki/Map-self-Map-number)(number a)
  创建Map集合实例
 
 # API
-#### [put(string a, string b)](https://github.com/momotech/MLN/wiki/Map-self-put-string-string)
+#### [put](https://github.com/momotech/MLN/wiki/Map-self-put-string-string)(string a, string b)
  将Value为string的键值对存入集合
 
-#### [put(string a, number b)](https://github.com/momotech/MLN/wiki/Map-self-put-string-number)
+#### [put](https://github.com/momotech/MLN/wiki/Map-self-put-string-number)(string a, number b)
  将Value为number的键值对存入集合
 
-#### [put(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b)](https://github.com/momotech/MLN/wiki/Map-self-put-string-Map)
+#### [put](https://github.com/momotech/MLN/wiki/Map-self-put-string-Map)(string a, [Map](https://github.com/momotech/MLN/wiki/Map) b)
  将Value为Map的键值对存入集合
 
-#### [put(string a, [Array](https://github.com/momotech/MLN/wiki/Array) b)](https://github.com/momotech/MLN/wiki/Map-self-put-string-Array)
+#### [put](https://github.com/momotech/MLN/wiki/Map-self-put-string-Array)(string a, [Array](https://github.com/momotech/MLN/wiki/Array) b)
  将Value为Array的键值对存入集合
 
-#### [putAll([Map](https://github.com/momotech/MLN/wiki/Map) a)](https://github.com/momotech/MLN/wiki/Map-self-putAll-Map)
+#### [putAll](https://github.com/momotech/MLN/wiki/Map-self-putAll-Map)([Map](https://github.com/momotech/MLN/wiki/Map) a)
  将指定Map中的所有映射复制到此Map
 
-#### [remove(string a)](https://github.com/momotech/MLN/wiki/Map-self-remove-string)
+#### [remove](https://github.com/momotech/MLN/wiki/Map-self-remove-string)(string a)
  移除指定Key对应的键值对
 
-#### [removeAll()](https://github.com/momotech/MLN/wiki/Map-self-removeAll)
+#### [removeAll](https://github.com/momotech/MLN/wiki/Map-self-removeAll)()
  清空当前Map集合
 
-#### [allKeys()](https://github.com/momotech/MLN/wiki/Map-self-allKeys)
+#### [allKeys](https://github.com/momotech/MLN/wiki/Map-self-allKeys)()
  返回所有Key的Array集合
 
-#### [get(string a)](https://github.com/momotech/MLN/wiki/Map-number-get-string)
+#### [get](https://github.com/momotech/MLN/wiki/Map-number-get-string)(string a)
  获取指定Key的number值
 
-#### [get(string a)](https://github.com/momotech/MLN/wiki/Map-string-get-string)
+#### [get](https://github.com/momotech/MLN/wiki/Map-string-get-string)(string a)
  获取指定Key的string值
 
-#### [get(string a)](https://github.com/momotech/MLN/wiki/Map-Map-get-string)
+#### [get](https://github.com/momotech/MLN/wiki/Map-Map-get-string)(string a)
  获取指定Key对应的Map值
 
-#### [get(string a)](https://github.com/momotech/MLN/wiki/Map-Array-get-string)
+#### [get](https://github.com/momotech/MLN/wiki/Map-Array-get-string)(string a)
  获取指定Key对应的Array值
 
-#### [size()](https://github.com/momotech/MLN/wiki/Map-number-size)
+#### [size](https://github.com/momotech/MLN/wiki/Map-number-size)()
  获取键值对数量
 
-#### [removeObjects([Array](https://github.com/momotech/MLN/wiki/Array) a)](https://github.com/momotech/MLN/wiki/Map-self-removeObjects-Array)
+#### [removeObjects](https://github.com/momotech/MLN/wiki/Map-self-removeObjects-Array)([Array](https://github.com/momotech/MLN/wiki/Array) a)
  移除多个键值对
 @version  1.2.0
 

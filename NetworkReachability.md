@@ -5,15 +5,15 @@
 网络状态探测工具
 
 # API
-#### [open()](https://github.com/momotech/MLN/wiki/NetworkReachability-self-open)
+#### [open](https://github.com/momotech/MLN/wiki/NetworkReachability-self-open)()
  开启网络状态监控
 
-#### [close()](https://github.com/momotech/MLN/wiki/NetworkReachability-self-close)
+#### [close](https://github.com/momotech/MLN/wiki/NetworkReachability-self-close)()
  关闭网络状态监控
 
-#### [networkState()](https://github.com/momotech/MLN/wiki/NetworkReachability-NetworkState-networkState)
+#### [networkState](https://github.com/momotech/MLN/wiki/NetworkReachability-NetworkState-networkState)()
  获取网络状态
 
-#### [setOnNetworkStateChange(function a)](https://github.com/momotech/MLN/wiki/NetworkReachability-self-setOnNetworkStateChange-function)
+#### [setOnNetworkStateChange](https://github.com/momotech/MLN/wiki/NetworkReachability-self-setOnNetworkStateChange-function)(function a)
  设置监听网络状态改变回调
 

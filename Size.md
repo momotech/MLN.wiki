@@ -6,22 +6,22 @@
 
 
 # 构造方法
- [Size(number a, number b)](https://github.com/momotech/MLN/wiki/Size-self-Size-number-number)
+ [Size](https://github.com/momotech/MLN/wiki/Size-self-Size-number-number)(number a, number b)
  构造方法
 
- [Size()](https://github.com/momotech/MLN/wiki/Size-self-Size)
+ [Size](https://github.com/momotech/MLN/wiki/Size-self-Size)()
  构造方法
 
 # API
-#### [width(number a)](https://github.com/momotech/MLN/wiki/Size-self-width-number)
+#### [width](https://github.com/momotech/MLN/wiki/Size-self-width-number)(number a)
  设置宽度
 
-#### [width()](https://github.com/momotech/MLN/wiki/Size-number-width)
+#### [width](https://github.com/momotech/MLN/wiki/Size-number-width)()
  获取宽度
 
-#### [height(number a)](https://github.com/momotech/MLN/wiki/Size-self-height-number)
+#### [height](https://github.com/momotech/MLN/wiki/Size-self-height-number)(number a)
  设置高度
 
-#### [height()](https://github.com/momotech/MLN/wiki/Size-number-height)
+#### [height](https://github.com/momotech/MLN/wiki/Size-number-height)()
  获取高度
 

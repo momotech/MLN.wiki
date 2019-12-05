@@ -6,7 +6,7 @@
 
 
 # 构造方法
- [Toast(string a, number b)](https://github.com/momotech/MLN/wiki/Toast-self-Toast-string-number)
+ [Toast](https://github.com/momotech/MLN/wiki/Toast-self-Toast-string-number)(string a, number b)
  文本提示类方法
 
 # API

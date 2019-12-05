@@ -5,9 +5,9 @@
 剪贴板
 
 # API
-#### [setText(string a)](https://github.com/momotech/MLN/wiki/Clipboard-self-setText-string)
+#### [setText](https://github.com/momotech/MLN/wiki/Clipboard-self-setText-string)(string a)
  为粘贴板设置文本，置nil清空
 
-#### [getText()](https://github.com/momotech/MLN/wiki/Clipboard-self-getText)
+#### [getText](https://github.com/momotech/MLN/wiki/Clipboard-self-getText)()
  获取剪贴板内容
 

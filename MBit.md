@@ -5,21 +5,21 @@
 数字的二进制操作（例如 与，或，非 等操作）
 
 # API
-#### [bor(number a, number b)](https://github.com/momotech/MLN/wiki/MBit-number-bor-number-number)
+#### [bor](https://github.com/momotech/MLN/wiki/MBit-number-bor-number-number)(number a, number b)
  按位“或”运算，a | b
 
-#### [band(number a, number b)](https://github.com/momotech/MLN/wiki/MBit-number-band-number-number)
+#### [band](https://github.com/momotech/MLN/wiki/MBit-number-band-number-number)(number a, number b)
  按位“与”运算, a & b
 
-#### [bxor(number a, number b)](https://github.com/momotech/MLN/wiki/MBit-number-bxor-number-number)
+#### [bxor](https://github.com/momotech/MLN/wiki/MBit-number-bxor-number-number)(number a, number b)
  按位“异或”运算, a ^ b
 
-#### [neg(number a)](https://github.com/momotech/MLN/wiki/MBit-number-neg-number)
+#### [neg](https://github.com/momotech/MLN/wiki/MBit-number-neg-number)(number a)
  按位“非”运算, ~a
 
-#### [shl(number a, number b)](https://github.com/momotech/MLN/wiki/MBit-number-shl-number-number)
+#### [shl](https://github.com/momotech/MLN/wiki/MBit-number-shl-number-number)(number a, number b)
  按位左移, a << bit
 
-#### [shr(number a, number b)](https://github.com/momotech/MLN/wiki/MBit-number-shr-number-number)
+#### [shr](https://github.com/momotech/MLN/wiki/MBit-number-shr-number-number)(number a, number b)
  按位右移, a >> bit
 

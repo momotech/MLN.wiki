@@ -7,29 +7,29 @@
 ⚠️  非容器视图，不可以添加子视图
 
 # 构造方法
- [Switch()](https://github.com/momotech/MLN/wiki/Switch-self-Switch)
+ [Switch](https://github.com/momotech/MLN/wiki/Switch-self-Switch)()
  创建开关视图
 
 # API
-#### [on([boolean](https://github.com/momotech/MLN/wiki/boolean) a)](https://github.com/momotech/MLN/wiki/Switch-self-on-boolean)
+#### [on](https://github.com/momotech/MLN/wiki/Switch-self-on-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置开关状态
 
-#### [on()](https://github.com/momotech/MLN/wiki/Switch-boolean-on)
+#### [on](https://github.com/momotech/MLN/wiki/Switch-boolean-on)()
  获取开关状态
 
-#### [setSwitchChangedCallback(function a)](https://github.com/momotech/MLN/wiki/Switch-self-setSwitchChangedCallback-function)
+#### [setSwitchChangedCallback](https://github.com/momotech/MLN/wiki/Switch-self-setSwitchChangedCallback-function)(function a)
  开关状态改变回调
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/Switch-self-addView-View)
  添加子视图
 ⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题.html)
 
-#### [setThumbColor([Color](https://github.com/momotech/MLN/wiki/Color) a)](https://github.com/momotech/MLN/wiki/Switch-self-setThumbColor-Color)
+#### [setThumbColor](https://github.com/momotech/MLN/wiki/Switch-self-setThumbColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置圆点颜色
 
-#### [setNormalColor([Color](https://github.com/momotech/MLN/wiki/Color) a)](https://github.com/momotech/MLN/wiki/Switch-self-setNormalColor-Color)
+#### [setNormalColor](https://github.com/momotech/MLN/wiki/Switch-self-setNormalColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置边框以及背景色，未选中主题色
 
-#### [setSelectedColor([Color](https://github.com/momotech/MLN/wiki/Color) a)](https://github.com/momotech/MLN/wiki/Switch-self-setSelectedColor-Color)
+#### [setSelectedColor](https://github.com/momotech/MLN/wiki/Switch-self-setSelectedColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置选中后的主题色
 

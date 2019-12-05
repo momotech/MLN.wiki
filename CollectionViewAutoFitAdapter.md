@@ -8,7 +8,7 @@
 - @version  1.1.6
 
 # 构造方法
- [CollectionViewAutoFitAdapter()](https://github.com/momotech/MLN/wiki/CollectionViewAutoFitAdapter-self-CollectionViewAutoFitAdapter)
+ [CollectionViewAutoFitAdapter](https://github.com/momotech/MLN/wiki/CollectionViewAutoFitAdapter-self-CollectionViewAutoFitAdapter)()
  构造方法
 @version  1.1.6
 

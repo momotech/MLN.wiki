@@ -8,32 +8,32 @@
 ⚠️  继承了CollectionViewAdapter所有方法
 
 # 构造方法
- [WaterfallAdapter()](https://github.com/momotech/MLN/wiki/WaterfallAdapter-WaterfallAdapter-WaterfallAdapter)
+ [WaterfallAdapter](https://github.com/momotech/MLN/wiki/WaterfallAdapter-WaterfallAdapter-WaterfallAdapter)()
  构造方法
 
 # API
-#### [initHeader(function a)](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-initHeader-function)
+#### [initHeader](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-initHeader-function)(function a)
  设置初始化Header的回调
 ⚠️  WaterfallView 只有一个header
 
-#### [fillHeaderData(function a)](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-fillHeaderData-function)
+#### [fillHeaderData](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-fillHeaderData-function)(function a)
  设置初始化header数据的回调
 ⚠️  WaterfallView 只有一个header
 
-#### [heightForHeader(function a)](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-heightForHeader-function)
+#### [heightForHeader](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-heightForHeader-function)(function a)
  回调header高度
 ⚠️  用的时候记得这些参数索引都是从1开始
 
-#### [headerValid(function a)](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerValid-function)
+#### [headerValid](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerValid-function)(function a)
  回调header是否有效
 
-#### [heightForCell(function a)](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-heightForCell-function)
+#### [heightForCell](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-heightForCell-function)(function a)
  回调cell高度
 ⚠️  用的时候记得这些参数索引都是从1开始
 
-#### [headerWillAppear(function a)](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerWillAppear-function)
+#### [headerWillAppear](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerWillAppear-function)(function a)
  header视图将要显示的回调
 
-#### [headerDidDisappear(function a)](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerDidDisappear-function)
+#### [headerDidDisappear](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerDidDisappear-function)(function a)
  header已经消失的回调
 
