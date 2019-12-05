@@ -14,7 +14,11 @@ git clone https://github.com/momotech/MLN
 | 4. | **MLN-iOS/MLN** | iOS SDK Core |
 | 5. | **MLN-iOS/MLNDevTool** | iOS Develop Tool |
 3. 使用Xcode或者Android Studio，打开示例工程
-4. 运行效果如图所示  
+4. iOS工程需要在Example目录执行pod初始化操作
+``` 
+$ pod install
+```  
+5. 运行效果如图所示  
 
 <p>
     <img src="https://s.momocdn.com/w/u/others/custom/LuaNative/readme1.png" width="200"/>
