@@ -43,7 +43,7 @@ git clone https://github.com/momotech/MLN
 2. 根据您的开发设备系统，从Devices Info下对应的选项中找到并选中您的设备，如果无法找到或是连接不成功，请尝试重启IDEA，重新插拔手机。  
 3. 在src目录下，选择一个lua文件作为入口(注：入口文件必须在src目录下)，如我们可以选中index.lua，右键点击Make As Entry File选项。   
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w2.png)
-4. EntryFile选项卡中入口文件就更新为index.lua，粘贴下方测试代码到入口文件中，并且点击EntryFile选项卡刷新按钮，手机界面便会同步更新ui。
+4. 「EntryFile」选项卡中入口文件就更新为index.lua，粘贴下方测试代码到入口文件中，并且点击「EntryFile」选项卡下的刷新按钮，手机界面便会同步更新UI。
 
 ```lua
 label = Label()
@@ -51,7 +51,7 @@ label:setGravity(Gravity.CENTER)
 label:text("Hello MLN!")
 window:addView(label)
 ```
-5. 自动同步功能，开启后，编辑入口lua文件后会实时进行检查，更新。关闭后，手动点击刷新按钮才会进行更新。
+5. 开启「自动同步」功能后，编辑入口lua文件后会实时进行检查，更新。关闭后，手动点击刷新按钮才会进行更新。
 6. 修改一下index.lua中的内容，看一下有没有实时进行更新吧！
  
 更多热重载问题请前往[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)
