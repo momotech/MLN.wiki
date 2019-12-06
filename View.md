@@ -1,3 +1,4 @@
+[点击查看View的Demo](https://github.com/momotech/MLN/wiki/ViewDemo)
 # 继承关系 
 > [View](https://github.com/momotech/MLN/wiki/View) 
 

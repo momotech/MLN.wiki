@@ -1,3 +1,4 @@
+[点击查看CollectionView的Demo](https://github.com/momotech/MLN/wiki/CollectionViewDemo)
 # 继承关系 
 > [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

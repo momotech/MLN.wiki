@@ -1,3 +1,4 @@
+[点击查看FrameAnimation的Demo](https://github.com/momotech/MLN/wiki/FrameAnimationDemo)
 # 继承关系 
 > [FrameAnimation](https://github.com/momotech/MLN/wiki/FrameAnimation) 
 

@@ -1,3 +1,4 @@
+[点击查看Animator的Demo](https://github.com/momotech/MLN/wiki/AnimatorDemo)
 # 继承关系 
 > [Animator](https://github.com/momotech/MLN/wiki/Animator) 
 

@@ -1,3 +1,4 @@
+[点击查看GlobalEvent的Demo](https://github.com/momotech/MLN/wiki/GlobalEventDemo)
 # 继承关系 
 > [GlobalEvent](https://github.com/momotech/MLN/wiki/GlobalEvent) 
 

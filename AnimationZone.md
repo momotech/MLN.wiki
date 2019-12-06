@@ -1,3 +1,4 @@
+[点击查看AnimationZone的Demo](https://github.com/momotech/MLN/wiki/AnimationZoneDemo)
 # 继承关系 
 > [AnimationZone](https://github.com/momotech/MLN/wiki/AnimationZone) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

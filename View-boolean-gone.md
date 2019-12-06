@@ -1,3 +1,4 @@
+[点击查看View-boolean-gone的Demo](https://github.com/momotech/MLN/wiki/View-boolean-goneDemo)
 # 简介
 获取视图是否隐藏
 

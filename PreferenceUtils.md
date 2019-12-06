@@ -1,3 +1,4 @@
+[点击查看PreferenceUtils的Demo](https://github.com/momotech/MLN/wiki/PreferenceUtilsDemo)
 # 继承关系 
 > [PreferenceUtils](https://github.com/momotech/MLN/wiki/PreferenceUtils) 
 

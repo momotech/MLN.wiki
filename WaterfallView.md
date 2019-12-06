@@ -1,3 +1,4 @@
+[点击查看WaterfallView的Demo](https://github.com/momotech/MLN/wiki/WaterfallViewDemo)
 # 继承关系 
 > [WaterfallView](https://github.com/momotech/MLN/wiki/WaterfallView) <font color=#FF1493 >extends</font> [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

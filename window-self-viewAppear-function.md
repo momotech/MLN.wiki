@@ -1,3 +1,4 @@
+[点击查看window-self-viewAppear-function的Demo](https://github.com/momotech/MLN/wiki/window-self-viewAppear-functionDemo)
 # 简介
 设置页面显示时回调
 
