@@ -40,7 +40,7 @@ git clone https://github.com/momotech/MLN
 1. 请先将您的开发设备通过usb连接到电脑，打开第三步安装好的app，进入热重载页面(注：必须处于热重载界面才能连接成功)。
 点击IDEA左下角的LuaNative选项卡，如下  
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/w1.png)
-2. 根据您的开发设备系统，从Devices Info下对应的选项中找到并选中您的设备，如果无法找到，请尝试重启IDEA，重新插拔手机。正常情况下，此时热重载页面会提示连接成功。
+2. 根据您的开发设备系统，从Devices Info下对应的选项中找到并选中您的设备，如果无法找到或是连接不成功，请尝试重启IDEA，重新插拔手机。  
 3. 在src目录下，选择一个lua文件作为入口(注：入口文件必须在src目录下)，如我们可以选中index.lua，右键点击Make As Entry File选项。   
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w2.png)
 4. EntryFile选项卡中入口文件就更新为index.lua，粘贴下方测试代码到入口文件中，并且点击EntryFile选项卡刷新按钮，手机界面便会同步更新ui。
