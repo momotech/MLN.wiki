@@ -1,9 +1,8 @@
-## 一、Android原生Bridge编写  
+## 一、Bridge分类
 
-### Bridge分类    
 根据是否需要创建实例分类（面向对象分类）：  
-* 实例类型，需要在业务层创建对象，有状态，Lua可GC，或者虚拟机销毁时释放  
-* 静态类型，和Java静态方法相似，不需要创建对象，无状态，和虚拟机共存亡
+* 实例类型，需要在业务层创建对象，Lua可GC，虚拟机销毁时释放所有未释放的实例
+* 静态类型，和原生静态方法类似，不需要创建对象，和虚拟机共存亡
 * 枚举类型，主要是字符串或数字枚举   
  
 根据Lua调用方式分类：  
@@ -11,7 +10,9 @@
 * 实例调用型: object = BridgeName() object:methodName()
 * 枚举调用型: BridgeName.name   
 
-**特殊说明：**  
+## 二、Android原生Bridge编写  
+
+### Android Bridge特殊说明： 
 * 静态调用型，可分为两类，一类为单例，一类为静态方法。  
 * 单例：即有状态（虚拟机销毁时通知），调用和静态类型相同（不需要创建对象）  
 
@@ -21,17 +22,19 @@
 如图：  
 ![例子](https://s.momocdn.com/w/u/others/2019/12/04/1575442606617-android.png)    
 
-### 2. 创建Bridge  
+### 2. 创建实例类型Bridge  
+**建议使用模板，能通过提示或注释快速创建Bridge**
+
 1）新建Bridge类`UDTestBridge.class`，添加Bridge方法：   
-```aidl
+```java
 @LuaBridge
 public void methodA(String text) {
     // 调用该方法时会弹出吐司
-    Toast.makeText(MLSEngine.getContext(), text, Toast.LENGTH_SHORT).show();
+    Toast.makeText(getContext(), text, Toast.LENGTH_SHORT).show();
 }
 ```  
 2）注册新建的Bridge类，可以在Application中调用如下代码：   
-```aidl
+```java
 MLSEngine.registerUD(Register.newUDHolderWithLuaClass(UDTestBridge.LUA_CLASS_NAME, UDTestBridge.class, true))
 ```  
 3）调用Bridge方法  
@@ -43,6 +46,6 @@ end)
 ```  
 4）查看结果，调用methodA方法后，点击屏幕会弹出吐司："新建bridge"
 
-## 二、iOS原生Bridge编写  
+## 三、iOS原生Bridge编写  
 
  
