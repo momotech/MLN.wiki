@@ -1,4 +1,4 @@
-[点击查看TableView的Demo](https://github.com/momotech/MLN/wiki/TableViewDemo)
+[点击查看TableView的Demo](https://github.com/momotech/MLN/wiki/TableViewDemo.lua)
 # 继承关系 
 > [TableView](https://github.com/momotech/MLN/wiki/TableView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

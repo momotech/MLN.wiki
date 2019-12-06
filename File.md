@@ -1,4 +1,4 @@
-[点击查看File的Demo](https://github.com/momotech/MLN/wiki/FileDemo)
+[点击查看File的Demo](https://github.com/momotech/MLN/wiki/FileDemo.lua)
 # 继承关系 
 > [File](https://github.com/momotech/MLN/wiki/File) 
 

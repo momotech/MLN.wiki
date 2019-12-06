@@ -1,4 +1,4 @@
-[点击查看LinearLayout的Demo](https://github.com/momotech/MLN/wiki/LinearLayoutDemo)
+[点击查看LinearLayout的Demo](https://github.com/momotech/MLN/wiki/LinearLayoutDemo.lua)
 # 继承关系 
 > [LinearLayout](https://github.com/momotech/MLN/wiki/LinearLayout) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

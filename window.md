@@ -1,4 +1,4 @@
-[点击查看window的Demo](https://github.com/momotech/MLN/wiki/windowDemo)
+[点击查看window的Demo](https://github.com/momotech/MLN/wiki/windowDemo.lua)
 # 继承关系 
 > [window](https://github.com/momotech/MLN/wiki/window) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

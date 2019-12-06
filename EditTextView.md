@@ -1,4 +1,4 @@
-[点击查看EditTextView的Demo](https://github.com/momotech/MLN/wiki/EditTextViewDemo)
+[点击查看EditTextView的Demo](https://github.com/momotech/MLN/wiki/EditTextViewDemo.lua)
 # 继承关系 
 > [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

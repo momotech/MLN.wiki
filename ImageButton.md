@@ -1,4 +1,4 @@
-[点击查看ImageButton的Demo](https://github.com/momotech/MLN/wiki/ImageButtonDemo)
+[点击查看ImageButton的Demo](https://github.com/momotech/MLN/wiki/ImageButtonDemo.lua)
 # 继承关系 
 > [ImageButton](https://github.com/momotech/MLN/wiki/ImageButton) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

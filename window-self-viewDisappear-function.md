@@ -1,4 +1,4 @@
-[点击查看window-self-viewDisappear-function的Demo](https://github.com/momotech/MLN/wiki/window-self-viewDisappear-functionDemo)
+[点击查看window-self-viewDisappear-function的Demo](https://github.com/momotech/MLN/wiki/window-self-viewDisappear-functionDemo.lua)
 # 简介
 设置页面隐藏时回调
 

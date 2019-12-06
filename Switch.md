@@ -1,4 +1,4 @@
-[点击查看Switch的Demo](https://github.com/momotech/MLN/wiki/SwitchDemo)
+[点击查看Switch的Demo](https://github.com/momotech/MLN/wiki/SwitchDemo.lua)
 # 继承关系 
 > [Switch](https://github.com/momotech/MLN/wiki/Switch) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

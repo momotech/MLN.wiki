@@ -1,4 +1,4 @@
-[点击查看View-self-gone-boolean的Demo](https://github.com/momotech/MLN/wiki/View-self-gone-booleanDemo)
+[点击查看View-self-gone-boolean的Demo](https://github.com/momotech/MLN/wiki/View-self-gone-booleanDemo.lua)
 # 简介
 设置视图是否隐藏,开启后，视图在LinearLayout中将不占位置
 

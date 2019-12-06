@@ -1,4 +1,4 @@
-[点击查看CollectionViewGridLayout的Demo](https://github.com/momotech/MLN/wiki/CollectionViewGridLayoutDemo)
+[点击查看CollectionViewGridLayout的Demo](https://github.com/momotech/MLN/wiki/CollectionViewGridLayoutDemo.lua)
 # 继承关系 
 > [CollectionViewGridLayout](https://github.com/momotech/MLN/wiki/CollectionViewGridLayout) 
 

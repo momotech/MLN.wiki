@@ -1,4 +1,4 @@
-[点击查看Label的Demo](https://github.com/momotech/MLN/wiki/LabelDemo)
+[点击查看Label的Demo](https://github.com/momotech/MLN/wiki/LabelDemo.lua)
 # 继承关系 
 > [Label](https://github.com/momotech/MLN/wiki/Label) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
