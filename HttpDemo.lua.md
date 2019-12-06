@@ -1,7 +1,7 @@
 title: Http
 comments: false
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 local _class = {}
 _class._version = '1.0'

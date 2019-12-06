@@ -1,7 +1,7 @@
 title: View-self-requestLayout
 comments: false
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 label = Label():marginTop(120):marginLeft(50):bgColor(Color(122,21,22,1.0))
 label:text("我是中国人")

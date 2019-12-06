@@ -1,7 +1,7 @@
 title: window-self-viewAppear-function
 comments: false
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 -- viewAppear 视图渲染完成后回调
 window:viewAppear(function()

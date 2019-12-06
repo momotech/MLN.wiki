@@ -1,7 +1,7 @@
 title: window
 comments: false
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 screen_w = window:width()
 screen_h = window:height()
