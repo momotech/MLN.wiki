@@ -1,27 +1,29 @@
 ## 概述 
 
 ```
-经过以下几步操作，配置我们的开发环境。
+经过以下几步操作，搭建我们的开发环境。
 1.安装IDE，并安装Lua插件和热重载插件  
-2.下载Lua模板工程
-3.下载安装app热重载工具
+2.下载MLN模板工程
+3.下载安装热重载工具app
 4.热重载方式进行开发 
 ```
 #### 一.安装IDE
-1. 下载最新的IDEA，推荐社区版本，无需注册码([IEDA](http://www.jetbrains.com/idea/download/#section=mac))
-2. 为IDEA安装Lua插件 下载[EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)，进入IDEA->Preferences->Plugins->⚙->Install plugin from disk本地安装
-3. 为IDEA安装热重载插件
+1. 下载最新的IDEA，推荐社区版本，无需注册码([IEDA](http://www.jetbrains.com/idea/download/#section=mac))，下载安装包后，一路默认安装即可。
+2. 在IDEA上安装Lua插件  
+	* 2.1. 下载[EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)  
+	* 2.2. 打开安装好的IDEA，在启动页面右下角，点击Configure，然后依次选择Preferences->Plugins->⚙->Install Plugin from Disk，选择下载好的压缩包，重启IDEA。
+3. 在IDEA上安装热重载插件
 	* 3.1. 下载热重载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/LuaNative/MomoLuaNative.zip)，注意是zip包才能正确安装
-	* 3.2. IDEA->Preferences->Plugins->⚙->Install plugin from disk, 本地安装</br>
-![](https://s.momocdn.com/w/u/others/custom/LuaNative/w3.png)
+	* 3.2. 同上述2.2步骤，依次选择IDEA->Preferences->Plugins->⚙->Install plugin from disk，选择下载好的压缩包，重启IDEA。</br>
+![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图.png)
 
 #### 二.下载模板工程
 1. 克隆MLN模板工程
 ```
 git clone https://github.com/momotech/MLN_Toolkit
 ```
-2. 使用IDEA打开模板工程
-	启动IDEA-> 找到模版工程中MLNTemplate目录 -> Open打开模板工程</br>
+2. 使用IDEA打开模板工程  
+	启动IDEA-> 找到模版工程中MLNTemplate目录 -> Open打开模板工程(<font color=gray size=72>注：是MLNTemplate目录而不是直接打开MLN_Toolkit</font>)</br>  
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w0.png)
 #### 三.下载安装app热重载工具
 1. 克隆热重载工程
