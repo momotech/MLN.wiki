@@ -75,7 +75,7 @@ pod 'MLN'
 ```
 2. 创建一个MLN Lua页面
 ```
-//创建一个MLN Lua页面,加载本地demo.lua
+//在工程里新建一个lua页面，命名为demo.lua，然后在启动页中加载demo.lua
 NSString *entryfile = @"demo.lua";
 MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
 ```
