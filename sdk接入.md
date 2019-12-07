@@ -101,4 +101,5 @@ self.window.rootViewController = nav;
 [self.window makeKeyAndVisible];
 ``` 
 3. 运行后设屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发
+
 注意：Xcode11运行后可能会报错`[AppDelegate setWindow:]`相关。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
