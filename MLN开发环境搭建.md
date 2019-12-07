@@ -30,7 +30,10 @@ git clone https://github.com/momotech/MLN_Toolkit
 ```
 git clone https://github.com/momotech/MLN
 ```
-2. MLN文件夹中的MLN-Android、MLN-iOS分别为Android、iOS工程。其中，Android工程在Android Studio中打开运行安装到手机即可，iOS工程在Xcode中打开运行安装到手机即可。
+2. 运行到手机
+* Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可
+* iOS运行：找到`MLN-iOS/Example/MLN.xcworkspace`目录，在Xcode中打开运行安装到手机即可。
+
 #### 四.热重载方式进行开发
 ```
     在第一步中，我们已经安装了LuaNative插件，现在可以正式开始使用热重载方式进行开发了
