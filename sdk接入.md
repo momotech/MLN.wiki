@@ -34,7 +34,7 @@ MLSEngine.init(application, BuildConfig.DEBUG)
                         .setRootDir(rootDir)    //设置lua根目录
                         .setImageDir(imageDir)  //设置lua图片根目录
                         .setCacheDir(cacheDir)  //设置lua缓存目录
-                        .setGlobalResourceDir(g_res)    //设置资源文件目录
+                        .setGlobalResourceDir(gResDir)    //设置资源文件目录
                         .build())
                 .setImageProvider(new GlideImageProvider())//lua加载图片工具，不实现的话，图片无法展示
                 .build(true);
