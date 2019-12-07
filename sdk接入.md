@@ -43,7 +43,7 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 * 需正确配置LVConfig中各目录地址。
 * ImageProvider需自行定义图片加载类。
 
-  可参考项目中MLN-Android的`GlideImageProvider`类实现，执行命令：`git clone https://github.com/momotech/MLN`。
+  可执行命令：`git clone https://github.com/momotech/MLN`，参考项目中MLN-Android的`GlideImageProvider`类实现。
 
 * 记得在AndroidManifest.xml中注册该Application。
 #### 3.在Activity、Fragment或任意view中显示LuaView:
@@ -86,6 +86,7 @@ self.window.rootViewController = nav;
 [self.window makeKeyAndVisible];
 ``` 
 3. 运行后设备会显示我们如上加载的lua文件
+
 注意：Xcode11运行后可能会报错`[AppDelegate setWindow:]`相关。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
 #### 接入热重载 
 1. pod配置：
