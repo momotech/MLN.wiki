@@ -72,15 +72,17 @@ pod 'MLN'
 ```
 2. 创建一个MLN Lua页面
 ```
-//创建一个MLN Lua页面,加载本地demo.lua
+//创建一个MLN Lua页面，在`AppDelegate.m`中加入以下代码
 NSString *entryfile = @"demo.lua";
 MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
-```
-3. push页面
-```
-[self presentViewController:kcv animated:YES completion:nil];
-```
-注意：Xcode版本或手机系统版本差异可能运行后出现黑屏现象。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
+
+self.window = [[UIWindow alloc]initWithFrame:[UIScreen mainScreen].bounds];
+UINavigationController *nav = [[UINavigationController alloc]   initWithRootViewController:kvc];
+self.window.backgroundColor = [UIColor whiteColor];
+self.window.rootViewController = nav;
+[self.window makeKeyAndVisible];
+``` 
+注意：Xcode11运行后可能会报错`[AppDelegate setWindow:]`相关。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
 #### 接入热重载 
 1. pod配置：
 ```
@@ -88,12 +90,13 @@ pod 'MLNDevTool', :git=> 'https://github.com/momotech/MLN.git', :branch=>'dev'
 ```
 2. 创建一个支持的HotReload的MLN Lua页面 
 ```  
-// 1. 创建一个Lua页面
-MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc] initWithNavigationBarTransparent:YES] 
-// 1.* 注册自定义的bridge
-// [kcv regClasses:@[[MLNTestMe class]];
-```
-3. push页面
-```
-[self presentViewController:vc animated:YES completion:nil];
-```
+//在`AppDelegate.m`中加入以下代码
+MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc]initWithNavigationBarTransparent:YES];
+
+self.window = [[UIWindow alloc]initWithFrame:[UIScreen mainScreen].bounds];
+UINavigationController *nav = [[UINavigationController alloc]   initWithRootViewController:vc];
+self.window.backgroundColor = [UIColor whiteColor];
+self.window.rootViewController = nav;
+[self.window makeKeyAndVisible];
+``` 
+注意：Xcode11运行后可能会报错`[AppDelegate setWindow:]`相关。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
