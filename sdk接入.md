@@ -42,7 +42,8 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 注意：
 * 需正确配置LVConfig中各目录地址。
 * ImageProvider需自行定义图片加载类。
-可执行命令：`git clone https://github.com/momotech/MLN`，参考MLN中MLN-Android的`GlideImageProvider`类实现。
+
+  可执行命令：`git clone https://github.com/momotech/MLN`，参考MLN中MLN-Android的`GlideImageProvider`类实现。
 
 * 记得在AndroidManifest.xml中注册该Application。
 #### 3.在Activity、Fragment或任意view中显示LuaView:
