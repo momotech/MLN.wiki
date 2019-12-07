@@ -25,26 +25,26 @@
 ### 2. 创建实例类型Bridge  
 **建议使用模板，能通过提示或注释快速创建Bridge**
 
-1）新建Bridge类`UDTestBridge.class`，添加Bridge方法：   
+1）在工程下选择一个目录->new->MLN->SingleInstance，Java Class Name命名为UDTestBridge，Lua Class Name命名为Toast,添加Bridge方法：   
 ```java
 @LuaBridge
-public void methodA(String text) {
+public void toast(String text) {
     // 调用该方法时会弹出吐司
-    Toast.makeText(getContext(), text, Toast.LENGTH_SHORT).show();
+    Toast.makeText(MLSEngine.getContext(), text, Toast.LENGTH_SHORT);
 }
 ```  
-2）注册新建的Bridge类，可以在Application中调用如下代码：   
+2）注册新建的UDTestBridge类，可以在Application中调用如下代码：   
 ```java
 MLSEngine.registerUD(Register.newUDHolderWithLuaClass(UDTestBridge.LUA_CLASS_NAME, UDTestBridge.class, true))
 ```  
-3）调用Bridge方法  
+3）在lua中调用桥接的toast方法  
 ```lua
-local obj = LuaName()
+local obj = Toast()
 window:onClick(function ()
-    obj:methodA("新建bridge")
+    obj:toast("新建bridge")
 end)
 ```  
-4）查看结果，调用methodA方法后，点击屏幕会弹出吐司："新建bridge"
+4）查看结果，调用toast方法后，点击屏幕会弹出吐司："新建bridge"
 
 ## 三、iOS原生Bridge编写  
 
