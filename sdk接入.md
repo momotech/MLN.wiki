@@ -66,8 +66,8 @@ instance.onDestroy();
 * instance三个生命周期记得调用
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
 * 屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
-## iOS接入
 
+## iOS接入
 #### 接入SDK
 1. pod配置：
 ```
@@ -75,19 +75,15 @@ pod 'MLN'
 ```
 2. 创建一个MLN Lua页面
 ```
-//创建一个MLN Lua页面，在`AppDelegate.m`中加入以下代码
+//创建一个MLN Lua页面,加载本地demo.lua
 NSString *entryfile = @"demo.lua";
 MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
-
-self.window = [[UIWindow alloc]initWithFrame:[UIScreen mainScreen].bounds];
-UINavigationController *nav = [[UINavigationController alloc]   initWithRootViewController:kvc];
-self.window.backgroundColor = [UIColor whiteColor];
-self.window.rootViewController = nav;
-[self.window makeKeyAndVisible];
-``` 
-3. 运行后设备会显示我们如上加载的lua文件
-
-注意：Xcode11运行后可能会报错`[AppDelegate setWindow:]`相关。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
+```
+3. push页面
+```
+[self presentViewController:kcv animated:YES completion:nil];
+```
+4. 运行后设备会显示我们如上加载的lua文件
 #### 接入热重载 
 1. pod配置：
 ```
@@ -95,15 +91,15 @@ pod 'MLNDevTool', :git=> 'https://github.com/momotech/MLN.git', :branch=>'dev'
 ```
 2. 创建一个支持的HotReload的MLN Lua页面 
 ```  
-//在`AppDelegate.m`中加入以下代码
-MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc]initWithNavigationBarTransparent:YES];
+// 创建一个Lua页面
+MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc] initWithNavigationBarTransparent:YES]  
+```
+3. push页面
+```
+[self presentViewController:vc animated:YES completion:nil];
+```
+4. 运行后设备屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发
 
-self.window = [[UIWindow alloc]initWithFrame:[UIScreen mainScreen].bounds];
-UINavigationController *nav = [[UINavigationController alloc]   initWithRootViewController:vc];
-self.window.backgroundColor = [UIColor whiteColor];
-self.window.rootViewController = nav;
-[self.window makeKeyAndVisible];
-``` 
-3. 运行后设备屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发
-
-注意：Xcode11运行后可能会报错`[AppDelegate setWindow:]`相关。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
+注意：
+* Xcode版本或手机系统版本差异可能运行后出现黑屏现象。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
+* 如果遇到无法present页面的情况，请检查是否设置了导航控制器
