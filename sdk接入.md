@@ -72,17 +72,15 @@ pod 'MLN'
 ```
 2. 创建一个MLN Lua页面
 ```
-//创建一个MLN Lua页面
-MLNKitViewController *kcv = [[MLNKitViewController alloc] initWithEntryFilePath:entryFile];
-// 2.* 注册自定义的bridge
-// [kcv regClasses:@[[MLNTestMe class]];
-// 2.* 设置 Lua bundle
-// [kcv changeCurrentBundlePath:bundle.bundlePath];
+//创建一个MLN Lua页面,加载本地demo.lua
+NSString *entryfile = @"demo.lua";
+MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
 ```
 3. push页面
 ```
 [self presentViewController:kcv animated:YES completion:nil];
 ```
+注意：xcode11 可能会遇到`[Application] The app delegate must implement the window property if it wants to use a main storyboard file.`提示。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
 #### 接入热重载 
 1. pod配置：
 ```
