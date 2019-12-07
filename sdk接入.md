@@ -80,7 +80,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 ```
 [self presentViewController:kcv animated:YES completion:nil];
 ```
-注意：xcode11 可能会遇到`[Application] The app delegate must implement the window property if it wants to use a main storyboard file.`提示。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
+注意：可能运行后出现黑屏现象。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
 #### 接入热重载 
 1. pod配置：
 ```
