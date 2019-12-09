@@ -71,7 +71,9 @@ collectionView:adapter(adapter)
 </table>
 至此WaterfallView的初始化操作基本完成。
 <br>
+
 ### 二、WaterfallLayout
+
 WaterfallLayout指定adapter中每个视图（ItemView）之间的间隔大小。
 
 ```lua
@@ -82,9 +84,9 @@ collectionLayout:itemSpacing(5)--间隔大小
                 :spanCount(2)
 collectionView:layout(collectionLayout)
 ```
-<br>
 
 ### 三、WaterfallAdapter
+
 adapter适配器的说明及其关键方法使用类似于TableView的adapter，它作为一个中间类来协助WaterfallView完成对于子View的创建和赋值操作。可前往TableView了解更多详细。
 用法如下：
 
