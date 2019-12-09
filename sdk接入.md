@@ -81,7 +81,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 ```
 3. push页面
 ```
-[self presentViewController:kcv animated:YES completion:nil];
+[self presentViewController:kvc animated:YES completion:nil];
 ```
 4. 运行后设备会显示我们如上加载的lua文件
 #### 接入热重载 
