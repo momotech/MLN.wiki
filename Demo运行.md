@@ -1,6 +1,6 @@
 # Demo运行
 ## 一、下载项目工程
-1. 获取库文件  
+1. clone远程库  
     ```
     git clone https://github.com/momotech/MLN
     ``` 
