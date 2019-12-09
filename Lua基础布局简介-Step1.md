@@ -7,7 +7,7 @@ Lua对业务UI的重构中，主要布局方式分为基本布局方式和线性
 
 适用场景：以父View左上为原点，相对于父View的偏移量，常用于子View接近父View左上的情况。
 
-常用方法：View marginLeft(number value)、View marginRight(number value)、View marginTop(number value)、View marginBottom(number value)。
+常用方法：`View marginLeft(number value)、View marginRight(number value)、View marginTop(number value)、View marginBottom(number value)`。
 
 示例运用：头像imageView（头像）相对于整个contentView（深蓝）的左侧设定绝对位置marginLeft(10)。
 
@@ -30,7 +30,7 @@ contentView:addView(imageView)
 
 适用场景：常用于想让父View四周与子View有一定的间距。
 
-常用方法：View padding(number top, number right, number bottom, number left)
+常用方法：`View padding(number top, number right, number bottom, number left)`
 
 示例运用：个人信息infoView（浅绿）相对于内部子View设置内间距padding(3,8,3,8)。
 
@@ -51,7 +51,7 @@ contentView:addView(infoView)
 
 适用场景：常用于使子View相对于父View悬停在一个不好通过左上重力计算偏移量的位置或居中的自适应位置。
 
-常用方法：setGravity(MBit:bor(Gravity.CENTER_VERTICAL/CENTER_HORIZONTAL, Gravity.RIGHT/LEFT/TOP/BOTTOM))
+常用方法：`setGravity(MBit:bor(Gravity.CENTER_VERTICAL/CENTER_HORIZONTAL, Gravity.RIGHT/LEFT/TOP/BOTTOM))`
 
 示例运用：时间距离标签disTimeLb相对于nameTimeView（浅棕）设置了纵向居中悬浮，重力右侧。
 
@@ -78,11 +78,11 @@ nameTimeView:addView(disTimeLb)
 
 - 子视图的默认重力在左上位置，此时偏移量只有marginLeft、marginTop的设置是生效的，marginRight、marginBottom设置无效（低优先级）。
 
-- 当设定重力在右下，setGravity(MBit:bor(Gravity.Bottom, Gravity.RIGHT))，此时marginRight、marginBottom设置生效。
+- 当设定重力在右下，`setGravity(MBit:bor(Gravity.Bottom, Gravity.RIGHT))`，此时marginRight、marginBottom设置生效。
 
 - 当设置重力为横、纵向居中时，此时Top、Bottom、Left、Right的设置均生效。
 
-- 纵向居中时，marginTop(-10)表示中心位置向下偏移10；同理横向居中时的marginLeft(-10)表示向右偏移10。
+- 纵向居中时，`marginTop(-10)`表示中心位置向下偏移10；同理横向居中时的`marginLeft(-10)`表示向右偏移10。
 
 如图，各个位置的绿色子视图相对于蓝色父视图Gravity和可设定的margin偏移方向如图
 
@@ -162,12 +162,6 @@ baseLabelView:addView(workLb)
 window:addView(baseLabelView)
 ```
 ### **线性布局-注意事项**
-- x, y, bottom, right, centerX, centerY，layoutIfNeed，sizeToFit, autoFit, getcss这些绝对布局方法都设置会引起线性布局关闭
-
-- 同一个View里不能跟线性布局混用
-
-- 子View使用绝对坐标不影响父View，不同层级之间没关系
-
 - 当视图为横向线性布局时，所有横向的Gravity设置均不生效，如重力横向居中、重力设定为右侧均无效，纵向的重力设定不受任何影响。纵向线性布局同理，纵向的重力设定无效，横向重力设定无影响。
 
 - 线性布局中，所有margin设定均是当前View距离前一元素（左边或上边）的偏移量，与Gravity没有任何关系。
