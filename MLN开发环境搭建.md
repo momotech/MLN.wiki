@@ -31,7 +31,9 @@ git clone https://github.com/momotech/MLN_Toolkit
 git clone https://github.com/momotech/MLN
 ```
 2. 运行到手机
-* Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可
+* Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可。
+
+  若遇到`Error:No such property: GradleVersion for class: JetGradlePlugin`报错，请前往`File-> Project Structure-> Project`查看Gradle Plugin版本和Gradle版本是否匹配，具体可参考：https://developer.android.google.cn/studio/releases/gradle-plugin)
 * iOS运行：找到`MLN-iOS/Example/MLN.xcworkspace`目录，在Xcode中打开运行安装到手机即可。（目前在demo_iOS分支，待刘旭合并到master）
 
 #### 四.热重载方式进行开发
