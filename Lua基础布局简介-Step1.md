@@ -1,5 +1,7 @@
 ### **写在前面**
-Lua对业务UI的重构中，主要布局方式分为基本布局方式和线性布局方式。针对以上两种布局做简单介绍。</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo.png)
+Lua对业务UI的重构中，主要布局方式分为基本布局方式和线性布局方式。针对以上两种布局做简单介绍。
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo.png)
 ### **基本布局-margin**
 概念定义：外边距，给子View相对父View的偏移量给出设定。
 
