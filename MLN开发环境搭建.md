@@ -32,7 +32,7 @@ git clone https://github.com/momotech/MLN
 ```
 2. 运行到手机
 * Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可
-* iOS运行：找到`MLN-iOS/Example/MLN.xcworkspace`目录，在Xcode中打开运行安装到手机即可。
+* iOS运行：找到`MLN-iOS/Example/MLN.xcworkspace`目录，在Xcode中打开运行安装到手机即可。（目前在demo_iOS分支，待刘旭合并到master）
 
 #### 四.热重载方式进行开发
 ```
