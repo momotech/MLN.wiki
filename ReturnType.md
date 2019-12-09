@@ -2,7 +2,7 @@
 键盘返回键样式
 
 主要用于输入框进入编辑模式后，键盘的返回键位置，显示的文本样式
-⚠️  主要用于输入框等组件，详情见[EditTextView](EditTextView.html)
+⚠️  主要用于输入框等组件，详情见[EditTextView](EditTextView)
 
 
 # 枚举值

@@ -3,6 +3,6 @@ comments: false
 ---
 
 # 简介
-获取文字对齐方式，参见[TextAlign](TextAlign.html)
+获取文字对齐方式，参见[TextAlign](TextAlign)
 
-- @return 文字对齐方式，参见[TextAlign](TextAlign.html)
+- @return 文字对齐方式，参见[TextAlign](TextAlign)

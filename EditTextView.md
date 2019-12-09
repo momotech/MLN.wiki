@@ -119,5 +119,5 @@
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/EditTextView-self-addView-View)
  添加子视图
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题.html)
+⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 

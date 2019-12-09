@@ -10,6 +10,6 @@ comments: false
 - @version  1.2.1
 
 # 示例程序
-[View-gone-booleanDemo](View-gone-booleanDemo.lua.html)
+[View-gone-booleanDemo](View-gone-booleanDemo.lua)
 <div style="width: 200px; margin: auto">![View-gone-booleanDemo](/pictures/View-gone-booleanDemo.png)</div>
 

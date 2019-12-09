@@ -11,6 +11,6 @@ comments: false
 - @note  使用场景：用于向字符串中间插入图片进行展示
 
 # 示例程序
-[StyleString-showAsImage-SizeDemo](StyleString-showAsImage-SizeDemo.lua.html)
+[StyleString-showAsImage-SizeDemo](StyleString-showAsImage-SizeDemo.lua)
 <div style="width: 200px; margin: auto">![StyleString-showAsImage-SizeDemo](/pictures/StyleString-showAsImage-SizeDemo.png)</div>
 

@@ -20,7 +20,7 @@
  设置宽高
 
 #### [size](https://github.com/momotech/MLN/wiki/Rect-Size-size)()
- 获取宽高，详情见[Size](Size.html)
+ 获取宽高，详情见[Size](Size)
 
 #### [x](https://github.com/momotech/MLN/wiki/Rect-self-x-number)(number a)
  设置横坐标

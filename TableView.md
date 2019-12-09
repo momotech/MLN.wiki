@@ -6,7 +6,7 @@
 列表数据展示控件，内容可复用
 
 该控件使用复用的方式加载列表数据，根据数据源组数个数进行回调。支持上拉加载更多，下拉刷新数据。在上拉加载更多数据时，建议必要使用reloadData进行数据刷新，要采用局部刷新的方式进行刷新，效率会更高。
-⚠️  当cell的样式一致时，使用默认初始化方法即可，当cell样式较多时，要采用复用ID的形式进行初始化和赋值操作。下拉刷新和上拉加载功能两端需要做桥接[RefreshHandler](../docs/iOS_ScrollView_RefreshHandler桥接步骤.html)，另外，iOS默认展示滚动指示条，android默认不展示
+⚠️  当cell的样式一致时，使用默认初始化方法即可，当cell样式较多时，要采用复用ID的形式进行初始化和赋值操作。下拉刷新和上拉加载功能两端需要做桥接[RefreshHandler](../docs/iOS_ScrollView_RefreshHandler桥接步骤)，另外，iOS默认展示滚动指示条，android默认不展示
 
 # 构造方法
  [TableView](https://github.com/momotech/MLN/wiki/TableView-self-TableView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) refreshEnable, [boolean](https://github.com/momotech/MLN/wiki/boolean) loadEnable)

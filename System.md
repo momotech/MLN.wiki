@@ -39,22 +39,22 @@
 
 #### ~~navBarHeight()~~ [❌](https://github.com/momotech/MLN/wiki/System-number-navBarHeight)
  获取导航栏高度
-⚠️  废弃，使用[window](window.html)中相关接口
+⚠️  废弃，使用[window](window)中相关接口
 
 #### ~~stateBarHeight()~~ [❌](https://github.com/momotech/MLN/wiki/System-number-stateBarHeight)
  获取状态栏高度
-⚠️  废弃，使用[window](window.html)中相关接口
+⚠️  废弃，使用[window](window)中相关接口
 
 #### ~~homeIndicatorHeight()~~ [❌](https://github.com/momotech/MLN/wiki/System-number-homeIndicatorHeight)
  获取homeIndicator高度
-⚠️  废弃，使用[window](window.html)中相关接口
+⚠️  废弃，使用[window](window)中相关接口
 
 #### [deviceInfo](https://github.com/momotech/MLN/wiki/System-string-deviceInfo)()
  获取设备信息, 如iPhone10,3
 
 #### ~~tabBarHeight()~~ [❌](https://github.com/momotech/MLN/wiki/System-number-tabBarHeight)
  获取tabBar高度
-⚠️  废弃，使用[window](window.html)中相关接口
+⚠️  废弃，使用[window](window)中相关接口
 
 #### [setTimeOut](https://github.com/momotech/MLN/wiki/System-self-setTimeOut-function-number)(function a, number b)
  延迟执行任务
@@ -62,7 +62,7 @@
 
 #### ~~switchFullscreen(boolean a)~~ [❌](https://github.com/momotech/MLN/wiki/System-self-switchFullscreen-boolean)
  Android切换全屏或非全屏
-⚠️  废弃，使用[window](window.html)中相关接口
+⚠️  废弃，使用[window](window)中相关接口
 
 #### [showStatusBar](https://github.com/momotech/MLN/wiki/System-self-showStatusBar)()
  展示状态栏

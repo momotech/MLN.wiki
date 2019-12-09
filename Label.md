@@ -20,10 +20,10 @@
  获取当前文本内容
 
 #### [textAlign](https://github.com/momotech/MLN/wiki/Label-self-textAlign-TextAlign)([TextAlign](https://github.com/momotech/MLN/wiki/TextAlign) a)
- 设置文字对齐方式，参见[TextAlign](TextAlign.html)
+ 设置文字对齐方式，参见[TextAlign](TextAlign)
 
 #### [textAlign](https://github.com/momotech/MLN/wiki/Label-TextAlign-textAlign)()
- 获取文字对齐方式，参见[TextAlign](TextAlign.html)
+ 获取文字对齐方式，参见[TextAlign](TextAlign)
 
 #### [fontSize](https://github.com/momotech/MLN/wiki/Label-self-fontSize-number)(number a)
  设置字体大小
@@ -45,25 +45,25 @@
  获取展示的最大行数
 
 #### [breakMode](https://github.com/momotech/MLN/wiki/Label-self-breakMode-BreakMode)([BreakMode](https://github.com/momotech/MLN/wiki/BreakMode) a)
- 设置文字截断样式，参见[BreakMode](BreakMode.html)的枚举值
+ 设置文字截断样式，参见[BreakMode](BreakMode)的枚举值
 ⚠️  在多行情况下，当设置Start或Middle时，会强制改为Clipping切割模式
 
 #### [breakMode](https://github.com/momotech/MLN/wiki/Label-BreakMode-breakMode)()
- 获取文字截断样式，参见[BreakMode](BreakMode.html)的枚举值
+ 获取文字截断样式，参见[BreakMode](BreakMode)的枚举值
 
 #### [styleText](https://github.com/momotech/MLN/wiki/Label-self-styleText-StyleString)(StyleString a)
- 设置富文本，详情参见[StyleString](StyleString.html)
+ 设置富文本，详情参见[StyleString](StyleString)
 ⚠️  iOS设置该属性会清空之前设置的属性
 
 #### [styleText](https://github.com/momotech/MLN/wiki/Label-StyleString-styleText)()
- 获取富文本，详情参见[StyleString](StyleString.html)
+ 获取富文本，详情参见[StyleString](StyleString)
 
 #### [padding](https://github.com/momotech/MLN/wiki/Label-self-padding-number-number-number-number)(number a, number b, number c, number d)
  设置文字内容距边界距离
 
 #### ~~setTextBold()~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setTextBold)
  设置文字粗体
-⚠️  弃用, 请使用[setTextFontStyle](Label/setTextFontStyle.html)方法
+⚠️  弃用, 请使用[setTextFontStyle](Label/setTextFontStyle)方法
 
 #### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Label-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle) a)
  设置字体样式
@@ -106,7 +106,7 @@
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-addView-View)
  添加子视图
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题.html)
+⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 
 #### [a_setIncludeFontPadding](https://github.com/momotech/MLN/wiki/Label-self-a_setIncludeFontPadding-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否在文字上面和下面添加一点额外的padding

@@ -4,7 +4,7 @@
 # 简介
 指定每个视图之间的间隔以及大小
 
-⚠️  CollectionViewLayout已废弃, 请使用[CollectionViewGridLayout](CollectionViewGridLayout.html)
+⚠️  CollectionViewLayout已废弃, 请使用[CollectionViewGridLayout](CollectionViewGridLayout)
 
 # 构造方法
  [CollectionViewLayout](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-CollectionViewLayout)()

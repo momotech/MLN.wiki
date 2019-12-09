@@ -1,4 +1,4 @@
 # 简介
 设置InterpolatorType
 
-- @param a number type:InterpolatorType, 参考[InterpolatorType](InterpolatorType.html)
+- @param a number type:InterpolatorType, 参考[InterpolatorType](InterpolatorType)

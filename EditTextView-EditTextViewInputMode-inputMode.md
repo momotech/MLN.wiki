@@ -1,4 +1,4 @@
 # 简介
 获取输入模式
 
-- @return 输入模式，见[EditTextViewInputMode](EditTextViewInputMode.html)
+- @return 输入模式，见[EditTextViewInputMode](EditTextViewInputMode)

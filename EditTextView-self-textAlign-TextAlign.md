@@ -1,4 +1,4 @@
 # 简介
 设置文本对其方式
 
-- @param a TextAlign 文本对其方式, 见[TextAlign](TextAlign.html)
+- @param a TextAlign 文本对其方式, 见[TextAlign](TextAlign)

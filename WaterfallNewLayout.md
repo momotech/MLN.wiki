@@ -3,7 +3,7 @@ comments: false
 ---
 
 # 继承关系 
-> [WaterfallNewLayout](WaterfallNewLayout.html) 
+> [WaterfallNewLayout](WaterfallNewLayout)  
 
 # 简介
 控制瀑布流样式
@@ -11,28 +11,28 @@ comments: false
 可以通过设置属性来控制瀑布流的行间距列间距、列数以及内边距
 
 # 构造方法
- [WaterfallNewLayout()](WaterfallNewLayout-self-WaterfallNewLayout.html)
+ [WaterfallNewLayout()](WaterfallNewLayout-self-WaterfallNewLayout)
  构造方法
 
 # API
-#### [spanCount(number a)](WaterfallNewLayout-self-spanCount-number.html)
+#### [spanCount(number a)](WaterfallNewLayout-self-spanCount-number)
  设置列数
 
-#### [spanCount()](WaterfallNewLayout-number-spanCount.html)
+#### [spanCount()](WaterfallNewLayout-number-spanCount)
  获取列数
 
-#### [lineSpacing(number a)](WaterfallNewLayout-self-lineSpacing-number.html)
+#### [lineSpacing(number a)](WaterfallNewLayout-self-lineSpacing-number)
  设置行间距
 
-#### [lineSpacing()](WaterfallNewLayout-number-lineSpacing.html)
+#### [lineSpacing()](WaterfallNewLayout-number-lineSpacing)
  获取行间距
 
-#### [itemSpacing(number a)](WaterfallNewLayout-self-itemSpacing-number.html)
+#### [itemSpacing(number a)](WaterfallNewLayout-self-itemSpacing-number)
  设置列间距
 
-#### [itemSpacing()](WaterfallNewLayout-number-itemSpacing.html)
+#### [itemSpacing()](WaterfallNewLayout-number-itemSpacing)
  获取列间距
 
-#### [layoutInset(number a, number b, number c, number d)](WaterfallNewLayout-self-layoutInset-number-number-number-number.html)
+#### [layoutInset(number a, number b, number c, number d)](WaterfallNewLayout-self-layoutInset-number-number-number-number)
  设置布局的内边距
 

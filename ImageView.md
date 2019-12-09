@@ -14,11 +14,11 @@
 # API
 #### [contentMode](https://github.com/momotech/MLN/wiki/ImageView-self-contentMode-ContentMode)([ContentMode](https://github.com/momotech/MLN/wiki/ContentMode) a)
  设置图片的填充模式
-⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode.html)；模式要在设置图片前设置，不建议动态修改
+⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode)；模式要在设置图片前设置，不建议动态修改
 
 #### [contentMode](https://github.com/momotech/MLN/wiki/ImageView-number-contentMode)()
  获取图片填充模式
-⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode.html)
+⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode)
 
 #### [lazyLoad](https://github.com/momotech/MLN/wiki/ImageView-self-lazyLoad-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置在滚动控件中，滚动时是否加载图片，默认为true不加载
@@ -64,5 +64,5 @@
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/ImageView-self-addView-View)
  添加子视图
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题.html)
+⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 

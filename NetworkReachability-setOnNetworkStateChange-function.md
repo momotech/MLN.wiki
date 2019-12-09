@@ -7,5 +7,5 @@ comments: false
 
 - @param a function 网络状态变换的回调，格式为：
 function(state)
- 	--- state NetworkState 网络状态, 见[NetworkState](NetworkState.html) 
+ 	--- state NetworkState 网络状态, 见[NetworkState](NetworkState) 
 end

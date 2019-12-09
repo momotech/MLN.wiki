@@ -27,7 +27,7 @@
 
 #### [recurrence](https://github.com/momotech/MLN/wiki/ViewPager-self-recurrence-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) enable)
  设置是否循环滚动，默认为false
-⚠️  绑定了[TabSegmentView](TabSegmentView.html)后不可用。状态修改后，一定要reloadData
+⚠️  绑定了[TabSegmentView](TabSegmentView)后不可用。状态修改后，一定要reloadData
 
 #### [recurrence](https://github.com/momotech/MLN/wiki/ViewPager-boolean-recurrence)()
  获取当前循环滚动状态

@@ -5,7 +5,7 @@
 # 简介
 图片按钮控件
 
-⚠️  图片按钮控件只能设置图片，不能设置文字,如果不考虑按压时候的状态，请使用[ImageView](ImageView.html)，
+⚠️  图片按钮控件只能设置图片，不能设置文字,如果不考虑按压时候的状态，请使用[ImageView](ImageView)，
 非容器视图，不可以添加子视图
 
 # 构造方法
@@ -21,5 +21,5 @@
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/ImageButton-self-addView-View)
  添加子视图
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题.html)
+⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 

@@ -13,6 +13,6 @@ comments: false
 - @note  需要在显示LuaView视图 生命周期中添加instance.dispatchKeyEvent( event ) iOS是空方法实现
 
 # 示例程序
-[window-backKeyPressed-functionDemo](window-backKeyPressed-functionDemo.lua.html)
+[window-backKeyPressed-functionDemo](window-backKeyPressed-functionDemo.lua)
 <div style="width: 200px; margin: auto">![window-backKeyPressed-functionDemo](/pictures/window-backKeyPressed-functionDemo.png)</div>
 

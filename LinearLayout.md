@@ -11,7 +11,7 @@
 # 构造方法
  [LinearLayout](https://github.com/momotech/MLN/wiki/LinearLayout-self-LinearLayout-LinearType)([LinearType](https://github.com/momotech/MLN/wiki/LinearType) a)
  创建线性容器控件,默认为横向
-⚠️  布局方向参见[LinearType](LinearType.html)
+⚠️  布局方向参见[LinearType](LinearType)
 
 # API
 #### [requestLayout](https://github.com/momotech/MLN/wiki/LinearLayout-self-requestLayout)()
