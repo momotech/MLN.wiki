@@ -22,7 +22,8 @@
     <p>
     <img src="https://s.momocdn.com/w/u/others/custom/20191209/demo.png" width="250"/>
     </p>  
-    3）点击「热重载」按钮，进入热重载界面，调试lua Bridge，接下来步骤请参考[](https://github.com/momotech/MLN/wiki/MLN%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)  
+    3）点击「热重载」按钮，进入热重载界面，调试lua Bridge，接下来步骤请参考[MLN开发环境搭建](https://github.com/momotech/MLN/wiki/MLN开发环境搭建) 
+ (https://github.com/momotech/MLN/wiki/MLN%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)  
     4）点击「例子」按钮，可以显示对应lua界面；  
     5）点击「Demo工程」，该Demo是我们用桥接好的Bridge写的美丽说界面，效果如下图所示；  
     <p>
