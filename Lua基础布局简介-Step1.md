@@ -9,7 +9,9 @@ Lua对业务UI的重构中，主要布局方式分为基本布局方式和线性
 
 常用方法：View marginLeft(number value)、View marginRight(number value)、View marginTop(number value)、View marginBottom(number value)。
 
-示例运用：头像imageView（头像）相对于整个contentView（深蓝）的左侧设定绝对位置marginLeft(10)。</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo01.png)
+示例运用：头像imageView（头像）相对于整个contentView（深蓝）的左侧设定绝对位置marginLeft(10)。
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo01.png)
 
 copy下面代码，运行试试
 ```lua
@@ -30,7 +32,9 @@ contentView:addView(imageView)
 
 常用方法：View padding(number top, number right, number bottom, number left)
 
-示例运用：个人信息infoView（浅绿）相对于内部子View设置内间距padding(3,8,3,8)。</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo02.png)
+示例运用：个人信息infoView（浅绿）相对于内部子View设置内间距padding(3,8,3,8)。
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo02.png)
 
 copy下面代码，运行试试
 ```lua
@@ -38,7 +42,9 @@ infoView = LinearLayout(LinearType.VERTICAL)
 infoView:bgColor(Color(255,252,153,0.5)):width(MeasurementType.MATCH_PARENT):height(70):setGravity(MBit:bor(Gravity.CENTER_VERTICAL, Gravity.RIGHT)):marginRight(8):padding(3,8,3,8):marginLeft(98)
 contentView:addView(infoView)
 ```
-有padding设置和无paddding设置对比</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo03.png)
+有padding设置和无paddding设置对比
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo03.png)
 
 ### **基本布局-Gravity**
 概念定义：重力位置/吸附样式，每个View默认重力在左上，可设置改变子View的重力或悬浮位置。
@@ -47,7 +53,9 @@ contentView:addView(infoView)
 
 常用方法：setGravity(MBit:bor(Gravity.CENTER_VERTICAL/CENTER_HORIZONTAL, Gravity.RIGHT/LEFT/TOP/BOTTOM))
 
-示例运用：时间距离标签disTimeLb相对于nameTimeView（浅棕）设置了纵向居中悬浮，重力右侧。</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo04.png)
+示例运用：时间距离标签disTimeLb相对于nameTimeView（浅棕）设置了纵向居中悬浮，重力右侧。
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo04.png)
 
 copy下面代码，运行试试
 ````lua
@@ -76,7 +84,9 @@ nameTimeView:addView(disTimeLb)
 
 - 纵向居中时，marginTop(-10)表示中心位置向下偏移10；同理横向居中时的marginLeft(-10)表示向右偏移10。
 
-如图，各个位置的绿色子视图相对于蓝色父视图Gravity和可设定的margin偏移方向如图</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo05.png)
+如图，各个位置的绿色子视图相对于蓝色父视图Gravity和可设定的margin偏移方向如图
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo05.png)
 
 ### **线性布局**
 概念定义：一种更优的布局方式。
@@ -85,7 +95,9 @@ nameTimeView:addView(disTimeLb)
 
 布局种类：HORIZONTAL（横向）、VERTICAL（纵向）
 
-示例运用：存放便签的baseLabelView（砖红）为横向线性布局View，星座标签starLb相对于年龄标签ageLb偏移量为8 marginLeft(8)。</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo06.png)
+示例运用：存放便签的baseLabelView（砖红）为横向线性布局View，星座标签starLb相对于年龄标签ageLb偏移量为8 marginLeft(8)。
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo06.png)
 
 copy下面代码，运行试试
 ```lua
@@ -108,7 +120,9 @@ baseLabelView:addView(starLb)
 
 适用场景：常用于后添加视图需优先布局的情况。
 
-示例运用：三个Label，ageLb、starLb、workLb，其中starLb的priority属性为2，workLb的priority属性为1，ageLb为默认0。ageLb由于优先级别最低。所以优先填充其他两个Label，ageLb省略显示。</n>![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo07.png)
+示例运用：三个Label，ageLb、starLb、workLb，其中starLb的priority属性为2，workLb的priority属性为1，ageLb为默认0。ageLb由于优先级别最低。所以优先填充其他两个Label，ageLb省略显示。
+
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo07.png)
 
 copy下面代码，运行试试
 ```lua
@@ -128,6 +142,7 @@ baseLabelView:addView(workLb)
 概念定义：视图计算百分比，即权重。默认为0。当子视图A、B、C的Weight为1、2、3时，则A占容器的1/6，B占容器的2/6，C占容器的3/6。
 
 适用场景：希望按照百分比布局视图时使用。
+
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/layoutdemo08.jpg)
 
 copy下面代码，运行试试
