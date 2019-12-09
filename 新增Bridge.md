@@ -6,8 +6,8 @@
 * 枚举类型，主要是字符串或数字枚举   
  
 根据Lua调用方式分类：  
-* 静态调用型: BridgeName:methodName()
 * 实例调用型: object = BridgeName() object:methodName()
+* 静态调用型: BridgeName:methodName()
 * 枚举调用型: BridgeName.name   
 
 ## 二、Android原生Bridge编写  
@@ -18,7 +18,7 @@
 
 ### 1. 导入MLN压缩包
 
-将[MLN压缩包](https://s.momocdn.com/w/u/others/2019/12/04/1575442519304-5dad68282a2f1.zip)解压放入`/Applications/Android\ Studio.app/Contents/plugins/android/lib/templates`中(注：如果安装多个版本的studio，需要将压缩包放入使用版本的目录下)，重启Android Studio。在New选项中，将会看到MLN选项，根据需要做相应选择。建议优先选择带`(Simple)`标记的构建方法。
+将[MLN压缩包](https://s.momocdn.com/w/u/others/2019/12/04/1575442519304-5dad68282a2f1.zip)解压放入`Android Studio安装目录下/Contents/plugins/android/lib/templates`中(注：如果安装多个版本的studio，需要将压缩包放入使用版本的目录下)，重启Android Studio。在New选项中，将会看到MLN选项，根据需要做相应选择。建议优先选择带`(Simple)`标记的构建方法。
 如图：  
 ![例子](https://s.momocdn.com/w/u/others/2019/12/04/1575442606617-android.png)    
 
