@@ -27,7 +27,7 @@ dependencies {
 }
 ```
 #### 2.Application中初始化Lua Engine:
-新建一个全局类继承Application，并在onCreate中初始化Lua Engin，如下：
+新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
 ```
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
