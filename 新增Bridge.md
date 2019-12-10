@@ -1,4 +1,4 @@
-## 一、Bridge分类
+## Bridge分类
 
 根据是否需要创建实例分类（面向对象分类）：  
 * 实例类型，需要在业务层创建对象，Lua可GC，虚拟机销毁时释放所有未释放的实例
@@ -10,7 +10,7 @@
 * 静态调用型: BridgeName:methodName()
 * 枚举调用型: BridgeName.name   
 
-## 二、Android原生Bridge编写  
+## Android原生Bridge编写  
 
 ### Android Bridge特殊说明： 
 * 静态调用型，可分为两类，一类为单例，一类为静态方法。  
@@ -51,7 +51,7 @@ end)
 ⚠️MLN模板中Enum、Userdata、Static Bridge、SingleInstance、LuaView五种类型的注册方式在模板顶部注释里有说明，可在Application中onCreate方法里注册，参考代码如下图所示。  
 ![](https://s.momocdn.com/w/u/others/custom/20191210/template.png)
 
-## 三、iOS原生Bridge编写   
+## iOS原生Bridge编写   
 ``` 
 iOS桥接步骤分三步：
 1.新建桥接类
