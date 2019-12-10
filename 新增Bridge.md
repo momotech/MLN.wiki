@@ -18,14 +18,16 @@
 
 ### 1. 导入MLN压缩包
 
-将[MLN压缩包](https://s.momocdn.com/w/u/others/custom/LuaNative/MLN.zip)解压后的MLN文件夹放入`Android Studio安装目录下/Contents/plugins/android/lib/templates`中(注：如果安装多个版本的studio，需要将压缩包放入使用版本的目录下)，重启Android Studio。在New选项中，将会看到MLN选项，根据需要做相应选择。建议优先选择带`(Simple)`标记的构建方法。
+将[MLN模板压缩包](https://s.momocdn.com/w/u/others/custom/LuaNative/MLN.zip)解压后的MLN文件夹放入`Android Studio安装目录/Contents/plugins/android/lib/templates文件夹下`中(注：如果安装多个版本的studio，需要将压缩包放入使用版本的目录下)，重启Android Studio。在New选项中，将会看到MLN选项，根据需要做相应选择。建议优先选择带`(Simple)`标记的构建方法。
 如图：  
-![例子](https://s.momocdn.com/w/u/others/2019/12/04/1575442606617-android.png)    
+<p>
+    <img src="https://s.momocdn.com/w/u/others/custom/20191209/template.png" width="550"/>
+</p>        
 
 ### 2. 创建实例类型Bridge  
-**建议使用模板，能通过提示或注释快速创建Bridge**
+**建议使用模板，能通过提示或注释快速创建Bridge，下面以SingleInstance为例讲解如何新建Bridge类和方法**
 
-1）在工程下选择一个目录->new->MLN->SingleInstance，Java Class Name命名为UDTestBridge，Lua Class Name命名为Toast,添加Bridge方法：   
+1）在工程下选择一个目录->new->MLN->SingleInstance，Java Class Name命名为UDTestBridge，Lua Class Name命名为Toast，添加Bridge方法：   
 ```java
 @LuaBridge
 public void toast(String text) {
@@ -44,7 +46,10 @@ window:onClick(function ()
     obj:toast("新建bridge")
 end)
 ```  
-4）查看结果，调用toast方法后，点击屏幕会弹出吐司："新建bridge"
+4）查看结果，调用toast方法后，点击屏幕会弹出吐司："新建bridge"  
+
+⚠️MLN模板中Enum、Userdata、Static Bridge、SingleInstance、LuaView五种类型的注册方式在模板顶部注释里有说明，可在Application中onCreate方法里注册，参考代码如下图所示。  
+![](https://s.momocdn.com/w/u/others/custom/20191209/register.png)
 
 ## 三、iOS原生Bridge编写  
 
