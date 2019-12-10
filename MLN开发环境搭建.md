@@ -19,27 +19,29 @@
 
 #### 二.下载模板工程
 1. 克隆MLN模板工程
-```
-git clone https://github.com/momotech/MLN_Toolkit
-```
+    ```
+    git clone https://github.com/momotech/MLN_Toolkit
+    ```
 2. 使用IDEA打开模板工程  
 	启动IDEA-> 找到模版工程中MLNTemplate目录 -> Open打开模板工程(注：是MLNTemplate目录而不是直接打开MLN_Toolkit目录)</br>  
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w0.png)
 #### 三.下载安装app热重载工具
 1. 克隆MLN客户端工程
-```
-git clone https://github.com/momotech/MLN
-```
+    ```
+    git clone https://github.com/momotech/MLN
+    ```
 2. 运行到手机
-* Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可。
-
-  若遇到`Error:No such property: GradleVersion for class: JetGradlePlugin`报错，请将Android Studio升级到3.5版本。  
+* Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可。    
+    ⚠️安装过程中可能遇到的问题：  
+       1）若遇到`Error:No such property: GradleVersion for class: JetGradlePlugin`报错，请将Android Studio升级到3.5版本。  
+       2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。
+    
 * iOS运行：找到`MLN-iOS/Example/MLN.xcworkspace`目录，在Xcode中打开运行安装到手机即可。（目前在demo_iOS分支，待刘旭合并到master）
 
-#### 四.热重载方式进行开发
-```
-    在第一步中，我们已经安装了LuaNative插件，现在可以正式开始使用热重载方式进行开发了
-```
+#### 四.热重载方式进行开发     
+    
+    在第一步中，我们已经安装了LuaNative插件，现在可以正式开始使用热重载方式进行开发了  
+    
 1. 请先将您的开发设备通过usb连接到电脑，打开第三步安装好的app，进入热重载页面(注：必须处于热重载界面才能连接成功)。
 点击IDEA左下角的LuaNative选项卡，如下  
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/w1.png)
@@ -48,12 +50,12 @@ git clone https://github.com/momotech/MLN
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w2.png)
 4. 「EntryFile」选项卡中入口文件就更新为index.lua，粘贴下方测试代码到入口文件中，并且点击「EntryFile」选项卡下的刷新按钮，手机界面便会同步更新UI。
 
-```lua
-label = Label()
-label:setGravity(Gravity.CENTER)
-label:text("Hello MLN!")
-window:addView(label)
-```
+    ```lua
+    label = Label()
+    label:setGravity(Gravity.CENTER)
+    label:text("Hello MLN!")
+    window:addView(label)
+    ```
 5. 开启「自动同步」功能后，编辑入口lua文件后会实时进行检查，更新。关闭后，手动点击刷新按钮才会进行更新。
 6. 修改一下index.lua中的内容，看一下有没有实时进行更新吧！
  
