@@ -11,6 +11,12 @@
 * 枚举调用型: BridgeName.name   
 
 ## Android原生Bridge编写  
+``` 
+Android桥接步骤分三步：
+1.新建桥接类
+2.编写桥接方法
+3.在Application中通过MLSEngine注册
+```  
 
 ### Android Bridge特殊说明： 
 * 静态调用型，可分为两类，一类为单例，一类为静态方法。  
