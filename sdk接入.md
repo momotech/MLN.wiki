@@ -71,7 +71,7 @@ instance.onDestroy();
 #### 接入SDK
 1. pod配置：
 ```
-pod 'MLN'
+pod 'MLN','1.0.0'
 ```
 2. 创建一个MLN Lua页面
 ```
@@ -87,7 +87,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 #### 接入热重载 
 1. pod配置：
 ```
-pod 'MLNDevTool', :git=> 'https://github.com/momotech/MLN.git', :branch=>'dev'
+pod 'MLNDevTool' , '0.1.0'
 ```
 2. 创建一个支持的HotReload的MLN Lua页面 
 ```  
