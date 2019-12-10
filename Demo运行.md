@@ -28,6 +28,9 @@
     <p>
     <img src="https://s.momocdn.com/w/u/others/custom/20191209/android.png" width="250"/>
     </p>   
+⚠️编译过程中可能遇到的问题：  
+       1）若遇到`Error:No such property: GradleVersion for class: JetGradlePlugin`报错，请将Android Studio升级到3.5版本。  
+       2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。   
   2. 运行iOS工程    
     1）用Xcode打开`MLN-iOS->Example->MLN.xcworkspace`；   
     2）打开位于Example文件夹下的终端，执行pod初始化操作(⚠️CocoaPods版本需要在1.6.0及以上)；  
