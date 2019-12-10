@@ -51,6 +51,123 @@ end)
 ⚠️MLN模板中Enum、Userdata、Static Bridge、SingleInstance、LuaView五种类型的注册方式在模板顶部注释里有说明，可在Application中onCreate方法里注册，参考代码如下图所示。  
 ![](https://s.momocdn.com/w/u/others/custom/20191210/template.png)
 
-## 三、iOS原生Bridge编写  
+## 三、iOS原生Bridge编写   
+``` 
+iOS桥接步骤分三步：
+1.新建桥接类
+2.编写桥接方法
+3.注册到Instance中
+```
+
+## 一. 桥接View
+#### 1.新建一个MLNTestView类，继承自MLNView，遵循协议MLNEntityExportProtocol,代码如下
+```objc
+#import <UIKit/UIKit.h>
+#import "MLNEntityExportProtocol.h"
+#import "MLNView.h"
+
+NS_ASSUME_NONNULL_BEGIN
+
+@interface MLNTestView : MLNView <MLNEntityExportProtocol>
+
+@end
+
+NS_ASSUME_NONNULL_END
+```
+#### 2.引入头文件，进行桥接
+```objc
+#import "MLNTestView.h"
+#import "MLNViewExporterMacro.h"
+#import "UIView+MLNKit.h"
+
+@interface MLNTestView()
+@property (nonatomic, copy) NSString *text;
+@end
+
+@implementation MLNTestView
+
+//将虚拟机与注册类绑定
+- (instancetype)initWithLuaCore:(MLNLuaCore *)luaCore frame:(CGRect)frame
+{
+    if (self = [super initWithLuaCore:luaCore frame:frame]) {
+    }
+    return self;
+}
+
+//这是一个测试桥接方法，展示一个Label到TestView上
+- (void)lua_showLabel
+{
+    UILabel *label = [[UILabel alloc] initWithFrame:self.bounds];
+    [self addSubview:label];
+    label.text = _text;
+}
+
+#pragma mark - Export To Lua
+/**
+ 导出View开始
+ 
+ @param CLZ 类名 (例：NSObject)
+ */
+LUA_EXPORT_VIEW_BEGIN(MLNTestView)
+/**
+ 导出属性方法映射
+ 
+ @param LUA_FUNC Lua中的方法名称
+ @param SETTER_NAME 原生View属性的setter方法
+ @param GETTER_NAME 原生View属性的getter方法
+ @param CLZ 原生类名称
+ */
+LUA_EXPORT_VIEW_PROPERTY(text, "setText:", "text", MLNTestView)
+/**
+ 导出方法映射
+ 
+ @param LUA_FUNC Lua中的方法名称
+ @param SEL_NAME 原生View的对象方法名称
+ @param CLZ 原生类名称
+ */
+LUA_EXPORT_VIEW_METHOD(show, "lua_showLabel", MLNTestView)
+
+/** 
+ 标记完成View UserData类导出
+
+ @note ⚠️如果需要自定义初始化方法，第一个参数必须是MLNLuaCore。
+ @param CLZ 原生类名称
+ @param LUA_CLZ Lua中的类名称
+ @param HAS_SUPER 是否有父类 (YES/NO)，这是在Lua中的继承关系，并非原生的继承关系
+ @param SUPERCLZ 父类的原生类名字，可以没有原生的继承关系。
+ @param CONSTRUCTOR_NAME 构造器方法，默认为”initWithLuaCore:“。
+**/
+LUA_EXPORT_VIEW_END(MLNTestView, TestView, YES, "MLNView", "initWithLuaCore:frame:")
+@end
+
+```
+#### 3.注册及使用
+简单的使用场景，在创建Lua控制器的时候，可以注册一组桥接类
+1）新建一个demo.lua文件如下，点击TestView的时候，展示一个Label到视图上
+```lua
+testView = TestView():marginTop(120):width(300):height(300)
+testView:bgColor(Color(211,211,211, 1.0))
+testView:text("哈哈哈哈哈")
+
+local text  = testView:text()
+print("text:", text)
+
+window:addView(testView)
+--点击，展示Label
+testView:onClick(function()
+    testView:show()
+end)
+```
+2）创建MLN控制器，注册桥接类，push后展示demo
+```objc
+    MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"demo.lua"];
+    [viewController regClasses:@[[MLNTestView class]]];
+    [self.navigationController pushViewController:viewController animated:YES];
+
+or 在热重载控制器中注册桥接类，采用HotReload方式进行测试
+
+    MLNHotReloadViewController *hotVC = [[MLNHotReloadViewController alloc] initWithRegisterClasses:@[[MLNTestView class]] extraInfo:nil navigationBarTransparent:YES];
+    [self.navigationController pushViewController:hotVC animated:YES];
+```
 
  
