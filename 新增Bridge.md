@@ -49,7 +49,7 @@ end)
 4）查看结果，调用toast方法后，点击屏幕会弹出吐司："新建bridge"  
 
 ⚠️MLN模板中Enum、Userdata、Static Bridge、SingleInstance、LuaView五种类型的注册方式在模板顶部注释里有说明，可在Application中onCreate方法里注册，参考代码如下图所示。  
-![](https://s.momocdn.com/w/u/others/custom/20191209/register.png)
+![](https://s.momocdn.com/w/u/others/custom/20191210/template.png)
 
 ## 三、iOS原生Bridge编写  
 
