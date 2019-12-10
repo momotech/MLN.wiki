@@ -59,8 +59,8 @@ iOS桥接步骤分三步：
 3.注册到Instance中
 ```
 
-## 一. 桥接View
-#### 1.新建一个MLNTestView类，继承自MLNView，遵循协议MLNEntityExportProtocol,代码如下
+## 1. 桥接View
+#### 1）新建一个MLNTestView类，继承自MLNView，遵循协议MLNEntityExportProtocol,代码如下
 ```objc
 #import <UIKit/UIKit.h>
 #import "MLNEntityExportProtocol.h"
@@ -74,7 +74,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 NS_ASSUME_NONNULL_END
 ```
-#### 2.引入头文件，进行桥接
+#### 2）引入头文件，进行桥接
 ```objc
 #import "MLNTestView.h"
 #import "MLNViewExporterMacro.h"
@@ -141,9 +141,9 @@ LUA_EXPORT_VIEW_END(MLNTestView, TestView, YES, "MLNView", "initWithLuaCore:fram
 @end
 
 ```
-#### 3.注册及使用
+#### 3）注册及使用
 简单的使用场景，在创建Lua控制器的时候，可以注册一组桥接类
-1）新建一个demo.lua文件如下，点击TestView的时候，展示一个Label到视图上
+* 新建一个demo.lua文件如下，点击TestView的时候，展示一个Label到视图上
 ```lua
 testView = TestView():marginTop(120):width(300):height(300)
 testView:bgColor(Color(211,211,211, 1.0))
@@ -158,13 +158,14 @@ testView:onClick(function()
     testView:show()
 end)
 ```
-2）创建MLN控制器，注册桥接类，push后展示demo
+* 创建MLN控制器，注册桥接类，push后展示demo
 ```objc
+//  在默认的包含MLNKitInstance的视图控制器中注册桥接类，可通过加载本地lua进行测试
     MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"demo.lua"];
     [viewController regClasses:@[[MLNTestView class]]];
     [self.navigationController pushViewController:viewController animated:YES];
 
-or 在热重载控制器中注册桥接类，采用HotReload方式进行测试
+//or 在热重载控制器中注册桥接类，采用HotReload方式进行测试
 
     MLNHotReloadViewController *hotVC = [[MLNHotReloadViewController alloc] initWithRegisterClasses:@[[MLNTestView class]] extraInfo:nil navigationBarTransparent:YES];
     [self.navigationController pushViewController:hotVC animated:YES];
