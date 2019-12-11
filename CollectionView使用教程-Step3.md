@@ -1,4 +1,5 @@
-### **CollectionView(网格布局)**
+### **CollectionView(网格布局)**  
+  完整Demo：[CollectionViewDemo.lua](https://s.momocdn.com/w/u/others/custom/momo/CollectionViewDemo.lua)
 
 > CollectionView是MomoLua中对网格布局的封装，他的使用包括CollectionView、CollectionViewGridLayout和Adapter三个部分。其中CollectionView决定整个网格布局的显示位置，大小。CollectionViewGridLayout指定adapter中每个视图之间的间隔，大小。Adapter说明数据（Data）和单元视图（ItemView）的绑定关系，以及每个单元视图（ItemView）的渲染方式。
 
@@ -80,7 +81,7 @@ collectionLayout = CollectionViewGridLayout()
 collectionLayout:itemSpacing(5)--间隔大小
                 :lineSpacing(5)
 --竖直滑动代表显示列数；水平滑动代表显示行数
-collectionLayout:spanCount(5)
+collectionLayout:spanCount(3)
 collectionView:layout(collectionLayout)
 ```
 <br>
@@ -100,7 +101,7 @@ local function initAdapter()
     end)
 
     -----------------------------设置子view个数---------------------------------------
-    count = 5
+    count = 20
     adapter:rowCount(function(section)
         return count
     end)
