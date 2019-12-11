@@ -30,7 +30,8 @@
     </p>   
 ⚠️编译过程中可能遇到的问题：  
        1）若遇到`Error:No such property: GradleVersion for class: JetGradlePlugin`报错，请将Android Studio升级到3.5版本。  
-       2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。    
+       2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。   
+   
       Android工程里「例子」和「Demo工程」的lua代码存放路径如下图所示：  
       <p>
       <img src="https://s.momocdn.com/w/u/others/custom/momo/demo/2019/android_demo.png" width="450"/>
