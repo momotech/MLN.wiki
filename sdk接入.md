@@ -62,6 +62,12 @@ instance.onResume();
 instance.onPause();
 instance.onDestroy();
 ```
+#### 4.如果需要支持热重载，并能够通过wifi连接，则在二维码扫描结果中，增加：
+```
+if (HotReloadHelper.isIPPortString(code)) {
+	HotReloadHelper.setUseWifi(code);
+}
+```
 注意：
 * instance三个生命周期记得调用
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
