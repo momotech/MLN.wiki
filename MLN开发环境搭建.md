@@ -28,7 +28,11 @@
 #### 三.下载安装app热重载工具
 1. 克隆MLN客户端工程
     ```
+    //外部人员克隆如下git
     git clone https://github.com/momotech/MLN
+
+    //陌陌内部开发克隆如下git
+    git clone https://git.wemomo.com/LuaProject/MomoLua.git
     ```
 2. 运行到手机
 * Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可。    
