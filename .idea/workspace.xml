@@ -3,95 +3,6 @@
   <component name="ChangeListManager">
     <list default="true" id="441578fe-ee2d-47a4-a5a9-d787ace680d0" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-setRepeat-RepeatType-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-setRepeat-RepeatType-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-EditTextViewInputMode-inputMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-EditTextViewInputMode-inputMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-ReturnType-returnMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-ReturnType-returnMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-inputMode-EditTextViewInputMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-inputMode-EditTextViewInputMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-inputMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-inputMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-returnMode-ReturnType.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-returnMode-ReturnType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-returnMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-returnMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-self-inputMode-EditTextViewInputMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-self-inputMode-EditTextViewInputMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-self-returnMode-ReturnType.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-self-returnMode-ReturnType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-self-textAlign-TextAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-self-textAlign-TextAlign.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-textAlign-TextAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-textAlign-TextAlign.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-textAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-textAlign.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setInterpolator-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setInterpolator-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlobalEvent-self-postEvent-string-Map.md" beforeDir="false" afterPath="$PROJECT_DIR$/GlobalEvent-self-postEvent-string-Map.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Http-self-addCachePolicyFilterKey-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/Http-self-addCachePolicyFilterKey-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-contentMode-ContentMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-contentMode-ContentMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-contentMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-contentMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-number-contentMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-number-contentMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-self-contentMode-ContentMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-self-contentMode-ContentMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-self-setCornerImage-string-string-number-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-self-setCornerImage-string-string-number-RectCorner.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-setCornerImage-string-string-number-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-setCornerImage-string-string-number-RectCorner.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-Color-textColor.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-Color-textColor.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-StyleString-styleText.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-StyleString-styleText.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-breakMode-BreakMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-breakMode-BreakMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-breakMode-BreakMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-breakMode-BreakMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-setTextBold.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-setTextBold.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-styleText-StyleString.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-styleText-StyleString.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-textAlign-TextAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-textAlign-TextAlign.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-textColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-textColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-setTextBold.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-setTextBold.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-styleText-StyleString.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-styleText-StyleString.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-styleText.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-styleText.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-textAlign-TextAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-textAlign-TextAlign.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-textAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-textAlign.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-textColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-textColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-textColor.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-textColor.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LinearLayout-LinearLayout-LinearType.md" beforeDir="false" afterPath="$PROJECT_DIR$/LinearLayout-LinearLayout-LinearType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LinearLayout-self-LinearLayout-LinearType.md" beforeDir="false" afterPath="$PROJECT_DIR$/LinearLayout-self-LinearLayout-LinearType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LinearLayout.md" beforeDir="false" afterPath="$PROJECT_DIR$/LinearLayout.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-closeSelf-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-closeSelf-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-gotoAndCloseSelf-string-Map-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-gotoAndCloseSelf-string-Map-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-gotoPage-string-Map-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-gotoPage-string-Map-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-self-closeSelf-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-self-closeSelf-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-self-closeSelfWithCallback-AnimType-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-self-closeSelfWithCallback-AnimType-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-self-gotoAndCloseSelf-string-Map-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-self-gotoAndCloseSelf-string-Map-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-self-gotoPage-string-Map-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-self-gotoPage-string-Map-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NetworkReachability-NetworkState-networkState.md" beforeDir="false" afterPath="$PROJECT_DIR$/NetworkReachability-NetworkState-networkState.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NetworkReachability-networkState.md" beforeDir="false" afterPath="$PROJECT_DIR$/NetworkReachability-networkState.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NetworkReachability-self-setOnNetworkStateChange-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/NetworkReachability-self-setOnNetworkStateChange-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NetworkReachability-setOnNetworkStateChange-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/NetworkReachability-setOnNetworkStateChange-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-point-Point.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-point-Point.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-point.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-point.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-self-point-Point.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-self-point-Point.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-self-size-Size.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-self-size-Size.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-size-Size.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-size-Size.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-size.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-size.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ReturnType.md" beforeDir="false" afterPath="$PROJECT_DIR$/ReturnType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-backgroundColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-backgroundColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-fontColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-fontColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-fontStyle-FontStyle.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-fontStyle-FontStyle.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-self-backgroundColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-self-backgroundColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-self-fontColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-self-fontColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-self-fontStyle-FontStyle.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-self-fontStyle-FontStyle.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-self-setBackgroundColorForRange-Color-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-self-setBackgroundColorForRange-Color-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-self-setFontColorForRange-Color-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-self-setFontColorForRange-Color-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-self-setFontStyleForRange-number-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-self-setFontStyleForRange-number-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-self-underline-UnderlineStyle.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-self-underline-UnderlineStyle.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-setBackgroundColorForRange-Color-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-setBackgroundColorForRange-Color-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-setFontColorForRange-Color-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-setFontColorForRange-Color-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-homeIndicatorHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-homeIndicatorHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-navBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-navBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-number-homeIndicatorHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-number-homeIndicatorHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-number-navBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-number-navBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-number-stateBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-number-stateBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-number-tabBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-number-tabBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-self-switchFullscreen-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-self-switchFullscreen-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-stateBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-stateBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-switchFullscreen-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-switchFullscreen-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-tabBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-tabBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System.md" beforeDir="false" afterPath="$PROJECT_DIR$/System.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-addCornerMask-number-Color-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-addCornerMask-number-Color-RectCorner.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-addCornerMask-number-Color-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-addCornerMask-number-Color-RectCorner.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-setGravity-Gravity.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-setGravity-Gravity.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-setGravity-Gravity.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-setGravity-Gravity.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ViewPager-self-recurrence-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/ViewPager-self-recurrence-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WaterfallNewLayout.md" beforeDir="false" afterPath="$PROJECT_DIR$/WaterfallNewLayout.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -157,7 +68,7 @@
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="110">
-                <caret line="5" lean-forward="true" selection-start-line="5" selection-end-line="5" />
+                <caret line="5" selection-start-line="5" selection-end-line="5" />
               </first_editor>
               <second_editor />
             </state>
@@ -169,7 +80,7 @@
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="88">
-                <caret line="4" lean-forward="true" selection-start-line="4" selection-end-line="4" />
+                <caret line="4" selection-start-line="4" selection-end-line="4" />
               </first_editor>
               <second_editor />
             </state>
@@ -369,7 +280,7 @@
   <component name="ToolWindowManager">
     <frame x="63" y="23" width="1610" height="944" extended-state="0" />
     <layout>
-      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.16645408" />
+      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.1702806" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info id="Image Layers" order="2" />
       <window_info id="Designer" order="3" />
@@ -385,7 +296,7 @@
       <window_info anchor="bottom" id="TODO" order="6" weight="0.3298122" />
       <window_info anchor="bottom" id="LuaCheck" order="7" weight="0.3298122" />
       <window_info anchor="bottom" id="Version Control" order="8" weight="0.3286385" />
-      <window_info anchor="bottom" id="Terminal" order="9" visible="true" weight="0.37793428" />
+      <window_info active="true" anchor="bottom" id="Terminal" order="9" visible="true" weight="0.37793428" />
       <window_info anchor="bottom" id="Event Log" order="10" side_tool="true" />
       <window_info anchor="bottom" id="LuaNative" order="11" weight="0.3298122" />
       <window_info anchor="bottom" id="CodeCoverageSummary" order="12" weight="0.20187794" />
@@ -663,7 +574,7 @@
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="110">
-            <caret line="5" lean-forward="true" selection-start-line="5" selection-end-line="5" />
+            <caret line="5" selection-start-line="5" selection-end-line="5" />
           </first_editor>
           <second_editor />
         </state>
@@ -673,7 +584,7 @@
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="88">
-            <caret line="4" lean-forward="true" selection-start-line="4" selection-end-line="4" />
+            <caret line="4" selection-start-line="4" selection-end-line="4" />
           </first_editor>
           <second_editor />
         </state>

@@ -13,7 +13,7 @@
 	* 2.1. 下载[EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)  
 	* 2.2. 打开安装好的IDEA，在启动页面右下角，点击Configure，然后依次选择Preferences->Plugins->⚙->Install Plugin from Disk，选择下载好的压缩包，重启IDEA。
 3. 在IDEA上安装热重载插件
-	* 3.1. 下载热重载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/LuaNative/MomoLuaNative.zip)，注意是zip包才能正确安装
+	* 3.1. 下载热重载插件[LuaNative](https://s.momocdn.com/w/u/others/custom/20191210/MomoLuaNative.zip)，注意是zip包才能正确安装
 	* 3.2. 同上述2.2步骤，依次选择IDEA->Preferences->Plugins->⚙->Install plugin from disk，选择下载好的压缩包，重启IDEA。</br>
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图.png)
 
