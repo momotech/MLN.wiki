@@ -33,7 +33,7 @@
        2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。    
       Android工程里「例子」和「Demo工程」的lua代码存放路径如下图所示：  
       <p>
-      <img src="https://s.momocdn.com/w/u/others/custom/momo/android_demo111.png" width="450"/>
+      <img src="https://s.momocdn.com/w/u/others/custom/momo/2/android_demo111.png" width="450"/>
       </p>  
  
   2. 运行iOS工程    
