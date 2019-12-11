@@ -103,8 +103,18 @@ MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc] initWithNav
 3. push页面
 ```
 [self presentViewController:vc animated:YES completion:nil];
-```
-4. 运行后设备屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发
+```  
+4. 申请相机权限  
+    1）找到info.plist文件右键->Open As->Source Code，添加相机权限  
+    ```  
+    <key>NSCameraUsageDescription</key>  
+    <string>我要使用摄像机</string>
+    ```  
+    2）选中info.plist文件右键->Open As->Property List，查看相机权限是否添加成功   
+ 
+    <img src = "https://s.momocdn.com/w/u/others/custom/momo/camera.png" width = "700"/>  
+
+5. 运行后设备屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发()
 
 注意：
 * Xcode版本或手机系统版本差异可能运行后出现黑屏现象。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
