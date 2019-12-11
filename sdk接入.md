@@ -12,6 +12,7 @@ android {
 dependencies {  
     implementation 'androidx.appcompat:appcompat:1.1.0+' //引入包的版本需在1.1.0以上  
     implementation "androidx.recyclerview:recyclerview:1.1.0+" //引入包的版本需在1.1.0以上  
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
 
     // 核心库
     implementation "com.immomo.mlncore:core:1.0.0"
