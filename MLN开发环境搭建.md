@@ -28,10 +28,10 @@
 #### 三.下载安装app热重载工具
 1. 克隆MLN客户端工程
     ```
-    //外部人员克隆如下git
+    //外部人员使用如下git地址
     git clone https://github.com/momotech/MLN
 
-    //陌陌内部开发克隆如下git
+    //陌陌内部开发人员使用如下git地址
     git clone https://git.wemomo.com/LuaProject/MomoLua.git
     ```
 2. 运行到手机
