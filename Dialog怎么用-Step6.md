@@ -1,4 +1,7 @@
-#### **使用场景**
+
+完整Demo：[DialogDemo.lua](https://s.momocdn.com/w/u/others/custom/momo/DialogDemo.lua)  
+
+#### **使用场景**    
 当前业务需要弹窗，说起弹窗需要的操作，无非显示弹窗，弹窗消失，弹窗内添加内容，下面就围绕这几个点来介绍Dialog
 
 #### 初始化Dialog
