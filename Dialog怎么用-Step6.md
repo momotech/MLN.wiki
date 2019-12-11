@@ -8,14 +8,15 @@
 
 ```lua
 dialog =  Dialog()
----定义一个view用来填充dialog 填充后的其他区域就是蒙层
-baseView = View():width(MeasurementType.MATCH_PARENT)
-:height(MeasurementType.WRAP_CONTENT)
-:setGravity(Gravity.CENTER)
-:bgColor(Color(255,255,255,1.0))
----设置点击蒙层dialog会消失
-dialog:cancelable(true)
----用baseView填充dialog
+---初始化一个用户填充dialog的线性布局baseView
+baseView = LinearLayout(LinearType.VERTICAL)
+baseView:width(MeasurementType.MATCH_PARENT):height(MeasurementType.WRAP_CONTENT):marginLeft(40):marginRight(40)
+baseView:setGravity(Gravity.CENTER)
+baseView:bgColor(Color(255,255,255,1.0))
+baseView:cornerRadius(7)
+baseView:clipToBounds(true)
+
+---dialog填充
 dialog:setContent(baseView)
 
 ```
@@ -24,37 +25,19 @@ dialog:setContent(baseView)
 #### Dialog方法
 
 ```lua
-local wh = window:height()
-local ww = window:width()
+
 ---将dialog隐藏
 dialog:dialogDisAppear(function()
 print("我隐藏啦，dialog！！！")
 end)
----定义一个view用来点击
-local clickView = View()
-:height(200)
-:width(200)
-:bgColor(Color(25,66,119,1))
-:setGravity(Gravity.CENTER_VERTICAL)
----点击后显示dialog
-clickView:onClick(function()
-dialog:show()
+---点击屏幕显示dialog
+window:onClick(function()
+    dialog:show()
 end)
-window:addView(clickView)
-
----定义一个点击后关闭dialog的view
-cancelView = View():width(50):height(50):bgColor(Color(238,129,182,1))
-:marginLeft(50):marginTop(50)
----点击关闭
-cancelView:onClick(function ()
-dialog:dismiss()
-end)
-baseView:addView(cancelView)
-
 
 ```
 
-上述代码执行后，可发现dialog先被我们隐藏了，我们点击蓝色View后展示dialog，除了baseView的其他区域为蒙层，点击后dialog隐藏。点击红色的cancelView，dialog隐藏。下面是一些dialog的方法
+上述代码执行后，可发现dialog先被我们隐藏了，我们点击屏幕后展示dialog，除了baseView的其他区域为蒙层，再次点击屏幕后dialog隐藏。下面是一些dialog的方法
 
 <table>
 <tr><td> cancelable(boolean bool) </td><td> 点击蒙版是否可取消，默认点击可以取消 </td></tr>
