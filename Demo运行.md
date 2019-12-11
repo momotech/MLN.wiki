@@ -30,7 +30,12 @@
     </p>   
 ⚠️编译过程中可能遇到的问题：  
        1）若遇到`Error:No such property: GradleVersion for class: JetGradlePlugin`报错，请将Android Studio升级到3.5版本。  
-       2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。   
+       2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。    
+      Android工程里「例子」和「Demo工程」的lua代码存放路径如下图所示：  
+      <p>
+      <img src="https://s.momocdn.com/w/u/others/custom/momo/android_demo111.png" width="450"/>
+      </p>  
+ 
   2. 运行iOS工程    
     1）用Xcode打开`MLN-iOS->Example->MLN.xcworkspace`；   
     2）打开位于Example文件夹下的终端，执行pod初始化操作(⚠️CocoaPods版本需要在1.6.0及以上)；  
@@ -39,4 +44,10 @@
         ```     
       
       3）点击运行，安装到手机，运行效果同上述Android运行结果相同，接下来手机端的操作步骤也与上述Android操作步骤相同    
+
+      iOS工程里「例子」和「Demo工程」的lua代码存放路径如下图所示：  
+      <p>
+      <img src="https://s.momocdn.com/w/u/others/custom/momo/ios_demo.png" width="450"/>
+      </p> 
+     
 
