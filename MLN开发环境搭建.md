@@ -20,7 +20,12 @@
 #### 二.下载模板工程
 1. 克隆MLN模板工程
     ```
+    //外部人员使用如下git地址
     git clone https://github.com/momotech/MLN_Toolkit
+    ```
+    ```
+    //陌陌内部开发人员使用如下git地址，权限相关问题请联系陌陌号692997287
+    git clone https://git.wemomo.com/LuaProject/MomoLua.git
     ```
 2. 使用IDEA打开模板工程  
 	启动IDEA-> 找到模版工程中MLNTemplate目录 -> Open打开模板工程(注：是MLNTemplate目录而不是直接打开MLN_Toolkit目录)</br>  
@@ -28,20 +33,16 @@
 #### 三.下载安装app热重载工具
 1. 克隆MLN客户端工程
     ```
-    //外部人员使用如下git地址
     git clone https://github.com/momotech/MLN
-
-    //陌陌内部开发人员使用如下git地址
-    git clone https://git.wemomo.com/LuaProject/MomoLua.git
     ```
 2. 运行到手机
 * Android运行：找到`MLN-Android`目录，在Android Studio中打开运行安装到手机即可。    
     ⚠️安装过程中可能遇到的问题：  
        1）若遇到`Error:No such property: GradleVersion for class: JetGradlePlugin`报错，请将Android Studio升级到3.5版本。  
        2）在Android Studio3.5版本上若遇到gradle不适配问题，请使用工程中推荐gradle 5.1.1版本，gradle plugin使用3.4.0版本，然后点击工具栏中的`Sync Project With Gradle Files`即可。
-    
-* iOS运行：找到`MLN-iOS/Example/MLN.xcworkspace`目录，在Xcode中打开运行安装到手机即可。
 
+* iOS运行：找到`MLN-iOS/Example/MLN.xcworkspace`目录，在Xcode中打开运行安装到手机即可。  
+    ⚠️安装过程中遇到问题可前往[Demo运行](https://github.com/momotech/MLN/wiki/Demo运行)查看。
 #### 四.热重载方式进行开发     
     
     在第一步中，我们已经安装了LuaNative插件，现在可以正式开始使用热重载方式进行开发了  
