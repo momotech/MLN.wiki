@@ -65,5 +65,5 @@
 6. 修改一下index.lua中的内容，看一下有没有实时进行更新吧！  
 
 更多热重载问题请前往[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)
-#### 五.MoMoKit代码提示工具
-下载[MoMoKit.zip](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MoMoKit文件夹复制到工程根目录下，代码提示功能即可使用。
+#### 五.MomoKit代码提示工具
+下载[MomoKit.zip](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MomoKit文件夹复制到工程根目录下，代码提示功能即可使用。
