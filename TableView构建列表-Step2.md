@@ -126,7 +126,8 @@ local function initAdapter()
                                   :height(MeasurementType.WRAP_CONTENT)
                                   :setGravity(Gravity.CENTER);
         cell.iv = ImageView():width(60):height(60)
-                             :cornerRadius(45)
+                             :cornerRadius(45) 
+                             :contentMode(ContentMode.SCALE_TO_FILL)
                              :setGravity(Gravity.CENTER);
         cell.rowContainer:addView(cell.iv);
 
@@ -281,11 +282,11 @@ desc = "Pear"
 },
 {
 theme = 201,
-img_url = "http://img.momocdn.com/album/4F/CF/4FCFA0D2-95E8-3C09-3760-142E6916CA1B20170701_S.jpg"
+img_url = "http://img0.imgtn.bdimg.com/it/u=383546810,2079334210&fm=26&gp=0.jpg"
 },
 {
 theme = 201,
-img_url = "http://img.momocdn.com/album/4F/CF/4FCFA0D2-95E8-3C09-3760-142E6916CA1B20170701_S.jpg"
+img_url = "http://img0.imgtn.bdimg.com/it/u=383546810,2079334210&fm=26&gp=0.jpg"
 },
 {
 theme = 101,
@@ -293,7 +294,7 @@ desc = "Orange"
 },
 {
 theme = 201,
-img_url = "http://img.momocdn.com/album/4F/CF/4FCFA0D2-95E8-3C09-3760-142E6916CA1B20170701_S.jpg"
+img_url = "http://img0.imgtn.bdimg.com/it/u=383546810,2079334210&fm=26&gp=0.jpg"
 }
 }
 ```
