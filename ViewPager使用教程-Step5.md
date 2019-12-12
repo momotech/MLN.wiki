@@ -1,3 +1,5 @@
+完整Demo：[ViewPagerDemo.lua](https://s.momocdn.com/w/u/others/custom/momo/ViewPagerDemo.lua)
+
 ### **使用场景**
 1.自动滚动显示信息模块。
 
