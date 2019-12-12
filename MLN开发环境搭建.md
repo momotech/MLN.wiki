@@ -24,7 +24,7 @@
     git clone https://github.com/momotech/MLN_Toolkit
     ```
     ```
-    //陌陌内部开发人员使用如下git地址，权限相关问题请联系陌陌号692997287
+    //陌陌内部开发人员使用如下git地址，权限相关问题请联系陌陌号125627252
     git clone https://git.wemomo.com/LuaProject/MomoLua.git
     ```
 2. 使用IDEA打开模板工程  
