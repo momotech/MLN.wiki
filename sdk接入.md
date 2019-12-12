@@ -51,7 +51,7 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 ```
 FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
-instance = new MLSInstance(this);
+instance = new MLSInstance(this, true, true);
 instance.setContainer(frameLayout);
 InitData initData = new InitData("file://android_asset/demo.lua"); //MLSBundleUtils.parseFromBundle(bundle);MLSBundleUtils.createBundle(url)
 instance.setData(initData);
