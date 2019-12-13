@@ -4,11 +4,12 @@ clipToBounds的含义：子View是否在父View的边界内进行绘制，如果
 
 ⚠️注意事项：  
 * iOS端为了提升性能，clipToBounds默认为false，Android端clipToBounds默认为true(LinearLayout作为父视图的父视图除外)；    
-* Android端父视图会遍历子视图，让所有子视图都统一clipToBounds，ios端则不会；   
-* 如果LinearLayout和View有共同的父视图，则View:clipToBounds(false)后，LinearLayout也不会切割其子视图；      
-* 如果父View设置了圆角，iOS端提供了CornerManager方法来强制切割子View。  
+* Android端父视图会遍历子视图，让所有子视图都统一clipToBounds，ios端则不会；         
+* 如果父View设置了圆角，iOS端提供了CornerManager方法来强制切割子View；    
+* LinearLayout作为父视图，不切割其子视图的子视图；     
+* 如果LinearLayout和View有共同的父视图，则View:clipToBounds(false)后，LinearLayout也不会切割其子视图； 
 
-下面对于上述四个注意事项举例说明。  
+下面对于上述五个注意事项举例说明。  
 
 ### 1. Android端默认切割，iOS端默认不切割(最里边一层父视图为非LinearLayout)        
 子视图为subView1，subView1的父视图为fatherView1，fatherView1的父视图为fatherView(fatherView为非LinearLayout)，示例代码如下：    
