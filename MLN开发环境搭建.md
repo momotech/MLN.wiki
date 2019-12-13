@@ -8,7 +8,7 @@
 4.热重载方式进行开发 
 ```
 #### 一.安装IDE
-1. 下载IDEA(推荐使用2019.1版本或是2018.3版本，2019.3版本可能会出现热重载插件无法连接Android手机的现象)，[IDEA下载地址](http://www.jetbrains.com/idea/download/#section=mac)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。
+1. 下载IDEA(推荐使用2019.1版本或是2018.3版本，2019.3版本可能会出现热重载插件无法连接Android手机的现象)，[IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。
 2. 在IDEA上安装Lua插件  
 	* 2.1. 下载[EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)  
 	* 2.2. 打开安装好的IDEA，在启动页面右下角，点击Configure，然后依次选择Preferences->Plugins->⚙->Install Plugin from Disk，选择下载好的压缩包，重启IDEA。
