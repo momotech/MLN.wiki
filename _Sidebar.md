@@ -7,6 +7,7 @@
 * [教你构建瀑布流-Step4](https://github.com/momotech/MLN/wiki/教你构建瀑布流-Step4)
 * [ViewPager使用教程-Step5](https://github.com/momotech/MLN/wiki/ViewPager使用教程-Step5)
 * [Dialog怎么用-Step6](https://github.com/momotech/MLN/wiki/Dialog怎么用-Step6)
+* [关于View的clipToBounds方法的注意事项](https://github.com/momotech/MLN/wiki/%E5%85%B3%E4%BA%8EView%E7%9A%84clipToBounds%E6%96%B9%E6%B3%95%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 
 ## MLN进阶
 
