@@ -104,7 +104,6 @@
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-addView-View)
  添加子视图
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 
 #### [a_setIncludeFontPadding](https://github.com/momotech/MLN/wiki/Label-self-a_setIncludeFontPadding-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否在文字上面和下面添加一点额外的padding

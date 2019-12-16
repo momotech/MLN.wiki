@@ -2,297 +2,31 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="441578fe-ee2d-47a4-a5a9-d787ace680d0" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Alert-self-dismiss.md" beforeDir="false" afterPath="$PROJECT_DIR$/Alert-self-dismiss.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Alert.md" beforeDir="false" afterPath="$PROJECT_DIR$/Alert.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AlertDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/AlertDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animation-setInterpolator-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animation-setInterpolator-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animation-setRepeat-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animation-setRepeat-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AnimationDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/AnimationDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AnimationZoneDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/AnimationZoneDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-boolean-isRunning.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-boolean-isRunning.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-cancel.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-cancel.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-clone.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-clone.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setCancelCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setCancelCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setDelay-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setDelay-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setDuration-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setDuration-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setEndCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setEndCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setOnAnimationUpdateCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setOnAnimationUpdateCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setRepeat-RepeatType-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setRepeat-RepeatType-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setRepeatCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setRepeatCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setStartCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setStartCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-setStopCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-setStopCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-start.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-start.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-self-stop.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-self-stop.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator-setRepeat-RepeatType-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator-setRepeat-RepeatType-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Animator.md" beforeDir="false" afterPath="$PROJECT_DIR$/Animator.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AnimatorDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/AnimatorDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Application-self-setBackground2ForegroundCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Application-self-setBackground2ForegroundCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Application-self-setForeground2BackgroundCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/Application-self-setForeground2BackgroundCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Application.md" beforeDir="false" afterPath="$PROJECT_DIR$/Application.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-array-copyArray.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-array-copyArray.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-boolean-contains-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-boolean-contains-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-boolean-contains-Map.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-boolean-contains-Map.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-boolean-contains-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-boolean-contains-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-boolean-contains-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-boolean-contains-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-exchange-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-exchange-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-insertObjects-number-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-insertObjects-number-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-removeObject-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-removeObject-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-removeObject-Map.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-removeObject-Map.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-removeObject-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-removeObject-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-removeObject-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-removeObject-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-removeObjects-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-removeObjects-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-removeObjectsAtRange-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-removeObjectsAtRange-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-replace-number-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-replace-number-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-replace-number-Map.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-replace-number-Map.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-replace-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-replace-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-replace-number-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-replace-number-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-replaceObjects-number-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-replaceObjects-number-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array-self-subArray-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array-self-subArray-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView-Array-visibleCells.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView-Array-visibleCells.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView-Point-contentOffset.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView-Point-contentOffset.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView-self-contentOffset-Point.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView-self-contentOffset-Point.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView-self-deleteRow-number-number-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView-self-deleteRow-number-number-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView-self-deleteRowsAtSection-number-number-number-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView-self-deleteRowsAtSection-number-number-number-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView-self-insertRow-number-number-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView-self-insertRow-number-number-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView-table-cellWithSectionRow-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView-table-cellWithSectionRow-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionView.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewAutoFitAdapter-self-CollectionViewAutoFitAdapter.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewAutoFitAdapter-self-CollectionViewAutoFitAdapter.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewAutoFitAdapter-self-sizeForCell-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewAutoFitAdapter-self-sizeForCell-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewAutoFitAdapter-self-sizeForCellByReuseId-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewAutoFitAdapter-self-sizeForCellByReuseId-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewAutoFitAdapter.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewAutoFitAdapter.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayout-number-itemSpacing.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayout-number-itemSpacing.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayout-number-lineSpacing.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayout-number-lineSpacing.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayout-number-spanCount.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayout-number-spanCount.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayout-self-itemSpacing-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayout-self-itemSpacing-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayout-self-layoutInset-number-number-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayout-self-layoutInset-number-number-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayout-self-lineSpacing-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayout-self-lineSpacing-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayout.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayout.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CollectionViewGridLayoutDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/CollectionViewGridLayoutDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ContentMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/ContentMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DialogDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/DialogDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-addView-View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-inputMode-EditTextViewInputMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-inputMode-EditTextViewInputMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-inputMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-inputMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-returnMode-ReturnType.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-returnMode-ReturnType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-returnMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-returnMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-self-dismissKeyboard.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-self-dismissKeyboard.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-self-showKeyboard.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-self-showKeyboard.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-self-singleLine-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-self-singleLine-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextView-textAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-textAlign.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EditTextView-self-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView-self-addView-View.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/EditTextView.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextViewDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextViewDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-Map-getFileInfo-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-Map-getFileInfo-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-fileMd5-asyncMd5File-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-fileMd5-asyncMd5File-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-fileMd5-syncMd5File-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-fileMd5-syncMd5File-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-self-asyncCopyFile-string-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-self-asyncCopyFile-string-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-self-asyncCreateDirs-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-self-asyncCreateDirs-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-self-asyncCreateFile-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-self-asyncCreateFile-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-self-asyncDelete-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-self-asyncDelete-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-self-asyncGetFileList-string-boolean-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-self-asyncGetFileList-string-boolean-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-self-asyncMoveFile-string-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-self-asyncMoveFile-string-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File-self-getStorageDir.md" beforeDir="false" afterPath="$PROJECT_DIR$/File-self-getStorageDir.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/File.md" beforeDir="false" afterPath="$PROJECT_DIR$/File.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FileDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/FileDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-FrameAnimation.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-FrameAnimation.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-needAutoreverseRepeat.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-needAutoreverseRepeat.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-needRepeat.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-needRepeat.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-repeatCount-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-repeatCount-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setAlpha-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setAlpha-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setAlphaTo-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setAlphaTo-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setBgColor-Color-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setBgColor-Color-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setBgColorTo-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setBgColorTo-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setDelay-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setDelay-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setEndCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setEndCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setInterpolator-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setInterpolator-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setScaleHeight-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setScaleHeight-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setScaleHeightTo-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setScaleHeightTo-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setScaleWidth-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setScaleWidth-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setScaleWidthTo-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setScaleWidthTo-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setTranslateX-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setTranslateX-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setTranslateXTo-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setTranslateXTo-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setTranslateY-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setTranslateY-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-setTranslateYTo-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-setTranslateYTo-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation-self-start-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation-self-start-View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimation.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimation.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FrameAnimationDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/FrameAnimationDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GlobalEventDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/GlobalEventDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Http-addCachePolicyFilterKey-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/Http-addCachePolicyFilterKey-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/HttpDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/HttpDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageButton-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageButton-addView-View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageButtonDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageButtonDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-addView-View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-contentMode-ContentMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-contentMode-ContentMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-contentMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-contentMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-self-blurImage-number-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-self-blurImage-number-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-self-setCornerImage-string-string-number-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-self-setCornerImage-string-string-number-RectCorner.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-self-setImageWithCallback-string-string-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-self-setImageWithCallback-string-string-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-self-setNineImage-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-self-setNineImage-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView-setCornerImage-string-string-number-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-setCornerImage-string-string-number-RectCorner.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Gravity.md" beforeDir="false" afterPath="$PROJECT_DIR$/Gravity.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImageButton-self-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageButton-self-addView-View.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImageButton.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageButton.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImageView-self-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView-self-addView-View.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ImageView.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-addView-View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-breakMode.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-breakMode.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-a_setIncludeFontPadding-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-a_setIncludeFontPadding-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-addTapTexts-Array-function-Color-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-addTapTexts-Array-function-Color-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-setLineSpacing-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-setLineSpacing-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-self-textColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-textColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-setTextBold.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-setTextBold.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-styleText-StyleString.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-styleText-StyleString.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-styleText.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-styleText.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-textAlign.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-textAlign.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-textColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-textColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Label-textColor.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-textColor.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Label-self-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label-self-addView-View.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Label.md" beforeDir="false" afterPath="$PROJECT_DIR$/Label.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LabelDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/LabelDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LinearLayout-LinearLayout-LinearType.md" beforeDir="false" afterPath="$PROJECT_DIR$/LinearLayout-LinearLayout-LinearType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LinearLayoutDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/LinearLayoutDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LoadingDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/LoadingDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Map-self-removeObjects-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/Map-self-removeObjects-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Map.md" beforeDir="false" afterPath="$PROJECT_DIR$/Map.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-closeSelf-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-closeSelf-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-gotoAndCloseSelf-string-Map-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-gotoAndCloseSelf-string-Map-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Navigator-gotoPage-string-Map-AnimType.md" beforeDir="false" afterPath="$PROJECT_DIR$/Navigator-gotoPage-string-Map-AnimType.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NetworkReachability-networkState.md" beforeDir="false" afterPath="$PROJECT_DIR$/NetworkReachability-networkState.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NetworkReachability-setOnNetworkStateChange-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/NetworkReachability-setOnNetworkStateChange-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PreferenceUtilsDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/PreferenceUtilsDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-number-height.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-number-height.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-point.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-point.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-self-point-Point.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-self-point-Point.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect-size.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect-size.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Rect.md" beforeDir="false" afterPath="$PROJECT_DIR$/Rect.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ScrollView-float-a_flingSpeed-float.md" beforeDir="false" afterPath="$PROJECT_DIR$/ScrollView-float-a_flingSpeed-float.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ScrollView.md" beforeDir="false" afterPath="$PROJECT_DIR$/ScrollView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ScrollViewDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ScrollViewDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil-Array-jsonToArray-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil-Array-jsonToArray-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil-MD5值-md5-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil-MD5值-md5-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil-Map-jsonToMap-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil-Map-jsonToMap-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil-Size-sizeWithContentFontNameSize-string-string-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil-Size-sizeWithContentFontNameSize-string-string-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil-Size-sizeWithContentFontSize-string-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil-Size-sizeWithContentFontSize-string-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil-string-arrayToJSON-Array.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil-string-arrayToJSON-Array.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil-string-mapToJSON-Map.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil-string-mapToJSON-Map.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringUtil.md" beforeDir="false" afterPath="$PROJECT_DIR$/StringUtil.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-backgroundColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-backgroundColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-boolean-showAsImage-SizeDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-boolean-showAsImage-SizeDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-fontColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-fontColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-fontStyle-FontStyle.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-fontStyle-FontStyle.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-setBackgroundColorForRange-Color-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-setBackgroundColorForRange-Color-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-setFontColorForRange-Color-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-setFontColorForRange-Color-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-setFontStyleForRange-number-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-setFontStyleForRange-number-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-setUnderlineForRange-UnderlineStyle-number-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-setUnderlineForRange-UnderlineStyle-number-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-showAsImage-Size.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-showAsImage-Size.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-showAsImage-SizeDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-showAsImage-SizeDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StyleString-underline-UnderlineStyle.md" beforeDir="false" afterPath="$PROJECT_DIR$/StyleString-underline-UnderlineStyle.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Switch-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/Switch-addView-View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SwitchDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/SwitchDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-homeIndicatorHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-homeIndicatorHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-navBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-navBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-number-getBright.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-number-getBright.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-number-tabBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-number-tabBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-self-changeBright-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-self-changeBright-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-stateBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-stateBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-switchFullscreen-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-switchFullscreen-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System-tabBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-tabBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/System.md" beforeDir="false" afterPath="$PROJECT_DIR$/System.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SystemDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/SystemDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentAlignment.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentAlignment.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentView-self-changeRedDotStatusAtIndex-number-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentView-self-changeRedDotStatusAtIndex-number-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentView-self-indicatorColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentView-self-indicatorColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentView-self-selectedColor-Color.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentView-self-selectedColor-Color.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentView-self-setAlignment-TabSegmentAlignment.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentView-self-setAlignment-TabSegmentAlignment.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentView-self-setItemTabClickListener-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentView-self-setItemTabClickListener-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentView-self-setTabSpacing-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentView-self-setTabSpacing-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentView.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegmentViewDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegmentViewDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TableView-Point-contentOffset.md" beforeDir="false" afterPath="$PROJECT_DIR$/TableView-Point-contentOffset.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TableView-self-contentOffset-Point.md" beforeDir="false" afterPath="$PROJECT_DIR$/TableView-self-contentOffset-Point.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TableView.md" beforeDir="false" afterPath="$PROJECT_DIR$/TableView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TableViewDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/TableViewDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Timer-self-resumeDelay.md" beforeDir="false" afterPath="$PROJECT_DIR$/Timer-self-resumeDelay.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Timer.md" beforeDir="false" afterPath="$PROJECT_DIR$/Timer.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TimerDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/TimerDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ToastDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ToastDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-View-superview.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-View-superview.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-addCornerMask-number-Color-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-addCornerMask-number-Color-RectCorner.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-addView-View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-boolean-gone.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-boolean-gone.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-boolean-goneDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-boolean-goneDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-gone-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-gone-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-gone-booleanDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-gone-booleanDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-gone.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-gone.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-goneDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-goneDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-insertView-View-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-insertView-View-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-marginBottom-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-marginBottom-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-marginBottom.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-marginBottom.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-marginRight-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-marginRight-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-marginRight.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-marginRight.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Switch-self-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/Switch-self-addView-View.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Switch.md" beforeDir="false" afterPath="$PROJECT_DIR$/Switch.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/View-number-marginBottom.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-number-marginBottom.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-number-marginTop.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-number-marginTop.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/View-number-marginRight.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-number-marginRight.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/View-number-priority.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-number-priority.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-priority-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-priority-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-priority.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-priority.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-requestLayout.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-requestLayout.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-requestLayoutDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-requestLayoutDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-addCornerMask-number-Color-RectCorner.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-addCornerMask-number-Color-RectCorner.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-addShadow-Color-Size-number-number-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-addShadow-Color-Size-number-number-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-bgImage-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-bgImage-string.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-clearAnimation.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-clearAnimation.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-gone-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-gone-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-gone-booleanDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-gone-booleanDemo.lua.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/View-self-addView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-addView-View.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/View-self-insertView-View-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-insertView-View-number.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/View-self-marginBottom-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-marginBottom-number.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/View-self-marginRight-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-marginRight-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-marginTop-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-marginTop-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-onDetachedView-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-onDetachedView-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-openRipple-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-openRipple-boolean.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/View-self-priority-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-priority-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-requestLayout.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-requestLayout.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-requestLayoutDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-requestLayoutDemo.lua.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/View-self-setGravity-Gravity.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-setGravity-Gravity.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-setMaxHeight-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-setMaxHeight-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-setMaxWidth-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-setMaxWidth-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-setMinHeight-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-setMinHeight-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-setMinWidth-number.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-setMinWidth-number.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-setShadow-Size-float-float.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-setShadow-Size-float-float.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-startAnimation-canvas.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-startAnimation-canvas.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchBegin-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchBegin-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchBeginExtension-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchBeginExtension-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchCancel-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchCancel-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchCancelExtension-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchCancelExtension-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchEnd-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchEnd-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchEndExtension-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchEndExtension-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchMove-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchMove-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-touchMoveExtension-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-touchMoveExtension-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-self-transform-number-boolean.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-self-transform-number-boolean.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-setGravity-Gravity.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-setGravity-Gravity.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/View-string-snapshot-string.md" beforeDir="false" afterPath="$PROJECT_DIR$/View-string-snapshot-string.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/View.md" beforeDir="false" afterPath="$PROJECT_DIR$/View.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ViewDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ViewDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ViewPager-self-onChangeSelected-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/ViewPager-self-onChangeSelected-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ViewPager-self-setTabScrollingListener-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/ViewPager-self-setTabScrollingListener-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ViewPager.md" beforeDir="false" afterPath="$PROJECT_DIR$/ViewPager.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ViewPagerDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ViewPagerDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WaterfallNewLayout.md" beforeDir="false" afterPath="$PROJECT_DIR$/WaterfallNewLayout.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WaterfallView-Array-visibleCells.md" beforeDir="false" afterPath="$PROJECT_DIR$/WaterfallView-Array-visibleCells.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WaterfallView-self-addHeaderView-View.md" beforeDir="false" afterPath="$PROJECT_DIR$/WaterfallView-self-addHeaderView-View.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WaterfallView-self-removeHeaderView.md" beforeDir="false" afterPath="$PROJECT_DIR$/WaterfallView-self-removeHeaderView.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WaterfallView.md" beforeDir="false" afterPath="$PROJECT_DIR$/WaterfallView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WaterfallViewDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/WaterfallViewDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-backKeyPressed-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-backKeyPressed-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-backKeyPressed-functionDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-backKeyPressed-functionDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-number-homeBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-number-homeBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-number-navBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-number-navBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-number-statusBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-number-statusBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-number-tabBarHeight.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-number-tabBarHeight.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-self-backKeyPressed-functionDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-self-backKeyPressed-functionDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-self-i_keyBoardFrameChangeCallback-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-self-i_keyBoardFrameChangeCallback-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-self-viewAppear-functionDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-self-viewAppear-functionDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-self-viewDisappear-functionDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-self-viewDisappear-functionDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-viewAppear-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-viewAppear-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-viewAppear-functionDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-viewAppear-functionDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-viewDisappear-function.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-viewDisappear-function.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window-viewDisappear-functionDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/window-viewDisappear-functionDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/window.md" beforeDir="false" afterPath="$PROJECT_DIR$/window.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windowDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/windowDemo.lua.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -317,12 +51,12 @@
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="true">
+      <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/MLN开发环境搭建.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="FIRST">
-              <first_editor relative-caret-position="405">
-                <caret line="21" column="7" selection-start-line="21" selection-start-column="7" selection-end-line="21" selection-end-column="7" />
+              <first_editor relative-caret-position="273">
+                <caret line="16" column="87" selection-start-line="16" selection-start-column="87" selection-end-line="16" selection-end-column="87" />
               </first_editor>
               <second_editor />
             </state>
@@ -339,12 +73,22 @@
           </provider>
         </entry>
       </file>
+      <file pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/Alert.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="132">
+                <caret line="6" lean-forward="true" selection-start-line="6" selection-end-line="6" />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
     </leaf>
   </component>
   <component name="FindInProjectRecents">
     <findStrings>
-      <find>/wiki</find>
-      <find>moji.wemomo.com</find>
       <find>热更新</find>
       <find>热重载</find>
       <find>消失</find>
@@ -373,6 +117,8 @@
       <find>idea</find>
       <find>IDEa</find>
       <find>版本</find>
+      <find>](</find>
+      <find>](../</find>
     </findStrings>
     <replaceStrings>
       <replace>https://github.com/momotech/MLN/wiki/</replace>
@@ -407,8 +153,6 @@
   <component name="IdeDocumentHistory">
     <option name="CHANGED_PATHS">
       <list>
-        <option value="$PROJECT_DIR$/视图.md" />
-        <option value="$PROJECT_DIR$/View.md" />
         <option value="$PROJECT_DIR$/_Sidebar.md" />
         <option value="$PROJECT_DIR$/数据.md" />
         <option value="$PROJECT_DIR$/动画.md" />
@@ -453,11 +197,18 @@
         <option value="$PROJECT_DIR$/StyleString-self-fontStyle-FontStyle.md" />
         <option value="$PROJECT_DIR$/StyleString-self-setBackgroundColorForRange-Color-number-number.md" />
         <option value="$PROJECT_DIR$/NetworkReachability-NetworkState-networkState.md" />
+        <option value="$PROJECT_DIR$/ImageView-addView-View.md" />
+        <option value="$PROJECT_DIR$/Label-addView-View.md" />
+        <option value="$PROJECT_DIR$/Switch-addView-View.md" />
+        <option value="$PROJECT_DIR$/View-addView-View.md" />
+        <option value="$PROJECT_DIR$/View-insertView-View-number.md" />
+        <option value="$PROJECT_DIR$/EditTextView-addView-View.md" />
+        <option value="$PROJECT_DIR$/ImageButton-addView-View.md" />
       </list>
     </option>
   </component>
   <component name="ProjectFrameBounds">
-    <option name="x" value="63" />
+    <option name="x" value="82" />
     <option name="y" value="23" />
     <option name="width" value="1610" />
     <option name="height" value="944" />
@@ -542,7 +293,7 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="63" y="23" width="1610" height="944" extended-state="0" />
+    <frame x="82" y="23" width="1610" height="944" extended-state="0" />
     <editor active="true" />
     <layout>
       <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.17602041" />
@@ -664,16 +415,6 @@
         <state split_layout="FIRST">
           <first_editor relative-caret-position="308">
             <caret line="14" column="69" selection-start-line="14" selection-start-column="69" selection-end-line="14" selection-end-column="69" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/Alert.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="132">
-            <caret line="6" lean-forward="true" selection-start-line="6" selection-end-line="6" />
           </first_editor>
           <second_editor />
         </state>
@@ -867,6 +608,16 @@
         </state>
       </provider>
     </entry>
+    <entry file="file://$PROJECT_DIR$/MLN开发环境搭建.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="273">
+            <caret line="16" column="87" selection-start-line="16" selection-start-column="87" selection-end-line="16" selection-end-column="87" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
     <entry file="file://$PROJECT_DIR$/FontStyle.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
@@ -875,11 +626,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/MLN开发环境搭建.md">
+    <entry file="file://$PROJECT_DIR$/Alert.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="FIRST">
-          <first_editor relative-caret-position="405">
-            <caret line="21" column="7" selection-start-line="21" selection-start-column="7" selection-end-line="21" selection-end-column="7" />
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="132">
+            <caret line="6" lean-forward="true" selection-start-line="6" selection-end-line="6" />
           </first_editor>
           <second_editor />
         </state>

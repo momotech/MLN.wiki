@@ -23,7 +23,6 @@
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/Switch-self-addView-View)
  添加子视图
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 
 #### [setThumbColor](https://github.com/momotech/MLN/wiki/Switch-self-setThumbColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置圆点颜色

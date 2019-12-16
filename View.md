@@ -92,11 +92,9 @@
 
 #### [addView](https://github.com/momotech/MLN/wiki/View-self-addView-View)([View](https://github.com/momotech/MLN/wiki/View) a)
  添加子视图
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 
 #### [insertView](https://github.com/momotech/MLN/wiki/View-self-insertView-View-number)([View](https://github.com/momotech/MLN/wiki/View) a, number b)
  将视图插入到当前视图的某一个层级
-⚠️  local修饰的子视图在iOS会被不定时释放,具体参考[UI组件消失问题](../docs/UI组件消失问题)
 
 #### [removeFromSuper](https://github.com/momotech/MLN/wiki/View-self-removeFromSuper)()
  从父视图中移除自身

@@ -15,11 +15,11 @@
 # API
 #### ~~addHeaderView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/WaterfallView-self-addHeaderView-View)
  添加瀑布流布局的header
-⚠️  header需要业务设置好尺寸，添加后不会有任何约束处理，此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](../api/WaterfallAdapter)
+⚠️  header需要业务设置好尺寸，添加后不会有任何约束处理，此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](WaterfallAdapter)
 
 #### ~~removeHeaderView()~~ [❌](https://github.com/momotech/MLN/wiki/WaterfallView-self-removeHeaderView)
  移除已经添加的header视图
-⚠️  此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](../api/WaterfallAdapter)
+⚠️  此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](WaterfallAdapter)
 
 #### [useAllSpanForLoading](https://github.com/momotech/MLN/wiki/WaterfallView-self-useAllSpanForLoading-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置数据加载指示器是否占用一行，默认不占用
