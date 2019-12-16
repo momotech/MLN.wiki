@@ -3,4 +3,3 @@
 
 - @param a string obj:待转换的字符串
 - @return 转换后的MD5值
-- @version  1.3.3

@@ -3,4 +3,3 @@
 
 - @param aString string 检查的string类型对象
 - @return 返回是否包含指定对象
-- @version  1.0.1

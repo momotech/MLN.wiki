@@ -1,7 +1,7 @@
 title: AnimationDemo.lua
 comments: false
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 ```lua
 -- 示例：TransX
 local baseView =  Label():text("TransX"):textColor(Color(0,0,0,1))

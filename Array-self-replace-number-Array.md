@@ -3,4 +3,3 @@
 
 - @param index number 被替换元素索引
 - @param newArray Array 用来替换的Array类型元素
-- @version  1.2.0

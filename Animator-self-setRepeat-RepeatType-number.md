@@ -3,4 +3,3 @@
 
 - @param type RepeatType 重复模式，参考[RepeatType](RepeatType)，默认不重复
 - @param count number 重复次数，默认不重复（0)，小于零时为无限次
-- @version  未确定

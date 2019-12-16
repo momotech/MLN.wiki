@@ -1,10 +1,9 @@
 # 简介
-设置动画取消的回调
+设置动画更新的回调
 
-- @param callback function 动画取消的回调,格式为：
+- @param callback function 动画更新的回调,格式为：
 ```
 function(number percentage)
 	--- percentage 当前占动画总执行时长的百分比
 end```
 
-- @version  未确定

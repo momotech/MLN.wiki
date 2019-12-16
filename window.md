@@ -45,7 +45,6 @@ window的生命周期方法调用顺序为：
 #### [i_keyBoardFrameChangeCallback](https://github.com/momotech/MLN/wiki/window-self-i_keyBoardFrameChangeCallback-function)(function a)
  键盘frame改变回调
 ⚠️  ios支持，android空实现
-@version  1.4.1
 
 #### [setPageColor](https://github.com/momotech/MLN/wiki/window-self-setPageColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置window的背景颜色
@@ -53,21 +52,17 @@ window的生命周期方法调用顺序为：
 #### [statusBarHeight](https://github.com/momotech/MLN/wiki/window-number-statusBarHeight)()
  获取电池栏（状态栏）高度
 ⚠️  建议在非全屏，即展示状态栏的情况下使用，否则会返回0
-@version  1.1.5
 
 #### [navBarHeight](https://github.com/momotech/MLN/wiki/window-number-navBarHeight)()
  获取导航条高度
-@version  1.1.5
 
 #### [tabBarHeight](https://github.com/momotech/MLN/wiki/window-number-tabBarHeight)()
  获取tab bar高度
 ⚠️  在Android和iOS两端是不一样的
-@version  1.1.5
 
 #### [homeBarHeight](https://github.com/momotech/MLN/wiki/window-number-homeBarHeight)()
  获取home虚拟按键高度
 ⚠️  建议在非全屏，即有虚拟按键时，使用该方法最为准确
-@version  1.1.5
 
 #### [backKeyPressed](https://github.com/momotech/MLN/wiki/window-self-backKeyPressed-function)(function a)
  设置返回键监听方法

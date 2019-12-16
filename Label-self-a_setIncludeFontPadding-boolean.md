@@ -3,4 +3,3 @@
 
 - @param a boolean 默认为false
 ⚠️  仅android有效，ios空实现
-- @version  SDK>=1.4.1

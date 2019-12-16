@@ -6,4 +6,3 @@
  cell: 视图cell 
  section&row:cell的section以及row
 ⚠️  该方法在CollectionViewAutoFitAdapter中禁止使用
-- @version  1.1.6

@@ -1,7 +1,7 @@
 title: AnimationZone
 comments: false
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 ```lua
 local screenSize = System:screenSize()
 local screen_w = screenSize:width()

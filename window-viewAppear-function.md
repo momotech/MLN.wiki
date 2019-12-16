@@ -13,6 +13,6 @@ comments: false
 - @note  建议写在lua代码的最后，这样所有的调用方法都已加载
 
 # 示例程序
-[window-viewAppear-functionDemo](window-viewAppear-functionDemo.lua)
+[window-viewAppear-functionDemo](window-viewAppear-functionDemo.lua.html)
 <div style="width: 200px; margin: auto">![window-viewAppear-functionDemo](/pictures/window-viewAppear-functionDemo.png)</div>
 

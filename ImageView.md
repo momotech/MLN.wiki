@@ -46,21 +46,17 @@
 #### [setCornerImage](https://github.com/momotech/MLN/wiki/ImageView-self-setCornerImage-string-string-number-RectCorner)(string a, string b, number c, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) d)
  设置图片及占位图，并且切割圆角
 ⚠️  用于改善图片圆角切割带来的性能问题，多图片圆角推荐使用
-@version  1.1.0
 
 #### [setImageWithCallback](https://github.com/momotech/MLN/wiki/ImageView-self-setImageWithCallback-string-string-function)(string a, string b, function c)
  设置图片、占位图及回调
-@version  1.2.4
 
 #### [setNineImage](https://github.com/momotech/MLN/wiki/ImageView-self-setNineImage-string)(string a)
  加载.9图
 ⚠️  Android为drawable目录下相对路径，无后缀，iOS需要使用带.9名称后缀图片
-@version  1.2.3
 
 #### [blurImage](https://github.com/momotech/MLN/wiki/ImageView-self-blurImage-number-boolean)(number a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  设置ImageView高斯模糊效果
 ⚠️  iOS下为全ImageView模糊，提高效率，故需要ImageView设置填充模式
-@version  sdkVersion >= 1.2.4 支持第一个参数, 第2个参数 sdkVersion >= 1.5.0 可用
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/ImageView-self-addView-View)
  添加子视图

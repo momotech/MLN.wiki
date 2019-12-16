@@ -3,4 +3,3 @@
 
 - @param a number from:动画起始y值
 - @param b number to:动画结束y值
-- @version  1.1.2

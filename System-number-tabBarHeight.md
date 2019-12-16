@@ -2,4 +2,4 @@
 获取tabBar高度
 
 - @return 返回tabBar高度
-⚠️  废弃，使用[window](windowl)中相关接口
+⚠️  废弃，使用[window](window)中相关接口

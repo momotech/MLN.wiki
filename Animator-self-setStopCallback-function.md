@@ -7,4 +7,3 @@ function()
 	--- do something
 end```
 
-- @version  未确定

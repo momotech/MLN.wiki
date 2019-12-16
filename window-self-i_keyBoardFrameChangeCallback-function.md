@@ -9,4 +9,3 @@
  	 ---newHeight:变化后键盘高度 
  end ```
 ⚠️  ios支持，android空实现
-- @version  1.4.1

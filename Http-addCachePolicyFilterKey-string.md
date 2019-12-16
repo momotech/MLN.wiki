@@ -9,4 +9,4 @@ comments: false
 可能会导致无法命中缓存)，可以使用该方法过滤
 - @param a string <# nil #>
 - @return 返回http对象本身
-- @note  具体的cache策略请参考[CachePolicy](CachePolicy)
+- @note  具体的cache策略请参考[CachePolicy](CachePolicy.html)

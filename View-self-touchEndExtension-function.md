@@ -13,4 +13,3 @@
  	 ---target:触摸到的view 
  	 ---timeStamp:触摸时间（单位s）
  end ```
-- @version  1.2.1

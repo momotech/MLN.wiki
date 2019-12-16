@@ -3,4 +3,3 @@
 
 - @param a number index:标签索引
 - @param b boolean isShow:是否展示（默认隐藏）
-- @version  1.2.8

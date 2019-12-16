@@ -57,7 +57,6 @@
 #### [onChangeSelected](https://github.com/momotech/MLN/wiki/ViewPager-self-onChangeSelected-function)(function callback)
  滑动后选中具体页面位置回调
 ⚠️  如果还是在当前Page页面，则不会回调，只有页面position发生变化后才会回调
-@version  sdk1.5.0
 
 #### [reloadData](https://github.com/momotech/MLN/wiki/ViewPager-self-reloadData)()
  刷新所有的数据
@@ -92,5 +91,4 @@
 
 #### [setTabScrollingListener](https://github.com/momotech/MLN/wiki/ViewPager-self-setTabScrollingListener-function)(function callback)
  设置滚动百分比回调
-@version  sdk1.5.0
 

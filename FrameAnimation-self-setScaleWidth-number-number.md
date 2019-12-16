@@ -3,4 +3,3 @@
 
 - @param a number from:动画起始宽度
 - @param b number to:动画结束宽度
-- @version  1.1.2

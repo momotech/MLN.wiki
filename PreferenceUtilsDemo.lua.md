@@ -1,7 +1,7 @@
 title: PreferenceUtils
 comments: false
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 ```lua
 ---------------------------------由于网页无法外部require  只能手动拿过来  start
 

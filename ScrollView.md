@@ -103,5 +103,4 @@
 #### [a_flingSpeed](https://github.com/momotech/MLN/wiki/ScrollView-float-a_flingSpeed-float)([float](https://github.com/momotech/MLN/wiki/float) speed)
  设置滚动速度
 ⚠️  Android私有方法
-@version  sdk1.5.0
 

@@ -3,4 +3,3 @@
 
 - @param anArray Array 检查的Array类型对象
 - @return 返回是否包含指定对象
-- @version  1.0.1

@@ -1,7 +1,7 @@
 title: AlertDemo
 comments: false
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 ```lua
 
 -- 示例：常规取消确认提示

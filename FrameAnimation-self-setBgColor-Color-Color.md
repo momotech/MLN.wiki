@@ -3,4 +3,3 @@ to:动画结束背景颜色
 
 - @param a Color from:动画起始背景颜色
 - @param b Color to:动画结束背景颜色
-- @version  1.1.2

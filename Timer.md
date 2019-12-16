@@ -37,7 +37,6 @@
 
 #### [resumeDelay](https://github.com/momotech/MLN/wiki/Timer-self-resumeDelay)()
  定时器恢复，但不立即回调
-@version  1.2.8
 
 #### [stop](https://github.com/momotech/MLN/wiki/Timer-self-stop)()
  定时器停止

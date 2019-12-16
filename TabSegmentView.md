@@ -39,7 +39,6 @@
 
 #### [selectedColor](https://github.com/momotech/MLN/wiki/TabSegmentView-self-selectedColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置选中tab字体颜色
-@version  sdk 1.3.1
 
 #### [relatedToViewPager](https://github.com/momotech/MLN/wiki/TabSegmentView-self-relatedToViewPager-ViewPager-boolean)([ViewPager](https://github.com/momotech/MLN/wiki/ViewPager) a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  与ViewPager绑定，实现联动效果
@@ -64,7 +63,6 @@
 
 #### [changeRedDotStatusAtIndex](https://github.com/momotech/MLN/wiki/TabSegmentView-self-changeRedDotStatusAtIndex-number-boolean)(number a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  改变红点状态
-@version  1.2.8
 
 #### [setTabSelectedListener](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setTabSelectedListener-function)(function a)
  设置标签切换后的回调
@@ -73,18 +71,14 @@
 #### [setItemTabClickListener](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setItemTabClickListener-function)(function a)
  设置标签点击的回调
 ⚠️  该回调会在每一次点击后触发
-@version  1.1.8
 
 #### [setAlignment](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setAlignment-TabSegmentAlignment)([TabSegmentAlignment](https://github.com/momotech/MLN/wiki/TabSegmentAlignment) a)
  设置控件的布局样式，默认居左
 ⚠️  该属性仅在标签占位小于总宽度的时候有效，而且居左布局基本无意义
-@version  1.1.8
 
 #### [setTabSpacing](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setTabSpacing-number)(number a)
  设置标签之间的间距，单位dp
-@version  1.1.9
 
 #### [indicatorColor](https://github.com/momotech/MLN/wiki/TabSegmentView-self-indicatorColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置indicator 颜色
-@version  sdk1.5.0
 

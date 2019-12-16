@@ -10,6 +10,6 @@ comments: false
 - @version  1.2.1
 
 # 示例程序
-[View-goneDemo](View-goneDemo.lua)
+[View-goneDemo](View-goneDemo.lua.html)
 <div style="width: 200px; margin: auto">![View-goneDemo](/pictures/View-goneDemo.png)</div>
 

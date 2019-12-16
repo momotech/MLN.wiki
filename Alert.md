@@ -40,5 +40,4 @@
 
 #### [dismiss](https://github.com/momotech/MLN/wiki/Alert-self-dismiss)()
  销毁弹框
-@version  1.1.35
 

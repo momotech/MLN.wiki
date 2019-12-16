@@ -7,4 +7,3 @@
 - @param c number 圆角大小
 - @param d RectCorner 圆角位置枚举，详情见[RectCorner](RectCorner)
 ⚠️  用于改善图片圆角切割带来的性能问题，多图片圆角推荐使用
-- @version  1.1.0

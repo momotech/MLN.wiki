@@ -5,4 +5,3 @@
 - @param b string fontName:字体名字
 - @param c number fontSize:字体大小
 - @return 计算后的尺寸
-- @version  1.2.4

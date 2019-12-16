@@ -86,7 +86,6 @@
 #### [singleLine](https://github.com/momotech/MLN/wiki/EditTextView-self-singleLine-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  单行模式
 ⚠️  单行模式，需要先调用，再设置其他属性，否则可能导致展示异常
-@version  1.1.3
 
 #### [setBeginChangingCallback](https://github.com/momotech/MLN/wiki/EditTextView-self-setBeginChangingCallback-function)(function a)
  设置内容开始改变的回调
@@ -108,11 +107,9 @@
 
 #### [dismissKeyboard](https://github.com/momotech/MLN/wiki/EditTextView-self-dismissKeyboard)()
  取消键盘显示
-@version  1.0.5
 
 #### [showKeyboard](https://github.com/momotech/MLN/wiki/EditTextView-self-showKeyboard)()
  弹出键盘显示
-@version  1.1.8
 
 #### [setCursorColor](https://github.com/momotech/MLN/wiki/EditTextView-self-setCursorColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置光标颜色

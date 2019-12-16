@@ -4,4 +4,3 @@
 
 设置当前视图是否隐藏且不占位，SDK>=1.2.1,在新布局中有效，hidden方法是隐藏但是占位
 - @param a boolean 是否隐藏,传true隐藏，传false展示
-- @version  1.2.1

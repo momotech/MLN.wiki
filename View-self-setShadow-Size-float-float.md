@@ -10,4 +10,3 @@
  2.setCornerRadiusWithDirection 禁止与Shadow连用;
  3.阴影的View有Z轴高度，会遮挡没有Z轴高度的同层View
 
-- @version  1.5.0

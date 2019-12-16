@@ -31,12 +31,10 @@
 #### [contentOffset](https://github.com/momotech/MLN/wiki/TableView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
  设置内容偏移量
 ⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
-@version  1.5.0
 
 #### [contentOffset](https://github.com/momotech/MLN/wiki/TableView-Point-contentOffset)()
  获取内容偏移量坐标
 ⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
-@version  1.5.0
 
 #### [setScrollBeginCallback](https://github.com/momotech/MLN/wiki/TableView-self-setScrollBeginCallback-function)(function callback)
  设置开始滚动的回调

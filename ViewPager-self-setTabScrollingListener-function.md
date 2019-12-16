@@ -8,4 +8,3 @@
  	 ---fromIndex：滚动前page的索引 
  	 ---toIndex：滚动后page的索引 
  end ```
-- @version  sdk1.5.0

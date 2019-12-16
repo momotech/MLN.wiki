@@ -3,4 +3,3 @@
 
 - @param aMap Map 检查的Map类型对象
 - @return 返回是否包含指定对象
-- @version  1.0.1

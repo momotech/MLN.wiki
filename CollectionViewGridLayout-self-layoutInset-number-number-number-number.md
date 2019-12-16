@@ -5,4 +5,3 @@
 - @param b number left：左边距
 - @param c number bottom：下边距
 - @param d number right：右边距
-- @version  1.2.0

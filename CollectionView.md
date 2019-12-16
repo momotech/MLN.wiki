@@ -55,12 +55,10 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 #### [contentOffset](https://github.com/momotech/MLN/wiki/CollectionView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
  设置内容偏移量
 ⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
-@version  1.5.0
 
 #### [contentOffset](https://github.com/momotech/MLN/wiki/CollectionView-Point-contentOffset)()
  获取内容偏移量坐标
 ⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
-@version  1.5.0
 
 #### [setScrollBeginCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setScrollBeginCallback-function)(function a)
  设置开始滚动的回调
@@ -117,12 +115,10 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 #### [deleteRow](https://github.com/momotech/MLN/wiki/CollectionView-self-deleteRow-number-number-boolean)(number a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  删除指定位置的cell
 ⚠️  请勿改变多个cell，或其他cell数据，否则有差异
-@version  1.2.2
 
 #### [insertRow](https://github.com/momotech/MLN/wiki/CollectionView-self-insertRow-number-number-boolean)(number a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  在指定位置插入cell
 ⚠️  请勿改变多个cell，或其他cell数据，否则有差异，如果在屏幕外插入cell、可能会错位
-@version  1.2.2
 
 #### [insertRowsAtSection](https://github.com/momotech/MLN/wiki/CollectionView-self-insertRowsAtSection-number-number-number-boolean)(number a, number b, number c, [boolean](https://github.com/momotech/MLN/wiki/boolean) d)
  在指定位置插入cell
@@ -131,7 +127,6 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 #### [deleteRowsAtSection](https://github.com/momotech/MLN/wiki/CollectionView-self-deleteRowsAtSection-number-number-number-boolean)(number a, number b, number c, [boolean](https://github.com/momotech/MLN/wiki/boolean) d)
  删除指定位置cell
 ⚠️  请勿改变其他section数据，或越界刷新，否则有差异
-@version  1.2.2
 
 #### [refreshEnable](https://github.com/momotech/MLN/wiki/CollectionView-self-refreshEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否支持下拉刷新
@@ -179,11 +174,9 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [cellWithSectionRow](https://github.com/momotech/MLN/wiki/CollectionView-table-cellWithSectionRow-number-number)(number a, number b)
  返回指定位置的cell，只对屏幕内cell有效
-@version  1.0.2
 
 #### [visibleCells](https://github.com/momotech/MLN/wiki/CollectionView-Array-visibleCells)()
  返回当前屏幕展示的所有cell
-@version  1.0.2
 
 #### [setScrollEnable](https://github.com/momotech/MLN/wiki/CollectionView-self-setScrollEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否可以滚动

@@ -3,4 +3,3 @@
 
 - @param imageName string 图片名字，不带后缀
 ⚠️  背景图片只支持本地资源
-- @version  1.2.3

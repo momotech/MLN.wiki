@@ -6,4 +6,3 @@
  ``` 
  function()  
   end ```
-- @version  Android 1.3.0，IOS 1.5.0

@@ -1,7 +1,7 @@
 title: Loading
 comments: false
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 ```lua
 timer = Timer()
 timer:repeatCount(1)

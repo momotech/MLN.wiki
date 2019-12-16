@@ -1,7 +1,7 @@
 title: EditTextViewDemo.lua
 comments: false 
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 
 ```lua
 local size = window:size()

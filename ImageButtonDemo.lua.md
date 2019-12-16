@@ -1,7 +1,7 @@
 title: ImageButtonDemo
 comments: false 
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 ```lua
 button =  ImageButton():marginTop(120):width(212.5):height(200):setGravity(Gravity.CENTER_HORIZONTAL)
 button:onClick(function()

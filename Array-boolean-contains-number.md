@@ -3,4 +3,3 @@
 
 - @param aNumber number 检查的number类型元素
 - @return 返回是否包含指定对象
-- @version  1.0.1

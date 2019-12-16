@@ -29,11 +29,9 @@
 
 #### [marginTop](https://github.com/momotech/MLN/wiki/View-self-marginTop-number)(number a)
  设置视图的上外边距
-@version  1.0.2
 
 #### [marginTop](https://github.com/momotech/MLN/wiki/View-number-marginTop)()
  获取视图的上外边距
-@version  1.0.2
 
 #### [marginLeft](https://github.com/momotech/MLN/wiki/View-self-marginLeft-number)(number a)
  设置视图的左外边距
@@ -43,15 +41,12 @@
 
 #### [marginBottom](https://github.com/momotech/MLN/wiki/View-self-marginBottom-number)(number a)
  设置视图的下外边距
-@version  1.0.2
 
 #### [marginBottom](https://github.com/momotech/MLN/wiki/View-number-marginBottom)()
  获取视图的下外边距
-@version  1.0.2
 
 #### [marginRight](https://github.com/momotech/MLN/wiki/View-self-marginRight-number)(number a)
  设置视图的右外边距
-@version  1.0.2
 
 #### [marginRight](https://github.com/momotech/MLN/wiki/View-number-marginRight)()
  获取视图的右外边距
@@ -59,12 +54,10 @@
 #### [priority](https://github.com/momotech/MLN/wiki/View-self-priority-number)(number a)
  约束优先级，范围0-1000
 ⚠️  只能在LinearLayout中有用
-@version  1.0.2
 
 #### [priority](https://github.com/momotech/MLN/wiki/View-number-priority)()
  获取约束优先级,范围0-1000
 ⚠️  只能在LinearLayout中有用
-@version  1.0.2
 
 #### [weight](https://github.com/momotech/MLN/wiki/View-self-weight-number)(number a)
  约束权重（百分比），范围0-1000
@@ -80,27 +73,22 @@
 #### [setMaxWidth](https://github.com/momotech/MLN/wiki/View-self-setMaxWidth-number)(number a)
  设置最大宽度约束
 ⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
-@version  1.1.5
 
 #### [setMinWidth](https://github.com/momotech/MLN/wiki/View-self-setMinWidth-number)(number a)
  设置最小宽度约束
 ⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
-@version  1.1.5
 
 #### [setMaxHeight](https://github.com/momotech/MLN/wiki/View-self-setMaxHeight-number)(number a)
  设置最大高度约束
 ⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
-@version  1.1.5
 
 #### [setMinHeight](https://github.com/momotech/MLN/wiki/View-self-setMinHeight-number)(number a)
  设置最小高度约束
 ⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
-@version  1.1.5
 
 #### [superview](https://github.com/momotech/MLN/wiki/View-View-superview)()
  返回该视图的父视图对象
 ⚠️  window返回nil
-@version  1.2.2
 
 #### [addView](https://github.com/momotech/MLN/wiki/View-self-addView-View)([View](https://github.com/momotech/MLN/wiki/View) a)
  添加子视图
@@ -127,7 +115,6 @@
 #### [setGravity](https://github.com/momotech/MLN/wiki/View-self-setGravity-Gravity)([Gravity](https://github.com/momotech/MLN/wiki/Gravity) a)
  布局相关
 ⚠️  SDK>=1.0.2 只能在特殊layout中有用，eg: LinearLayout，默认吸附左上角
-@version  1.0.2
 
 #### [convertRelativePointTo](https://github.com/momotech/MLN/wiki/View-Point-convertRelativePointTo-View-Point)([View](https://github.com/momotech/MLN/wiki/View) a, [Point](https://github.com/momotech/MLN/wiki/Point) b)
  坐标转换
@@ -147,11 +134,9 @@
 
 #### [gone](https://github.com/momotech/MLN/wiki/View-self-gone-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置视图是否隐藏,开启后，视图在LinearLayout中将不占位置
-@version  1.2.1
 
 #### [gone](https://github.com/momotech/MLN/wiki/View-boolean-gone)()
  获取视图是否隐藏
-@version  1.2.1
 
 #### [borderWidth](https://github.com/momotech/MLN/wiki/View-self-borderWidth-number)(number a)
  设置视图的边框宽度
@@ -197,7 +182,6 @@ IOS：clipToBounds只能对View自己生效
 #### [addCornerMask](https://github.com/momotech/MLN/wiki/View-self-addCornerMask-number-Color-RectCorner)(number cornerRadius, [Color](https://github.com/momotech/MLN/wiki/Color) maskColor, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) corners)
  以覆盖一张中间透明周边含有指定颜色圆角的图片的方式实现圆角效果
 ⚠️  这是一种提高圆角切割性能的方案，对于子视图超出父视图显示的情况，不建议使用该方式。
-@version  1.0.2
 
 #### [setGradientColor](https://github.com/momotech/MLN/wiki/View-self-setGradientColor-Color-Color-boolean)([Color](https://github.com/momotech/MLN/wiki/Color) a, [Color](https://github.com/momotech/MLN/wiki/Color) b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  设置线性渐变色
@@ -237,38 +221,30 @@ IOS：clipToBounds只能对View自己生效
 
 #### [touchBegin](https://github.com/momotech/MLN/wiki/View-self-touchBegin-function)(function callback)
  触摸开始的回调
-@version  1.2.1
 
 #### [touchMove](https://github.com/momotech/MLN/wiki/View-self-touchMove-function)(function callback)
  触摸移动中的回调
 ⚠️  该回调会在移动中多次调用
-@version  1.2.1
 
 #### [touchEnd](https://github.com/momotech/MLN/wiki/View-self-touchEnd-function)(function callback)
  触摸结束后的回调
 ⚠️  该坐标是手指抬起时的坐标
-@version  1.2.1
 
 #### [touchCancel](https://github.com/momotech/MLN/wiki/View-self-touchCancel-function)(function a)
  触摸取消的回调
 ⚠️  该回调在用户移出当前视图时会调用
-@version  1.2.1
 
 #### [touchBeginExtension](https://github.com/momotech/MLN/wiki/View-self-touchBeginExtension-function)(function a)
  触摸开始时的回调
-@version  1.2.1
 
 #### [touchMoveExtension](https://github.com/momotech/MLN/wiki/View-self-touchMoveExtension-function)(function a)
  触摸移动时的回调
-@version  1.2.1
 
 #### [touchEndExtension](https://github.com/momotech/MLN/wiki/View-self-touchEndExtension-function)(function a)
  触摸结束时的回调
-@version  1.2.1
 
 #### [touchCancelExtension](https://github.com/momotech/MLN/wiki/View-self-touchCancelExtension-function)(function a)
  触摸取消时的回调
-@version  1.2.1
 
 #### ~~setPositionAdjustForKeyboard(boolean isOpen)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-setPositionAdjustForKeyboard-boolean)
  设置是否开启键盘出现后视图自动位移
@@ -284,7 +260,6 @@ IOS：clipToBounds只能对View自己生效
 #### ~~transform(number rotate, boolean add)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-transform-number-boolean)
  旋转视图,可以控制绝对旋转还是叠加旋转
 ⚠️  已废弃，请使用rotation方法
-@version  1.0.4
 
 #### [rotation](https://github.com/momotech/MLN/wiki/View-self-rotation-number-boolean)(number rotate, [boolean](https://github.com/momotech/MLN/wiki/boolean) notAdding)
  旋转视图
@@ -306,7 +281,6 @@ IOS：clipToBounds只能对View自己生效
 #### [snapshot](https://github.com/momotech/MLN/wiki/View-string-snapshot-string)(string filename)
  视图截屏
 ⚠️  请在界面绘制完毕后，再进行截图操作
-@version  1.2.2
 
 #### [addBlurEffect](https://github.com/momotech/MLN/wiki/View-self-addBlurEffect)()
  添加高斯模糊
@@ -319,7 +293,6 @@ IOS：clipToBounds只能对View自己生效
 #### [openRipple](https://github.com/momotech/MLN/wiki/View-self-openRipple-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) open)
  设置点击时的效果
 ⚠️  Android上为波纹效果，iOS上是一种灰色高亮
-@version  1.0.3
 
 #### [canEndEditing](https://github.com/momotech/MLN/wiki/View-self-canEndEditing-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) open)
  设置是否开启点击收起键盘功能
@@ -335,11 +308,9 @@ IOS：clipToBounds只能对View自己生效
 #### [bgImage](https://github.com/momotech/MLN/wiki/View-self-bgImage-string)(string imageName)
  给视图设置背景图片
 ⚠️  背景图片只支持本地资源
-@version  1.2.3
 
 #### ~~addShadow(Color shadowColor, Size shadowOffset, number shadowRadius, number opacity, boolean isOval)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-addShadow-Color-Size-number-number-boolean)
  给视图添加矩形或圆形阴影
-@version  1.2.9
 
 #### [setShadow](https://github.com/momotech/MLN/wiki/View-self-setShadow-Size-float-float)([Size](https://github.com/momotech/MLN/wiki/Size) shadowOffset, [float](https://github.com/momotech/MLN/wiki/float) shadowRadius, [float](https://github.com/momotech/MLN/wiki/float) opacity)
  设置视图阴影
@@ -349,19 +320,15 @@ IOS：clipToBounds只能对View自己生效
  2.setCornerRadiusWithDirection 禁止与Shadow连用;
  3.阴影的View有Z轴高度，会遮挡没有Z轴高度的同层View
 
-@version  1.5.0
 
 #### [onDetachedView](https://github.com/momotech/MLN/wiki/View-self-onDetachedView-function)(function a)
  子视图从父视图移除时的回调
-@version  Android 1.3.0，IOS 1.5.0
 
 #### [startAnimation](https://github.com/momotech/MLN/wiki/View-self-startAnimation-canvas)([canvas](https://github.com/momotech/MLN/wiki/canvas) a)
  开始画布动画(Canvas)，不会影响布局
 ⚠️  不可使用FrameAnimation和Animation
-@version  1.3.0
 
 #### [clearAnimation](https://github.com/momotech/MLN/wiki/View-self-clearAnimation)()
  停止View里的画布动画
 ⚠️  非画布动画不会停止
-@version  1.3.0
 

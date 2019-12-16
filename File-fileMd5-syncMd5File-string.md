@@ -3,4 +3,3 @@
 
 - @param a string filePath:文件路径(支持相对)
 - @return file的Md5值
-- @version  1.2.11

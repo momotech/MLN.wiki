@@ -16,5 +16,5 @@ MLN是一个移动跨平台开发框架，让开发者用一套代码构建Andro
 我们最初开发Lua Native的目的，只是让程序员早下班半小时
 
 **lua语法:**
- [链接地址](https://www.runoob.com/lua/lua-basic-syntax)
+ [链接地址](https://www.runoob.com/lua/lua-basic-syntax.html)
 注：lua语句的执行顺序是从上到下，按行执行（lua语句都在主线程中执行）

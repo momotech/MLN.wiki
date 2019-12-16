@@ -54,5 +54,4 @@
 
 #### [removeObjects](https://github.com/momotech/MLN/wiki/Map-self-removeObjects-Array)([Array](https://github.com/momotech/MLN/wiki/Array) a)
  移除多个键值对
-@version  1.2.0
 

@@ -52,5 +52,4 @@
 #### [visibleCells](https://github.com/momotech/MLN/wiki/WaterfallView-Array-visibleCells)()
  返回当前屏幕展示的所有cell
 ⚠️  window:destroy()回调里，获取不到visibleCells
-@version  1.0.2
 

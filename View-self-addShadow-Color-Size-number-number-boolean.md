@@ -6,4 +6,3 @@
 - @param shadowRadius number 阴影半径
 - @param opacity number 阴影透明度0~1.0
 - @param isOval boolean 是否是圆形阴影，默认为false
-- @version  1.2.9

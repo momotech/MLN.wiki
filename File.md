@@ -54,41 +54,31 @@ File工具类
 
 #### ~~getStorageDir()~~ [❌](https://github.com/momotech/MLN/wiki/File-self-getStorageDir)
  获取MLN存储主目录
-@version  1.2.11
 
 #### [asyncCreateFile](https://github.com/momotech/MLN/wiki/File-self-asyncCreateFile-string-function)(string a, function b)
  创建文件
-@version  1.2.11
 
 #### [asyncCreateDirs](https://github.com/momotech/MLN/wiki/File-self-asyncCreateDirs-string-function)(string a, function b)
  创建文件夹
-@version  1.2.11
 
 #### [asyncDelete](https://github.com/momotech/MLN/wiki/File-self-asyncDelete-string-function)(string a, function b)
  删除文件/文件夹
-@version  1.2.11
 
 #### [asyncMoveFile](https://github.com/momotech/MLN/wiki/File-self-asyncMoveFile-string-string-function)(string a, string b, function c)
  移动文件/文件夹
-@version  1.2.11
 
 #### [asyncCopyFile](https://github.com/momotech/MLN/wiki/File-self-asyncCopyFile-string-string-function)(string a, string b, function c)
  拷贝文件/文件夹
-@version  1.2.11
 
 #### [asyncGetFileList](https://github.com/momotech/MLN/wiki/File-self-asyncGetFileList-string-boolean-function)(string a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b, function c)
  获取指定文件夹下所有文件/文件夹
-@version  1.2.11
 
 #### [getFileInfo](https://github.com/momotech/MLN/wiki/File-Map-getFileInfo-string)(string a)
  获取文件属性
-@version  1.2.11
 
 #### [syncMd5File](https://github.com/momotech/MLN/wiki/File-fileMd5-syncMd5File-string)(string a)
  同步获取文件MD5值
-@version  1.2.11
 
 #### [asyncMd5File](https://github.com/momotech/MLN/wiki/File-fileMd5-asyncMd5File-string-function)(string a, function b)
  异步获取文件MD5值
-@version  1.2.11
 

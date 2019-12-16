@@ -11,4 +11,3 @@ function(success, error, imgURL)
 	--- imgURL为string，请求的图片地址
 end```
 
-- @version  1.2.4

@@ -3,4 +3,3 @@
 
 - @param index number 被替换元素索引
 - @param newString string 用来替换的string类型元素
-- @version  1.2.0

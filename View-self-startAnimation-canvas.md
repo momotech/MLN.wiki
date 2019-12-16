@@ -3,4 +3,3 @@
 
 - @param a canvas 画布动画
 ⚠️  不可使用FrameAnimation和Animation
-- @version  1.3.0

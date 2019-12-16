@@ -10,4 +10,3 @@ end
 - @param c Color 可点击文本颜色
 - @param d Color 点击高亮背景色
 ⚠️  iOS 该方法已弃用； Android 暂未支持
-- @version  2.0.0

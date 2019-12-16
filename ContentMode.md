@@ -16,5 +16,4 @@
 #### CENTER
 不缩放，图片的中心点和ImageView的中心点重叠
 ⚠️  该属性已废弃
-@version  1.5.0
 

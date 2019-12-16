@@ -97,12 +97,10 @@
 
 #### [setLineSpacing](https://github.com/momotech/MLN/wiki/Label-self-setLineSpacing-number)(number a)
  设置多行文本之间行间距
-@version  1.1.5
 
 #### ~~addTapTexts(Array a, function b, Color c, Color d)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-addTapTexts-Array-function-Color-Color)
  设置文本点击回调，可设置点击文本颜色以及高亮背景色
 ⚠️  iOS 该方法已弃用； Android 暂未支持
-@version  2.0.0
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-addView-View)
  添加子视图
@@ -111,5 +109,4 @@
 #### [a_setIncludeFontPadding](https://github.com/momotech/MLN/wiki/Label-self-a_setIncludeFontPadding-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否在文字上面和下面添加一点额外的padding
 ⚠️  仅android有效，ios空实现
-@version  SDK>=1.4.1
 

@@ -1,7 +1,7 @@
 title: CollectionViewGridLayout
 comments: false
 ---
-copy下面代码，运行试试
+copy下面代码，[运行试试](LuaEdit.html)
 ```lua
 screen_h = window:height() - 64
 
