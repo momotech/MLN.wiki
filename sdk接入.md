@@ -72,16 +72,17 @@ instance.onDestroy();
 ```java
 // 1. 在MLSEngine初始化中设置QrCaptureAdapter，设置后可看到lua悬浮窗多出一个扫码图标
 MLSEngine.init(mApplication, BuildConfig.DEBUG)
-    setQrCaptureAdapter(new MLSQrCaptureAdapter() {
-        @Override
-        public void startQrCapture (Context context){
-        //跳转扫码页面
-    }
-})
+         .setQrCaptureAdapter(new MLSQrCaptureAdapter() {
+              @Override
+              public void startQrCapture(Context context) {
+              //跳转扫码页面
+
+              }
+          })
 
 // 2. 在二维码扫描结果中，设置热重载方式为wifi连接
 if (HotReloadHelper.isIPPortString(result)) {
-    HotReloadHelper.setUseWifi(result);
+       HotReloadHelper.setUseWifi(result);
 }
 
 ```
