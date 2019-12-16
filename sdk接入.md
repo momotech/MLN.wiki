@@ -1,7 +1,7 @@
 ## Android接入
 #### 1. gradle配置如下：
 打开build.gradle配置：
-```  
+```java
 android {  
     defaultConfig {
         ndk {
@@ -29,7 +29,7 @@ dependencies {
 ```
 #### 2.Application中初始化Lua Engine:
 新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
-```
+```java
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
                         .setRootDir(rootDir)    //设置lua根目录
@@ -48,7 +48,7 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 
 * 记得在AndroidManifest.xml中注册该Application。
 #### 3.在Activity、Fragment或任意view中显示LuaView:
-```
+```java
 FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
 instance = new MLSInstance(this, true, true);
@@ -63,16 +63,28 @@ instance.onResume();
 instance.onPause();
 instance.onDestroy();
 ```
-#### 4.如果需要支持热重载，并能够通过wifi连接，则在二维码扫描结果中，增加：
-```
-if (HotReloadHelper.isIPPortString(code)) {
-	HotReloadHelper.setUseWifi(code);
-}
-```
 注意：
 * instance三个生命周期记得调用
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
 * 屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
+
+#### 4.如果需要支持热重载，并能够通过wifi连接，则增加以下代码：
+```java
+// 1. 在MLSEngine初始化中设置QrCaptureAdapter，设置后可看到lua悬浮窗多出一个扫码图标
+MLSEngine.init(mApplication, BuildConfig.DEBUG)
+    setQrCaptureAdapter(new MLSQrCaptureAdapter() {
+        @Override
+        public void startQrCapture (Context context){
+        //跳转扫码页面
+    }
+})
+
+// 2. 在二维码扫描结果中，设置热重载方式为wifi连接
+if (HotReloadHelper.isIPPortString(result)) {
+    HotReloadHelper.setUseWifi(result);
+}
+
+```
 
 ## iOS接入
 #### 接入SDK
