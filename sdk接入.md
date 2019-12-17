@@ -91,7 +91,7 @@ if (HotReloadHelper.isIPPortString(result)) {
 #### 接入SDK
 1. pod配置：
 ```
-pod 'MLN','1.0.0'
+pod 'MLN','1.0.0.2'
 ```
 2. 创建一个MLN Lua页面
 ```
@@ -107,7 +107,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 #### 接入热重载 
 1. pod配置：
 ```
-pod 'MLNDevTool' , '0.1.0'
+pod 'MLNDevTool' , '0.1.1'
 ```
 2. 创建一个支持的HotReload的MLN Lua页面 
 ```  
@@ -118,7 +118,24 @@ MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc] initWithNav
 ```
 [self presentViewController:vc animated:YES completion:nil];
 ```  
-4. 申请相机权限  
+4. 环境处理配置
+```
+// AppDelegate中设置如下
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
+{
+    // 可根据需要开启预加载
+    [MLNKitEnvironment instancePreload];
+    // 设置默认的网络Handler
+    [MLNKitEnvironment setDefaultHttpHandler:...];
+    // 设置默认的ScrollRefreshHandler
+    [MLNKitEnvironment setDefaultScrollRefreshHandler:...];
+    // 设置默认的图片加载器
+    [MLNKitEnvironment setDefaultImageLoader:...];
+    // 设置默认的导航跳转工具
+    [MLNKitEnvironment setDefaultNavigatorHandler:...];
+}
+```
+5. 申请相机权限  
     1）找到info.plist文件右键->Open As->Source Code，添加相机权限  
     ```  
     <key>NSCameraUsageDescription</key>  
@@ -128,7 +145,7 @@ MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc] initWithNav
  
     <img src = "https://s.momocdn.com/w/u/others/custom/momo/camera.png" width = "700"/>  
 
-5. 运行后设备屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发()
+6. 运行后设备屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发()
 
 注意：
 * Xcode版本或手机系统版本差异可能运行后出现黑屏现象。解决方案：在AppDelegate.h文件中声明UIWindow` @property (strong, nonatomic) UIWindow *window;` 即可。
