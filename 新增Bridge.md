@@ -52,7 +52,7 @@ window:onClick(function ()
     obj:toast("新建bridge")
 end)
 ```  
-4）查看结果，调用toast方法后，点击屏幕会弹出吐司："新建bridge"  
+4）查看结果，调用toast方法后，点击屏幕会弹出吐司："新建bridge"(创建的应用需要手动获取存储权限)  
 
 ⚠️MLN模板中Enum、Userdata、Static Bridge、SingleInstance、LuaView五种类型的注册方式在模板顶部注释里有说明，可在Application中onCreate方法里注册，参考代码如下图所示。  
 ![](https://s.momocdn.com/w/u/others/custom/20191210/template.png)
