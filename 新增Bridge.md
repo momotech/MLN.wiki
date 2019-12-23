@@ -64,6 +64,7 @@ iOS桥接步骤分三步：
 2.编写桥接方法
 3.注册到Instance中
 ```
+⚠️ **！！！Bridge扩展目前不支持Swift，Bridge需要使用Object-C编写。**
 
 ## 1. 桥接View
 #### 1）新建一个MLNTestView类，继承自MLNView，遵循协议MLNEntityExportProtocol,代码如下
