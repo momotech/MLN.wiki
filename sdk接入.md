@@ -86,7 +86,28 @@ if (HotReloadHelper.isIPPortString(result)) {
 }
 
 ```
+#### 5.混淆设置
+```java
+# 注解和被注解类不混淆
+-keepattributes *Annotation*
+-keepattributes Exceptions
+-keep class com.immomo.mls.annotation.* { *; }
 
+-keep @com.immomo.mls.annotation.LuaClass class * {
+    @com.immomo.mls.annotation.LuaBridge <methods>;
+}
+-keep @com.immomo.mls.wrapper.ConstantClass class * {
+    @com.immomo.mls.wrapper.Constant <fields>;
+}
+-keep,allowobfuscation @interface org.luaj.vm2.utils.LuaApiUsed
+-keep @com.immomo.mls.annotation.CreatedByApt class * { *; }
+-keep @org.luaj.vm2.utils.LuaApiUsed class *
+-keep @org.luaj.vm2.utils.LuaApiUsed class * {
+    native <methods>;
+    @org.luaj.vm2.utils.LuaApiUsed <methods>;
+    @org.luaj.vm2.utils.LuaApiUsed <fields>;
+}
+```
 ## iOS接入
 #### 接入SDK
 1. pod配置：
