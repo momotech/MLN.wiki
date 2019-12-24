@@ -74,7 +74,7 @@ bgView:clipToBounds(false) -- CornerManager的openDefaultClip设置为false后�
 --- 父视图linear
 local linear = LinearLayout(LinearType.VERTICAL)
         :width(MeasurementType.MATCH_PARENT)
-        :height(MeasurementType.WRAP_CONTENT)
+        :height(80)
         :marginTop(400)
         :bgColor(Color(0,0,0,0.3))
         --:clipToBounds(true) -- android仅对parent的parent有效
