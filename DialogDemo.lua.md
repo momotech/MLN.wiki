@@ -20,7 +20,6 @@ local screen_w = window:width()
 local screen_h = window:height()
 
 baseView = LinearLayout(LinearType.VERTICAL)
-baseView:setPositionAdjustForKeyboard(true)
 baseView:width(screen_w - 80):height(MeasurementType.WRAP_CONTENT)
 baseView:setGravity(Gravity.CENTER)
 baseView:bgColor(Color(255,255,255,1.0))
