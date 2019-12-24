@@ -17,9 +17,9 @@
 
 #### [closeSelfWithCallback](https://github.com/momotech/MLN/wiki/Navigator-self-closeSelfWithCallback-AnimType-function)([AnimType](https://github.com/momotech/MLN/wiki/AnimType) a, function b)
  关闭自己
-⚠️  iOS在关闭present页面时会触发结束回调，即gotoType为1时。Android任何type都会回调,同destroy时机一致
+<br>⚠️  iOS在关闭present页面时会触发结束回调，即gotoType为1时。Android任何type都会回调,同destroy时机一致
 
 #### [closeToLuaPageFinished](https://github.com/momotech/MLN/wiki/Navigator-boolean-closeToLuaPageFinished-string)(string a)
  返回到某个指定lua页
-⚠️  默认倒序查找
+<br>⚠️  默认倒序查找
 

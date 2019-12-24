@@ -5,7 +5,7 @@
 # 简介
 偏好设置的读写接口
 
-⚠️  对应iOS系统的NSUserDefault，对应Android的SharePreference
+<br>⚠️  对应iOS系统的NSUserDefault，对应Android的SharePreference
 # API
 #### [save](https://github.com/momotech/MLN/wiki/PreferenceUtils-self-save-string-string)(string a, string b)
  保存键值对存储数据

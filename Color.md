@@ -8,7 +8,7 @@ Color相关
 # 构造方法
  [Color](https://github.com/momotech/MLN/wiki/Color-self-Color-number-number-number-number)(number a, number b, number c, number d)
  构造方法
-⚠️  Color支持Color()、Color(red, green, blue)、Color(red, green, blue, alpha)等构造方法
+<br>⚠️  Color支持Color()、Color(red, green, blue)、Color(red, green, blue, alpha)等构造方法
 
 # API
 #### [hex](https://github.com/momotech/MLN/wiki/Color-self-hex-number)(number a)

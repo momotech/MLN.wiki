@@ -58,11 +58,11 @@
 
 #### [needRepeat](https://github.com/momotech/MLN/wiki/FrameAnimation-self-needRepeat)()
  开启动画无限重复，从开始位置重复动画
-⚠️  开启后无法停止
+<br>⚠️  开启后无法停止
 
 #### [needAutoreverseRepeat](https://github.com/momotech/MLN/wiki/FrameAnimation-self-needAutoreverseRepeat)()
  开启动画无限重复，从结束位置反向重复动画
-⚠️  开启后无法停止
+<br>⚠️  开启后无法停止
 
 #### [setInterpolator](https://github.com/momotech/MLN/wiki/FrameAnimation-self-setInterpolator-number)(number a)
  设置InterpolatorType

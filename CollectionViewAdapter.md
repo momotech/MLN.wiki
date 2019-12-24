@@ -18,23 +18,23 @@ CollectionViewAdapter作为VIew以及该View的数据的桥梁，提供数据项
 
 #### [reuseId](https://github.com/momotech/MLN/wiki/CollectionViewAdapter-self-reuseId-function)(function a)
  设置不同类型cell的id回调
-⚠️  当存在多种类型cell时，reuseId方法与initCellByReusedId、fillCellDataByReuseId等方法配合使用
+<br>⚠️  当存在多种类型cell时，reuseId方法与initCellByReusedId、fillCellDataByReuseId等方法配合使用
 
 #### [initCellByReuseId](https://github.com/momotech/MLN/wiki/CollectionViewAdapter-self-initCellByReuseId-string-function)(string a, function b)
  根据reuseId设置初始化cell的回调
-⚠️  当存在多种类型cell时，此方法与reuseId方法配合使用；注意：方法中获取cell中控件宽/高是不准确的
+<br>⚠️  当存在多种类型cell时，此方法与reuseId方法配合使用；注意：方法中获取cell中控件宽/高是不准确的
 
 #### [fillCellDataByReuseId](https://github.com/momotech/MLN/wiki/CollectionViewAdapter-self-fillCellDataByReuseId-string-function)(string a, function b)
  根据reuseId设置初始化cell数据的回调
-⚠️  当存在多种类型cell时，此方法与reuseId方法配合使用;注意：方法中获取cell中控件宽/高是不准确的
+<br>⚠️  当存在多种类型cell时，此方法与reuseId方法配合使用;注意：方法中获取cell中控件宽/高是不准确的
 
 #### [initCell](https://github.com/momotech/MLN/wiki/CollectionViewAdapter-self-initCell-function)(function a)
  设置初始化cell的回调
-⚠️  当仅存在一种cell时，使用此方法；注意：方法中获取cell中控件宽/高是不准确的
+<br>⚠️  当仅存在一种cell时，使用此方法；注意：方法中获取cell中控件宽/高是不准确的
 
 #### [fillCellData](https://github.com/momotech/MLN/wiki/CollectionViewAdapter-self-fillCellData-function)(function a)
  设置初始化cell数据的回调
-⚠️  当仅存在一种cell时，使用此方法；注意：方法中获取cell中控件宽/高是不准确的
+<br>⚠️  当仅存在一种cell时，使用此方法；注意：方法中获取cell中控件宽/高是不准确的
 
 #### [selectedRowByReuseId](https://github.com/momotech/MLN/wiki/CollectionViewAdapter-self-selectedRowByReuseId-string-function)(string a, function b)
  根据reuseid设置点击cell的回调

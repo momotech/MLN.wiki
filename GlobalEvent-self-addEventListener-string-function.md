@@ -3,4 +3,4 @@
 
 - @param a string event：事件名字
 - @param b function function(map) ... end 数据回调
-⚠️  该方法已弃用，用addListener代替
+<br>⚠️  该方法已弃用，用addListener代替

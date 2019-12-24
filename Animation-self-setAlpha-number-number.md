@@ -3,4 +3,4 @@
 
 - @param a number from:动画开始透明度
 - @param b number to:动画结束透明度
-⚠️  from, to取值范围:0 ~ 1
+<br>⚠️  from, to取值范围:0 ~ 1

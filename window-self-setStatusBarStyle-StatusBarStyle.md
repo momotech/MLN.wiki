@@ -3,4 +3,4 @@
 
 在viewAppear中设置，需要在viewDisappear中设置回原始样式
 - @param a StatusBarStyle StatusBarStyle.Default or StatusBarStyle.Light
-⚠️  记得设置后在视图消失时置回设置前的样式
+<br>⚠️  记得设置后在视图消失时置回设置前的样式

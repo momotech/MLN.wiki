@@ -26,11 +26,11 @@
 
 #### [start](https://github.com/momotech/MLN/wiki/Timer-self-start-function)(function a)
  开始计时
-⚠️  当前Timer结束前，反复调用start方法只生效一次
+<br>⚠️  当前Timer结束前，反复调用start方法只生效一次
 
 #### [pause](https://github.com/momotech/MLN/wiki/Timer-self-pause)()
  定时器暂停
-⚠️  暂停后，调用start无效
+<br>⚠️  暂停后，调用start无效
 
 #### [resume](https://github.com/momotech/MLN/wiki/Timer-self-resume)()
  定时器恢复并立即回调
@@ -40,5 +40,5 @@
 
 #### [stop](https://github.com/momotech/MLN/wiki/Timer-self-stop)()
  定时器停止
-⚠️  停止后无法恢复
+<br>⚠️  停止后无法恢复
 

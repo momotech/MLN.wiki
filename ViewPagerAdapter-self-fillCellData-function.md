@@ -9,4 +9,4 @@
  	 ---position：cell位置 
  end
 ``` 
-⚠️  cell是table类型，里边存储了contentView，所以的控件都放到该View上
+<br>⚠️  cell是table类型，里边存储了contentView，所以的控件都放到该View上

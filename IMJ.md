@@ -13,11 +13,11 @@ IMJ通信，使用自定义ip(port)来收发消息
 # API
 #### [setIp](https://github.com/momotech/MLN/wiki/IMJ-self-setIp-String)(String ip)
  设置IP
-⚠️  连接过后，重新设置只能下次连接生效
+<br>⚠️  连接过后，重新设置只能下次连接生效
 
 #### [setPort](https://github.com/momotech/MLN/wiki/IMJ-self-setPort-number)(number port)
  设置端口
-⚠️  连接过后，重新设置只能下次连接生效
+<br>⚠️  连接过后，重新设置只能下次连接生效
 
 #### [connect](https://github.com/momotech/MLN/wiki/IMJ-self-connect)()
  进行接连

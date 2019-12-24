@@ -5,7 +5,7 @@
 # 简介
 文本展示控件
 
-⚠️  非容器视图，不可以添加子视图。
+<br>⚠️  非容器视图，不可以添加子视图。
 注意：由于iOS Label在固定高度情况下渲染空间不足时，不会渲染剩下的行数，Android会继续渲染并存在截断现象，故，如果出现iOS和Android行数不一致情况，请将高度设置为能够容下足够行数的高度
 
 # 构造方法
@@ -39,21 +39,21 @@
 
 #### [lines](https://github.com/momotech/MLN/wiki/Label-self-lines-number)(number a)
  设置展示的最大行数，默认只展示一行
-⚠️  0代表最大行数不限制。当lines传入0时，Label的BreakMode会强制改为Clipping切割模式
+<br>⚠️  0代表最大行数不限制。当lines传入0时，Label的BreakMode会强制改为Clipping切割模式
 
 #### [lines](https://github.com/momotech/MLN/wiki/Label-number-lines)()
  获取展示的最大行数
 
 #### [breakMode](https://github.com/momotech/MLN/wiki/Label-self-breakMode-BreakMode)([BreakMode](https://github.com/momotech/MLN/wiki/BreakMode) a)
  设置文字截断样式，参见[BreakMode](BreakMode)的枚举值
-⚠️  在多行情况下，当设置Start或Middle时，会强制改为Clipping切割模式
+<br>⚠️  在多行情况下，当设置Start或Middle时，会强制改为Clipping切割模式
 
 #### [breakMode](https://github.com/momotech/MLN/wiki/Label-BreakMode-breakMode)()
  获取文字截断样式，参见[BreakMode](BreakMode)的枚举值
 
 #### [styleText](https://github.com/momotech/MLN/wiki/Label-self-styleText-StyleString)(StyleString a)
  设置富文本，详情参见[StyleString](StyleString)
-⚠️  iOS设置该属性会清空之前设置的属性
+<br>⚠️  iOS设置该属性会清空之前设置的属性
 
 #### [styleText](https://github.com/momotech/MLN/wiki/Label-StyleString-styleText)()
  获取富文本，详情参见[StyleString](StyleString)
@@ -63,7 +63,7 @@
 
 #### ~~setTextBold()~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setTextBold)
  设置文字粗体
-⚠️  弃用, 请使用[setTextFontStyle](Label/setTextFontStyle)方法
+<br>⚠️  弃用, 请使用[setTextFontStyle](Label/setTextFontStyle)方法
 
 #### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Label-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle) a)
  设置字体样式
@@ -73,39 +73,39 @@
 
 #### ~~setAutoFit(boolean a)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setAutoFit-boolean)
  是否使用文本自适应
-⚠️  该已弃用，请使用新布局的WrapContent
+<br>⚠️  该已弃用，请使用新布局的WrapContent
 
 #### [setWrapContent](https://github.com/momotech/MLN/wiki/Label-self-setWrapContent-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  包裹内容，即大小按照文本内容自适应, setWrapContent(true)与width(MeasurementType.WRAP_CONTENT) && height(MeasurementType.WRAP_CONTENT)等效
-⚠️  当label同时设置setWrapContent方法及width(10):height(10)的情况下，展示效果取决于设置的先后顺序。如：当label设置了setWrapContent(true)之后设置width(10):height(10)，label宽度为10、高度为10；当设置width(10):height(10)固定宽高后设置WrapContent,即以setWrapContent设置为准
+<br>⚠️  当label同时设置setWrapContent方法及width(10):height(10)的情况下，展示效果取决于设置的先后顺序。如：当label设置了setWrapContent(true)之后设置width(10):height(10)，label宽度为10、高度为10；当设置width(10):height(10)固定宽高后设置WrapContent,即以setWrapContent设置为准
 
 #### [setMaxWidth](https://github.com/momotech/MLN/wiki/Label-self-setMaxWidth-number)(number a)
  开启自适应时最大宽度的限制
-⚠️  该方法仅在自适应布局下有效, 即width(MeasurementType.WRAP_CONTENT)或width(MeasurementType.MATCH_PARENT)
+<br>⚠️  该方法仅在自适应布局下有效, 即width(MeasurementType.WRAP_CONTENT)或width(MeasurementType.MATCH_PARENT)
 
 #### [setMinWidth](https://github.com/momotech/MLN/wiki/Label-self-setMinWidth-number)(number a)
  开启自适应时最小宽度的限制
-⚠️  该方法仅在自适应布局下有效, 即width(MeasurementType.WRAP_CONTENT)或width(MeasurementType.MATCH_PARENT)
+<br>⚠️  该方法仅在自适应布局下有效, 即width(MeasurementType.WRAP_CONTENT)或width(MeasurementType.MATCH_PARENT)
 
 #### [setMaxHeight](https://github.com/momotech/MLN/wiki/Label-self-setMaxHeight-number)(number a)
  开启自适应时最大高度的限制
-⚠️  该方法仅在自适应布局下有效, 即height(MeasurementType.WRAP_CONTENT)或height(MeasurementType.MATCH_PARENT)
+<br>⚠️  该方法仅在自适应布局下有效, 即height(MeasurementType.WRAP_CONTENT)或height(MeasurementType.MATCH_PARENT)
 
 #### [setMinHeight](https://github.com/momotech/MLN/wiki/Label-self-setMinHeight-number)(number a)
  开启自适应时最小高度的限制
-⚠️  该方法仅在自适应布局下有效, 即height(MeasurementType.WRAP_CONTENT)或height(MeasurementType.MATCH_PARENT)
+<br>⚠️  该方法仅在自适应布局下有效, 即height(MeasurementType.WRAP_CONTENT)或height(MeasurementType.MATCH_PARENT)
 
 #### [setLineSpacing](https://github.com/momotech/MLN/wiki/Label-self-setLineSpacing-number)(number a)
  设置多行文本之间行间距
 
 #### ~~addTapTexts(Array a, function b, Color c, Color d)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-addTapTexts-Array-function-Color-Color)
  设置文本点击回调，可设置点击文本颜色以及高亮背景色
-⚠️  iOS 该方法已弃用； Android 暂未支持
+<br>⚠️  iOS 该方法已弃用； Android 暂未支持
 
 #### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-addView-View)
  添加子视图
 
 #### [a_setIncludeFontPadding](https://github.com/momotech/MLN/wiki/Label-self-a_setIncludeFontPadding-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否在文字上面和下面添加一点额外的padding
-⚠️  仅android有效，ios空实现
+<br>⚠️  仅android有效，ios空实现
 

@@ -23,7 +23,7 @@
 
 #### [start](https://github.com/momotech/MLN/wiki/Animator-self-start)()
  开始动画
-⚠️  不可以重复调用
+<br>⚠️  不可以重复调用
 
 #### [cancel](https://github.com/momotech/MLN/wiki/Animator-self-cancel)()
  取消动画

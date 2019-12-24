@@ -3,4 +3,4 @@
 
 <# nil #
 - @param a boolean not:是否切割
-⚠️  iOS空实现，仅Android可用，Android sdk1.5.0 默认切割子View。可以改用addCornerMask()绘制圆角遮罩
+<br>⚠️  iOS空实现，仅Android可用，Android sdk1.5.0 默认切割子View。可以改用addCornerMask()绘制圆角遮罩

@@ -2,4 +2,4 @@
 设置富文本，详情参见[StyleString](StyleString)
 
 - @param a StyleString 富文本
-⚠️  iOS设置该属性会清空之前设置的属性
+<br>⚠️  iOS设置该属性会清空之前设置的属性

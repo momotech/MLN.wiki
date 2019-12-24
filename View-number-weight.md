@@ -3,4 +3,4 @@
 
 获取约束权重（百分比）。
 - @return 约束权重
-⚠️  只能在LinearLayout中有用
+<br>⚠️  只能在LinearLayout中有用

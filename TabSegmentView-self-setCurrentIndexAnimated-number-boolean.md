@@ -3,4 +3,4 @@
 
 - @param a number index：想要选中的页数
 - @param b boolean animated：是否动画切换
-⚠️  默认无动画
+<br>⚠️  默认无动画

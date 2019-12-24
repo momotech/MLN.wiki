@@ -3,4 +3,4 @@
 
 - @param isOpen boolean 是否开启
 - @param offset number 偏移量
-⚠️  已废弃
+<br>⚠️  已废弃

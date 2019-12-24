@@ -5,7 +5,7 @@
 可变的Key-Value存储集合
 
 该集合类设计目的是为了解决lua与Native数据传递时的性能损耗，如果不涉及到该场景，请使用table
-⚠️  Map只能存储基本数据类型（number，string）和 集合类(Map和Array), 其他类型都不允许。
+<br>⚠️  Map只能存储基本数据类型（number，string）和 集合类(Map和Array), 其他类型都不允许。
 需要与原生交互传递数据时使用，其余场景建议使用lua的table
 
 # 构造方法
