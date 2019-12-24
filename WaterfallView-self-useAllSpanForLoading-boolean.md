@@ -3,4 +3,5 @@
 
 设置数据加载指示器是否占用一行，默认不占用，Android有效
 - @param a boolean use:是否开启
-<br>⚠️  iOS无效
+
+⚠️  iOS无效

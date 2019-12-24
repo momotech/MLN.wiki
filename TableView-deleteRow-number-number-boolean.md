@@ -1,5 +1,4 @@
-title: TableView:deleteRow(number a, number b, boolean c)
-comments: false
+TableView:deleteRow(number a, number b, boolean c)
 ---
 
 # 简介

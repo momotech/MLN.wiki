@@ -1,5 +1,4 @@
-title: View:borderColor(Color a)
-comments: false
+View:borderColor(Color a)
 ---
 
 # 简介

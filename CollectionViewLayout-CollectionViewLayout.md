@@ -1,5 +1,4 @@
-title: CollectionViewLayout()
-comments: false
+CollectionViewLayout()
 ---
 
 # 简介

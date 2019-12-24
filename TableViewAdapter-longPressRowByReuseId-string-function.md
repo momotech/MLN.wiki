@@ -1,5 +1,4 @@
-title: TableViewAdapter:longPressRowByReuseId(string a, function b)
-comments: false
+TableViewAdapter:longPressRowByReuseId(string a, function b)
 ---
 
 # 简介

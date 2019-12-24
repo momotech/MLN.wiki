@@ -1,5 +1,4 @@
-title: MBit:bxor(number a, number b)
-comments: false
+MBit:bxor(number a, number b)
 ---
 
 # 简介

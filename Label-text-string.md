@@ -1,5 +1,4 @@
-title: Label:text(string a)
-comments: false
+Label:text(string a)
 ---
 
 # 简介

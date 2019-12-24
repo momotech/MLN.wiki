@@ -1,5 +1,4 @@
-title: ImageView:lazyLoad()
-comments: false
+ImageView:lazyLoad()
 ---
 
 # 简介

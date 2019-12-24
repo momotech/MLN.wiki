@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:cellDidDisappearByReuseId(string a, function b)
-comments: false
+CollectionViewAdapter:cellDidDisappearByReuseId(string a, function b)
 ---
 
 # 简介

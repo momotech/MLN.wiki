@@ -1,5 +1,4 @@
-title: Color:blue()
-comments: false
+Color:blue()
 ---
 
 # 简介

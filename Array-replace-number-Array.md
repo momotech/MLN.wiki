@@ -1,5 +1,4 @@
-title: Array:replace(number a, Array b)
-comments: false
+Array:replace(number a, Array b)
 ---
 
 # 简介

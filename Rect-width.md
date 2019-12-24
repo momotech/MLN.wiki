@@ -1,5 +1,4 @@
-title: Rect:width()
-comments: false
+Rect:width()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: StyleString:append(StyleString a)
-comments: false
+StyleString:append(StyleString a)
 ---
 
 # 简介

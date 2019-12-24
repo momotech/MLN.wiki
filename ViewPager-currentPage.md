@@ -1,5 +1,4 @@
-title: ViewPager:currentPage()
-comments: false
+ViewPager:currentPage()
 ---
 
 # 简介

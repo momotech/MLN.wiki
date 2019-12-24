@@ -1,5 +1,4 @@
-title: View:marginTop(number a)
-comments: false
+View:marginTop(number a)
 ---
 
 # 简介

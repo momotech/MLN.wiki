@@ -1,5 +1,4 @@
-title: Array:size()
-comments: false
+Array:size()
 ---
 
 # 简介

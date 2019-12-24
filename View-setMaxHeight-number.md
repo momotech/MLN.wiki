@@ -1,5 +1,4 @@
-title: View:setMaxHeight(number a)
-comments: false
+View:setMaxHeight(number a)
 ---
 
 # 简介

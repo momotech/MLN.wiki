@@ -1,5 +1,4 @@
-title: WaterfallView:addHeaderView(View a)
-comments: false
+WaterfallView:addHeaderView(View a)
 ---
 
 # 简介

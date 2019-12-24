@@ -1,5 +1,4 @@
-title: View:canFocus()
-comments: false
+View:canFocus()
 ---
 
 # 简介

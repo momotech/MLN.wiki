@@ -1,5 +1,4 @@
-title: CollectionView:setStartDeceleratingCallback(function a)
-comments: false
+CollectionView:setStartDeceleratingCallback(function a)
 ---
 
 # 简介

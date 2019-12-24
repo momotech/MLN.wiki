@@ -1,5 +1,4 @@
-title: CollectionView:openReuseCell()
-comments: false
+CollectionView:openReuseCell()
 ---
 
 # 简介

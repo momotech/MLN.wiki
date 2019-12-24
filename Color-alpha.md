@@ -1,5 +1,4 @@
-title: Color:alpha()
-comments: false
+Color:alpha()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: TabSegmentView:normalFontSize()
-comments: false
+TabSegmentView:normalFontSize()
 ---
 
 # 简介

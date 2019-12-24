@@ -1,5 +1,4 @@
-title: View:point(Point a)
-comments: false
+View:point(Point a)
 ---
 
 # 简介

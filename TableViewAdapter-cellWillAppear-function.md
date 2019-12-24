@@ -1,5 +1,4 @@
-title: TableViewAdapter:cellWillAppear(function a)
-comments: false
+TableViewAdapter:cellWillAppear(function a)
 ---
 
 # 简介

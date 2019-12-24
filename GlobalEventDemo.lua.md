@@ -1,7 +1,6 @@
-title: GlobalEvent.lua
-comments: false
+GlobalEvent.lua
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 
 ```lua
 -- -------------------------------由于网页无法外部require  只能手动拿过来  start

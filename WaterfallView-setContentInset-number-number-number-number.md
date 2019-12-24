@@ -1,5 +1,4 @@
-title: WaterfallView:setContentInset(number a, number b, number c, number d)
-comments: false
+WaterfallView:setContentInset(number a, number b, number c, number d)
 ---
 
 # 简介

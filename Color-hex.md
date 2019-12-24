@@ -1,5 +1,4 @@
-title: Color:hex()
-comments: false
+Color:hex()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: WaterfallView(boolean a, boolean b)
-comments: false
+WaterfallView(boolean a, boolean b)
 ---
 
 # 简介

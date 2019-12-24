@@ -1,5 +1,4 @@
-title: Label:addTapTexts(Array a, function b, Color c, Color d)
-comments: false
+Label:addTapTexts(Array a, function b, Color c, Color d)
 ---
 
 # 简介

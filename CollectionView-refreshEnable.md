@@ -1,5 +1,4 @@
-title: CollectionView:refreshEnable()
-comments: false
+CollectionView:refreshEnable()
 ---
 
 # 简介

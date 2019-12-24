@@ -1,5 +1,4 @@
-title: Array:removeObjectsAtRange(number a, number b)
-comments: false
+Array:removeObjectsAtRange(number a, number b)
 ---
 
 # 简介

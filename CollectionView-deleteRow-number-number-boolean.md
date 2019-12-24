@@ -1,5 +1,4 @@
-title: CollectionView:deleteRow(number a, number b, boolean c)
-comments: false
+CollectionView:deleteRow(number a, number b, boolean c)
 ---
 
 # 简介

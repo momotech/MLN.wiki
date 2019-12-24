@@ -1,5 +1,4 @@
-title: TableViewAdapter:reuseId(function a)
-comments: false
+TableViewAdapter:reuseId(function a)
 ---
 
 # 简介

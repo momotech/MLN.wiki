@@ -12,4 +12,5 @@ function(success, response, error)
 end
 ```
 - @return 返回http对象本身
-<br>⚠️  url必须去掉host，host必须通过setBaseUrl设置
+
+⚠️  url必须去掉host，host必须通过setBaseUrl设置

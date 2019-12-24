@@ -1,5 +1,4 @@
-title: Animation:resume()
-comments: false
+Animation:resume()
 ---
 
 # 简介

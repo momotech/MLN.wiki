@@ -1,5 +1,4 @@
-title: System:screenSize()
-comments: false
+System:screenSize()
 ---
 
 # 简介

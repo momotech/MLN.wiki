@@ -3,4 +3,5 @@
 
 - @param a number cornerRadius:圆角半径
 - @param b RectCorner TOP_LEFT:左上 TOP_RIGHT:右上 BOTTOM_LEFT:左下 BOTTOM_RIGHT:右下 , @see RectCorner
-<br>⚠️  不能与阴影连用
+
+⚠️  不能与阴影连用

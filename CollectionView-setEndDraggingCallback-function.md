@@ -1,5 +1,4 @@
-title: CollectionView:setEndDraggingCallback(function a)
-comments: false
+CollectionView:setEndDraggingCallback(function a)
 ---
 
 # 简介

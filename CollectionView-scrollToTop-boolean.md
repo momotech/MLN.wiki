@@ -1,5 +1,4 @@
-title: CollectionView:scrollToTop(boolean a)
-comments: false
+CollectionView:scrollToTop(boolean a)
 ---
 
 # 简介

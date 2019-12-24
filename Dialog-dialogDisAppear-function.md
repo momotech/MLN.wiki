@@ -1,5 +1,4 @@
-title: Dialog:dialogDisAppear(function a)
-comments: false
+Dialog:dialogDisAppear(function a)
 ---
 
 # 简介

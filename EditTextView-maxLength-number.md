@@ -1,5 +1,4 @@
-title: EditTextView:maxLength(number a)
-comments: false
+EditTextView:maxLength(number a)
 ---
 
 # 简介

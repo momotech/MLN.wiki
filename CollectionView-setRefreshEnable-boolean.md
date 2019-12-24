@@ -1,5 +1,4 @@
-title: CollectionView:setRefreshEnable(boolean a)
-comments: false
+CollectionView:setRefreshEnable(boolean a)
 ---
 
 # 简介

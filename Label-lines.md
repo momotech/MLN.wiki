@@ -1,5 +1,4 @@
-title: Label:lines()
-comments: false
+Label:lines()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: StyleString:calculateSize(number a)
-comments: false
+StyleString:calculateSize(number a)
 ---
 
 # 简介

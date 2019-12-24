@@ -13,30 +13,36 @@ TableView的数据源，视图初始化与事件回调适配器
 # API
 #### [sectionCount](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-sectionCount-function)(function a)
  设置组数回调
-<br>⚠️  该方法不设置，默认组数为1
+
+⚠️  该方法不设置，默认组数为1
 
 #### [rowCount](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-rowCount-function)(function a)
  设置行数回调
 
 #### [reuseId](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-reuseId-function)(function a)
  设置回调复用ID
-<br>⚠️  使用该方法需要配合initCellByReuseId和fillCellDataByReuseId方法,默认id写法与此方法不要同时使用
+
+⚠️  使用该方法需要配合initCellByReuseId和fillCellDataByReuseId方法,默认id写法与此方法不要同时使用
 
 #### [initCellByReuseId](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-initCellByReuseId-string-function)(string a, function b)
  设置初始化cell的回调
-<br>⚠️  使用该方法，配合fillCellDataByReuseId和reuseId方法，注意：方法中获取cell中控件宽/高是不准确的
+
+⚠️  使用该方法，配合fillCellDataByReuseId和reuseId方法，注意：方法中获取cell中控件宽/高是不准确的
 
 #### [fillCellDataByReuseId](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-fillCellDataByReuseId-string-function)(string a, function b)
  设置进行数据赋值的回调
-<br>⚠️  使用该方法，配合reuseId和initCellByReuseId方法，注意：方法中获取cell中控件宽/高是不准确的
+
+⚠️  使用该方法，配合reuseId和initCellByReuseId方法，注意：方法中获取cell中控件宽/高是不准确的
 
 #### [initCell](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-initCell-function)(function a)
  设置初始化cell的回调
-<br>⚠️  注意：方法中获取cell中控件宽/高是不准确的
+
+⚠️  注意：方法中获取cell中控件宽/高是不准确的
 
 #### [fillCellData](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-fillCellData-function)(function a)
  设置cell赋值的回调
-<br>⚠️  注意：方法中获取cell中控件宽/高是不准确的
+
+⚠️  注意：方法中获取cell中控件宽/高是不准确的
 
 #### [selectedRowByReuseId](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-selectedRowByReuseId-string-function)(string a, function b)
  点击了某行
@@ -58,19 +64,23 @@ TableView的数据源，视图初始化与事件回调适配器
 
 #### [cellWillAppear](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-cellWillAppear-function)(function a)
  cell将要展示的回调
-<br>⚠️  iOS端会在刚刚展示的时候就调用，Android会在完全展示后调用
+
+⚠️  iOS端会在刚刚展示的时候就调用，Android会在完全展示后调用
 
 #### [cellDidDisappear](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-cellDidDisappear-function)(function a)
  cell已经消失后的回调
-<br>⚠️  注意时机问题，即该回调的调用时机是cell已经消失
+
+⚠️  注意时机问题，即该回调的调用时机是cell已经消失
 
 #### [cellWillAppearByReuseId](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-cellWillAppearByReuseId-string-function)(string a, function b)
  cell将要展示时的回调
-<br>⚠️  需配合reuseId方法使用，iOS端会在刚刚展示的时候就调用，Android会在完全展示后调用
+
+⚠️  需配合reuseId方法使用，iOS端会在刚刚展示的时候就调用，Android会在完全展示后调用
 
 #### [cellDidDisappearByReuseId](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-cellDidDisappearByReuseId-string-function)(string a, function b)
  cell已经消失后的回调
-<br>⚠️  需配合reuseId方法使用
+
+⚠️  需配合reuseId方法使用
 
 #### [showPressed](https://github.com/momotech/MLN/wiki/TableViewAdapter-self-showPressed-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  点击Cell后高亮

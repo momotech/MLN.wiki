@@ -1,5 +1,4 @@
-title: CollectionView:loadThreshold()
-comments: false
+CollectionView:loadThreshold()
 ---
 
 # 简介

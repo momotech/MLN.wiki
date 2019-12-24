@@ -1,5 +1,4 @@
-title: TableView:insertCellsAtSection(number a, number b, number c)
-comments: false
+TableView:insertCellsAtSection(number a, number b, number c)
 ---
 
 # 简介

@@ -9,7 +9,8 @@
 # API
 #### ~~addEventListener(string a, function b)~~ [❌](https://github.com/momotech/MLN/wiki/GlobalEvent-self-addEventListener-string-function)
  在lua中添加一个事件监听回调
-<br>⚠️  该方法已弃用，用addListener代替
+
+⚠️  该方法已弃用，用addListener代替
 
 #### [removeEventListener](https://github.com/momotech/MLN/wiki/GlobalEvent-self-removeEventListener-string)(string a)
  在lua中移除对某个事件的监听
@@ -19,5 +20,6 @@
 
 #### [addListener](https://github.com/momotech/MLN/wiki/GlobalEvent-self-addListener-string-function)(string a, function b)
  在lua中添加对某个事件的监听
-<br>⚠️  建议使用该方法，两端数据结构一致
+
+⚠️  建议使用该方法，两端数据结构一致
 

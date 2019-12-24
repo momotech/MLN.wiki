@@ -1,5 +1,4 @@
-title: window:setPageColor(Color a)
-comments: false
+window:setPageColor(Color a)
 ---
 
 # 简介

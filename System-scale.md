@@ -1,5 +1,4 @@
-title: System:scale()
-comments: false
+System:scale()
 ---
 
 # 简介

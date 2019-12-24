@@ -1,5 +1,4 @@
-title: Animator:cancel()
-comments: false
+Animator:cancel()
 ---
 
 # 简介

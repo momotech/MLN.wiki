@@ -1,5 +1,4 @@
-title: ViewPagerAdapter:getCount(function a)
-comments: false
+ViewPagerAdapter:getCount(function a)
 ---
 
 # 简介

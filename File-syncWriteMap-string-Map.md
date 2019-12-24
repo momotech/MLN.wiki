@@ -1,5 +1,4 @@
-title: File:syncWriteMap(string a, Map b)
-comments: false
+File:syncWriteMap(string a, Map b)
 ---
 
 # 简介

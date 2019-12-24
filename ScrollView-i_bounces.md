@@ -1,5 +1,4 @@
-title: ScrollView:i_bounces()
-comments: false
+ScrollView:i_bounces()
 ---
 
 # 简介

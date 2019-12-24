@@ -1,5 +1,4 @@
-title: CollectionViewGridLayout:layoutInset(number a, number b, number c, number d)
-comments: false
+CollectionViewGridLayout:layoutInset(number a, number b, number c, number d)
 ---
 
 # 简介

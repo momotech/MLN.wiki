@@ -1,5 +1,4 @@
-title: ScrollView:setEndDraggingCallback(function a)
-comments: false
+ScrollView:setEndDraggingCallback(function a)
 ---
 
 # 简介

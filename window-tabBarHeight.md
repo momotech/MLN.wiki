@@ -1,5 +1,4 @@
-title: window:tabBarHeight()
-comments: false
+window:tabBarHeight()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: Map:put(string a, string b)
-comments: false
+Map:put(string a, string b)
 ---
 
 # 简介

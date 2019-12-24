@@ -1,5 +1,4 @@
-title: TableViewAutoFitAdapter()
-comments: false
+TableViewAutoFitAdapter()
 ---
 
 # 简介

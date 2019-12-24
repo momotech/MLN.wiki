@@ -1,5 +1,4 @@
-title: WaterfallView:useAllSpanForLoading(boolean a)
-comments: false
+WaterfallView:useAllSpanForLoading(boolean a)
 ---
 
 # 简介

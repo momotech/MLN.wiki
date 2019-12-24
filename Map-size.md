@@ -1,5 +1,4 @@
-title: Map:size()
-comments: false
+Map:size()
 ---
 
 # 简介

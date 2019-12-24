@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:initCellByReuseId(string a, function b)
-comments: false
+CollectionViewAdapter:initCellByReuseId(string a, function b)
 ---
 
 # 简介

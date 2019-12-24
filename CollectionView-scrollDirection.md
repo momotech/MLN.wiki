@@ -1,5 +1,4 @@
-title: CollectionView:scrollDirection()
-comments: false
+CollectionView:scrollDirection()
 ---
 
 # 简介

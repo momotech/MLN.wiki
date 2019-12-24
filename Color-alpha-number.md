@@ -1,5 +1,4 @@
-title: Color:alpha(number a)
-comments: false
+Color:alpha(number a)
 ---
 
 # 简介

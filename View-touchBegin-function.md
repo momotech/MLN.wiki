@@ -1,5 +1,4 @@
-title: View:touchBegin(function a)
-comments: false
+View:touchBegin(function a)
 ---
 
 # 简介

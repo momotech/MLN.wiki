@@ -1,5 +1,4 @@
-title: TableView:scrollToTop(boolean a)
-comments: false
+TableView:scrollToTop(boolean a)
 ---
 
 # 简介

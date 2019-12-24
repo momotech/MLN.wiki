@@ -1,5 +1,4 @@
-title: EditTextView:maxBytes(number a)
-comments: false
+EditTextView:maxBytes(number a)
 ---
 
 # 简介

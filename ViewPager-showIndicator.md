@@ -1,5 +1,4 @@
-title: ViewPager:showIndicator()
-comments: false
+ViewPager:showIndicator()
 ---
 
 # 简介

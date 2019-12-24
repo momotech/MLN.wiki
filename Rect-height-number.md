@@ -1,5 +1,4 @@
-title: Rect:height(number a)
-comments: false
+Rect:height(number a)
 ---
 
 # 简介

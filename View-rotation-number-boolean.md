@@ -1,5 +1,4 @@
-title: View:rotation(number a, boolean b)
-comments: false
+View:rotation(number a, boolean b)
 ---
 
 # 简介

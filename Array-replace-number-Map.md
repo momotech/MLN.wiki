@@ -1,5 +1,4 @@
-title: Array:replace(number a, Map b)
-comments: false
+Array:replace(number a, Map b)
 ---
 
 # 简介

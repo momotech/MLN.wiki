@@ -5,7 +5,8 @@
 # 简介
 File工具类
 
-<br>⚠️  静态类
+
+⚠️  静态类
 # API
 #### [exist](https://github.com/momotech/MLN/wiki/File-boolean-exist-string)(string a)
  文件是否存在

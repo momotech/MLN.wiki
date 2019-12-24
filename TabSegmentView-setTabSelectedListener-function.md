@@ -1,5 +1,4 @@
-title: TabSegmentView:setTabSelectedListener(function a)
-comments: false
+TabSegmentView:setTabSelectedListener(function a)
 ---
 
 # 简介

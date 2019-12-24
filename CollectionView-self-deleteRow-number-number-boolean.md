@@ -4,4 +4,5 @@
 - @param a number row:指定删除cell的索引
 - @param b number section:指定删除cell的section
 - @param c boolean animated:是否执行动画
-<br>⚠️  请勿改变多个cell，或其他cell数据，否则有差异
+
+⚠️  请勿改变多个cell，或其他cell数据，否则有差异

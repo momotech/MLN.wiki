@@ -1,5 +1,4 @@
-title: CollectionViewLayout:itemSpacing()
-comments: false
+CollectionViewLayout:itemSpacing()
 ---
 
 # 简介

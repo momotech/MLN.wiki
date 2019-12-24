@@ -1,5 +1,4 @@
-title: CollectionView:cellWithSectionRow(number a, number b)
-comments: false
+CollectionView:cellWithSectionRow(number a, number b)
 ---
 
 # 简介

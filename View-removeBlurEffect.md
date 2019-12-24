@@ -1,5 +1,4 @@
-title: View:removeBlurEffect()
-comments: false
+View:removeBlurEffect()
 ---
 
 # 简介

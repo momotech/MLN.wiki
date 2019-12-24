@@ -1,5 +1,4 @@
-title: Color:blue(number a)
-comments: false
+Color:blue(number a)
 ---
 
 # 简介

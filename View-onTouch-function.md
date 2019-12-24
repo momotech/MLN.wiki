@@ -1,5 +1,4 @@
-title: View:onTouch(function a)
-comments: false
+View:onTouch(function a)
 ---
 
 # 简介

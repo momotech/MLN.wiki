@@ -1,5 +1,4 @@
-title: Rect:width(number a)
-comments: false
+Rect:width(number a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: TableView:setLoadingCallback(function a)
-comments: false
+TableView:setLoadingCallback(function a)
 ---
 
 # 简介

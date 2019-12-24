@@ -1,5 +1,4 @@
-title: window:viewDisappear(function a)
-comments: false
+window:viewDisappear(function a)
 ---
 
 # 简介

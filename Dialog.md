@@ -13,7 +13,8 @@
 # API
 #### [cancelable](https://github.com/momotech/MLN/wiki/Dialog-self-cancelable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) cancelable)
  设置点击蒙版是否可取消
-<br>⚠️  默认可点击可消失
+
+⚠️  默认可点击可消失
 
 #### [cancelable](https://github.com/momotech/MLN/wiki/Dialog-boolean-cancelable)()
  获取点击蒙版是否可取消状态

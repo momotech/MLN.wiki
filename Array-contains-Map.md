@@ -1,5 +1,4 @@
-title: Array:contains(Map a)
-comments: false
+Array:contains(Map a)
 ---
 
 # 简介

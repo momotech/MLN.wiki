@@ -1,5 +1,4 @@
-title: Array:removeAll()
-comments: false
+Array:removeAll()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: CollectionViewAutoFitAdapter:sizeForCellByReuseId(string a, function b)
-comments: false
+CollectionViewAutoFitAdapter:sizeForCellByReuseId(string a, function b)
 ---
 
 # 简介

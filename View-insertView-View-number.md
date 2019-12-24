@@ -1,5 +1,4 @@
-title: View:insertView(View a, number b)
-comments: false
+View:insertView(View a, number b)
 ---
 
 # 简介

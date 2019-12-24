@@ -1,5 +1,4 @@
-title: Label:breakMode()
-comments: false
+Label:breakMode()
 ---
 
 # 简介

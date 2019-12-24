@@ -1,5 +1,4 @@
-title: View:addView(View a)
-comments: false
+View:addView(View a)
 ---
 
 # 简介

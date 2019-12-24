@@ -1,5 +1,4 @@
-title: View:priority(number a)
-comments: false
+View:priority(number a)
 ---
 
 # 简介

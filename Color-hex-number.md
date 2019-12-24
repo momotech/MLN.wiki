@@ -1,5 +1,4 @@
-title: Color:hex(number a)
-comments: false
+Color:hex(number a)
 ---
 
 # 简介

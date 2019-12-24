@@ -1,5 +1,4 @@
-title: FrameAnimation()
-comments: false
+FrameAnimation()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: System:SDKVersionInt()
-comments: false
+System:SDKVersionInt()
 ---
 
 # 简介

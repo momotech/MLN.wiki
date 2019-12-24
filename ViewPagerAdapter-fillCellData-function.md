@@ -1,5 +1,4 @@
-title: ViewPagerAdapter:fillCellData(function a)
-comments: false
+ViewPagerAdapter:fillCellData(function a)
 ---
 
 # 简介

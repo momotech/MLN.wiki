@@ -1,5 +1,4 @@
-title: TableView:setScrollingCallback(function a)
-comments: false
+TableView:setScrollingCallback(function a)
 ---
 
 # 简介

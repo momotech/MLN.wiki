@@ -1,5 +1,4 @@
-title: TableViewAdapter:initCell(function a)
-comments: false
+TableViewAdapter:initCell(function a)
 ---
 
 # 简介

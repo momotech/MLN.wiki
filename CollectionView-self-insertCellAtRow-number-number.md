@@ -3,4 +3,5 @@
 
 - @param a number row:指定插入cell的索引
 - @param b number section:指定插入cell的section
-<br>⚠️  请勿改变多个cell，或其他cell数据，否则有差异，如果在屏幕外插入cell、可能会错位
+
+⚠️  请勿改变多个cell，或其他cell数据，否则有差异，如果在屏幕外插入cell、可能会错位

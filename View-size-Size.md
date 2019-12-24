@@ -1,5 +1,4 @@
-title: View:size()
-comments: false
+View:size()
 ---
 
 # 简介

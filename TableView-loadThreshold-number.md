@@ -1,5 +1,4 @@
-title: TableView:loadThreshold(number a)
-comments: false
+TableView:loadThreshold(number a)
 ---
 
 # 简介

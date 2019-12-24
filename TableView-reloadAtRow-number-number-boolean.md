@@ -1,5 +1,4 @@
-title: TableView:reloadAtRow(number a, number b, boolean c)
-comments: false
+TableView:reloadAtRow(number a, number b, boolean c)
 ---
 
 # 简介

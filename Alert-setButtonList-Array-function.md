@@ -1,5 +1,4 @@
-title: Alert:setButtonList(Array a, function b)
-comments: false
+Alert:setButtonList(Array a, function b)
 ---
 
 # 简介

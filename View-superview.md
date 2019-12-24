@@ -1,5 +1,4 @@
-title: View:superview()
-comments: false
+View:superview()
 ---
 
 # 简介

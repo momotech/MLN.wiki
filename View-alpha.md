@@ -1,5 +1,4 @@
-title: View:alpha()
-comments: false
+View:alpha()
 ---
 
 # 简介

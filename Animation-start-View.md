@@ -1,5 +1,4 @@
-title: Animation:start(View a)
-comments: false
+Animation:start(View a)
 ---
 
 # 简介

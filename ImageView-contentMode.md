@@ -1,5 +1,4 @@
-title: ImageView:contentMode()
-comments: false
+ImageView:contentMode()
 ---
 
 # 简介

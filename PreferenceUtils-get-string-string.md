@@ -1,5 +1,4 @@
-title: PreferenceUtils:get(string a, string b)
-comments: false
+PreferenceUtils:get(string a, string b)
 ---
 
 # 简介

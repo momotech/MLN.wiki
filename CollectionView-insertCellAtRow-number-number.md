@@ -1,5 +1,4 @@
-title: CollectionView:insertCellAtRow(number a, number b)
-comments: false
+CollectionView:insertCellAtRow(number a, number b)
 ---
 
 # 简介

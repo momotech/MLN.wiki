@@ -1,5 +1,4 @@
-title: FrameAnimation:setInterpolator(number a)
-comments: false
+FrameAnimation:setInterpolator(number a)
 ---
 
 # 简介

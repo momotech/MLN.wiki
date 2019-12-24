@@ -1,5 +1,4 @@
-title: Navigator:gotoPage(string a, Map b, AnimType c)
-comments: false
+Navigator:gotoPage(string a, Map b, AnimType c)
 ---
 
 # 简介

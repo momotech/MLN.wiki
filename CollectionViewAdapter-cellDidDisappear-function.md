@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:cellDidDisappear(function a)
-comments: false
+CollectionViewAdapter:cellDidDisappear(function a)
 ---
 
 # 简介

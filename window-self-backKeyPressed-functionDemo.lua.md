@@ -1,7 +1,6 @@
-title: window-self-backKeyPressed-function
-comments: false
+window-self-backKeyPressed-function
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 editView = EditTextView()
     

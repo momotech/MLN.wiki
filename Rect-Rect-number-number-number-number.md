@@ -1,5 +1,4 @@
-title: Rect(number a, number b, number c, number d)
-comments: false
+Rect(number a, number b, number c, number d)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: Color:setRGBA(number a, number b, number c, number d)
-comments: false
+Color:setRGBA(number a, number b, number c, number d)
 ---
 
 # 简介

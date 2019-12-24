@@ -1,5 +1,4 @@
-title: StyleString(string a)
-comments: false
+StyleString(string a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: View:touchCancelExtension(function a)
-comments: false
+View:touchCancelExtension(function a)
 ---
 
 # 简介

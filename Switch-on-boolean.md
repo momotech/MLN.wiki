@@ -1,5 +1,4 @@
-title: Switch:on(boolean a)
-comments: false
+Switch:on(boolean a)
 ---
 
 # 简介

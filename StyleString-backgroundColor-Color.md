@@ -1,5 +1,4 @@
-title: StyleString:backgroundColor(Color a)
-comments: false
+StyleString:backgroundColor(Color a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: TabSegmentView:relatedToViewPager(ViewPager a, boolean b)
-comments: false
+TabSegmentView:relatedToViewPager(ViewPager a, boolean b)
 ---
 
 # 简介

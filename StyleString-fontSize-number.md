@@ -1,5 +1,4 @@
-title: StyleString:fontSize(number a)
-comments: false
+StyleString:fontSize(number a)
 ---
 
 # 简介

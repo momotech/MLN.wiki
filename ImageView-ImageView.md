@@ -1,5 +1,4 @@
-title: ImageView()
-comments: false
+ImageView()
 ---
 
 # 简介

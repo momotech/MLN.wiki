@@ -1,5 +1,4 @@
-title: ViewPager()
-comments: false
+ViewPager()
 ---
 
 # 简介

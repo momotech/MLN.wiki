@@ -1,5 +1,4 @@
-title: ViewPager:endDragging(function a)
-comments: false
+ViewPager:endDragging(function a)
 ---
 
 # 简介

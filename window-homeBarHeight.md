@@ -1,5 +1,4 @@
-title: window:homeBarHeight()
-comments: false
+window:homeBarHeight()
 ---
 
 # 简介

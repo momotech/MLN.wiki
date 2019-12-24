@@ -14,7 +14,8 @@
 # API
 #### [adapter](https://github.com/momotech/MLN/wiki/ViewPager-self-adapter-ViewPagerAdapter)([ViewPagerAdapter](https://github.com/momotech/MLN/wiki/ViewPagerAdapter) a)
  设置数据和事件的适配器
-<br>⚠️  鉴于设置adapter时会触发刷新，尽量初始化完毕后再进行设置
+
+⚠️  鉴于设置adapter时会触发刷新，尽量初始化完毕后再进行设置
 
 #### [adapter](https://github.com/momotech/MLN/wiki/ViewPager-ViewPagerAdapter-adapter)()
  获取当前控件所绑定的适配器
@@ -27,7 +28,8 @@
 
 #### [recurrence](https://github.com/momotech/MLN/wiki/ViewPager-self-recurrence-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) enable)
  设置是否循环滚动，默认为false
-<br>⚠️  绑定了[TabSegmentView](TabSegmentView)后不可用。状态修改后，一定要reloadData
+
+⚠️  绑定了[TabSegmentView](TabSegmentView)后不可用。状态修改后，一定要reloadData
 
 #### [recurrence](https://github.com/momotech/MLN/wiki/ViewPager-boolean-recurrence)()
  获取当前循环滚动状态
@@ -52,11 +54,13 @@
 
 #### ~~endDragging(function callback)~~ [❌](https://github.com/momotech/MLN/wiki/ViewPager-self-endDragging-function)
  page页结束滚动时回调
-<br>⚠️  索引从1开始
+
+⚠️  索引从1开始
 
 #### [onChangeSelected](https://github.com/momotech/MLN/wiki/ViewPager-self-onChangeSelected-function)(function callback)
  滑动后选中具体页面位置回调
-<br>⚠️  如果还是在当前Page页面，则不会回调，只有页面position发生变化后才会回调
+
+⚠️  如果还是在当前Page页面，则不会回调，只有页面position发生变化后才会回调
 
 #### [reloadData](https://github.com/momotech/MLN/wiki/ViewPager-self-reloadData)()
  刷新所有的数据
@@ -75,7 +79,8 @@
 
 #### [setPreRenderCount](https://github.com/momotech/MLN/wiki/ViewPager-self-setPreRenderCount-number)(number count)
  设置预加载页面数量
-<br>⚠️  Android专用
+
+⚠️  Android专用
 
 #### [cellWillAppear](https://github.com/momotech/MLN/wiki/ViewPager-self-cellWillAppear-function)(function callback)
  设置cell将要显示回调

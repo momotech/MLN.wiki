@@ -1,5 +1,4 @@
-title: Loading:show()
-comments: false
+Loading:show()
 ---
 
 # 简介

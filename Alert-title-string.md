@@ -1,5 +1,4 @@
-title: Alert:title(string a)
-comments: false
+Alert:title(string a)
 ---
 
 # 简介

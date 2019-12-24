@@ -1,5 +1,4 @@
-title: ScrollView:showsVerticalScrollIndicator()
-comments: false
+ScrollView:showsVerticalScrollIndicator()
 ---
 
 # 简介

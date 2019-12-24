@@ -1,5 +1,4 @@
-title: ViewPager:scrollToPage(number a, boolean b)
-comments: false
+ViewPager:scrollToPage(number a, boolean b)
 ---
 
 # 简介

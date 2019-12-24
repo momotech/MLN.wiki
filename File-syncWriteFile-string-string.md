@@ -1,5 +1,4 @@
-title: File:syncWriteFile(string a, string b)
-comments: false
+File:syncWriteFile(string a, string b)
 ---
 
 # 简介

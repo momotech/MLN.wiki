@@ -1,5 +1,4 @@
-title: CollectionView:stopRefreshing()
-comments: false
+CollectionView:stopRefreshing()
 ---
 
 # 简介

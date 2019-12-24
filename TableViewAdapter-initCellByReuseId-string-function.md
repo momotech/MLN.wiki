@@ -1,5 +1,4 @@
-title: TableViewAdapter:initCellByReuseId(string a, function b)
-comments: false
+TableViewAdapter:initCellByReuseId(string a, function b)
 ---
 
 # 简介

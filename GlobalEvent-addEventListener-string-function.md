@@ -1,5 +1,4 @@
-title: GlobalEvent:addEventListener(string a, function b)
-comments: false
+GlobalEvent:addEventListener(string a, function b)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:sizeForCell(function a)
-comments: false
+CollectionViewAdapter:sizeForCell(function a)
 ---
 
 # 简介

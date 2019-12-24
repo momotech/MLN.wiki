@@ -1,5 +1,4 @@
-title: TabSegmentView:setAlignment(TabSegmentAlignment a)
-comments: false
+TabSegmentView:setAlignment(TabSegmentAlignment a)
 ---
 
 # 简介

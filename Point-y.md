@@ -1,5 +1,4 @@
-title: Point:y()
-comments: false
+Point:y()
 ---
 
 # 简介

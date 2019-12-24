@@ -1,5 +1,4 @@
-title: ImageButton:addView(View a)
-comments: false
+ImageButton:addView(View a)
 ---
 
 # 简介

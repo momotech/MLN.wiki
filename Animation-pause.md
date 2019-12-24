@@ -1,5 +1,4 @@
-title: Animation:pause()
-comments: false
+Animation:pause()
 ---
 
 # 简介

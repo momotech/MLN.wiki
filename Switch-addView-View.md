@@ -1,5 +1,4 @@
-title: Switch:addView(View a)
-comments: false
+Switch:addView(View a)
 ---
 
 # 简介

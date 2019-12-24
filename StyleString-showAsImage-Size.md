@@ -1,5 +1,4 @@
-title: StyleString:showAsImage(Size a)
-comments: false
+StyleString:showAsImage(Size a)
 ---
 
 # 简介

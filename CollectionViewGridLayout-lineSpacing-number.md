@@ -1,5 +1,4 @@
-title: CollectionViewGridLayout:lineSpacing(number a)
-comments: false
+CollectionViewGridLayout:lineSpacing(number a)
 ---
 
 # 简介

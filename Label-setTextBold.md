@@ -1,5 +1,4 @@
-title: Label:setTextBold()
-comments: false
+Label:setTextBold()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: View:touchEndExtension(function a)
-comments: false
+View:touchEndExtension(function a)
 ---
 
 # 简介

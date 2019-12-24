@@ -5,7 +5,8 @@
 # 简介
 开关视图控件
 
-<br>⚠️  非容器视图，不可以添加子视图
+
+⚠️  非容器视图，不可以添加子视图
 
 # 构造方法
  [Switch](https://github.com/momotech/MLN/wiki/Switch-self-Switch)()

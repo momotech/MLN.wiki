@@ -1,5 +1,4 @@
-title: View:frame(Rect a)
-comments: false
+View:frame(Rect a)
 ---
 
 # 简介

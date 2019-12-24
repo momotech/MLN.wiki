@@ -1,5 +1,4 @@
-title: EditTextView()
-comments: false
+EditTextView()
 ---
 
 # 简介

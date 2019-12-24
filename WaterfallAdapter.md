@@ -5,7 +5,8 @@
 数据源及事件回调适配器
 
 数据源方法
-<br>⚠️  继承了CollectionViewAdapter所有方法
+
+⚠️  继承了CollectionViewAdapter所有方法
 
 # 构造方法
  [WaterfallAdapter](https://github.com/momotech/MLN/wiki/WaterfallAdapter-WaterfallAdapter-WaterfallAdapter)()
@@ -14,22 +15,26 @@
 # API
 #### [initHeader](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-initHeader-function)(function a)
  设置初始化Header的回调
-<br>⚠️  WaterfallView 只有一个header
+
+⚠️  WaterfallView 只有一个header
 
 #### [fillHeaderData](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-fillHeaderData-function)(function a)
  设置初始化header数据的回调
-<br>⚠️  WaterfallView 只有一个header
+
+⚠️  WaterfallView 只有一个header
 
 #### [heightForHeader](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-heightForHeader-function)(function a)
  回调header高度
-<br>⚠️  用的时候记得这些参数索引都是从1开始
+
+⚠️  用的时候记得这些参数索引都是从1开始
 
 #### [headerValid](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerValid-function)(function a)
  回调header是否有效
 
 #### [heightForCell](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-heightForCell-function)(function a)
  回调cell高度
-<br>⚠️  用的时候记得这些参数索引都是从1开始
+
+⚠️  用的时候记得这些参数索引都是从1开始
 
 #### [headerWillAppear](https://github.com/momotech/MLN/wiki/WaterfallAdapter-self-headerWillAppear-function)(function a)
  header视图将要显示的回调

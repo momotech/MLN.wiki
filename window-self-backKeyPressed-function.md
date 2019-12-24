@@ -8,7 +8,8 @@
  function() 
  end
 ```
-<br>⚠️  仅Android有效，IOS空实现 
+
+⚠️  仅Android有效，IOS空实现 
  安卓原生端需要做如下处理：
   1) Activity或ViewGroup中此方法可生效，Fragment中暂时还不会生效; 
   2) 在显示LuaView的Activity中 dispatchKeyEvent() 方法添加如下代码：

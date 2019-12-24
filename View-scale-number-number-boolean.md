@@ -1,5 +1,4 @@
-title: View:scale(number a, number b, boolean c)
-comments: false
+View:scale(number a, number b, boolean c)
 ---
 
 # 简介

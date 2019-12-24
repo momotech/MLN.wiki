@@ -1,5 +1,4 @@
-title: Timer:resume()
-comments: false
+Timer:resume()
 ---
 
 # 简介

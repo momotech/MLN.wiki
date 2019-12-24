@@ -1,5 +1,4 @@
-title: CollectionView:setContentInset(number a, number b, number c, number d)
-comments: false
+CollectionView:setContentInset(number a, number b, number c, number d)
 ---
 
 # 简介

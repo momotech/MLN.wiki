@@ -1,5 +1,4 @@
-title: ScrollView(boolean a, boolean b)
-comments: false
+ScrollView(boolean a, boolean b)
 ---
 
 # 简介

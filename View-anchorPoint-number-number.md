@@ -1,5 +1,4 @@
-title: View:anchorPoint(number a, number b)
-comments: false
+View:anchorPoint(number a, number b)
 ---
 
 # 简介

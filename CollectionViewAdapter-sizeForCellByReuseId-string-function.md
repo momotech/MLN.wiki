@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:sizeForCellByReuseId(string a, function b)
-comments: false
+CollectionViewAdapter:sizeForCellByReuseId(string a, function b)
 ---
 
 # 简介

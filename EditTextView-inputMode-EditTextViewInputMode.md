@@ -1,5 +1,4 @@
-title: EditTextView:inputMode(EditTextViewInputMode a)
-comments: false
+EditTextView:inputMode(EditTextViewInputMode a)
 ---
 
 # 简介

@@ -2,4 +2,5 @@
 设置cell之间的垂直距离
 
 - @param a number cell之间的垂直距离
-<br>⚠️  cell之间的垂直距离，如：竖向滚动，cell行之间的距离；横向滚动，cell列之间的距离
+
+⚠️  cell之间的垂直距离，如：竖向滚动，cell行之间的距离；横向滚动，cell列之间的距离

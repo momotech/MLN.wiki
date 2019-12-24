@@ -1,5 +1,4 @@
-title: CollectionView:setRefreshingCallback(function a)
-comments: false
+CollectionView:setRefreshingCallback(function a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: Map:removeObjects(Array a)
-comments: false
+Map:removeObjects(Array a)
 ---
 
 # 简介

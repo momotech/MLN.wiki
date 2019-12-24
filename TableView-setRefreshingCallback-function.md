@@ -1,5 +1,4 @@
-title: TableView:setRefreshingCallback(function a)
-comments: false
+TableView:setRefreshingCallback(function a)
 ---
 
 # 简介

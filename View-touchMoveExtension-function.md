@@ -1,5 +1,4 @@
-title: View:touchMoveExtension(function a)
-comments: false
+View:touchMoveExtension(function a)
 ---
 
 # 简介

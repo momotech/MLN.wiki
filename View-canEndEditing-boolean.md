@@ -1,5 +1,4 @@
-title: View:canEndEditing(boolean a)
-comments: false
+View:canEndEditing(boolean a)
 ---
 
 # 简介

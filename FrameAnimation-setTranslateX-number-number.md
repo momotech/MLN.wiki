@@ -1,5 +1,4 @@
-title: FrameAnimation:setTranslateX(number a, number b)
-comments: false
+FrameAnimation:setTranslateX(number a, number b)
 ---
 
 # 简介

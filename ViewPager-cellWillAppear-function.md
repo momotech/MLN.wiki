@@ -1,5 +1,4 @@
-title: ViewPager:cellWillAppear(function a)
-comments: false
+ViewPager:cellWillAppear(function a)
 ---
 
 # 简介

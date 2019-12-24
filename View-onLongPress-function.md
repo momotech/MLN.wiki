@@ -1,5 +1,4 @@
-title: View:onLongPress(function a)
-comments: false
+View:onLongPress(function a)
 ---
 
 # 简介

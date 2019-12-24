@@ -1,5 +1,4 @@
-title: TableViewAdapter:fillCellData(function a)
-comments: false
+TableViewAdapter:fillCellData(function a)
 ---
 
 # 简介

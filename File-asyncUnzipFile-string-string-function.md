@@ -1,5 +1,4 @@
-title: File:asyncUnzipFile(string a, string b, function c)
-comments: false
+File:asyncUnzipFile(string a, string b, function c)
 ---
 
 # 简介

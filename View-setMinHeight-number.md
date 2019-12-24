@@ -1,5 +1,4 @@
-title: View:setMinHeight(number a)
-comments: false
+View:setMinHeight(number a)
 ---
 
 # 简介

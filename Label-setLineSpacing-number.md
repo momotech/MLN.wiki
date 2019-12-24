@@ -1,5 +1,4 @@
-title: Label:setLineSpacing(number a)
-comments: false
+Label:setLineSpacing(number a)
 ---
 
 # 简介

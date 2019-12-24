@@ -1,5 +1,4 @@
-title: View()
-comments: false
+View()
 ---
 
 # 简介

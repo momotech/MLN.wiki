@@ -1,5 +1,4 @@
-title: File:exist(string a)
-comments: false
+File:exist(string a)
 ---
 
 # 简介

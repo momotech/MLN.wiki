@@ -1,5 +1,4 @@
-title: Http:setBaseUrl(string a)
-comments: false
+Http:setBaseUrl(string a)
 ---
 
 # 简介

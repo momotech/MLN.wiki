@@ -1,7 +1,6 @@
-title: View-self-gone-boolean
-comments: false
+View-self-gone-boolean
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 linear = LinearLayout():bgColor(Color(121,22,111,1.0))
 :width(150)

@@ -1,5 +1,4 @@
-title: View:transformIdentity()
-comments: false
+View:transformIdentity()
 ---
 
 # 简介

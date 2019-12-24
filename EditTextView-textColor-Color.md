@@ -1,5 +1,4 @@
-title: EditTextView:textColor(Color a)
-comments: false
+EditTextView:textColor(Color a)
 ---
 
 # 简介

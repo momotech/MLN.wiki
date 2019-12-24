@@ -1,5 +1,4 @@
-title: View:requestLayout()
-comments: false
+View:requestLayout()
 ---
 
 <div style="width: 160px; float:right;  margin: auto">![View-self-requestLayoutDemo](/pictures/View-self-requestLayoutDemo.png)</div>

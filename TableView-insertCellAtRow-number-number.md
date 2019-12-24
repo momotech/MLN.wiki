@@ -1,5 +1,4 @@
-title: TableView:insertCellAtRow(number a, number b)
-comments: false
+TableView:insertCellAtRow(number a, number b)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: System:stateBarHeight()
-comments: false
+System:stateBarHeight()
 ---
 
 # 简介

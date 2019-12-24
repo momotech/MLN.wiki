@@ -1,5 +1,4 @@
-title: StyleString:setUnderlineForRange(UnderlineStyle a, number b, number c)
-comments: false
+StyleString:setUnderlineForRange(UnderlineStyle a, number b, number c)
 ---
 
 # 简介

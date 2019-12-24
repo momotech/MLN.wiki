@@ -1,5 +1,4 @@
-title: CollectionView:visibleCells()
-comments: false
+CollectionView:visibleCells()
 ---
 
 # 简介

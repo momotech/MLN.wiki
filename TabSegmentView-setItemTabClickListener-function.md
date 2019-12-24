@@ -1,5 +1,4 @@
-title: TabSegmentView:setItemTabClickListener(function a)
-comments: false
+TabSegmentView:setItemTabClickListener(function a)
 ---
 
 # 简介

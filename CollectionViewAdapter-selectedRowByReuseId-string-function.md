@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:selectedRowByReuseId(string a, function b)
-comments: false
+CollectionViewAdapter:selectedRowByReuseId(string a, function b)
 ---
 
 # 简介

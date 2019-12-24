@@ -1,5 +1,4 @@
-title: ViewPager:reloadData()
-comments: false
+ViewPager:reloadData()
 ---
 
 # 简介

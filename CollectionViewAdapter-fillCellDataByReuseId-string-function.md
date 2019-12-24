@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:fillCellDataByReuseId(string a, function b)
-comments: false
+CollectionViewAdapter:fillCellDataByReuseId(string a, function b)
 ---
 
 # 简介

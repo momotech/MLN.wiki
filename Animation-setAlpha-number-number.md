@@ -1,5 +1,4 @@
-title: Animation:setAlpha(number a, number b)
-comments: false
+Animation:setAlpha(number a, number b)
 ---
 
 # 简介

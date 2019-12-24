@@ -1,5 +1,4 @@
-title: window:onDestroy(function a)
-comments: false
+window:onDestroy(function a)
 ---
 
 # 简介

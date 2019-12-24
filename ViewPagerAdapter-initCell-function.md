@@ -1,5 +1,4 @@
-title: ViewPagerAdapter:initCell(function a)
-comments: false
+ViewPagerAdapter:initCell(function a)
 ---
 
 # 简介

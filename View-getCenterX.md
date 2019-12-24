@@ -1,5 +1,4 @@
-title: View:getCenterX()
-comments: false
+View:getCenterX()
 ---
 
 # 简介

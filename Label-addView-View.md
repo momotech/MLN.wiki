@@ -1,5 +1,4 @@
-title: Label:addView(View a)
-comments: false
+Label:addView(View a)
 ---
 
 # 简介

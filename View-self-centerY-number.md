@@ -1,5 +1,4 @@
-title: View:centerY(number a)
-comments: false
+View:centerY(number a)
 ---
 
 # 简介

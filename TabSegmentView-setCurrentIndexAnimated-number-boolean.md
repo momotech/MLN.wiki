@@ -1,5 +1,4 @@
-title: TabSegmentView:setCurrentIndexAnimated(number a, boolean b)
-comments: false
+TabSegmentView:setCurrentIndexAnimated(number a, boolean b)
 ---
 
 # 简介

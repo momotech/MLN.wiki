@@ -1,5 +1,4 @@
-title: Color:setAColor(string a)
-comments: false
+Color:setAColor(string a)
 ---
 
 # 简介

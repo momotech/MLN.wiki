@@ -1,5 +1,4 @@
-title: window:backKeyPressed(function a)
-comments: false
+window:backKeyPressed(function a)
 ---
 
 # 简介

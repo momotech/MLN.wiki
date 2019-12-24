@@ -1,5 +1,4 @@
-title: EditTextView:setEndChangedCallback(function a)
-comments: false
+EditTextView:setEndChangedCallback(function a)
 ---
 
 # 简介

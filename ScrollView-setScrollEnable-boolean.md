@@ -1,5 +1,4 @@
-title: ScrollView:setScrollEnable(boolean a)
-comments: false
+ScrollView:setScrollEnable(boolean a)
 ---
 
 # 简介

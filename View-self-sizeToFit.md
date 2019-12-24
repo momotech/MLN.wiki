@@ -1,5 +1,4 @@
-title: View:sizeToFit()
-comments: false
+View:sizeToFit()
 ---
 
 # 简介

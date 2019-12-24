@@ -1,5 +1,4 @@
-title: Map:putAll(Map a)
-comments: false
+Map:putAll(Map a)
 ---
 
 # 简介

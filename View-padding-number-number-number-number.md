@@ -1,5 +1,4 @@
-title: View:padding(number a, number b, number c, number d)
-comments: false
+View:padding(number a, number b, number c, number d)
 ---
 
 # 简介

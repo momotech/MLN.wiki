@@ -1,5 +1,4 @@
-title: View:setMaxWidth(number a)
-comments: false
+View:setMaxWidth(number a)
 ---
 
 # 简介

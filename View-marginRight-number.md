@@ -1,5 +1,4 @@
-title: View:marginRight(number a)
-comments: false
+View:marginRight(number a)
 ---
 
 # 简介

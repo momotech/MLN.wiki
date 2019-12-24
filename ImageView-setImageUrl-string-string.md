@@ -1,5 +1,4 @@
-title: ImageView:setImageUrl(string a, string b)
-comments: false
+ImageView:setImageUrl(string a, string b)
 ---
 
 # 简介

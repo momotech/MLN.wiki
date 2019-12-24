@@ -1,5 +1,4 @@
-title: System:setTimeOut(function a, number b)
-comments: false
+System:setTimeOut(function a, number b)
 ---
 
 # 简介

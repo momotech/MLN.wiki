@@ -1,5 +1,4 @@
-title: ScrollView:setStartDeceleratingCallback(function a)
-comments: false
+ScrollView:setStartDeceleratingCallback(function a)
 ---
 
 # 简介

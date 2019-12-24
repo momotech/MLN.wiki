@@ -1,5 +1,4 @@
-title: File:syncReadString(string a)
-comments: false
+File:syncReadString(string a)
 ---
 
 # 简介

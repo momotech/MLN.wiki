@@ -1,5 +1,4 @@
-title: File:syncWriteTextToAsset(string a, string b)
-comments: false
+File:syncWriteTextToAsset(string a, string b)
 ---
 
 # 简介

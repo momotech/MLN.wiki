@@ -1,5 +1,4 @@
-title: EditTextView:fontSize()
-comments: false
+EditTextView:fontSize()
 ---
 
 # 简介

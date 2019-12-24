@@ -1,5 +1,4 @@
-title: Animator:clone()
-comments: false
+Animator:clone()
 ---
 
 # 简介

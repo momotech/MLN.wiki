@@ -1,5 +1,4 @@
-title: Animation:setEndCallback(function a)
-comments: false
+Animation:setEndCallback(function a)
 ---
 
 # 简介

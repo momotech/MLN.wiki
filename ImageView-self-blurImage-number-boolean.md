@@ -3,4 +3,5 @@
 
 - @param a number 高斯模糊程度 0 ~ 25，数值越大，模糊越明显
 - @param b boolean true：采用处理图片高斯模糊方式(PS:性能较差效果较好)，false：图片上覆盖一个白色蒙层 (android都按高斯模糊处理）
-<br>⚠️  iOS下为全ImageView模糊，提高效率，故需要ImageView设置填充模式
+
+⚠️  iOS下为全ImageView模糊，提高效率，故需要ImageView设置填充模式

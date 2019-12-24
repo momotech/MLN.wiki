@@ -1,5 +1,4 @@
-title: Alert:dismiss()
-comments: false
+Alert:dismiss()
 ---
 
 # 简介

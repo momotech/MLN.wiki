@@ -3,4 +3,5 @@
 
 设置是否开启循环滚动，开启后同方向可以无限循环滚动。当绑定TabSegmentView控件后，不能无限循环滚动
 - @param enable boolean 是否开启循环滚动
-<br>⚠️  绑定了[TabSegmentView](TabSegmentView)后不可用。状态修改后，一定要reloadData
+
+⚠️  绑定了[TabSegmentView](TabSegmentView)后不可用。状态修改后，一定要reloadData

@@ -1,5 +1,4 @@
-title: ImageButton:setImage(string a, string b)
-comments: false
+ImageButton:setImage(string a, string b)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: ScrollView:getContentInset(function a)
-comments: false
+ScrollView:getContentInset(function a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: TabSegmentView(Rect a, Array b, Color c)
-comments: false
+TabSegmentView(Rect a, Array b, Color c)
 ---
 
 # 简介

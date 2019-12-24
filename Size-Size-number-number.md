@@ -1,5 +1,4 @@
-title: Size(number a, number b)
-comments: false
+Size(number a, number b)
 ---
 
 # 简介

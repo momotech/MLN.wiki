@@ -1,5 +1,4 @@
-title: EditTextView:dismissKeyboard()
-comments: false
+EditTextView:dismissKeyboard()
 ---
 
 # 简介

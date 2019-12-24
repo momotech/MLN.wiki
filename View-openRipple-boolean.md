@@ -1,5 +1,4 @@
-title: View:openRipple(boolean a)
-comments: false
+View:openRipple(boolean a)
 ---
 
 # 简介

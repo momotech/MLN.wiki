@@ -1,5 +1,4 @@
-title: ViewPager:setScrollEnable(boolean a)
-comments: false
+ViewPager:setScrollEnable(boolean a)
 ---
 
 # 简介

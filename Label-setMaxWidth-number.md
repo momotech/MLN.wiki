@@ -1,5 +1,4 @@
-title: Label:setMaxWidth(number a)
-comments: false
+Label:setMaxWidth(number a)
 ---
 
 # 简介

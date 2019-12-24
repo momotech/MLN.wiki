@@ -1,5 +1,4 @@
-title: WaterfallView:removeHeaderView()
-comments: false
+WaterfallView:removeHeaderView()
 ---
 
 # 简介

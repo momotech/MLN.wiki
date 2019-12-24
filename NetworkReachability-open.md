@@ -1,5 +1,4 @@
-title: NetworkReachability:open()
-comments: false
+NetworkReachability:open()
 ---
 
 # 简介

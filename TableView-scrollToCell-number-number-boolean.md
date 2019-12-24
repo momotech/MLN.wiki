@@ -1,5 +1,4 @@
-title: TableView:scrollToCell(number a, number b, boolean c)
-comments: false
+TableView:scrollToCell(number a, number b, boolean c)
 ---
 
 # 简介

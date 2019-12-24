@@ -1,5 +1,4 @@
-title: TabSegmentView:setRedDotHiddenAtIndex(number a, boolean b)
-comments: false
+TabSegmentView:setRedDotHiddenAtIndex(number a, boolean b)
 ---
 
 # 简介

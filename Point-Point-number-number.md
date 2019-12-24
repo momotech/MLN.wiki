@@ -1,5 +1,4 @@
-title: Point(number a, number b)
-comments: false
+Point(number a, number b)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: TableView:setScrollBeginCallback(function a)
-comments: false
+TableView:setScrollBeginCallback(function a)
 ---
 
 # 简介

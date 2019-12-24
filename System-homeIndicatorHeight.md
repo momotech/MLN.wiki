@@ -1,5 +1,4 @@
-title: System:homeIndicatorHeight()
-comments: false
+System:homeIndicatorHeight()
 ---
 
 # 简介

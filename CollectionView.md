@@ -5,7 +5,8 @@
 # 简介
 CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，非常适合长列表的展示
 
-<br>⚠️  iOS默认展示滚动指示条，android默认不展示
+
+⚠️  iOS默认展示滚动指示条，android默认不展示
 
 # 构造方法
  [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView-CollectionView-CollectionView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
@@ -23,22 +24,26 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [layout](https://github.com/momotech/MLN/wiki/CollectionView-CollectionViewGridLayout-layout)()
  获取和CollectionView绑定的layout
-<br>⚠️  建议使用CollectionViewGridLayout，CollectionViewLayout已废弃
+
+⚠️  建议使用CollectionViewGridLayout，CollectionViewLayout已废弃
 
 #### [openReuseCell](https://github.com/momotech/MLN/wiki/CollectionView-self-openReuseCell-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否打开多虚拟机cell重用
-<br>⚠️  预留，不建议使用此方法
+
+⚠️  预留，不建议使用此方法
 
 #### [openReuseCell](https://github.com/momotech/MLN/wiki/CollectionView-boolean-openReuseCell)()
  获取是否打开多虚拟机cell重用
-<br>⚠️  预留，不建议使用此方法
+
+⚠️  预留，不建议使用此方法
 
 #### [scrollDirection](https://github.com/momotech/MLN/wiki/CollectionView-self-scrollDirection-ScrollDirection)([ScrollDirection](https://github.com/momotech/MLN/wiki/ScrollDirection) a)
  设置滚动方向
 
 #### [scrollDirection](https://github.com/momotech/MLN/wiki/CollectionView-ScrollDirection-scrollDirection)()
  获取滚动方向
-<br>⚠️  支持横向ScrollDirection.HORIZONTAL、纵向ScrollDirection.VERTICAL
+
+⚠️  支持横向ScrollDirection.HORIZONTAL、纵向ScrollDirection.VERTICAL
 
 #### [showScrollIndicator](https://github.com/momotech/MLN/wiki/CollectionView-self-showScrollIndicator-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否显示滚动指示器
@@ -54,11 +59,13 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [contentOffset](https://github.com/momotech/MLN/wiki/CollectionView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
  设置内容偏移量
-<br>⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
+
+⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
 
 #### [contentOffset](https://github.com/momotech/MLN/wiki/CollectionView-Point-contentOffset)()
  获取内容偏移量坐标
-<br>⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
+
+⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
 
 #### [setScrollBeginCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setScrollBeginCallback-function)(function a)
  设置开始滚动的回调
@@ -77,11 +84,13 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [reloadAtRow](https://github.com/momotech/MLN/wiki/CollectionView-self-reloadAtRow-number-number-boolean)(number a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  重新加载指定cell
-<br>⚠️  动画效果仅ios有效，使用时请勿改变其他cell的内容，否则两端会有差异：android可以更新多个cell，ios只能更新单个
+
+⚠️  动画效果仅ios有效，使用时请勿改变其他cell的内容，否则两端会有差异：android可以更新多个cell，ios只能更新单个
 
 #### [reloadAtSection](https://github.com/momotech/MLN/wiki/CollectionView-self-reloadAtSection-number-boolean)(number a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  重新渲染指定section的cell
-<br>⚠️  动画效果仅ios有效，使用时请勿改变其他cell的内容，否则两端会有差异：android可以更新多个cell，ios只能更新单个
+
+⚠️  动画效果仅ios有效，使用时请勿改变其他cell的内容，否则两端会有差异：android可以更新多个cell，ios只能更新单个
 
 #### [scrollToCell](https://github.com/momotech/MLN/wiki/CollectionView-self-scrollToCell-number-number-boolean)(number a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  滚动到指定cell
@@ -94,43 +103,53 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [deleteCellAtRow](https://github.com/momotech/MLN/wiki/CollectionView-self-deleteCellAtRow-number-number)(number a, number b)
  删除指定位置的cell
-<br>⚠️  请勿改变多个cell，或其他cell数据，否则有差异
+
+⚠️  请勿改变多个cell，或其他cell数据，否则有差异
 
 #### [insertCellAtRow](https://github.com/momotech/MLN/wiki/CollectionView-self-insertCellAtRow-number-number)(number a, number b)
  在指定位置插入cell
-<br>⚠️  请勿改变多个cell，或其他cell数据，否则有差异，如果在屏幕外插入cell、可能会错位
+
+⚠️  请勿改变多个cell，或其他cell数据，否则有差异，如果在屏幕外插入cell、可能会错位
 
 #### [insertCellsAtSection](https://github.com/momotech/MLN/wiki/CollectionView-self-insertCellsAtSection-number-number-number)(number a, number b, number c)
  在指定位置插入cell
-<br>⚠️  请勿改变其他cell数据，或越界刷新，否则有差异
+
+⚠️  请勿改变其他cell数据，或越界刷新，否则有差异
 
 #### [deleteCellsAtSection](https://github.com/momotech/MLN/wiki/CollectionView-self-deleteCellsAtSection-number-number-number)(number a, number b, number c)
  删除指定位置cell
-<br>⚠️  请勿改变其他cell数据，或越界刷新，否则有差异
+
+⚠️  请勿改变其他cell数据，或越界刷新，否则有差异
 
 #### [pointAtIndexPath](https://github.com/momotech/MLN/wiki/CollectionView-Point-pointAtIndexPath-number-number)(number a, number b)
  获取指定section、row的cell的起始坐标，仅iOS存在此方法
-<br>⚠️  仅iOS存在此方法, 不建议使用
+
+⚠️  仅iOS存在此方法, 不建议使用
 
 #### [deleteRow](https://github.com/momotech/MLN/wiki/CollectionView-self-deleteRow-number-number-boolean)(number a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  删除指定位置的cell
-<br>⚠️  请勿改变多个cell，或其他cell数据，否则有差异
+
+⚠️  请勿改变多个cell，或其他cell数据，否则有差异
 
 #### [insertRow](https://github.com/momotech/MLN/wiki/CollectionView-self-insertRow-number-number-boolean)(number a, number b, [boolean](https://github.com/momotech/MLN/wiki/boolean) c)
  在指定位置插入cell
-<br>⚠️  请勿改变多个cell，或其他cell数据，否则有差异，如果在屏幕外插入cell、可能会错位
+
+⚠️  请勿改变多个cell，或其他cell数据，否则有差异，如果在屏幕外插入cell、可能会错位
 
 #### [insertRowsAtSection](https://github.com/momotech/MLN/wiki/CollectionView-self-insertRowsAtSection-number-number-number-boolean)(number a, number b, number c, [boolean](https://github.com/momotech/MLN/wiki/boolean) d)
  在指定位置插入cell
-<br>⚠️  请勿改变其他section数据，或越界刷新，否则有差异
+
+⚠️  请勿改变其他section数据，或越界刷新，否则有差异
 
 #### [deleteRowsAtSection](https://github.com/momotech/MLN/wiki/CollectionView-self-deleteRowsAtSection-number-number-number-boolean)(number a, number b, number c, [boolean](https://github.com/momotech/MLN/wiki/boolean) d)
  删除指定位置cell
-<br>⚠️  请勿改变其他section数据，或越界刷新，否则有差异
+
+⚠️  请勿改变其他section数据，或越界刷新，否则有差异
 
 #### [refreshEnable](https://github.com/momotech/MLN/wiki/CollectionView-self-refreshEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否支持下拉刷新
-<br>⚠️  默认false，需要增加刷新对应的handler处理,在刷新过程中关闭会导致视图抖动
+
+⚠️  默认false，需要增加刷新对应的handler处理,在刷新过程中关闭会导致视图抖动
 
 #### [refreshEnable](https://github.com/momotech/MLN/wiki/CollectionView-boolean-refreshEnable)()
  获取是否支持下拉刷新状态
@@ -149,7 +168,8 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [loadEnable](https://github.com/momotech/MLN/wiki/CollectionView-self-loadEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否支持加载更多
-<br>⚠️  默认false，需要增加刷新对应的handler处理,在加载过程中关闭会导致视图抖动
+
+⚠️  默认false，需要增加刷新对应的handler处理,在加载过程中关闭会导致视图抖动
 
 #### [loadEnable](https://github.com/momotech/MLN/wiki/CollectionView-boolean-loadEnable)()
  获取是否支持加载更多状态
@@ -183,29 +203,36 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/CollectionView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
  滚动到指定位置
-<br>⚠️  iOS可用, android sdk version >= 1.5.0可用
+
+⚠️  iOS可用, android sdk version >= 1.5.0可用
 
 #### [i_bounces](https://github.com/momotech/MLN/wiki/CollectionView-self-i_bounces-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) bounces)
  设置是否开启弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounces](https://github.com/momotech/MLN/wiki/CollectionView-boolean-i_bounces)()
  获取是否开启弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceHorizontal](https://github.com/momotech/MLN/wiki/CollectionView-self-i_bounceHorizontal-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) bounces)
  设置是否开启横向弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceHorizontal](https://github.com/momotech/MLN/wiki/CollectionView-boolean-i_bounceHorizontal)()
  获取是否开启横向弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceVertical](https://github.com/momotech/MLN/wiki/CollectionView-self-i_bounceVertical-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) bounces)
  设置是否开启垂直弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceVertical](https://github.com/momotech/MLN/wiki/CollectionView-boolean-i_bounceVertical)()
  获取是否开启垂直弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 

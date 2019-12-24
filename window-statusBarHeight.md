@@ -1,5 +1,4 @@
-title: window:statusBarHeight()
-comments: false
+window:statusBarHeight()
 ---
 
 # 简介

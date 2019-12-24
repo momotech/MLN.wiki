@@ -1,5 +1,4 @@
-title: CollectionView:reloadData()
-comments: false
+CollectionView:reloadData()
 ---
 
 # 简介

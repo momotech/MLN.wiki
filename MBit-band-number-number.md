@@ -1,5 +1,4 @@
-title: MBit:band(number a, number b)
-comments: false
+MBit:band(number a, number b)
 ---
 
 # 简介

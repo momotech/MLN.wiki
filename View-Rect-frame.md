@@ -1,5 +1,4 @@
-title: View:frame()
-comments: false
+View:frame()
 ---
 
 # 简介

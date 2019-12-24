@@ -1,5 +1,4 @@
-title: Alert:setOk(string a, function b)
-comments: false
+Alert:setOk(string a, function b)
 ---
 
 # 简介

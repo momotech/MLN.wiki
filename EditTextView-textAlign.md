@@ -1,5 +1,4 @@
-title: EditTextView:textAlign()
-comments: false
+EditTextView:textAlign()
 ---
 
 # 简介

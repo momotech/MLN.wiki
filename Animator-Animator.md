@@ -1,5 +1,4 @@
-title: Animator()
-comments: false
+Animator()
 ---
 
 # 简介

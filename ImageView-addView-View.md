@@ -1,5 +1,4 @@
-title: ImageView:addView(View a)
-comments: false
+ImageView:addView(View a)
 ---
 
 # 简介

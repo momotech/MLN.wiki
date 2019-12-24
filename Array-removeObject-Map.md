@@ -1,5 +1,4 @@
-title: Array:removeObject(Map a)
-comments: false
+Array:removeObject(Map a)
 ---
 
 # 简介

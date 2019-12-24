@@ -1,5 +1,4 @@
-title: CollectionView:reloadAtRow(number a, number b, boolean c)
-comments: false
+CollectionView:reloadAtRow(number a, number b, boolean c)
 ---
 
 # 简介

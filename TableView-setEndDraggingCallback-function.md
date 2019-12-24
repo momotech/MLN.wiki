@@ -1,5 +1,4 @@
-title: TableView:setEndDraggingCallback(function a)
-comments: false
+TableView:setEndDraggingCallback(function a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: Dialog(boolean a)
-comments: false
+Dialog(boolean a)
 ---
 
 # 简介

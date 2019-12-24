@@ -1,5 +1,4 @@
-title: TableView:deleteCellsAtSection(number a, number b, number c)
-comments: false
+TableView:deleteCellsAtSection(number a, number b, number c)
 ---
 
 # 简介

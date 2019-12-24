@@ -1,5 +1,4 @@
-title: TableViewAdapter:selectedRowByReuseId(string a, function b)
-comments: false
+TableViewAdapter:selectedRowByReuseId(string a, function b)
 ---
 
 # 简介

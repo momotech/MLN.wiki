@@ -19,18 +19,21 @@
 # API
 #### ~~contentSize(Size a)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-contentSize-Size)
  设置contentSize
-<br>⚠️  该方法已经弃用
+
+⚠️  该方法已经弃用
 
 #### [contentSize](https://github.com/momotech/MLN/wiki/ScrollView-Size-contentSize)()
  获取scrollView可滚动区域尺寸
 
 #### [contentOffset](https://github.com/momotech/MLN/wiki/ScrollView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
  设置内容偏移量
-<br>⚠️  contentOffset，即内容偏移量，我们把scrollView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
+
+⚠️  contentOffset，即内容偏移量，我们把scrollView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
 
 #### [contentOffset](https://github.com/momotech/MLN/wiki/ScrollView-Point-contentOffset)()
  获取内容偏移量坐标
-<br>⚠️  contentOffset，即内容偏移量，我们把scrollView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
+
+⚠️  contentOffset，即内容偏移量，我们把scrollView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
 
 #### [showsHorizontalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-self-showsHorizontalScrollIndicator-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置是否显示水平滚动指示器
@@ -61,14 +64,16 @@
 
 #### [setContentInset](https://github.com/momotech/MLN/wiki/ScrollView-self-setContentInset-number-number-number-number)(number a, number b, number c, number d)
  设置内边距
-<br>⚠️  iOS 有效，安卓空实现
+
+⚠️  iOS 有效，安卓空实现
 
 #### [getContentInset](https://github.com/momotech/MLN/wiki/ScrollView-self-getContentInset-function)(function a)
  获取内边距回调
 
 #### ~~setScrollIndicatorInset(number a, number b, number c, number d)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollIndicatorInset-number-number-number-number)
  设置滚动指示器边距，当有需求处理指示器的上下左右边偏移量时使用
-<br>⚠️  iOS 有效，安卓空实现
+
+⚠️  iOS 有效，安卓空实现
 
 #### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/ScrollView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
  滚动到指定位置
@@ -78,29 +83,36 @@
 
 #### [i_bounces](https://github.com/momotech/MLN/wiki/ScrollView-self-i_bounces-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) bounces)
  设置是否开启弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounces](https://github.com/momotech/MLN/wiki/ScrollView-boolean-i_bounces)()
  获取是否开启弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceHorizontal](https://github.com/momotech/MLN/wiki/ScrollView-self-i_bounceHorizontal-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) bounces)
  设置是否开启横向弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceHorizontal](https://github.com/momotech/MLN/wiki/ScrollView-boolean-i_bounceHorizontal)()
  获取是否开启横向弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceVertical](https://github.com/momotech/MLN/wiki/ScrollView-self-i_bounceVertical-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) bounces)
  设置是否开启垂直弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [i_bounceVertical](https://github.com/momotech/MLN/wiki/ScrollView-boolean-i_bounceVertical)()
  获取是否开启垂直弹性效果
-<br>⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
 
 #### [a_flingSpeed](https://github.com/momotech/MLN/wiki/ScrollView-float-a_flingSpeed-float)([float](https://github.com/momotech/MLN/wiki/float) speed)
  设置滚动速度
-<br>⚠️  Android私有方法
+
+⚠️  Android私有方法
 

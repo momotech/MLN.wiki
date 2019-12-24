@@ -1,5 +1,4 @@
-title: CollectionView:insertCellsAtSection(number a, number b, number c)
-comments: false
+CollectionView:insertCellsAtSection(number a, number b, number c)
 ---
 
 # 简介

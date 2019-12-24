@@ -1,5 +1,4 @@
-title: View:cancelFocus()
-comments: false
+View:cancelFocus()
 ---
 
 # 简介

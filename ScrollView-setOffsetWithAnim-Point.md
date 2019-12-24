@@ -1,5 +1,4 @@
-title: ScrollView:setOffsetWithAnim(Point a)
-comments: false
+ScrollView:setOffsetWithAnim(Point a)
 ---
 
 # 简介

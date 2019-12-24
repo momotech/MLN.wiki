@@ -1,5 +1,4 @@
-title: LinearLayout:requestLayout()
-comments: false
+LinearLayout:requestLayout()
 ---
 
 # 简介

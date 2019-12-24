@@ -1,5 +1,4 @@
-title: EditTextView:passwordMode()
-comments: false
+EditTextView:passwordMode()
 ---
 
 # 简介

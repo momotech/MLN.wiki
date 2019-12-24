@@ -1,5 +1,4 @@
-title: ImageView:stopAnimationImages()
-comments: false
+ImageView:stopAnimationImages()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: ScrollView:setScrollEndCallback(function a)
-comments: false
+ScrollView:setScrollEndCallback(function a)
 ---
 
 # 简介

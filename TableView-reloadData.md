@@ -1,5 +1,4 @@
-title: TableView:reloadData()
-comments: false
+TableView:reloadData()
 ---
 
 # 简介

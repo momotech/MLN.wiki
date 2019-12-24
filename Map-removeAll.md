@@ -1,5 +1,4 @@
-title: Map:removeAll()
-comments: false
+Map:removeAll()
 ---
 
 # 简介

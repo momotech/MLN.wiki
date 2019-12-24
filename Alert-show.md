@@ -1,5 +1,4 @@
-title: Alert:show()
-comments: false
+Alert:show()
 ---
 
 # 简介

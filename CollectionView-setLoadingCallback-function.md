@@ -1,5 +1,4 @@
-title: CollectionView:setLoadingCallback(function a)
-comments: false
+CollectionView:setLoadingCallback(function a)
 ---
 
 # 简介

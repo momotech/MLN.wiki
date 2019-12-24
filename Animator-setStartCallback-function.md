@@ -1,5 +1,4 @@
-title: Animator:setStartCallback(function a)
-comments: false
+Animator:setStartCallback(function a)
 ---
 
 # 简介

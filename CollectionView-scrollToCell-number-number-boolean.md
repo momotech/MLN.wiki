@@ -1,5 +1,4 @@
-title: CollectionView:scrollToCell(number a, number b, boolean c)
-comments: false
+CollectionView:scrollToCell(number a, number b, boolean c)
 ---
 
 # 简介

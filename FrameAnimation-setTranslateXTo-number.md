@@ -1,5 +1,4 @@
-title: FrameAnimation:setTranslateXTo(number a)
-comments: false
+FrameAnimation:setTranslateXTo(number a)
 ---
 
 # 简介

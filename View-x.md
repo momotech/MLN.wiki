@@ -1,5 +1,4 @@
-title: View:x()
-comments: false
+View:x()
 ---
 
 # 简介

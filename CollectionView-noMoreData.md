@@ -1,5 +1,4 @@
-title: CollectionView:noMoreData()
-comments: false
+CollectionView:noMoreData()
 ---
 
 # 简介

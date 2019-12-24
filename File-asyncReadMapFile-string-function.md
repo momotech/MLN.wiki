@@ -1,5 +1,4 @@
-title: File:asyncReadMapFile(string a, function b)
-comments: false
+File:asyncReadMapFile(string a, function b)
 ---
 
 # 简介

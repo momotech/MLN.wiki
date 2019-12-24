@@ -1,5 +1,4 @@
-title: Array:add(Map a)
-comments: false
+Array:add(Map a)
 ---
 
 # 简介

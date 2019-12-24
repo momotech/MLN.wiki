@@ -1,5 +1,4 @@
-title: ScrollView:setScrollIndicatorInset(number a, number b, number c, number d)
-comments: false
+ScrollView:setScrollIndicatorInset(number a, number b, number c, number d)
 ---
 
 # 简介

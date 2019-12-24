@@ -1,5 +1,4 @@
-title: System:AppVersionString()
-comments: false
+System:AppVersionString()
 ---
 
 # 简介

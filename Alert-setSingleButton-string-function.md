@@ -1,5 +1,4 @@
-title: Alert:setSingleButton(string a, function b)
-comments: false
+Alert:setSingleButton(string a, function b)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: View:convertRelativePointTo(View a, Point b)
-comments: false
+View:convertRelativePointTo(View a, Point b)
 ---
 
 # 简介

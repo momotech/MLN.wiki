@@ -1,5 +1,4 @@
-title: Map:get(string a)
-comments: false
+Map:get(string a)
 ---
 
 # 简介

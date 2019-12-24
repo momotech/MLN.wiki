@@ -1,5 +1,4 @@
-title: Array:insert(Map a)
-comments: false
+Array:insert(Map a)
 ---
 
 # 简介

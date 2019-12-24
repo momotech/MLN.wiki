@@ -1,5 +1,4 @@
-title: Label:styleText()
-comments: false
+Label:styleText()
 ---
 
 # 简介

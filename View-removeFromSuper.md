@@ -1,5 +1,4 @@
-title: View:removeFromSuper()
-comments: false
+View:removeFromSuper()
 ---
 
 # 简介

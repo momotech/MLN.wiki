@@ -1,5 +1,4 @@
-title: Dialog:dismiss()
-comments: false
+Dialog:dismiss()
 ---
 
 # 简介

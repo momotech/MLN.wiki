@@ -1,5 +1,4 @@
-title: View:right()
-comments: false
+View:right()
 ---
 
 # 简介

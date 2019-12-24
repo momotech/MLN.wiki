@@ -1,5 +1,4 @@
-title: WaterfallAdapter:headerDidDisappear(function a)
-comments: false
+WaterfallAdapter:headerDidDisappear(function a)
 ---
 
 # 简介

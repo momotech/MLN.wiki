@@ -1,5 +1,4 @@
-title: Animation:stop()
-comments: false
+Animation:stop()
 ---
 
 # 简介

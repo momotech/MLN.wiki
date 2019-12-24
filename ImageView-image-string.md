@@ -1,5 +1,4 @@
-title: ImageView:image(string a)
-comments: false
+ImageView:image(string a)
 ---
 
 # 简介

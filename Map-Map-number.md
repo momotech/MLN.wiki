@@ -1,5 +1,4 @@
-title: Map(number a)
-comments: false
+Map(number a)
 ---
 
 # 简介

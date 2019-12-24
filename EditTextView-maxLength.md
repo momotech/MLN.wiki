@@ -1,5 +1,4 @@
-title: EditTextView:maxLength()
-comments: false
+EditTextView:maxLength()
 ---
 
 # 简介

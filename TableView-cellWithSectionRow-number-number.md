@@ -1,5 +1,4 @@
-title: TableView:cellWithSectionRow(number a, number b)
-comments: false
+TableView:cellWithSectionRow(number a, number b)
 ---
 
 # 简介

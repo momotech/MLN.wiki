@@ -1,5 +1,4 @@
-title: View:hasFocus()
-comments: false
+View:hasFocus()
 ---
 
 # 简介

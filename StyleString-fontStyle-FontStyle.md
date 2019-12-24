@@ -1,5 +1,4 @@
-title: StyleString:fontStyle(FontStyle a)
-comments: false
+StyleString:fontStyle(FontStyle a)
 ---
 
 # 简介

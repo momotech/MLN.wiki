@@ -1,5 +1,4 @@
-title: NetworkReachability:networkState()
-comments: false
+NetworkReachability:networkState()
 ---
 
 # 简介

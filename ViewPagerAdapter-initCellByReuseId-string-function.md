@@ -1,5 +1,4 @@
-title: ViewPagerAdapter:initCellByReuseId(string a, function b)
-comments: false
+ViewPagerAdapter:initCellByReuseId(string a, function b)
 ---
 
 # 简介

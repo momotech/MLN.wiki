@@ -1,5 +1,4 @@
-title: Label:setWrapContent(boolean a)
-comments: false
+Label:setWrapContent(boolean a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: CollectionView:stopLoading()
-comments: false
+CollectionView:stopLoading()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: StringUtil:sizeWithContentFontSize(string a, number b)
-comments: false
+StringUtil:sizeWithContentFontSize(string a, number b)
 ---
 
 # 简介

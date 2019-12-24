@@ -1,5 +1,4 @@
-title: Array:replaceObjects(number a, number b, Array c)
-comments: false
+Array:replaceObjects(number a, number b, Array c)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: Timer:start(function a)
-comments: false
+Timer:start(function a)
 ---
 
 # 简介

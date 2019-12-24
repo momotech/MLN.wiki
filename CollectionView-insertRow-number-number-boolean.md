@@ -1,5 +1,4 @@
-title: CollectionView:insertRow(number a, number b, boolean c)
-comments: false
+CollectionView:insertRow(number a, number b, boolean c)
 ---
 
 # 简介

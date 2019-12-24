@@ -1,5 +1,4 @@
-title: EditTextView:setReturnCallback(function a)
-comments: false
+EditTextView:setReturnCallback(function a)
 ---
 
 # 简介

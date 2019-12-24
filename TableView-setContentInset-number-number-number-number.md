@@ -1,5 +1,4 @@
-title: TableView:setContentInset(number a, number b, number c, number d)
-comments: false
+TableView:setContentInset(number a, number b, number c, number d)
 ---
 
 # 简介

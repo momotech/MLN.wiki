@@ -1,5 +1,4 @@
-title: AnimationZone(Rect a)
-comments: false
+AnimationZone(Rect a)
 ---
 
 # 简介

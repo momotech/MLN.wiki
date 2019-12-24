@@ -1,5 +1,4 @@
-title: System:showStatusBar()
-comments: false
+System:showStatusBar()
 ---
 
 # 简介

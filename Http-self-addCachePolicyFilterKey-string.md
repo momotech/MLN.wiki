@@ -5,4 +5,5 @@
 可能会导致无法命中缓存)，可以使用该方法过滤
 - @param filterKey string 缓存策略CachePolicy
 - @return 返回http对象本身
-<br>⚠️  具体的cache策略请参考[CachePolicy](CachePolicy)
+
+⚠️  具体的cache策略请参考[CachePolicy](CachePolicy)

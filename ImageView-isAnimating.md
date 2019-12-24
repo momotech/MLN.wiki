@@ -1,5 +1,4 @@
-title: ImageView:isAnimating()
-comments: false
+ImageView:isAnimating()
 ---
 
 # 简介

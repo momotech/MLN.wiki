@@ -1,5 +1,4 @@
-title: FrameAnimation:start(View a)
-comments: false
+FrameAnimation:start(View a)
 ---
 
 # 简介

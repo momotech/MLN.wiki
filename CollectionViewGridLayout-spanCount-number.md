@@ -1,5 +1,4 @@
-title: CollectionViewGridLayout:spanCount(number a)
-comments: false
+CollectionViewGridLayout:spanCount(number a)
 ---
 
 # 简介

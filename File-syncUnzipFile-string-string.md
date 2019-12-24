@@ -1,5 +1,4 @@
-title: File:syncUnzipFile(string a, string b)
-comments: false
+File:syncUnzipFile(string a, string b)
 ---
 
 # 简介

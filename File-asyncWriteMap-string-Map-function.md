@@ -1,5 +1,4 @@
-title: File:asyncWriteMap(string a, Map b, function c)
-comments: false
+File:asyncWriteMap(string a, Map b, function c)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: System:OSVersionInt()
-comments: false
+System:OSVersionInt()
 ---
 
 # 简介

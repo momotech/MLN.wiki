@@ -1,5 +1,4 @@
-title: File:asyncReadArrayFile(string a, function b)
-comments: false
+File:asyncReadArrayFile(string a, function b)
 ---
 
 # 简介

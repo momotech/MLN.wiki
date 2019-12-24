@@ -1,5 +1,4 @@
-title: ScrollView:showsHorizontalScrollIndicator(boolean a)
-comments: false
+ScrollView:showsHorizontalScrollIndicator(boolean a)
 ---
 
 # 简介

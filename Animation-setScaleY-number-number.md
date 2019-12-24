@@ -1,5 +1,4 @@
-title: Animation:setScaleY(number a, number b)
-comments: false
+Animation:setScaleY(number a, number b)
 ---
 
 # 简介

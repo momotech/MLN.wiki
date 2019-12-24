@@ -1,7 +1,6 @@
-title: Animator
-comments: false
+Animator
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 
 baseView = View()

@@ -1,5 +1,4 @@
-title: Http:post(string a, Map b, function c)
-comments: false
+Http:post(string a, Map b, function c)
 ---
 
 # 简介

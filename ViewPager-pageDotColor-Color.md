@@ -1,5 +1,4 @@
-title: ViewPager:pageDotColor(Color a)
-comments: false
+ViewPager:pageDotColor(Color a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: FrameAnimation:setAlphaTo(number a)
-comments: false
+FrameAnimation:setAlphaTo(number a)
 ---
 
 # 简介

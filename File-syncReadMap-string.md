@@ -1,5 +1,4 @@
-title: File:syncReadMap(string a)
-comments: false
+File:syncReadMap(string a)
 ---
 
 # 简介

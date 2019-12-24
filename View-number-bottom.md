@@ -1,5 +1,4 @@
-title: View:bottom()
-comments: false
+View:bottom()
 ---
 
 # 简介

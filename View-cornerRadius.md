@@ -1,5 +1,4 @@
-title: View:cornerRadius()
-comments: false
+View:cornerRadius()
 ---
 
 # 简介

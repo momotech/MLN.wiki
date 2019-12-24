@@ -5,7 +5,8 @@
 # 简介
 layer动画,作用于视图的layer层,可以用来缩放，位移，旋转等，缩放会按比例改变内容的大小
 
-<br>⚠️  在iOS端，Animation执行完毕后，不是真实改变尺寸，透明度和位置，若有动画后响应交互事件的需求，需要将alpha或者尺寸调整到终值
+
+⚠️  在iOS端，Animation执行完毕后，不是真实改变尺寸，透明度和位置，若有动画后响应交互事件的需求，需要将alpha或者尺寸调整到终值
 
 # 构造方法
  [Animation](https://github.com/momotech/MLN/wiki/Animation-self-Animation)()
@@ -20,27 +21,33 @@ layer动画,作用于视图的layer层,可以用来缩放，位移，旋转等�
 
 #### [setRotate](https://github.com/momotech/MLN/wiki/Animation-self-setRotate-number-number)(number a, number b)
  设置旋转动画
-<br>⚠️  toDegree > fromDegree：顺时针，单位：°
+
+⚠️  toDegree > fromDegree：顺时针，单位：°
 
 #### [setRotateY](https://github.com/momotech/MLN/wiki/Animation-self-setRotateY-number-number)(number a, number b)
  设置Y轴旋转动画
-<br>⚠️  toDegree > fromDegree：顺时针，单位：°
+
+⚠️  toDegree > fromDegree：顺时针，单位：°
 
 #### [setRotateX](https://github.com/momotech/MLN/wiki/Animation-self-setRotateX-number-number)(number a, number b)
  设置X轴旋转动画
-<br>⚠️  toDegree > fromDegree：顺时针，单位：°
+
+⚠️  toDegree > fromDegree：顺时针，单位：°
 
 #### [setScaleX](https://github.com/momotech/MLN/wiki/Animation-self-setScaleX-number-number)(number a, number b)
  设置X轴缩放动画
-<br>⚠️  1表示默认大小
+
+⚠️  1表示默认大小
 
 #### [setScaleY](https://github.com/momotech/MLN/wiki/Animation-self-setScaleY-number-number)(number a, number b)
  设置Y轴缩放动画
-<br>⚠️  1表示默认大小
+
+⚠️  1表示默认大小
 
 #### [setAlpha](https://github.com/momotech/MLN/wiki/Animation-self-setAlpha-number-number)(number a, number b)
  设置透明度动画
-<br>⚠️  from, to取值范围:0 ~ 1
+
+⚠️  from, to取值范围:0 ~ 1
 
 #### [repeatCount](https://github.com/momotech/MLN/wiki/Animation-self-repeatCount-number)(number a)
  设置动画重复次数

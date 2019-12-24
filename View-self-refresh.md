@@ -1,5 +1,4 @@
-title: View:refresh()
-comments: false
+View:refresh()
 ---
 
 # 简介

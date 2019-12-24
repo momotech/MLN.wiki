@@ -1,5 +1,4 @@
-title: WaterfallAdapter:heightForCell(function a)
-comments: false
+WaterfallAdapter:heightForCell(function a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: StringUtil:mapToJSON(Map a)
-comments: false
+StringUtil:mapToJSON(Map a)
 ---
 
 # 简介

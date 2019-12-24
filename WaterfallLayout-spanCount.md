@@ -1,5 +1,4 @@
-title: WaterfallLayout:spanCount()
-comments: false
+WaterfallLayout:spanCount()
 ---
 
 # 简介

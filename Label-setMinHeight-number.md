@@ -1,5 +1,4 @@
-title: Label:setMinHeight(number a)
-comments: false
+Label:setMinHeight(number a)
 ---
 
 # 简介

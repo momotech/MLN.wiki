@@ -1,5 +1,4 @@
-title: window:sizeChanged(function a)
-comments: false
+window:sizeChanged(function a)
 ---
 
 # 简介

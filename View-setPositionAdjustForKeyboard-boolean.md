@@ -1,5 +1,4 @@
-title: View:setPositionAdjustForKeyboard(boolean a)
-comments: false
+View:setPositionAdjustForKeyboard(boolean a)
 ---
 
 # 简介

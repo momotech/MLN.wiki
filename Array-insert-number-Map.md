@@ -1,5 +1,4 @@
-title: Array:insert(number a, Map b)
-comments: false
+Array:insert(number a, Map b)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: View:transform(number a, boolean b)
-comments: false
+View:transform(number a, boolean b)
 ---
 
 # 简介

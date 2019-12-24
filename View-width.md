@@ -1,5 +1,4 @@
-title: View:width()
-comments: false
+View:width()
 ---
 
 # 简介

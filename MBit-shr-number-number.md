@@ -1,5 +1,4 @@
-title: MBit:shr(number a, number b)
-comments: false
+MBit:shr(number a, number b)
 ---
 
 # 简介

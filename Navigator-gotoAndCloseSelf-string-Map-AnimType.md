@@ -1,5 +1,4 @@
-title: Navigator:gotoAndCloseSelf(string a, Map b, AnimType c)
-comments: false
+Navigator:gotoAndCloseSelf(string a, Map b, AnimType c)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: Navigator:closeSelf(AnimType a)
-comments: false
+Navigator:closeSelf(AnimType a)
 ---
 
 # 简介

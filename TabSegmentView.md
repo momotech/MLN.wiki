@@ -25,14 +25,16 @@
 
 #### [selectScale](https://github.com/momotech/MLN/wiki/TabSegmentView-self-selectScale-number)(number a)
  设置选中时放大比例
-<br>⚠️  在有必要修改时，尽量在创建完就进行设置
+
+⚠️  在有必要修改时，尽量在创建完就进行设置
 
 #### [selectScale](https://github.com/momotech/MLN/wiki/TabSegmentView-number-selectScale)()
  获取选中时的放大比例
 
 #### [tintColor](https://github.com/momotech/MLN/wiki/TabSegmentView-self-tintColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置字体颜色
-<br>⚠️  该控件不支持颜色渐变
+
+⚠️  该控件不支持颜色渐变
 
 #### [tintColor](https://github.com/momotech/MLN/wiki/TabSegmentView-Color-tintColor)()
  获取当前设置的字体颜色
@@ -42,11 +44,13 @@
 
 #### [relatedToViewPager](https://github.com/momotech/MLN/wiki/TabSegmentView-self-relatedToViewPager-ViewPager-boolean)([ViewPager](https://github.com/momotech/MLN/wiki/ViewPager) a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  与ViewPager绑定，实现联动效果
-<br>⚠️  当前选中的索引数会同步给ViewPager
+
+⚠️  当前选中的索引数会同步给ViewPager
 
 #### [setCurrentIndexAnimated](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setCurrentIndexAnimated-number-boolean)(number a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  切换选中的标签索引
-<br>⚠️  默认无动画
+
+⚠️  默认无动画
 
 #### [setTapTitleAtIndex](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setTapTitleAtIndex-string-number)(string a, number b)
  修改某个标签索引的标题
@@ -59,22 +63,26 @@
 
 #### ~~setRedDotHiddenAtIndex(number a, boolean b)~~ [❌](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setRedDotHiddenAtIndex-number-boolean)
  改变红点状态
-<br>⚠️  该方法命名有歧义，目前已废弃，如有需求，请使用changeRedDotStatusAtIndex方法，参数一致
+
+⚠️  该方法命名有歧义，目前已废弃，如有需求，请使用changeRedDotStatusAtIndex方法，参数一致
 
 #### [changeRedDotStatusAtIndex](https://github.com/momotech/MLN/wiki/TabSegmentView-self-changeRedDotStatusAtIndex-number-boolean)(number a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
  改变红点状态
 
 #### [setTabSelectedListener](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setTabSelectedListener-function)(function a)
  设置标签切换后的回调
-<br>⚠️  点击当前的不回调
+
+⚠️  点击当前的不回调
 
 #### [setItemTabClickListener](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setItemTabClickListener-function)(function a)
  设置标签点击的回调
-<br>⚠️  该回调会在每一次点击后触发
+
+⚠️  该回调会在每一次点击后触发
 
 #### [setAlignment](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setAlignment-TabSegmentAlignment)([TabSegmentAlignment](https://github.com/momotech/MLN/wiki/TabSegmentAlignment) a)
  设置控件的布局样式，默认居左
-<br>⚠️  该属性仅在标签占位小于总宽度的时候有效，而且居左布局基本无意义
+
+⚠️  该属性仅在标签占位小于总宽度的时候有效，而且居左布局基本无意义
 
 #### [setTabSpacing](https://github.com/momotech/MLN/wiki/TabSegmentView-self-setTabSpacing-number)(number a)
  设置标签之间的间距，单位dp

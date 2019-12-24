@@ -1,5 +1,4 @@
-title: Animator:isRunning()
-comments: false
+Animator:isRunning()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: EditTextView:showKeyboard()
-comments: false
+EditTextView:showKeyboard()
 ---
 
 # 简介

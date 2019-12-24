@@ -1,5 +1,4 @@
-title: View:translation(number a, number b, boolean c)
-comments: false
+View:translation(number a, number b, boolean c)
 ---
 
 # 简介

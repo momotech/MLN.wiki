@@ -1,5 +1,4 @@
-title: Point:x()
-comments: false
+Point:x()
 ---
 
 # 简介

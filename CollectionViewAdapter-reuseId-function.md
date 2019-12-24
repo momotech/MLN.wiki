@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:reuseId(function a)
-comments: false
+CollectionViewAdapter:reuseId(function a)
 ---
 
 # 简介

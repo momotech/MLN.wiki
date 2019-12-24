@@ -1,5 +1,4 @@
-title: Array:contains(Array a)
-comments: false
+Array:contains(Array a)
 ---
 
 # 简介

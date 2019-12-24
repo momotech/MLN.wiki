@@ -1,5 +1,4 @@
-title: View:getCenterY()
-comments: false
+View:getCenterY()
 ---
 
 # 简介

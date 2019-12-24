@@ -1,5 +1,4 @@
-title: View:setPositionAdjustForKeyboardAndOffset(boolean a, number b)
-comments: false
+View:setPositionAdjustForKeyboardAndOffset(boolean a, number b)
 ---
 
 # 简介

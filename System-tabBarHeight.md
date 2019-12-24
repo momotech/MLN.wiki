@@ -1,5 +1,4 @@
-title: System:tabBarHeight()
-comments: false
+System:tabBarHeight()
 ---
 
 # 简介

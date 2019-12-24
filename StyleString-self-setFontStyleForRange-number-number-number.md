@@ -4,4 +4,5 @@
 - @param a number 字体样式，见[FontStyle](FontStyle)
 - @param b number 指定范围的起始位置索引, 从1开始
 - @param c number 指定范围的字符长度
-<br>⚠️  如果此方法与setFontStyle同时使用，应先调用fontStyle方法
+
+⚠️  如果此方法与setFontStyle同时使用，应先调用fontStyle方法

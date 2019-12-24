@@ -1,5 +1,4 @@
-title: Array:insertObjects(number a, Array b)
-comments: false
+Array:insertObjects(number a, Array b)
 ---
 
 # 简介

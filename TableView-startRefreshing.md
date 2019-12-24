@@ -1,5 +1,4 @@
-title: TableView:startRefreshing()
-comments: false
+TableView:startRefreshing()
 ---
 
 # 简介

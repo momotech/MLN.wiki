@@ -1,7 +1,6 @@
-title: LinearLayout
-comments: false
+LinearLayout
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 local screen_w = window:width()
 local screen_h = window:height()

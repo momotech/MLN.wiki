@@ -3,4 +3,5 @@
 
 - @param refreshEnable boolean 是否开启下拉刷新
 - @param loadEnable boolean 是否开启上拉加载更多
-<br>⚠️  刷新功能需桥接对应的代理方法
+
+⚠️  刷新功能需桥接对应的代理方法

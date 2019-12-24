@@ -1,5 +1,4 @@
-title: System:asyncDoInMain(function a)
-comments: false
+System:asyncDoInMain(function a)
 ---
 
 # 简介

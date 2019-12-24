@@ -1,5 +1,4 @@
-title: View:marginBottom()
-comments: false
+View:marginBottom()
 ---
 
 # 简介

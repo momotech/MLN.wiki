@@ -1,7 +1,6 @@
-title: DialogDemo.lua
-comments: false
+DialogDemo.lua
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 
 ```lua
 

@@ -1,5 +1,4 @@
-title: Timer:interval()
-comments: false
+Timer:interval()
 ---
 
 # 简介

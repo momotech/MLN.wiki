@@ -1,5 +1,4 @@
-title: Timer:stop()
-comments: false
+Timer:stop()
 ---
 
 # 简介

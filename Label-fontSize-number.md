@@ -1,5 +1,4 @@
-title: Label:fontSize(number a)
-comments: false
+Label:fontSize(number a)
 ---
 
 # 简介

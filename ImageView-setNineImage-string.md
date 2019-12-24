@@ -1,5 +1,4 @@
-title: ImageView:setNineImage(string a)
-comments: false
+ImageView:setNineImage(string a)
 ---
 
 # 简介

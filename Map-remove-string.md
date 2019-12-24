@@ -1,5 +1,4 @@
-title: Map:remove(string a)
-comments: false
+Map:remove(string a)
 ---
 
 # 简介

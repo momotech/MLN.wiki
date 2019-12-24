@@ -1,5 +1,4 @@
-title: Timer:pause()
-comments: false
+Timer:pause()
 ---
 
 # 简介

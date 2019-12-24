@@ -1,5 +1,4 @@
-title: Animator:start()
-comments: false
+Animator:start()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: Animation:setAutoBack(boolean a)
-comments: false
+Animation:setAutoBack(boolean a)
 ---
 
 # 简介

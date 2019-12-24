@@ -1,5 +1,4 @@
-title: View:bottom(number a)
-comments: false
+View:bottom(number a)
 ---
 
 # 简介

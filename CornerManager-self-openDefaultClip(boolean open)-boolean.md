@@ -1,5 +1,4 @@
-title: CornerManager:openDefaultClip(boolean open)(boolean a)
-comments: false
+CornerManager:openDefaultClip(boolean open)(boolean a)
 ---
 
 # 简介

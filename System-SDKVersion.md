@@ -1,5 +1,4 @@
-title: System:SDKVersion()
-comments: false
+System:SDKVersion()
 ---
 
 # 简介

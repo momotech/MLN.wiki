@@ -1,5 +1,4 @@
-title: EditTextView:setCanEdit(boolean a)
-comments: false
+EditTextView:setCanEdit(boolean a)
 ---
 
 # 简介

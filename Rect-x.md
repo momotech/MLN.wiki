@@ -1,5 +1,4 @@
-title: Rect:x()
-comments: false
+Rect:x()
 ---
 
 # 简介

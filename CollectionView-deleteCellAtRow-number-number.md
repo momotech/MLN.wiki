@@ -1,5 +1,4 @@
-title: CollectionView:deleteCellAtRow(number a, number b)
-comments: false
+CollectionView:deleteCellAtRow(number a, number b)
 ---
 
 # 简介

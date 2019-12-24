@@ -1,7 +1,6 @@
-title: View-gone-boolean
-comments: false
+View-gone-boolean
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```
 
 在这里添加demo代码

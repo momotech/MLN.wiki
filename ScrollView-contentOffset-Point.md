@@ -1,5 +1,4 @@
-title: ScrollView:contentOffset(Point a)
-comments: false
+ScrollView:contentOffset(Point a)
 ---
 
 # 简介

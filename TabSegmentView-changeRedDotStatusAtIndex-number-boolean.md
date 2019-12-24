@@ -1,5 +1,4 @@
-title: TabSegmentView:changeRedDotStatusAtIndex(number a, boolean b)
-comments: false
+TabSegmentView:changeRedDotStatusAtIndex(number a, boolean b)
 ---
 
 # 简介

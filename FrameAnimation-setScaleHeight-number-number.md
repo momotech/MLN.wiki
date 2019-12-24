@@ -1,5 +1,4 @@
-title: FrameAnimation:setScaleHeight(number a, number b)
-comments: false
+FrameAnimation:setScaleHeight(number a, number b)
 ---
 
 # 简介

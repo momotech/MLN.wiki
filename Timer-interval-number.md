@@ -1,5 +1,4 @@
-title: Timer:interval(number a)
-comments: false
+Timer:interval(number a)
 ---
 
 # 简介

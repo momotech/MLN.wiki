@@ -1,5 +1,4 @@
-title: File:isFile(string a)
-comments: false
+File:isFile(string a)
 ---
 
 # 简介

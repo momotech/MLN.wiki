@@ -1,5 +1,4 @@
-title: ImageButton:padding(number a, number b, number c, number d)
-comments: false
+ImageButton:padding(number a, number b, number c, number d)
 ---
 
 # 简介

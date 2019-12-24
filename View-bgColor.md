@@ -1,5 +1,4 @@
-title: View:bgColor()
-comments: false
+View:bgColor()
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: View:borderWidth()
-comments: false
+View:borderWidth()
 ---
 
 # 简介

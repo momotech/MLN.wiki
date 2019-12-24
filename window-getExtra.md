@@ -1,5 +1,4 @@
-title: window:getExtra()
-comments: false
+window:getExtra()
 ---
 
 # 简介

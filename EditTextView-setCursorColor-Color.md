@@ -1,5 +1,4 @@
-title: EditTextView:setCursorColor(Color a)
-comments: false
+EditTextView:setCursorColor(Color a)
 ---
 
 # 简介

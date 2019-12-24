@@ -1,5 +1,4 @@
-title: View:convertPointTo(View a, Point b)
-comments: false
+View:convertPointTo(View a, Point b)
 ---
 
 # 简介

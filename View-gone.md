@@ -1,5 +1,4 @@
-title: View:gone()
-comments: false
+View:gone()
 ---
 
 # 简介

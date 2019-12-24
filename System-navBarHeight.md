@@ -1,5 +1,4 @@
-title: System:navBarHeight()
-comments: false
+System:navBarHeight()
 ---
 
 # 简介

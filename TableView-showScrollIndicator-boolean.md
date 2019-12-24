@@ -1,5 +1,4 @@
-title: TableView:showScrollIndicator(boolean a)
-comments: false
+TableView:showScrollIndicator(boolean a)
 ---
 
 # 简介

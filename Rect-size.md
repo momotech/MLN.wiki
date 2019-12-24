@@ -1,5 +1,4 @@
-title: Rect:size()
-comments: false
+Rect:size()
 ---
 
 # 简介

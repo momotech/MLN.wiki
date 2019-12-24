@@ -1,5 +1,4 @@
-title: Label:setMaxHeight(number a)
-comments: false
+Label:setMaxHeight(number a)
 ---
 
 # 简介

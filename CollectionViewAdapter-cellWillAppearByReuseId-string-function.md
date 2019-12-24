@@ -1,5 +1,4 @@
-title: CollectionViewAdapter:cellWillAppearByReuseId(string a, function b)
-comments: false
+CollectionViewAdapter:cellWillAppearByReuseId(string a, function b)
 ---
 
 # 简介

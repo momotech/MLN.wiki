@@ -1,5 +1,4 @@
-title: TableViewAdapter:showPressed()
-comments: false
+TableViewAdapter:showPressed()
 ---
 
 # 简介

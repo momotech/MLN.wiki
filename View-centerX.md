@@ -1,5 +1,4 @@
-title: View:centerX()
-comments: false
+View:centerX()
 ---
 
 # 简介

@@ -9,4 +9,5 @@ end
 ```
 
 - @param b number 延迟时间，单位：s
-<br>⚠️  虚拟机和window销毁，就会释放
+
+⚠️  虚拟机和window销毁，就会释放

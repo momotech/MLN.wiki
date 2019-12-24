@@ -1,7 +1,6 @@
-title: Loading
-comments: false
+Loading
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 timer = Timer()
 timer:repeatCount(1)

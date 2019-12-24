@@ -1,5 +1,4 @@
-title: ScrollView:setScrollBeginCallback(function a)
-comments: false
+ScrollView:setScrollBeginCallback(function a)
 ---
 
 # 简介

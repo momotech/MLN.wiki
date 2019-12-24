@@ -1,5 +1,4 @@
-title: ImageView:startAnimationImages(table a, number b, boolean c)
-comments: false
+ImageView:startAnimationImages(table a, number b, boolean c)
 ---
 
 # 简介

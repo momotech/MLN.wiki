@@ -2,4 +2,5 @@
 获取图片填充模式
 
 - @return 图片填充模式枚举值
-<br>⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode)
+
+⚠️  默认为SCALE_ASPECT_FIT，详情参见[ContentMode](ContentMode)

@@ -8,9 +8,11 @@ lua userdata类型判断工具
 # API
 #### [isMap](https://github.com/momotech/MLN/wiki/TypeUtils-boolean-isMap-userdata)(userdata a)
  是否是字典
-<br>⚠️  在iOS网络回调中，如果遇到json为[]空时，会被转换为字典，需要注意
+
+⚠️  在iOS网络回调中，如果遇到json为[]空时，会被转换为字典，需要注意
 
 #### [isArray](https://github.com/momotech/MLN/wiki/TypeUtils-boolean-isArray-userdata)(userdata a)
  是否是数组
-<br>⚠️  在iOS网络回调中，如果遇到json为[]空时，会被转换为字典，需要注意
+
+⚠️  在iOS网络回调中，如果遇到json为[]空时，会被转换为字典，需要注意
 

@@ -5,7 +5,8 @@
 # 简介
 编辑框
 
-<br>⚠️  非容器视图，不可以添加子视图
+
+⚠️  非容器视图，不可以添加子视图
 
 # 构造方法
  [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView-EditTextView-EditTextView)()
@@ -44,7 +45,8 @@
 
 #### [passwordMode](https://github.com/momotech/MLN/wiki/EditTextView-self-passwordMode-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置密码模式
-<br>⚠️  输入字符以*号显示，可正常获取输入内容，如需限制输入内容，可自行制定规则。（PS: 两端只有单行模式支持密码输入，iOS输入文本的情况下，切换为密码模式后初次输入会将光标置于行尾 ）
+
+⚠️  输入字符以*号显示，可正常获取输入内容，如需限制输入内容，可自行制定规则。（PS: 两端只有单行模式支持密码输入，iOS输入文本的情况下，切换为密码模式后初次输入会将光标置于行尾 ）
 
 #### [passwordMode](https://github.com/momotech/MLN/wiki/EditTextView-boolean-passwordMode)()
  获取是否为密码模式状态
@@ -63,7 +65,8 @@
 
 #### [maxBytes](https://github.com/momotech/MLN/wiki/EditTextView-self-maxBytes-number)(number a)
  设置最大字节数
-<br>⚠️  最大字节数，汉字两个字节，表情四个字节(组合表情占据4个以上字节)，其他一个字节
+
+⚠️  最大字节数，汉字两个字节，表情四个字节(组合表情占据4个以上字节)，其他一个字节
 
 #### [maxBytes](https://github.com/momotech/MLN/wiki/EditTextView-number-maxBytes)()
  获取最大字节数
@@ -85,7 +88,8 @@
 
 #### [singleLine](https://github.com/momotech/MLN/wiki/EditTextView-self-singleLine-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  单行模式
-<br>⚠️  单行模式，需要先调用，再设置其他属性，否则可能导致展示异常
+
+⚠️  单行模式，需要先调用，再设置其他属性，否则可能导致展示异常
 
 #### [setBeginChangingCallback](https://github.com/momotech/MLN/wiki/EditTextView-self-setBeginChangingCallback-function)(function a)
  设置内容开始改变的回调

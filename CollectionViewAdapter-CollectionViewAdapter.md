@@ -1,5 +1,4 @@
-title: CollectionViewAdapter()
-comments: false
+CollectionViewAdapter()
 ---
 
 # 简介

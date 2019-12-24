@@ -1,5 +1,4 @@
-title: TableView:resetLoading()
-comments: false
+TableView:resetLoading()
 ---
 
 # 简介

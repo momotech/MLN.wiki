@@ -1,5 +1,4 @@
-title: CollectionView:getContentInset(function a)
-comments: false
+CollectionView:getContentInset(function a)
 ---
 
 # 简介

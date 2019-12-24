@@ -1,5 +1,4 @@
-title: StringUtil:length(number a)
-comments: false
+StringUtil:length(number a)
 ---
 
 # 简介

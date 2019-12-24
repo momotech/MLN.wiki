@@ -1,5 +1,4 @@
-title: CollectionView:loadError()
-comments: false
+CollectionView:loadError()
 ---
 
 # 简介

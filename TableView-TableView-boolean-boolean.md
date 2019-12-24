@@ -1,5 +1,4 @@
-title: TableView(boolean a, boolean b)
-comments: false
+TableView(boolean a, boolean b)
 ---
 
 # 简介

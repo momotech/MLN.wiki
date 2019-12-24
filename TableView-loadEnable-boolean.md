@@ -1,5 +1,4 @@
-title: TableView:loadEnable(boolean a)
-comments: false
+TableView:loadEnable(boolean a)
 ---
 
 # 简介

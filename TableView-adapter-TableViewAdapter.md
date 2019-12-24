@@ -1,5 +1,4 @@
-title: TableView:adapter(TableViewAdapter a)
-comments: false
+TableView:adapter(TableViewAdapter a)
 ---
 
 # 简介

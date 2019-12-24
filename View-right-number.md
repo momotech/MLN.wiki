@@ -1,5 +1,4 @@
-title: View:right(number a)
-comments: false
+View:right(number a)
 ---
 
 # 简介

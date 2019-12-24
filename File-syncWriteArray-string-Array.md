@@ -1,5 +1,4 @@
-title: File:syncWriteArray(string a, Array b)
-comments: false
+File:syncWriteArray(string a, Array b)
 ---
 
 # 简介

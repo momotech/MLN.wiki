@@ -1,5 +1,4 @@
-title: View:width(number a)
-comments: false
+View:width(number a)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: EditTextView:fontSize(number a)
-comments: false
+EditTextView:fontSize(number a)
 ---
 
 # 简介

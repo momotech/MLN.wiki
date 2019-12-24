@@ -1,5 +1,4 @@
-title: Http:download(string a, Map b, function c, function d)
-comments: false
+Http:download(string a, Map b, function c, function d)
 ---
 
 # 简介

@@ -1,7 +1,6 @@
-title: ViewPager
-comments: false
+ViewPager
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 dataSource = {
 items = {

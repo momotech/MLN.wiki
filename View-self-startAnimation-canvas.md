@@ -2,4 +2,5 @@
 开始画布动画(Canvas)，不会影响布局
 
 - @param a canvas 画布动画
-<br>⚠️  不可使用FrameAnimation和Animation
+
+⚠️  不可使用FrameAnimation和Animation

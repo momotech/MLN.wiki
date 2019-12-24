@@ -1,5 +1,4 @@
-title: View:touchMove(function a)
-comments: false
+View:touchMove(function a)
 ---
 
 # 简介

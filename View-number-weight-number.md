@@ -1,5 +1,4 @@
-title: View:weight(number a)
-comments: false
+View:weight(number a)
 ---
 
 # 简介

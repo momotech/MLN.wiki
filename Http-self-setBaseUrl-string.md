@@ -3,4 +3,5 @@
 
 - @param baseURL string 根地址
 - @return 返回http对象本身
-<br>⚠️  目前不支持使用此方法设置BaseUrl，如需设置baseUrl，可继承Http在协议方法中自行实现
+
+⚠️  目前不支持使用此方法设置BaseUrl，如需设置baseUrl，可继承Http在协议方法中自行实现

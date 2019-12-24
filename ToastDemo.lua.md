@@ -1,7 +1,6 @@
-title: Toast
-comments: false
+Toast
 ---
-copy下面代码，[运行试试](LuaEdit.html)
+copy下面代码，运行试试
 ```lua
 label =  Label():marginTop(120):height(30):bgColor(Color(121,12,45,1.0)):setGravity(Gravity.CENTER_HORIZONTAL)
 label:text("点我弹个Toast")

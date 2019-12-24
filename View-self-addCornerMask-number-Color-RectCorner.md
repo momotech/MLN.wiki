@@ -5,4 +5,5 @@
 - @param cornerRadius number cornerRadius:圆角半径
 - @param maskColor Color maskColor:圆角遮罩的颜色
 - @param corners RectCorner 指定含有圆角的位置，并且可以通过与方式指定多个圆角，具体枚举值见[RectCorner](RectCorner)
-<br>⚠️  这是一种提高圆角切割性能的方案，对于子视图超出父视图显示的情况，不建议使用该方式。
+
+⚠️  这是一种提高圆角切割性能的方案，对于子视图超出父视图显示的情况，不建议使用该方式。

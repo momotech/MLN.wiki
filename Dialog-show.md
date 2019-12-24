@@ -1,5 +1,4 @@
-title: Dialog:show()
-comments: false
+Dialog:show()
 ---
 
 # 简介

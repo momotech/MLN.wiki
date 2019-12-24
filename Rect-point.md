@@ -1,5 +1,4 @@
-title: Rect:point()
-comments: false
+Rect:point()
 ---
 
 # 简介

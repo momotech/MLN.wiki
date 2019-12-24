@@ -1,5 +1,4 @@
-title: View:addCornerMask(number a, Color b, RectCorner c)
-comments: false
+View:addCornerMask(number a, Color b, RectCorner c)
 ---
 
 # 简介

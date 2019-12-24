@@ -1,5 +1,4 @@
-title: GlobalEvent:postEvent(string a, Map b)
-comments: false
+GlobalEvent:postEvent(string a, Map b)
 ---
 
 # 简介

@@ -1,5 +1,4 @@
-title: View:x(number a)
-comments: false
+View:x(number a)
 ---
 
 # 简介

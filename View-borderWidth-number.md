@@ -1,5 +1,4 @@
-title: View:borderWidth(number a)
-comments: false
+View:borderWidth(number a)
 ---
 
 # 简介

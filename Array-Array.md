@@ -1,5 +1,4 @@
-title: Array()
-comments: false
+Array()
 ---
 
 # 简介

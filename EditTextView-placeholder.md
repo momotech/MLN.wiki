@@ -1,5 +1,4 @@
-title: EditTextView:placeholder()
-comments: false
+EditTextView:placeholder()
 ---
 
 # 简介

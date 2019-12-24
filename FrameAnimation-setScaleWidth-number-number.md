@@ -1,5 +1,4 @@
-title: FrameAnimation:setScaleWidth(number a, number b)
-comments: false
+FrameAnimation:setScaleWidth(number a, number b)
 ---
 
 # 简介

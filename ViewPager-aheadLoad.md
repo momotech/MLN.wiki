@@ -1,5 +1,4 @@
-title: ViewPager:aheadLoad()
-comments: false
+ViewPager:aheadLoad()
 ---
 
 # 简介

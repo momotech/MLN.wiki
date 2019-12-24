@@ -1,5 +1,4 @@
-title: Timer:repeatCount(number a)
-comments: false
+Timer:repeatCount(number a)
 ---
 
 # 简介

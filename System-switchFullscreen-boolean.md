@@ -1,5 +1,4 @@
-title: System:switchFullscreen(boolean a)
-comments: false
+System:switchFullscreen(boolean a)
 ---
 
 # 简介

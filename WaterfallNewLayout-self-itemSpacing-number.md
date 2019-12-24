@@ -1,5 +1,4 @@
-title: WaterfallNewLayout:itemSpacing(number a)
-comments: false
+WaterfallNewLayout:itemSpacing(number a)
 ---
 
 # 简介

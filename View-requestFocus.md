@@ -1,5 +1,4 @@
-title: View:requestFocus()
-comments: false
+View:requestFocus()
 ---
 
 # 简介

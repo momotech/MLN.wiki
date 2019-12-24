@@ -1,5 +1,4 @@
-title: FrameAnimation:needRepeat()
-comments: false
+FrameAnimation:needRepeat()
 ---
 
 # 简介

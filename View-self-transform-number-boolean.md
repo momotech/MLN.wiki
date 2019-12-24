@@ -3,4 +3,5 @@
 
 - @param rotate number 旋转角度值，0~360
 - @param add boolean 是否叠加，默认false
-<br>⚠️  已废弃，请使用rotation方法
+
+⚠️  已废弃，请使用rotation方法

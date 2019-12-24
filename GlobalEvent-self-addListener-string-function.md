@@ -3,4 +3,5 @@
 
 - @param a string event：事件名字
 - @param b function function(map) ... end 数据回调
-<br>⚠️  建议使用该方法，两端数据结构一致
+
+⚠️  建议使用该方法，两端数据结构一致
