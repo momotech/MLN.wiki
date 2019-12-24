@@ -1,5 +1,5 @@
 # 继承关系 
-> [CollectionViewAutoFitAdapter](https://github.com/momotech/MLN/wiki/CollectionViewAutoFitAdapter) <font color=#FF1493 >extends</font> [ CollectionViewAdapter](https://github.com/momotech/MLN/wiki/ CollectionViewAdapter) 
+> [CollectionViewAutoFitAdapter](https://github.com/momotech/MLN/wiki/CollectionViewAutoFitAdapter) extends [CollectionViewAdapter](https://github.com/momotech/MLN/wiki/CollectionViewAdapter) 
 
 # 简介
 用于自适应Cell高度。需要配合自动布局使用
