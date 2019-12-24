@@ -12,7 +12,7 @@ baseView1:bgColor(lightGray)
 window:addView(baseView1)
 
 local iv = ImageView():width(80):height(80):bgColor(Color(130,130,130,1))
-iv:addCornerMask(40, lightGray)
+iv:addCornerMask(40, lightGray, RectCorner.ALL_CORNERS)
 iv:image('http://img5.imgtn.bdimg.com/it/u=3604858831,3357525860&fm=27&gp=0.jpg')
 iv:setGravity(Gravity.CENTER_VERTICAL):marginLeft(10)
 baseView1:addView(iv)
