@@ -41,7 +41,7 @@ function addTabFromData(btnInfo, tabsContainer)
 end
 
 function initShowLabel(showLabel, width, height)
-    showLabel:width(width - 16):height(height - (16 + (40 + 5) * 3) - 8):lines(0):fontSize(20):textAlign(TextAlign.LEFT):textColor(Color(0, 0, 0, 1)):bgColor(Color(222, 222, 222, 1)):y(16 + (40 + 5) * 3):x(8):textColor(Color(0, 0, 0, 1))
+    showLabel:width(width - 16):height(height - (16 + (40 + 5) * 3) - 8):lines(0):fontSize(20):textAlign(TextAlign.LEFT):textColor(Color(0, 0, 0, 1)):bgColor(Color(222, 222, 222, 1)):marginTop(16 + (40 + 5) * 3):marginLeft(8):textColor(Color(0, 0, 0, 1))
     return showLabel
 end
 
@@ -105,7 +105,7 @@ function _class:onCreate(contentView)
     local btnInfo = { "添加监听", "发送Event", "移除监听" }
 
     --初始化view
-    local Desc = Label():text("请用陌陌客户端扫码测试"):fontSize(19):setAutoFit(true):height(40):textAlign(TextAlign.CENTER):textColor(Color(0, 0, 0, 1)):x(10):y(50)
+    local Desc = Label():text("请用陌陌客户端扫码测试"):fontSize(19):height(40):textAlign(TextAlign.CENTER):textColor(Color(0, 0, 0, 1)):marginLeft(10):marginTop(50)
     contentView:addView(Desc)
     contentView:addView(initShowLabel(showLabel, width, height))
 
