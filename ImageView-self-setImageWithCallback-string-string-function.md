@@ -9,5 +9,6 @@ function(success, error, imgURL)
 	--- success为boolean，加载是否成功
 	--- error为string，加载失败的信息
 	--- imgURL为string，请求的图片地址
-end```
+end
+```
 

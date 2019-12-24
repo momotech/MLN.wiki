@@ -7,4 +7,5 @@
  	 ---progress：滚动的百分比 
  	 ---fromIndex：滚动前page的索引 
  	 ---toIndex：滚动后page的索引 
- end ```
+ end
+```

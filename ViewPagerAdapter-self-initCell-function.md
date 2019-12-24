@@ -7,5 +7,6 @@
  function(table cell,number position) 
  	 ---cell:视图cell 
  	 ---position:cell的位置 
- end ```
+ end
+```
 ⚠️  不要在这个方法里面获取cell的宽高属性

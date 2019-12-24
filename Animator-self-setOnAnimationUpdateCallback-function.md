@@ -5,5 +5,6 @@
 ```
 function(number percentage)
 	--- percentage 当前占动画总执行时长的百分比
-end```
+end
+```
 

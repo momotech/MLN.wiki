@@ -6,5 +6,6 @@ page页结束滚动时回调
  ``` 
  function(number position) 
  	 ---position:结束滚动的page页在ViewPager的位置 
- end ```
+ end
+```
 ⚠️  索引从1开始

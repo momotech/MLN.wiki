@@ -6,4 +6,5 @@
  function(number w,number h) 
  	 ---w:页面宽度 
  	 ---h:页面高度 
- end ```
+ end
+```

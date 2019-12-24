@@ -7,4 +7,5 @@
  function(boolean isShowing，number keyboardHeight) 
  	 ---isShowing:展示or隐藏 
  	 ---keyBoardHeight:键盘高度，隐藏时为0 
- end ```
+ end
+```

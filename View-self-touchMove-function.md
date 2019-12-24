@@ -7,5 +7,6 @@
  function(number x,number y) 
  	 ---x:x轴坐标 
  	 ---y:y轴坐标 
- end ```
+ end
+```
 ⚠️  该回调会在移动中多次调用

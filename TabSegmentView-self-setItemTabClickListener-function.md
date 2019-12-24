@@ -5,5 +5,6 @@
  ``` 
  function(number index) 
  	 ---index:被点击的标签索引 
- end ```
+ end
+```
 ⚠️  该回调会在每一次点击后触发

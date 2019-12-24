@@ -5,5 +5,6 @@
  ``` 
  function(number index) 
  	 ---index:被选中的标签索引 
- end ```
+ end
+```
 ⚠️  点击当前的不回调

@@ -5,5 +5,6 @@
 ```
 function(isOn)
 	--- isOn boolean类型
-end```
+end
+```
 

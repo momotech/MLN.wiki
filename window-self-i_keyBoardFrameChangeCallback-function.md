@@ -7,5 +7,6 @@
  function(number oldHeight，number newHeight) 
  	 ---oldHeight:变化前键盘高度 
  	 ---newHeight:变化后键盘高度 
- end ```
+ end
+```
 ⚠️  ios支持，android空实现

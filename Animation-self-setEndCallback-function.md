@@ -5,4 +5,5 @@
  ``` 
  function(boolean finished)...end 
  	  ---finished:动画是正常结束 
- end ```
+ end
+```

@@ -6,5 +6,6 @@
 - @param a function 回调格式：
  ``` 
  function() 
- end ```
+ end
+```
 ⚠️  建议写在lua代码的最后，这样所有的调用方法都已加载

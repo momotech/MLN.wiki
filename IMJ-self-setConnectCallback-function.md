@@ -6,5 +6,6 @@
 ```
 function(number code, string msg)
 	--- code:连接状态码，见状态码；msg:连接信息
-end```
+end
+```
 

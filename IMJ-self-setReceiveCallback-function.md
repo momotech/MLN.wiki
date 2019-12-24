@@ -6,5 +6,6 @@
 ```
 function(table receiveMsg)
 	---msg:从服务端收到的消息，可能是回执消息，可能是服务端推送消息
-end```
+end
+```
 

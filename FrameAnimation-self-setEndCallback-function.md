@@ -5,4 +5,5 @@
  ``` 
  function(isFinished) 
  ---isFinished：标记动画是否完整执行
- end ```
+ end
+```

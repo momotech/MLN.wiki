@@ -12,4 +12,5 @@
  	 ---screenY:触摸时相对屏幕Y坐标 
  	 ---target:触摸到的view 
  	 ---timeStamp:触摸时间（单位s）
- end ```
+ end
+```

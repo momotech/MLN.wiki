@@ -6,5 +6,6 @@
 ```
 function(number code, string msg, table sendmsg)
 	--- code:错误代码，见状态码；msg:信息；sendmsg:若是发送消息失败导致，则回传发送的消息
-end```
+end
+```
 

@@ -7,4 +7,5 @@
  function(table cell, number position) 
  	 ---cell：将要消失的cell  
  	 ---position：将要消失的索引 
- end ```
+ end
+```

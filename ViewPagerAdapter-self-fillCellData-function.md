@@ -7,5 +7,6 @@
  function(table cell,number position) 
  	 ---cell:视图cell 
  	 ---position：cell位置 
- end ``` 
+ end
+``` 
 ⚠️  cell是table类型，里边存储了contentView，所以的控件都放到该View上

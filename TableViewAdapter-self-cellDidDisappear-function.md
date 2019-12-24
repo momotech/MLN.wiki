@@ -7,5 +7,6 @@ cell已经消失后的回调
  	 ---cell：cell视图表, 类型为Lua中的table，表中仅存在一个元素contentView 
  	 ---section：组数 
  	 ---row：行数 
- end ```
+ end
+```
 ⚠️  注意时机问题，即该回调的调用时机是cell已经消失

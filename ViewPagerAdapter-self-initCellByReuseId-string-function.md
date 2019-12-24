@@ -8,5 +8,6 @@
  function(table cell,number position) 
  	 ---cell：视图cell，包含了contentView的一个表 
  	 ---position:cell所在页数 
- end ```
+ end
+```
 ⚠️  需要配合reuseId方法和fillCellByReuseId方法使用

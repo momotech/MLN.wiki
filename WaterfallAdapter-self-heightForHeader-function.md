@@ -6,5 +6,6 @@
  ``` 
  function(number section) 
  	 ---section: 分组数 
-  end ```
+  end
+```
 ⚠️  用的时候记得这些参数索引都是从1开始
