@@ -45,11 +45,6 @@ local str = string.format("click次数: %d", count)
 label_click:text(str)
 end)
 
-view:onTouch(function (x, y)
-local str = string.format("touch坐标: x = %d, y = %d", x, y)
-label_touch:text(str)
-end)
-
 label_click = Label():marginTop(300):marginLeft(200)
 label_click:fontSize(11)
 label_click:bgColor(Color(230, 230, 230, 1))
