@@ -3,14 +3,14 @@ EditTextViewDemo.lua
 copy下面代码，运行试试
 
 ```lua
-local size = window:size()
+local size = System:screenSize()
 local stateBar = window:stateBarHeight()
 screen_w = size:width()
 screen_h = size:height()
 
 --示例：单行数字模式
 local textField = EditTextView():textColor(Color(0, 0, 255, 1))
-textField:frame(Rect(10, 10 + stateBar, 200, 50))
+textField:width(200):height(50):marginTop(10 + stateBar):marginLeft(10)
 textField:fontSize(23)
 textField:padding(6, 0, 0, 0)
 textField:inputMode(EditTextViewInputMode.Number)
@@ -37,7 +37,7 @@ window:addView(textField2)
 -- 示例：单行模式密码
 local textField3 = EditTextView():textColor(Color(255, 255, 255, 1))
 textField3:bgColor(Color(223, 123, 0, 1))
-textField3:frame(Rect(10, 200, 200, 70))
+textField3:width(200):height(70):marginLeft(10):marginTop(200)
 textField3:fontSize(18)
 textField3:singleLine(true)
 textField3:placeholder("单行模式密码\n \\n还能换行")
@@ -51,7 +51,7 @@ window:addView(textField3)
 -- 示例：单行模式正常
 local textField4 = EditTextView():textColor(Color(255, 255, 255, 1))
 textField4:bgColor(Color(223, 123, 0, 1))
-textField4:frame(Rect(10, 350, 233, 50))
+textField4:width(233):height(50):marginLeft(10):marginTop(350)
 textField4:fontSize(18)
 textField4:singleLine(true)
 textField4:maxBytes(10)
