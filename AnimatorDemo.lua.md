@@ -19,9 +19,6 @@ view:onClick(function()
     ani:setOnAnimationUpdateCallback(function(percentage)
         view:height(100 + 20 * (percentage)):width(100 + 20 * (percentage))
     end)
-    ani:setEndCallback(function()
-        view:height(100):width(100)
-    end)
     ani:start()
 end)
 baseView:addView(view)
@@ -32,18 +29,16 @@ rotateView:marginTop(220):width(100):height(100)
 rotateView:bgColor(Color(14,212,23,1))
 window:addView(rotateView)
 
-
-ani = Animator()
-ani:setDuration(10)
-ani:setRepeat(RepeatType.REVERSE, -2)
-ani:setOnAnimationUpdateCallback(function(percentage)
+ani2 = Animator()
+ani2:setDuration(10)
+ani2:setRepeat(RepeatType.REVERSE, 3)
+ani2:setOnAnimationUpdateCallback(function(percentage)
     baseView:marginLeft((window:width() -110) * percentage)
     rotateView:rotation(360 * percentage)
 end)
 
-
 window:onClick(function()
-    ani:start()
+    ani2:start()
 end)
 
 ```
