@@ -3,9 +3,7 @@
 clipToBounds的含义：子View是否在父View的边界内进行绘制，如果设置为true，则子View超出父View的部分会被切割，如果设置为false，则不会被切割。iOS端为了提升性能，clipToBounds默认为false，Android端clipToBounds默认为true。  
 
 ⚠️注意事项：  
-* Android端只能对parent的parent使用(要修改)
-***
-，parent会遍历子View，让所有子View都统一clipToBounds，iOS端只能对parent使用，并且不会遍历子View；  
+* Android端只能对parent的parent使用，parent会遍历子View，让所有子View都统一clipToBounds，iOS端只能对parent使用，并且不会遍历子View；  
 * 如果父View设置了圆角，两端提供了CornerManager方法来强制切割子View；  
 
 下面对以上两个注意事项举例说明。  
