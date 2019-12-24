@@ -4,7 +4,7 @@ copy下面代码，运行试试
 ```lua
 
 switch = Switch()
-switch:frame(Rect(100, 100, 100, 80))
+switch:width(100):height(80):marginLeft(100):marginTop(100)
 switch:bgColor(Color(223, 213, 12, 1))
 
 switch:setSwitchChangedCallback(function(isOn)
