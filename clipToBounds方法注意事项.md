@@ -17,23 +17,24 @@ local fatherView = View()
         :width(MeasurementType.MATCH_PARENT)
         :height(50)
         :marginTop(80)
-        :bgColor(Color(0,0,0,0.3))
+        :bgColor(Color(0,0,0,0.3)) ---灰色区域
 window:addView(fatherView)
 --- 父视图
 local fatherView1 = View()
         :width(200)
         :height(80)
         :marginLeft(50)
-        :bgColor(Color(255,0,0,1))
+        :bgColor(Color(255,0,0,1)) --- 红色区域
 fatherView:addView(fatherView1)
 --- 子视图
 local subView1 = View()
         :width(250)
         :height(100)
-        :bgColor(Color(0,0,255,0.3))
+        :bgColor(Color(0,0,255,0.3)) --- 紫色区域
 fatherView1:addView(subView1)  
 
---fatherView:clipToBounds(false) --- 注意该行代码的编辑位置
+---- Android端clipToBounds方法必须写在addView之后才生效，iOS则无限制
+--fatherView:clipToBounds(false) 
 --fatherView1:clipToBounds(true)    
 ```  
 运行结果如下：  
@@ -51,8 +52,8 @@ local linear = LinearLayout(LinearType.VERTICAL)
         :height(MeasurementType.WRAP_CONTENT)
         :marginTop(400)
         :bgColor(Color(0,0,0,0.3))
-        --:clipToBounds(true) -- android仅对parent的parent有效
 window:addView(linear)
+--linear:clipToBounds(true)
 
 --- 父视图bgView2
 local bgView2 = View()
@@ -61,8 +62,8 @@ local bgView2 = View()
         :marginTop(10)
         :bgColor(Color(255,0,0,0.3))
         :setGravity(Gravity.CENTER)
-        --:clipToBounds(true)
 linear:addView(bgView2)
+--bgView2:clipToBounds(true)
 
 --- 子视图subLabel
 local subLabel = Label()
@@ -77,5 +78,5 @@ bgView2:addView(subLabel)
 ```  
 运行后可以看出，android端linear只切割了其子视图bgView2，并没有切割bgView2的子视图subLabel。  
 **保持两端一致的方案：** 如果想要linear不切割subLabel，需要对linear的父视图window设置`window:clipToBounds(false)`；如果想要linear切割subLabel，需要对linear设置`linear:clipToBounds(true)`，由于iOS端并不会遍历子视图，所以还得设置`bgView2:clipToBounds(true)`，两端才能实现均切割子视图的目的。  
-![](https://s.momocdn.com/w/u/others/custom/momo/clipresult1.png)     
+![](https://s.momocdn.com/w/u/others/custom/momo/clipresult3.png)     
 
