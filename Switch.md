@@ -1,47 +1,42 @@
-title: Switch
-comments: false
----
-
-<div style="width: 160px; float:right; margin: auto">![SwitchDemo](/pictures/SwitchDemo.png)</div>
-
-# 示例程序
- 可使用[扫码工具](../docs/scanApp.html)，扫描右侧二维码，快速查看Demo效果
- [点击查看Switch的Demo](SwitchDemo.lua.html)
-
+[点击查看Switch的Demo](https://github.com/momotech/MLN/wiki/SwitchDemo.lua)
 # 继承关系 
-> [Switch](Switch.html) <font color=#FF1493 >extends</font> [View](View.html) 
+> [Switch](https://github.com/momotech/MLN/wiki/Switch) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
 # 简介
 开关视图控件
 
+
 ⚠️  非容器视图，不可以添加子视图
 
 # 构造方法
- [Switch()](Switch-self-Switch.html)
+ [Switch](https://github.com/momotech/MLN/wiki/Switch-self-Switch)()
  创建开关视图
 
 # API
-#### [on([boolean](boolean.html) a)](Switch-self-on-boolean.html)
+#### [on](https://github.com/momotech/MLN/wiki/Switch-self-on-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
  设置开关状态
+
 ⚠️  两端默认小球颜色和选中主题色可能不一致，如需保持一致，建议使用setThumbColor和setSelectedColor方法自定义设置
 
-#### [on()](Switch-boolean-on.html)
+#### [on](https://github.com/momotech/MLN/wiki/Switch-boolean-on)()
  获取开关状态
 
-#### [setSwitchChangedCallback(function a)](Switch-self-setSwitchChangedCallback-function.html)
+#### [setSwitchChangedCallback](https://github.com/momotech/MLN/wiki/Switch-self-setSwitchChangedCallback-function)(function a)
  开关状态改变回调
 
-#### ~~addView(View a)~~ [❌](Switch-self-addView-View.html)
+#### ~~addView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/Switch-self-addView-View)
  添加子视图
 
-#### [setThumbColor([Color](Color.html) a)](Switch-self-setThumbColor-Color.html)
+#### [setThumbColor](https://github.com/momotech/MLN/wiki/Switch-self-setThumbColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置圆点颜色
 
-#### [setNormalColor([Color](Color.html) a)](Switch-self-setNormalColor-Color.html)
+#### [setNormalColor](https://github.com/momotech/MLN/wiki/Switch-self-setNormalColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置边框以及背景色，未选中主题色
+
 ⚠️  Android系统在6.0以上该方法才生效
 
-#### [setSelectedColor([Color](Color.html) a)](Switch-self-setSelectedColor-Color.html)
+#### [setSelectedColor](https://github.com/momotech/MLN/wiki/Switch-self-setSelectedColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) a)
  设置选中后的主题色
+
 ⚠️  Android系统在6.0以上该方法才生效
 
