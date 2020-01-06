@@ -1,6 +1,6 @@
-## Android access  
-#### 1. Gradle is configured as follows.    
-Open build.gradle configuration:  
+## 1. Android access  
+#### 1.1 Configure Gradle      
+Open build.gradle and add the following code.    
 ```java
 android {  
     defaultConfig {
@@ -10,42 +10,39 @@ android {
     }
 }  
 dependencies {  
-    implementation 'androidx.appcompat:appcompat:1.1.0+' //引入包的版本需在1.1.0以上  
-    implementation "androidx.recyclerview:recyclerview:1.1.0+" //引入包的版本需在1.1.0以上  
+    implementation 'androidx.appcompat:appcompat:1.1.0+'  
+    implementation "androidx.recyclerview:recyclerview:1.1.0+"  
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
 
-    // 核心库
+    // core library
     implementation "com.immomo.mlncore:core:1.0.0"
-    // view、工具桥接库
+    // view、tool bridge library
     implementation "com.immomo.mls:mln:1.0.0"
-    // 代码生成库
+    // code generation library
     annotationProcessor "com.immomo.mls:processor:1.0.0"
-    // 热重载，配合IDEA插件使用
+    // hotreload
     debugImplementation "com.immomo.luanative:hotreload:1.0.0"
     releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.0"
-    // 配合热重载使用
+    // use with hot reload
     debugImplementation "com.google.protobuf:protobuf-lite:3.0.1"
 }
 ```  
-#### 2. Initialize Lua Engine in Application  
+#### 1.2 Initialize Lua Engine    
 Create a new global class to inherit Application and initialize Lua Engine in `onCreate` as follows:  
 ```java
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
-                        .setRootDir(rootDir)    //设置lua根目录
-                        .setImageDir(imageDir)  //设置lua图片根目录
-                        .setCacheDir(cacheDir)  //设置lua缓存目录
-                        .setGlobalResourceDir(gResDir)    //设置资源文件目录
+                        .setRootDir(rootDir)    //set lua root directory
+                        .setImageDir(imageDir)  //set lua picture root directory
+                        .setCacheDir(cacheDir)  //set lua cache directory
+                        .setGlobalResourceDir(gResDir)    //set the resource file directory
                         .build())
-                .setImageProvider(new GlideImageProvider())//lua加载图片工具，不实现的话，图片无法展示
+                .setImageProvider(new GlideImageProvider())//lua loading image tool, if it is not implemented, the image cannot be displayed
                 .build(true);
 ```  
 Note：  
 * The directory addresses in LVConfig need to be configured correctly.  
-* ImageProvider needs to define its own image loading class.  
-
-Refer to the `GlideImageProvider` class implementation in the MLN-Android project. Git address is `https://github.com/momotech/MLN`  
-
+* ImageProvider needs to define its own image loading class.(see the implementation in [MLN-Android](https://github.com/momotech/MLN/tree/master/MLN-Android))    
 * Remember to register the Application in AndroidManifest.xml.  
 
 ####  3. Show LuaView in Activity, Fragment or any view  
