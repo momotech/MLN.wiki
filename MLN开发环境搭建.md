@@ -15,7 +15,7 @@
 3. 在IDEA上安装热重载插件
 	* 3.1. 下载热重载插件[LuaNative](https://github.com/momotech/MLN/raw/master/Tools/MomoLuaNative.zip)，注意是zip包才能正确安装
 	* 3.2. 同上述2.2步骤，依次选择IDEA->Preferences->Plugins->⚙->Install plugin from disk，选择下载好的压缩包，重启IDEA。</br>
-![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图.png)
+![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图2.png)
 
 #### 二.下载模板工程
 1. 克隆MLN模板工程
