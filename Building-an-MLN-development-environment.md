@@ -18,7 +18,7 @@ We set up a development environment through the following steps.
 ##### 1.3 Install hot reload plugin  
 &emsp;&emsp;(i) Download [LuaNative](https://github.com/momotech/MLN/raw/master/Tools/MomoLuaNative.zip), The compressed file extension must be zip.  
 &emsp;&emsp;(ii) The operation steps are the same as (ii) above. </br>
-![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图.png)
+![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图2.png)
 
 #### 2. Download MLN template project  
 ##### 2.1 Clone MLN template project  
