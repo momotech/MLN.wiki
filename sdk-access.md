@@ -45,8 +45,9 @@ Note：
 * ImageProvider needs to define its own image loading class.(see the implementation in [MLN-Android](https://github.com/momotech/MLN/tree/master/MLN-Android))    
 * Remember to register the Application in AndroidManifest.xml.  
 
-####  3. Show LuaView in Activity, Fragment or any view  
-```java
+####  1.3 Show LuaView   
+```java  
+// can edit in Activity, Fragment or any view  
 FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
 instance = new MLSInstance(this, true, true);
@@ -54,39 +55,39 @@ instance.setContainer(frameLayout);
 InitData initData = new InitData("file://android_asset/demo.lua"); //MLSBundleUtils.parseFromBundle(bundle);MLSBundleUtils.createBundle(url)
 instance.setData(initData);
 if (!instance.isValid()) {
-   //非法url
+   //illegal url
 }
-// instance三个生命周期记得调用:
+// remember to call the three life cycles of instance
 instance.onResume();
 instance.onPause();
 instance.onDestroy();
 ```   
 Note：  
-* Remember to call instance for three life cycles;  
+* Remember to call the three life cycles of instance;  
 * The lua path is passed in the InitData initialization, and the project can run to display the corresponding lua interface.  
-* There will be an additional lua logo on the screen, at this time we can use [hot reload](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD) for more convenient development.   
+* There will be an additional lua logo on the screen, we can use [hot reload](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD) for more convenient development.   
 
-#### 4. If you need to support hot reload and be able to connect via wifi, add the following code.  
+#### 1.4 Connect via wifi   
 ```java
-// 1. 在MLSEngine初始化中设置QrCaptureAdapter，设置后可看到lua悬浮窗多出一个扫码图标
+// 1. Set QrCaptureAdapter in the MLSEngine initialization. After setting, you can see an additional scan code icon in the lua floating window.
 MLSEngine.init(mApplication, BuildConfig.DEBUG)
          .setQrCaptureAdapter(new MLSQrCaptureAdapter() {
               @Override
               public void startQrCapture(Context context) {
-              //跳转扫码页面
+              //Jump to scan page
 
               }
           })
 
-// 2. 在二维码扫描结果中，设置热重载方式为wifi连接
+// 2. In the QR code scan result, set the hot reload mode to wifi connection
 if (HotReloadHelper.isIPPortString(result)) {
        HotReloadHelper.setUseWifi(result);
 }
 
 ```  
-#### 5. Obfuscation settings  
+#### 1.5 Obfuscation settings  
 ```java
-# 注解和被注解类不混淆
+# Annotated and annotated classes are not confused
 -keepattributes *Annotation*
 -keepattributes Exceptions
 -keep class com.immomo.mls.annotation.* { *; }
@@ -106,63 +107,65 @@ if (HotReloadHelper.isIPPortString(result)) {
     @org.luaj.vm2.utils.LuaApiUsed <fields>;
 }
 ```  
-## iOS access  
-#### Access SDK  
-1. pod configuration:   
+## 2. iOS access  
+#### 2.1 Access SDK  
+(i) pod configuration:   
 ```
 pod 'MLN','1.0.0.2'
 ```  
-2. Environment processing configuration  
-// AppDelegate中设置如下
+(ii) Environment configuration     
+```
+// AppDelegate is set as follows
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    // 可根据需要开启预加载
+    // can be preloaded as needed
     [MLNKitEnvironment instancePreload];
-    // 设置默认的网络Handler
+    // set the default network handler
     [MLNKitEnvironment setDefaultHttpHandler:...];
-    // 设置默认的ScrollRefreshHandler
+    // set the default ScrollRefreshHandler
     [MLNKitEnvironment setDefaultScrollRefreshHandler:...];
-    // 设置默认的图片加载器
+    // set the default image loader
     [MLNKitEnvironment setDefaultImageLoader:...];
-    // 设置默认的导航跳转工具
+    // set the default navigation jump tool
     [MLNKitEnvironment setDefaultNavigatorHandler:...];
 }
-```  
-3. Create a MLN Lua page  
 ```
-//在工程里新建一个lua页面，命名为demo.lua，然后在启动页中加载demo.lua
+(iii) Create a MLN Lua page  
+```
+//Create a new lua page in the project, name it demo.lua, and load demo.lua in the startup page
 NSString *entryfile = @"demo.lua";
 MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
 ```  
-4. push page  
+(iv) push page  
 ```
 [self presentViewController:kvc animated:YES completion:nil];
 ```  
-5. After running, the device will display the lua file we loaded as above.  
+(v) After running, the device will display the lua file we loaded as above.  
 
-#### Access hot reload  
-1. pod configuration:  
+#### 2.2 Access hot reload  
+(i) pod configuration  
 ```
 pod 'MLNDevTool' , '0.1.1'
 ```  
-2. Create a MLN Lua page that supports HotReload  
+(ii) Create a MLN Lua page that supports HotReload  
 ```  
-// 创建一个Lua页面
+// create a Lua page
 MLNHotReloadViewController *vc = [[MLNHotReloadViewController alloc] initWithNavigationBarTransparent:YES]  
 ```  
-3. push page  
+(iii) push page  
 ```
 [self presentViewController:vc animated:YES completion:nil];
 ```    
-4. Apply for camera permission  
-(i) Right click on the info.plist file-> Open As-> Source Code, add camera permissions.  
+(iv) Apply for camera permission  
+* Right click on the info.plist file-> Open As-> Source Code, add camera permissions.  
     ```  
     <key>NSCameraUsageDescription</key>  
     <string>我要使用摄像机</string>
     ```    
-(ii) Right-click on the info.plist file-> Open As-> Property List and check if the camera permission is added successfully.  
-<img src = "https://s.momocdn.com/w/u/others/custom/momo/camera.png" width = "700"/>   
-5. After running, there will be an additional lua logo on the device screen. At this time, we can use [hot reload](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD) for more convenient development.  
+* Right-click on the info.plist file-> Open As-> Property List and check if the camera permission is added successfully.    
+<img src = "https://s.momocdn.com/w/u/others/custom/momo/camera2.png" width = "700"/>    
+   
+(v) After running, there will be an additional lua logo on the device screen. At this time, we can use [hot reload](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD) for more convenient development.  
 
 Note:  
 * If the phone has a black screen, declare UIWindow in the AppDelegate.h file.`@property (strong, nonatomic) UIWindow *window;`  
