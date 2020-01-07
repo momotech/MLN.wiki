@@ -25,8 +25,9 @@ Android bridging steps are divided into three steps:
 Put the decompressed MLN template MLN folder into the `Android Studio installation directory / Contents / plugins / android / lib / templates`, restart Android Studio. In the New option, you will see the MLN option and make the appropriate selections as needed. It is recommended to prefer the construction method with the (Simple) mark. As shown in the figure:   
 <p>
     <img src="https://s.momocdn.com/w/u/others/custom/20191209/template.png" width="550"/>
-</p>   
-### 1.2 Create instance type Bridge  
+</p>    
+ 
+### 1.2 Create instance type Bridge     
 It is recommended to use a template to quickly create a bridge through prompts or comments. The following uses SingleInstance as an example to explain how to create a new Bridge class and method.  
 
 (i) Select a directory under the project, and right-click to create a new SingleInstance class. The Java Class Name is named UDTestBridge and the Lua Class Name is named Toast. The method for adding a Bridge is as follows:  
