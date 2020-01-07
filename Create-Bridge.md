@@ -1,19 +1,19 @@
-## Bridge classification  
-classify based on whether you need to create a instance(object-oriented classification):   
-* Instance type, need to create objects in the business layer, Lua can be GC, release all unreleased instances when the virtual machine is destroyed  
-* Static types, similar to native static methods, do not need to create objects, and coexist with the virtual machine  
-* Enumeration type, mainly string or number enumeration  
+## Bridge types  
+Classify bridges according to whether they need to create instances(object-oriented classification):      
+* **Instance Bridges:** Creating instance bridges needs to create objects in the business layer, and will release all unreleased instances when the virtual machine is destroyed. In addition, lua can be GC.    
+* **Static Bridges:** Static bridges which are similar to native static methods do not need to create objects, and coexist with the virtual machine.     
+* **Enumeration Bridges:** Enumeration bridges are mainly strings or numbers.      
 
-Classification according to Lua calling mode:  
-* Instance calling type: object = BridgeName() object:methodName()  
-* Static calling type: BridgeName:methodName()  
-* Enumerated calling type: BridgeName.name    
+Classify bridges according to Lua calling mode:  
+* **Instance calling type:** object = BridgeName() object:methodName()  
+* **Static calling type:** BridgeName:methodName()  
+* **Enumerated calling type:** BridgeName.name    
 
 ## 1. Written by Android Native Bridge  
 ``` 
 Android bridging steps are divided into three steps:  
 (i) New bridge class  
-(ii) Writing bridge methods  
+(ii) Write bridge methods  
 (iii) Register in Application via MLSEngine 
 ```    
 
@@ -22,12 +22,12 @@ Android bridging steps are divided into three steps:
 * Singleton: stateful (notify when the virtual machine is destroyed), the call is similar to static type (no need to create an object)  
 
 ### 1.1 Import MLN archive  
-Put the decompressed MLN template MLN folder into the `Android Studio installation directory / Contents / plugins / android / lib / templates`, restart Android Studio. In the New option, you will see the MLN option and make the appropriate selections as needed. It is recommended to prefer the construction method with the (Simple) mark. As shown in the figure:   
+Extract the [MLN template](https://s.momocdn.com/w/u/others/custom/LuaNative/MLN.zip) and put the MLN folder into the `Android Studio installation directory / Contents / plugins / android / lib / templates`, then to restart Android Studio. In the New option, you will see the MLN option and make the appropriate selections as needed. It is recommended to prefer the construction method with the (Simple) mark. As shown in the figure:   
 <p>
     <img src="https://s.momocdn.com/w/u/others/custom/20191209/template.png" width="550"/>
 </p>    
  
-### 1.2 Create instance type Bridge     
+### 1.2 Create instance bridge     
 It is recommended to use a template to quickly create a bridge through prompts or comments. The following uses SingleInstance as an example to explain how to create a new Bridge class and method.  
 
 (i) Select a directory under the project, and right-click to create a new SingleInstance class. The Java Class Name is named UDTestBridge and the Lua Class Name is named Toast. The method for adding a Bridge is as follows:  
@@ -50,14 +50,31 @@ window:onClick(function ()
 end)
 ```   
 (iv) View the results. After calling the toast method, tap the screen and the toast will pop up: "new bridge" (created applications need to manually obtain storage permissions).  
-⚠️The five types of registration methods of Enum, Userdata, Static Bridge, SingleInstance, and LuaView in the MLN template are explained in the comment at the top of the template and they can be registered in the onCreate method of Application. The reference code is shown in the following figure.  
-![](https://s.momocdn.com/w/u/others/custom/20191210/template.png)  
+⚠️The five types of registration methods of Enum, Userdata, Static Bridge, SingleInstance, and LuaView in the MLN template are explained in the comment at the top of the template and they can be registered in the onCreate method of Application. The reference code is shown in the following figure.     
+```java   
+MLSEngine.init(this, BuildConfig.DEBUG)
+                .setLVConfig(new LVConfigBuilder(this)
+                        .setRootDir(SD_CARD_PATH)    //set lua root directory
+                        .setImageDir(SD_CARD_PATH + "image")  // set lua picture root directory
+                        .setCacheDir(SD_CARD_PATH + "cache")  // set lua cache directory
+                        .setGlobalResourceDir(SD_CARD_PATH + "g_res") // set the resource file directory
+                        .build())
+                .setImageProvider(new GlideImageProvider()) // lua loading image tool, if it is not implemented, the image cannot be displayed
+                .registerSingleInsance(new MLSBuilder.SIHolder(UDTestBridge1.LUA_CLASS_NAME, UDTestBridge1.class))
+                .registerSingleInsance(new MLSBuilder.SIHolder(UDTestBridge.LUA_CLASS_NAME, UDTestBridge.class))
+                .registerConstants(TestEnum.class) // enum in lua
+                .registerUD(Register.newUDHolderWithLuaClass(TestUserDataBridge.LUA_CLASS_NAME, TestUserDataBridge.class, true)) // register the Userdata class in lua
+                .registerSC(Register.newSHolderWithLuaClass(TestStaticBridge.LUA_CLASS_NAME, TestStaticBridge.class)) // register the static tool class in Lua, that is StaticBridge
+                .registerSingleInsance(new MLSBuilder.SIHolder(TestSingleInstance.LUA_CLASS_NAME, TestSingleInstance.class)) // register singleton in lua
+                .registerUD(Register.newUDHolder(TestLuaView.LUA_CLASS_NAME, TestLuaView.class, true, TestLuaView.methods)) // LuaView registration method
+                .build(true);
+```   
 
 ## 2. Written by iOS Native Bridge  
 ``` 
-The iOS bridging step is divided into three steps:
+The iOS bridging stes are divided into three steps:
 1. New bridge class   
-2. Writing bridge methods  
+2. Write bridge methods  
 3. Register to Instance  
 ```  
 ⚠️ **！！！The Bridge extension does not currently support Swift. Bridge needs to be written in Object-C.**  
@@ -88,7 +105,7 @@ NS_ASSUME_NONNULL_END
 
 @implementation MLNTestView
 
-//将虚拟机与注册类绑定
+// bind the virtual machine to the registration class
 - (instancetype)initWithLuaCore:(MLNLuaCore *)luaCore frame:(CGRect)frame
 {
     if (self = [super initWithLuaCore:luaCore frame:frame]) {
@@ -96,7 +113,7 @@ NS_ASSUME_NONNULL_END
     return self;
 }
 
-//这是一个测试桥接方法，展示一个Label到TestView上
+//this is a test bridging method, showing a Label to TestView
 - (void)lua_showLabel
 {
     UILabel *label = [[UILabel alloc] initWithFrame:self.bounds];
@@ -106,38 +123,38 @@ NS_ASSUME_NONNULL_END
 
 #pragma mark - Export To Lua
 /**
- 导出View开始
+ Export View 
  
  @param CLZ 类名 (例：NSObject)
  */
 LUA_EXPORT_VIEW_BEGIN(MLNTestView)
 /**
- 导出属性方法映射
+ export attribute method mapping
  
- @param LUA_FUNC Lua中的方法名称
- @param SETTER_NAME 原生View属性的setter方法
- @param GETTER_NAME 原生View属性的getter方法
- @param CLZ 原生类名称
+ @param LUA_FUNC Methods' names in Lua
+ @param SETTER_NAME setter methods for native View properties
+ @param GETTER_NAME getter methods for native View properties
+ @param CLZ native class name
  */
 LUA_EXPORT_VIEW_PROPERTY(text, "setText:", "text", MLNTestView)
 /**
- 导出方法映射
+ export method mapping
  
- @param LUA_FUNC Lua中的方法名称
- @param SEL_NAME 原生View的对象方法名称
- @param CLZ 原生类名称
+ @param LUA_FUNC methods' names in Lua
+ @param SEL_NAME object method name of native View
+ @param CLZ native class name
  */
 LUA_EXPORT_VIEW_METHOD(show, "lua_showLabel", MLNTestView)
 
 /** 
- 标记完成View UserData类导出
+ mark the View UserData class 
 
- @note ⚠️如果需要自定义初始化方法，第一个参数必须是MLNLuaCore。
- @param CLZ 原生类名称
- @param LUA_CLZ Lua中的类名称
- @param HAS_SUPER 是否有父类 (YES/NO)，这是在Lua中的继承关系，并非原生的继承关系
- @param SUPERCLZ 父类的原生类名字，可以没有原生的继承关系。
- @param CONSTRUCTOR_NAME 构造器方法，默认为”initWithLuaCore:“。
+ @note ⚠️If a custom initialization method is required, the first parameter must be MLNLuaCore.
+ @param CLZ native class name
+ @param LUA_CLZ class names in Lua
+ @param HAS_SUPER Is there a parent class (YES / NO), this is the inheritance relationship in Lua, not the native inheritance relationship
+ @param SUPERCLZ The parent class's native class name can have no native inheritance relationship.
+ @param CONSTRUCTOR_NAME Constructor method, default is "initWithLuaCore:".
 **/
 LUA_EXPORT_VIEW_END(MLNTestView, TestView, YES, "MLNView", "initWithLuaCore:frame:")
 @end
