@@ -54,8 +54,25 @@ end)
 ```  
 4）查看结果，调用toast方法后，点击屏幕会弹出吐司："新建bridge"(创建的应用需要手动获取存储权限)  
 
-⚠️MLN模板中Enum、Userdata、Static Bridge、SingleInstance、LuaView五种类型的注册方式在模板顶部注释里有说明，可在Application中onCreate方法里注册，参考代码如下图所示。  
-![](https://s.momocdn.com/w/u/others/custom/20191210/template.png)
+⚠️MLN模板中Enum、Userdata、Static Bridge、SingleInstance、LuaView五种类型的注册方式在模板顶部注释里有说明，可在Application中onCreate方法里注册，参考代码如下图所示。    
+```java   
+MLSEngine.init(this, BuildConfig.DEBUG)
+                .setLVConfig(new LVConfigBuilder(this)
+                        .setRootDir(SD_CARD_PATH)    //set lua root directory
+                        .setImageDir(SD_CARD_PATH + "image")  // set lua picture root directory
+                        .setCacheDir(SD_CARD_PATH + "cache")  // set lua cache directory
+                        .setGlobalResourceDir(SD_CARD_PATH + "g_res") // set the resource file directory
+                        .build())
+                .setImageProvider(new GlideImageProvider()) // lua loading image tool, if it is not implemented, the image cannot be displayed
+                .registerSingleInsance(new MLSBuilder.SIHolder(UDTestBridge1.LUA_CLASS_NAME, UDTestBridge1.class))
+                .registerSingleInsance(new MLSBuilder.SIHolder(UDTestBridge.LUA_CLASS_NAME, UDTestBridge.class))
+                .registerConstants(TestEnum.class) // enum in lua
+                .registerUD(Register.newUDHolderWithLuaClass(TestUserDataBridge.LUA_CLASS_NAME, TestUserDataBridge.class, true)) // register the Userdata class in lua
+                .registerSC(Register.newSHolderWithLuaClass(TestStaticBridge.LUA_CLASS_NAME, TestStaticBridge.class)) // register the static tool class in Lua, that is StaticBridge
+                .registerSingleInsance(new MLSBuilder.SIHolder(TestSingleInstance.LUA_CLASS_NAME, TestSingleInstance.class)) // register singleton in lua
+                .registerUD(Register.newUDHolder(TestLuaView.LUA_CLASS_NAME, TestLuaView.class, true, TestLuaView.methods)) // LuaView registration method
+                .build(true);
+```   
 
 ## iOS原生Bridge编写   
 ``` 
