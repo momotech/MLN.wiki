@@ -5,7 +5,7 @@ We set up a development environment through the following steps.
 1. Install IDE, and install Lua plugin and hot reload plugin;
 2. Download MLN template project;
 3. Download and install the hot reload tool;
-4. Start development 
+4. Start to develop. 
 ```   
 
 #### 1. Install IntelliJ IDEA     
