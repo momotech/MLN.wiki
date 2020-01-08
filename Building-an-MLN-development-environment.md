@@ -46,13 +46,13 @@ Problems you may encounter during installation:
 * Run on iOS: Find the MLN-iOS / Example / MLN.xcworkspace directory, opening it in Xcode, running and installing on your phone.  
 If you encounter problems during the installation, you can go to [Demo Run](https://github.com/momotech/MLN/wiki/Demo运行) to see the solution.  
 
-#### 4. Start development   
-In step 1, we have installed the LuaNative plugin, and now we can officially start using hot reload development.  
+#### 4. Start to development   
+In step 1, we have installed the LuaNative plugin, and now we can officially start using hot reload to develop.  
 
-&emsp;&emsp;(i) Please connect your development device to the computer via USB, opening the app installed in step 3, and enter the hot reload page. (note: you must be in the hot reload interface to connect successfully) Click on the LuaNative tab in the lower left corner of IDEA, as follows.  
+&emsp;&emsp;(i) Please connect your development device to the computer via USB, opening the app installed in step 3, and enter the hot reload page(you must be in the hot reload interface to connect successfully). Click on the LuaNative tab in the lower left corner of IDEA, as follows.  
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/w1.png)       
 &emsp;&emsp;(ii) According to your development device system, find and select your device from the corresponding options under `Devices Info`. If you cannot find your phone or the connection is unsuccessful, try restarting IDEA and replugging the phone.     
-&emsp;&emsp;(iii) In the src directory, select a lua file as the entry (⚠️the entry file must be in the src directory). For example, we can select index.lua and right-click the `Make As Entry File` option.  
+&emsp;&emsp;(iii) In the src directory, select a lua file as the entry (the entry file must be in the src directory). For example, we can select index.lua and right-click the `Make As Entry File` option.  
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w2.png)     
 &emsp;&emsp;(iv) The entry file in the "EntryFile" tab is updated to index.lua. Paste the test code below into the entry file, and click the refresh button under the "EntryFile" tab. The mobile phone interface will update the UI synchronously.  
      
@@ -61,7 +61,7 @@ In step 1, we have installed the LuaNative plugin, and now we can officially sta
     label:text("Hello MLN!")
     window:addView(label)
      
-&emsp;&emsp;(v) After turning on the "Auto Sync" function, editing the entry lua file, it will be checked and updated in real time. After closing, click the refresh button manually to update.  
+&emsp;&emsp;(v) If turning on the "Auto Sync" function, interface will be checked and updated in real time when we edit the entry file. If closing it, users should click the refresh button to update the interface.  
 &emsp;&emsp;(vi) Modify the content in index.lua and see if it is updated in real time!  
 
 For more hot reload issues, please go to [hot reload](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)  
