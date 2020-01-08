@@ -64,7 +64,7 @@ In step 1, we have installed the LuaNative plugin, and now we can officially sta
 &emsp;&emsp;(v) If turning on the "Auto Sync" function, interface will be checked and updated in real time when we edit the entry file. If closing it, users should click the refresh button to update the interface.  
 &emsp;&emsp;(vi) Modify the content in index.lua and see if it is updated in real time!  
 
-For more hot reload issues, please go to [Hot Reload](https://github.com/momotech/MLN/wiki/Hot Reload)  
+For more hot reload issues, please go to [Hot Reload](https://github.com/momotech/MLN/wiki/Hot-Reload)  
 
 #### 5. MomoKit Code Tip Tool  
 Download [MomoKit.zip](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip). After decompressing, copy the MomoKit folder to the project root directory, and the code prompt function can be used.
