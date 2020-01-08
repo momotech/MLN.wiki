@@ -1,45 +1,41 @@
 ## Overview   
 
 ```    
-We set up a development environment through the following steps.  
-1. Install IDE, and install Lua plugin and hot reload plugin;
+Setting up development environment through the following steps:
+1. Install IDEA, Lua plugin and hot reload plugin;
 2. Download MLN template project;
-3. Download and install the hot reload tool;
+3. Download and install the hot reload application;
 4. Start to develop. 
 ```   
 
 #### 1. Install IntelliJ IDEA     
 
 ##### 1.1  Download IDEA   
-&emsp;&emsp;[IDEA download address](https://www.jetbrains.com/idea/download/other.html)(2019.1 version or 2018.3 version is recommended, the hot reload plugin may fail to connect to Android phones in 2019.3 version). You can choose the community version that without registration code. Just install by default after downloading the installation package.  
+&emsp;&emsp;[IDEA download address](https://www.jetbrains.com/idea/download/other.html)(version 2019.1 or 2018.3 version is recommended, the hot reload plugin may fail to connect to Android phones in version 2019.3).Just install by default after downloading the installation package.  
 ##### 1.2 Install Lua plugin  
 &emsp;&emsp;(i) Download [EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)   
-&emsp;&emsp;(ii) Opening the installed IDEA, clicking `Configure`, then select Preferences-> Plugins-> ⚙-> Install Plugin from Disk. To find the downloaded archive, restart IDEA.   
+&emsp;&emsp;(ii) Open IDEA and click `Configure`, then select Preferences-> Plugins-> ⚙-> Install Plugin from Disk. Find the downloaded archive and restart IDEA.   
 ##### 1.3 Install hot reload plugin  
 &emsp;&emsp;(i) Download [LuaNative](https://github.com/momotech/MLN/raw/master/Tools/MomoLuaNative.zip), The compressed file extension must be zip.  
-&emsp;&emsp;(ii) The operation steps are the same as (ii) above. </br>
+&emsp;&emsp;(ii) The steps are the same as (ii) above. </br>
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图2.png)
 
 #### 2. Download MLN template project  
 ##### 2.1 Clone MLN template project  
    
-    //Outsiders use the following git address
     git clone https://github.com/momotech/MLN_Toolkit
-   
-    //Momo internal developers use the following git address, please contact Momo number 125627252 for permission related issues
-    git clone https://git.wemomo.com/LuaProject/MomoLua.git
    
 ##### 2.2 Open template project with IDEA  
 open IDEA -> find the MLNTemplate directory -> open the project(⚠️Select the MLNTemplate directory instead of directly opening the MLN_Toolkit directory)  
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/w0.png)   
 
-#### 3. Download and install Hot Reload Tool  
+#### 3. Download and install Hot Reload Application  
 ##### 3.1 Clone MLN client project    
     
     git clone https://github.com/momotech/MLN
         
 ##### 3.2 Install to phone  
-* Run on Android: Find the MLN-Android directory, opening it in Android Studio, running and installing on your phone.  
+* Android: Find the MLN-Android directory and open it in Android Studio. Click run button to install the application on your phone.  
 Problems you may encounter during installation:  
 (i) If you encounter an error like `Error: No such property: GradleVersion for class: JetGradlePlugin`, please upgrade Android Studio to version 3.5.  
 (ii) If you encounter a gradle incompatibility problem, please use the recommended gradle version 5.1.1 in the project and the gradle plugin recommended 3.4.0 version, and then click `Sync Project With Gradle Files` in the toolbar.
