@@ -10,8 +10,8 @@ To test the "Inspiration Set" secondary page performance, the process is as foll
 4. After entering the app, click the "Demo Project" button. Click the cell picture of the "Discovery Page" to enter the secondary page and start the test.
 ```
 prompt:
-* The beautiful code in the sample is already a binary .lua file. The directory is: sample/src/main/assets/gallery
-* Beautiful said source directory: sample/src/main/assets/gallerySource
+* The Meilishuo code in the sample is already a binary .lua file. The directory is: sample/src/main/assets/gallery
+* Meilishuo source directory: sample/src/main/assets/gallerySource
 ```
 #### FPS test
 1. Before testing, slide down the list to load enough data, and then slide back to the top of the list (to avoid loading animation interference)
