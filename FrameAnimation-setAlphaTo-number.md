@@ -1,9 +1,0 @@
-title: FrameAnimation:setAlphaTo(number a)
-comments: false
----
-
-# 简介
-设置透明度动画
-
-- @param a number to:动画结束透明度, to取值范围:0.0 ~ 1.0
-- @version  1.1.2

@@ -68,7 +68,7 @@
 #### ~~setTextBold()~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setTextBold)
  设置文字粗体
 
-⚠️  弃用, 请使用[setTextFontStyle](setTextFontStyle)方法
+⚠️  弃用, 请使用setTextFontStyle方法
 
 #### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Label-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle) style)
  设置字体样式
