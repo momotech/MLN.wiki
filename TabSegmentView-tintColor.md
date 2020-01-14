@@ -1,4 +1,5 @@
-TabSegmentView:tintColor()
+title: TabSegmentView:tintColor()
+comments: false
 ---
 
 # 简介

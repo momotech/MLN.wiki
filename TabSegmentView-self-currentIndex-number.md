@@ -1,4 +1,4 @@
 # 简介
 设置当前的页数
 
-- @param a number 页码值
+- @param cIndex number 页码值

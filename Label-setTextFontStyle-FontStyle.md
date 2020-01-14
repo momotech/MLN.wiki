@@ -1,4 +1,5 @@
-Label:setTextFontStyle(FontStyle a)
+title: Label:setTextFontStyle(FontStyle a)
+comments: false
 ---
 
 # 简介

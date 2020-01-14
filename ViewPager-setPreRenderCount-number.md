@@ -1,4 +1,5 @@
-ViewPager:setPreRenderCount(number a)
+title: ViewPager:setPreRenderCount(number a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-ScrollView:setContentInset(number a, number b, number c, number d)
+title: ScrollView:setContentInset(number a, number b, number c, number d)
+comments: false
 ---
 
 # 简介

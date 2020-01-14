@@ -12,7 +12,7 @@
  无参构造方法
 
 # API
-#### [setRepeat](https://github.com/momotech/MLN/wiki/Animator-self-setRepeat-RepeatType-number)([RepeatType](https://github.com/momotech/MLN/wiki/RepeatType) type, number count)
+#### [setRepeat](https://github.com/momotech/MLN/wiki/Animator-self-setRepeat-RepeatType-number)([RepeatType](https://github.com/momotech/MLN/wiki/RepeatType) repeatType, number repeatCount)
  设置动画重复方式以及次数
 
 #### [setDuration](https://github.com/momotech/MLN/wiki/Animator-self-setDuration-number)(number duration)
@@ -35,19 +35,22 @@
 #### [isRunning](https://github.com/momotech/MLN/wiki/Animator-boolean-isRunning)()
  是否正在动画
 
-#### [setStartCallback](https://github.com/momotech/MLN/wiki/Animator-self-setStartCallback-function)(function callback)
+#### [setStartCallback](https://github.com/momotech/MLN/wiki/Animator-self-setStartCallback-function)(function startCallback)
  设置动画开始回调
 
-#### [setStopCallback](https://github.com/momotech/MLN/wiki/Animator-self-setStopCallback-function)(function callback)
+#### [setEndCallback](https://github.com/momotech/MLN/wiki/Animator-self-setEndCallback-function)(function endCallback)
  设置动画结束回调
 
-#### [setRepeatCallback](https://github.com/momotech/MLN/wiki/Animator-self-setRepeatCallback-function)(function callback)
+#### [setStopCallback](https://github.com/momotech/MLN/wiki/Animator-self-setStopCallback-function)(function stopCallback)
+ 设置动画结束回调
+
+#### [setRepeatCallback](https://github.com/momotech/MLN/wiki/Animator-self-setRepeatCallback-function)(function repeatCallback)
  设置动画重复回调
 
-#### [setCancelCallback](https://github.com/momotech/MLN/wiki/Animator-self-setCancelCallback-function)(function callback)
+#### [setCancelCallback](https://github.com/momotech/MLN/wiki/Animator-self-setCancelCallback-function)(function cancelCallback)
  设置动画取消的回调
 
-#### [setOnAnimationUpdateCallback](https://github.com/momotech/MLN/wiki/Animator-self-setOnAnimationUpdateCallback-function)(function callback)
+#### [setOnAnimationUpdateCallback](https://github.com/momotech/MLN/wiki/Animator-self-setOnAnimationUpdateCallback-function)(function updateCallback)
  设置动画更新的回调
 
 #### [clone](https://github.com/momotech/MLN/wiki/Animator-self-clone)()

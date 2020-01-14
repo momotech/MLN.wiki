@@ -1,4 +1,5 @@
-TableView:deleteRowsAtSection(number a, number b, number c, boolean d)
+title: TableView:deleteRowsAtSection(number a, number b, number c, boolean d)
+comments: false
 ---
 
 # 简介

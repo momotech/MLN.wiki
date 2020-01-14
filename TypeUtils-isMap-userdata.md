@@ -1,4 +1,5 @@
-TypeUtils:isMap(userdata a)
+title: TypeUtils:isMap(userdata a)
+comments: false
 ---
 
 # 简介

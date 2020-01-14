@@ -1,4 +1,5 @@
-TableViewAdapter:cellDidDisappear(function a)
+title: TableViewAdapter:cellDidDisappear(function a)
+comments: false
 ---
 
 # 简介

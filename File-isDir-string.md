@@ -1,4 +1,5 @@
-File:isDir(string a)
+title: File:isDir(string a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-EditTextView:returnMode(ReturnType a)
+title: EditTextView:returnMode(ReturnType a)
+comments: false
 ---
 
 # 简介

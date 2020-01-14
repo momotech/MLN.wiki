@@ -1,4 +1,5 @@
-CollectionViewAutoFitAdapter()
+title: CollectionViewAutoFitAdapter()
+comments: false
 ---
 
 # 简介

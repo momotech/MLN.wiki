@@ -7,7 +7,7 @@
 
 
 # 构造方法
- [Toast](https://github.com/momotech/MLN/wiki/Toast-self-Toast-string-number)(string a, number b)
+ [Toast](https://github.com/momotech/MLN/wiki/Toast-self-Toast-string-number)(string msg, number dutation)
  文本提示类方法
 
 # API

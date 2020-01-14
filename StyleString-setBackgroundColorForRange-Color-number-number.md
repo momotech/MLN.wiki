@@ -1,4 +1,5 @@
-StyleString:setBackgroundColorForRange(Color a, number b, number c)
+title: StyleString:setBackgroundColorForRange(Color a, number b, number c)
+comments: false
 ---
 
 # 简介

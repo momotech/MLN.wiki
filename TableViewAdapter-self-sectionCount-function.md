@@ -1,7 +1,7 @@
 # 简介
 设置组数回调
 
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function() 
  	 ---在回调中返回组数，默认为1 

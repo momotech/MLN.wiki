@@ -1,4 +1,5 @@
-CollectionView:isStartPosition()
+title: CollectionView:isStartPosition()
+comments: false
 ---
 
 # 简介

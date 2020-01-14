@@ -1,4 +1,5 @@
-View:setMinWidth(number a)
+title: View:setMinWidth(number a)
+comments: false
 ---
 
 # 简介

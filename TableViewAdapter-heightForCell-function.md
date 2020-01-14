@@ -1,4 +1,5 @@
-TableViewAdapter:heightForCell(function a)
+title: TableViewAdapter:heightForCell(function a)
+comments: false
 ---
 
 # 简介

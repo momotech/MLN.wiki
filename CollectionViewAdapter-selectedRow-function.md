@@ -1,4 +1,5 @@
-CollectionViewAdapter:selectedRow(function a)
+title: CollectionViewAdapter:selectedRow(function a)
+comments: false
 ---
 
 # 简介

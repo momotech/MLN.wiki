@@ -1,4 +1,5 @@
-Animation:setTranslateX(number a, number b)
+title: Animation:setTranslateX(number a, number b)
+comments: false
 ---
 
 # 简介

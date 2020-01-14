@@ -1,4 +1,5 @@
-ViewPager:frameInterval(number a)
+title: ViewPager:frameInterval(number a)
+comments: false
 ---
 
 # 简介

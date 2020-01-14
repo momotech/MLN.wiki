@@ -1,4 +1,4 @@
 # 简介
 设置字体样式
 
-- @param a FontStyle 字体样式枚举
+- @param style FontStyle 字体样式枚举

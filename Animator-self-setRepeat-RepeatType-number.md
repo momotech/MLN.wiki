@@ -1,5 +1,5 @@
 # 简介
 设置动画重复方式以及次数
 
-- @param type RepeatType 重复模式，参考[RepeatType](RepeatType)，默认不重复
-- @param count number 重复次数，默认不重复（0)，小于零时为无限次
+- @param repeatType RepeatType 重复模式，参考[RepeatType](RepeatType)，默认不重复
+- @param repeatCount number 重复次数，默认不重复（0)，小于零时为无限次

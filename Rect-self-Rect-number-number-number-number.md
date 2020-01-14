@@ -1,7 +1,7 @@
 # 简介
 创建Rect对象
 
-- @param a number 横坐标
-- @param b number 纵坐标
-- @param c number 宽
-- @param d number 高
+- @param x number 横坐标
+- @param y number 纵坐标
+- @param width number 宽
+- @param height number 高

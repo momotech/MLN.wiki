@@ -1,4 +1,5 @@
-StyleString:fontColor(Color a)
+title: StyleString:fontColor(Color a)
+comments: false
 ---
 
 # 简介

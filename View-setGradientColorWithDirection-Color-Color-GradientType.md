@@ -1,4 +1,5 @@
-View:setGradientColorWithDirection(Color a, Color b, GradientType c)
+title: View:setGradientColorWithDirection(Color a, Color b, GradientType c)
+comments: false
 ---
 
 # 简介

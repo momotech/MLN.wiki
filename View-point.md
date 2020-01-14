@@ -1,4 +1,5 @@
-View:point()
+title: View:point()
+comments: false
 ---
 
 # 简介

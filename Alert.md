@@ -11,28 +11,28 @@
  构造方法
 
 # API
-#### [title](https://github.com/momotech/MLN/wiki/Alert-self-title-string)(string a)
+#### [title](https://github.com/momotech/MLN/wiki/Alert-self-title-string)(string title)
  设置警告框标题
 
 #### [title](https://github.com/momotech/MLN/wiki/Alert-string-title)()
  获取警告框标题
 
-#### [message](https://github.com/momotech/MLN/wiki/Alert-self-message-string)(string a)
+#### [message](https://github.com/momotech/MLN/wiki/Alert-self-message-string)(string msg)
  设置警告信息
 
 #### [message](https://github.com/momotech/MLN/wiki/Alert-string-message)()
  获取警告信息
 
-#### [setCancel](https://github.com/momotech/MLN/wiki/Alert-self-setCancel-string-function)(string a, function b)
+#### [setCancel](https://github.com/momotech/MLN/wiki/Alert-self-setCancel-string-function)(string cancelText, function callback)
  设置取消按钮文案和回调
 
-#### [setOk](https://github.com/momotech/MLN/wiki/Alert-self-setOk-string-function)(string a, function b)
+#### [setOk](https://github.com/momotech/MLN/wiki/Alert-self-setOk-string-function)(string okText, function callback)
  设置确定按钮文案和回调
 
-#### [setButtonList](https://github.com/momotech/MLN/wiki/Alert-self-setButtonList-Array-function)([Array](https://github.com/momotech/MLN/wiki/Array) a, function b)
+#### [setButtonList](https://github.com/momotech/MLN/wiki/Alert-self-setButtonList-Array-function)([Array](https://github.com/momotech/MLN/wiki/Array) buttonsText, function callback)
  设置多按钮文案和回调
 
-#### [setSingleButton](https://github.com/momotech/MLN/wiki/Alert-self-setSingleButton-string-function)(string a, function b)
+#### [setSingleButton](https://github.com/momotech/MLN/wiki/Alert-self-setSingleButton-string-function)(string singleBtnText, function callback)
  设置单按钮文案和回调
 
 #### [show](https://github.com/momotech/MLN/wiki/Alert-self-show)()

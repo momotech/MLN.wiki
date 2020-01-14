@@ -1,4 +1,5 @@
-ViewPager:currentPageColor(Color a)
+title: ViewPager:currentPageColor(Color a)
+comments: false
 ---
 
 # 简介

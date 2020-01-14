@@ -1,4 +1,5 @@
-TableViewAdapter:rowCount(function a)
+title: TableViewAdapter:rowCount(function a)
+comments: false
 ---
 
 # 简介

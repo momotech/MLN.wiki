@@ -1,4 +1,5 @@
-FrameAnimation:repeatCount(number a)
+title: FrameAnimation:repeatCount(number a)
+comments: false
 ---
 
 # 简介

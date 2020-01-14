@@ -1,4 +1,5 @@
-TabSegmentView:setTapTitleAtIndex(string a, number b)
+title: TabSegmentView:setTapTitleAtIndex(string a, number b)
+comments: false
 ---
 
 # 简介

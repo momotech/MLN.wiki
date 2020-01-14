@@ -1,4 +1,5 @@
-MBit:shl(number a, number b)
+title: MBit:shl(number a, number b)
+comments: false
 ---
 
 # 简介

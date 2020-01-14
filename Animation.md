@@ -82,6 +82,6 @@ layer动画,作用于视图的layer层,可以用来缩放，位移，旋转等�
 #### [setStartCallback](https://github.com/momotech/MLN/wiki/Animation-self-setStartCallback-function)(function a)
  设置动画开始回调
 
-#### [setEndCallback](https://github.com/momotech/MLN/wiki/Animation-self-setEndCallback-function)(function a)
+#### [setEndCallback](https://github.com/momotech/MLN/wiki/Animation-self-setEndCallback-function)(function callback)
  设置动画结束回调
 

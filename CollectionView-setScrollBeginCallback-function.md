@@ -1,4 +1,5 @@
-CollectionView:setScrollBeginCallback(function a)
+title: CollectionView:setScrollBeginCallback(function a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-Array:removeObjects(Array a)
+title: Array:removeObjects(Array a)
+comments: false
 ---
 
 # 简介

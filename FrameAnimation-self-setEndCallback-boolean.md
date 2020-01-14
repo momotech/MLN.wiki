@@ -1,4 +1,5 @@
-FrameAnimation:setEndCallback(boolean a)
+title: FrameAnimation:setEndCallback(boolean a)
+comments: false
 ---
 
 # 简介

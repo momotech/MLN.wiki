@@ -1,4 +1,5 @@
-TableView:insertRowsAtSection(number a, number b, number c, boolean d)
+title: TableView:insertRowsAtSection(number a, number b, number c, boolean d)
+comments: false
 ---
 
 # 简介

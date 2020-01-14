@@ -1,4 +1,5 @@
-Alert:setCancel(string a, function b)
+title: Alert:setCancel(string a, function b)
+comments: false
 ---
 
 # 简介

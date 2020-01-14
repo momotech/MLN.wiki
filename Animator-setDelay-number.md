@@ -1,4 +1,5 @@
-Animator:setDelay(number a)
+title: Animator:setDelay(number a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-ViewPager:autoScroll(boolean a)
+title: ViewPager:autoScroll(boolean a)
+comments: false
 ---
 
 # 简介

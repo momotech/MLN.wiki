@@ -15,19 +15,19 @@
  构造方法
 
 # API
-#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-number)(number aNumber)
+#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-number)(number number)
  添加number类型元素
 
-#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-string)(string aString)
+#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-string)(string text)
  添加string类型元素
 
-#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-Map)([Map](https://github.com/momotech/MLN/wiki/Map) aMap)
+#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-Map)([Map](https://github.com/momotech/MLN/wiki/Map) map)
  添加Map类型元素
 
-#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-Array)([Array](https://github.com/momotech/MLN/wiki/Array) anArray)
+#### [add](https://github.com/momotech/MLN/wiki/Array-self-add-Array)([Array](https://github.com/momotech/MLN/wiki/Array) array)
  添加Array类型元素
 
-#### [addAll](https://github.com/momotech/MLN/wiki/Array-self-addAll-Array)([Array](https://github.com/momotech/MLN/wiki/Array) anArray)
+#### [addAll](https://github.com/momotech/MLN/wiki/Array-self-addAll-Array)([Array](https://github.com/momotech/MLN/wiki/Array) array)
  将指定array中所有的元素添加到到当前数组中
 
 #### [remove](https://github.com/momotech/MLN/wiki/Array-self-remove-number)(number index)
@@ -35,16 +35,16 @@
 
 ⚠️  元素的索引从1开始
 
-#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-string)(string aString)
+#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-string)(string text)
  从数组中移除某个string类型元素
 
-#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-number)(number aNumber)
+#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-number)(number number)
  从数组中移除某个number类型元素
 
-#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-Map)([Map](https://github.com/momotech/MLN/wiki/Map) aMap)
+#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-Map)([Map](https://github.com/momotech/MLN/wiki/Map) map)
  从数组中移除某个Map类型元素
 
-#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-Array)([Array](https://github.com/momotech/MLN/wiki/Array) anArray)
+#### [removeObject](https://github.com/momotech/MLN/wiki/Array-self-removeObject-Array)([Array](https://github.com/momotech/MLN/wiki/Array) array)
  从数组中移除某个Array类型元素
 
 #### [removeObjects](https://github.com/momotech/MLN/wiki/Array-self-removeObjects-Array)([Array](https://github.com/momotech/MLN/wiki/Array) objects)
@@ -66,16 +66,16 @@
 #### [size](https://github.com/momotech/MLN/wiki/Array-number-size)()
  获取元素个数
 
-#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-number)(number aNumber)
+#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-number)(number number)
  判断是否包含指定的number类型元素
 
-#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-string)(string aString)
+#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-string)(string text)
  判断是否包含指定的string类型元素
 
-#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-Map)([Map](https://github.com/momotech/MLN/wiki/Map) aMap)
+#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-Map)([Map](https://github.com/momotech/MLN/wiki/Map) map)
  判断是否包含指定的Map类型元素
 
-#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-Array)([Array](https://github.com/momotech/MLN/wiki/Array) anArray)
+#### [contains](https://github.com/momotech/MLN/wiki/Array-boolean-contains-Array)([Array](https://github.com/momotech/MLN/wiki/Array) array)
  判断是否包含指定的Array类型元素
 
 #### [insert](https://github.com/momotech/MLN/wiki/Array-self-insert-number-number)(number index, number aNumber)
@@ -119,7 +119,7 @@
 #### [exchange](https://github.com/momotech/MLN/wiki/Array-self-exchange-number-number)(number aIndex, number bIndex)
  交换两个元素
 
-#### [subArray](https://github.com/momotech/MLN/wiki/Array-self-subArray-number-number)(number a, number b)
+#### [subArray](https://github.com/momotech/MLN/wiki/Array-self-subArray-number-endIndex)(number startIndex, [endIndex](https://github.com/momotech/MLN/wiki/endIndex) b)
  截取子数组
 
 #### [copyArray](https://github.com/momotech/MLN/wiki/Array-array-copyArray)()

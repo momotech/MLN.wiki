@@ -1,4 +1,5 @@
-View:onClick(function a)
+title: View:onClick(function a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-EditTextView:fontNameSize(string a, number b)
+title: EditTextView:fontNameSize(string a, number b)
+comments: false
 ---
 
 # 简介

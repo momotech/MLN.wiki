@@ -1,4 +1,5 @@
-View:snapshot(string a)
+title: View:snapshot(string a)
+comments: false
 ---
 
 # 简介

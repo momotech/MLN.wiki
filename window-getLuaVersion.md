@@ -1,4 +1,5 @@
-window:getLuaVersion()
+title: window:getLuaVersion()
+comments: false
 ---
 
 # 简介

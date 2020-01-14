@@ -1,4 +1,5 @@
-WaterfallAdapter:headerWillAppear(function a)
+title: WaterfallAdapter:headerWillAppear(function a)
+comments: false
 ---
 
 # 简介

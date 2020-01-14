@@ -1,4 +1,5 @@
-Switch()
+title: Switch()
+comments: false
 ---
 
 # 简介

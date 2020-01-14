@@ -1,4 +1,5 @@
-View:removeAllAnimation()
+title: View:removeAllAnimation()
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-CollectionViewAdapter:cellWillAppear(function a)
+title: CollectionViewAdapter:cellWillAppear(function a)
+comments: false
 ---
 
 # 简介

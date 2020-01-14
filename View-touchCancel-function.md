@@ -1,4 +1,5 @@
-View:touchCancel(function a)
+title: View:touchCancel(function a)
+comments: false
 ---
 
 # 简介

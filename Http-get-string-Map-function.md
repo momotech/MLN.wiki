@@ -1,4 +1,5 @@
-Http:get(string a, Map b, function c)
+title: Http:get(string a, Map b, function c)
+comments: false
 ---
 
 # 简介

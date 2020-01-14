@@ -1,4 +1,5 @@
-CollectionViewAdapter:sectionCount(function a)
+title: CollectionViewAdapter:sectionCount(function a)
+comments: false
 ---
 
 # 简介

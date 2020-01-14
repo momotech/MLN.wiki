@@ -1,4 +1,5 @@
-System:getBright()
+title: System:getBright()
+comments: false
 ---
 
 # 简介

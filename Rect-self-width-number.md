@@ -1,4 +1,4 @@
 # 简介
 设置宽
 
-- @param a number 宽
+- @param width number 宽

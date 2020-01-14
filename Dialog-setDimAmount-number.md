@@ -1,4 +1,5 @@
-Dialog:setDimAmount(number a)
+title: Dialog:setDimAmount(number a)
+comments: false
 ---
 
 # 简介

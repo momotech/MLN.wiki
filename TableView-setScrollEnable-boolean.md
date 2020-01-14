@@ -1,4 +1,5 @@
-TableView:setScrollEnable(boolean a)
+title: TableView:setScrollEnable(boolean a)
+comments: false
 ---
 
 # 简介

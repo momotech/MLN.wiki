@@ -1,4 +1,5 @@
-View:centerX(number a)
+title: View:centerX(number a)
+comments: false
 ---
 
 # 简介

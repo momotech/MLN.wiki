@@ -1,4 +1,5 @@
-EditTextView:text(string a)
+title: EditTextView:text(string a)
+comments: false
 ---
 
 # 简介

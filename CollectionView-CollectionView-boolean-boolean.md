@@ -1,4 +1,5 @@
-CollectionView(boolean a, boolean b)
+title: CollectionView(boolean a, boolean b)
+comments: false
 ---
 
 # 简介

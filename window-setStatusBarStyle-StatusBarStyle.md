@@ -1,4 +1,5 @@
-window:setStatusBarStyle(StatusBarStyle a)
+title: window:setStatusBarStyle(StatusBarStyle a)
+comments: false
 ---
 
 # 简介

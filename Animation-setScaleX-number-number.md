@@ -1,4 +1,5 @@
-Animation:setScaleX(number a, number b)
+title: Animation:setScaleX(number a, number b)
+comments: false
 ---
 
 # 简介

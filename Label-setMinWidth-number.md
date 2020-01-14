@@ -1,4 +1,5 @@
-Label:setMinWidth(number a)
+title: Label:setMinWidth(number a)
+comments: false
 ---
 
 # 简介

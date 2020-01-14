@@ -1,4 +1,5 @@
-EditTextView:addView(View a)
+title: EditTextView:addView(View a)
+comments: false
 ---
 
 # 简介

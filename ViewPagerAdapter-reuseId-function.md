@@ -1,4 +1,5 @@
-ViewPagerAdapter:reuseId(function a)
+title: ViewPagerAdapter:reuseId(function a)
+comments: false
 ---
 
 # 简介

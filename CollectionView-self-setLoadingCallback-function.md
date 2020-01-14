@@ -1,4 +1,4 @@
 # 简介
 设置上拉加载触发后的回调
 
-- @param a function function()...end
+- @param loadingCallback function function()...end

@@ -1,4 +1,5 @@
-FrameAnimation:setDuration(number a)
+title: FrameAnimation:setDuration(number a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-FrameAnimation:setDelay(number a)
+title: FrameAnimation:setDelay(number a)
+comments: false
 ---
 
 # 简介

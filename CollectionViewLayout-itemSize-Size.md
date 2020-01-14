@@ -1,4 +1,5 @@
-CollectionViewLayout:itemSize(Size a)
+title: CollectionViewLayout:itemSize(Size a)
+comments: false
 ---
 
 # 简介

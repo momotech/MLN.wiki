@@ -1,4 +1,5 @@
-ImageView:setImageWithCallback(string a, string b, function c)
+title: ImageView:setImageWithCallback(string a, string b, function c)
+comments: false
 ---
 
 # 简介

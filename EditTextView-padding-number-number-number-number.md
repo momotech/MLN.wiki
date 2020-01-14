@@ -1,4 +1,5 @@
-EditTextView:padding(number a, number b, number c, number d)
+title: EditTextView:padding(number a, number b, number c, number d)
+comments: false
 ---
 
 # 简介

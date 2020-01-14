@@ -1,4 +1,5 @@
-TableViewAdapter:fillCellDataByReuseId(string a, function b)
+title: TableViewAdapter:fillCellDataByReuseId(string a, function b)
+comments: false
 ---
 
 # 简介

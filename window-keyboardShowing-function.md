@@ -1,4 +1,5 @@
-window:keyboardShowing(function a)
+title: window:keyboardShowing(function a)
+comments: false
 ---
 
 # 简介

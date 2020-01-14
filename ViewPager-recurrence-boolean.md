@@ -1,4 +1,5 @@
-ViewPager:recurrence(boolean a)
+title: ViewPager:recurrence(boolean a)
+comments: false
 ---
 
 # 简介

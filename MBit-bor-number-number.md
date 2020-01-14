@@ -1,4 +1,5 @@
-MBit:bor(number a, number b)
+title: MBit:bor(number a, number b)
+comments: false
 ---
 
 # 简介

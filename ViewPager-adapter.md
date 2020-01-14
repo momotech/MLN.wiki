@@ -1,4 +1,5 @@
-ViewPager:adapter()
+title: ViewPager:adapter()
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-TypeUtils:isArray(userdata a)
+title: TypeUtils:isArray(userdata a)
+comments: false
 ---
 
 # 简介

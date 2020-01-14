@@ -1,4 +1,5 @@
-Application:setForeground2BackgroundCallback(function a)
+title: Application:setForeground2BackgroundCallback(function a)
+comments: false
 ---
 
 # 简介

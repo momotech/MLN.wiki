@@ -1,4 +1,5 @@
-Alert()
+title: Alert()
+comments: false
 ---
 
 # 简介

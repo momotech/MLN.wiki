@@ -1,4 +1,5 @@
-NetworkReachability:setOnNetworkStateChange(function a)
+title: NetworkReachability:setOnNetworkStateChange(function a)
+comments: false
 ---
 
 # 简介

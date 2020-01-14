@@ -36,7 +36,7 @@
 
 ⚠️  url必须去掉host，host必须通过setBaseUrl设置
 
-#### [download](https://github.com/momotech/MLN/wiki/Http-self-download-string-Map-function-function)(string url, [Map](https://github.com/momotech/MLN/wiki/Map) param, function progressCallback, function finishedCallback)
+#### [download](https://github.com/momotech/MLN/wiki/Http-self-download-string-Map-function-function)(string url, [Map](https://github.com/momotech/MLN/wiki/Map) param, function callback, function callback)
  下载数据请求
 
 ⚠️  url必须去掉host，host必须通过setBaseUrl设置

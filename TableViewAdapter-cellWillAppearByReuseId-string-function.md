@@ -1,4 +1,5 @@
-TableViewAdapter:cellWillAppearByReuseId(string a, function b)
+title: TableViewAdapter:cellWillAppearByReuseId(string a, function b)
+comments: false
 ---
 
 # 简介

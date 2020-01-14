@@ -1,4 +1,5 @@
-EditTextView:singleLine(boolean a)
+title: EditTextView:singleLine(boolean a)
+comments: false
 ---
 
 # 简介

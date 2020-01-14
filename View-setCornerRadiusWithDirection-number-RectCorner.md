@@ -1,4 +1,5 @@
-View:setCornerRadiusWithDirection(number a, RectCorner b)
+title: View:setCornerRadiusWithDirection(number a, RectCorner b)
+comments: false
 ---
 
 # 简介

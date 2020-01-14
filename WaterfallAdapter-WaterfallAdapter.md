@@ -1,4 +1,5 @@
-WaterfallAdapter()
+title: WaterfallAdapter()
+comments: false
 ---
 
 # 简介

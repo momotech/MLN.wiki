@@ -1,4 +1,5 @@
-ViewPager:setPageClickListener(function a)
+title: ViewPager:setPageClickListener(function a)
+comments: false
 ---
 
 # 简介

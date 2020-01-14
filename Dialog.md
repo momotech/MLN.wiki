@@ -25,7 +25,7 @@
 #### [dismiss](https://github.com/momotech/MLN/wiki/Dialog-self-dismiss)()
  取消弹窗显示
 
-#### [dialogDisAppear](https://github.com/momotech/MLN/wiki/Dialog-self-dialogDisAppear-function)(function callback)
+#### [dialogDisAppear](https://github.com/momotech/MLN/wiki/Dialog-self-dialogDisAppear-function)(function disAppearCallback)
  dialog消失回调
 
 #### [setContent](https://github.com/momotech/MLN/wiki/Dialog-self-setContent-View)([View](https://github.com/momotech/MLN/wiki/View) content)

@@ -1,4 +1,5 @@
-Array:remove(number a)
+title: Array:remove(number a)
+comments: false
 ---
 
 # 简介

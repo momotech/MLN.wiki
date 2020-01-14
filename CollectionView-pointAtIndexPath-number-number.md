@@ -1,4 +1,5 @@
-CollectionView:pointAtIndexPath(number a, number b)
+title: CollectionView:pointAtIndexPath(number a, number b)
+comments: false
 ---
 
 # 简介

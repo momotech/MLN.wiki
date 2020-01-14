@@ -1,4 +1,5 @@
-ImageView:setCornerImage(string a, string b, number c, RectCorner d)
+title: ImageView:setCornerImage(string a, string b, number c, RectCorner d)
+comments: false
 ---
 
 # 简介

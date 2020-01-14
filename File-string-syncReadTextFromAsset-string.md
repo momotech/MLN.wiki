@@ -1,4 +1,5 @@
-File:syncReadTextFromAsset(string a)
+title: File:syncReadTextFromAsset(string a)
+comments: false
 ---
 
 # 简介

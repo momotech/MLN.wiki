@@ -1,4 +1,5 @@
-CollectionView:setScrollEnable(boolean a)
+title: CollectionView:setScrollEnable(boolean a)
+comments: false
 ---
 
 # 简介

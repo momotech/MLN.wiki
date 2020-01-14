@@ -1,4 +1,5 @@
-Animation:setRotate(number a, number b)
+title: Animation:setRotate(number a, number b)
+comments: false
 ---
 
 # 简介

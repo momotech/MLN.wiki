@@ -1,4 +1,5 @@
-TableViewAdapter:selectedRow(function a)
+title: TableViewAdapter:selectedRow(function a)
+comments: false
 ---
 
 # 简介

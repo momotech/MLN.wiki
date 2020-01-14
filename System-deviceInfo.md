@@ -1,4 +1,5 @@
-System:deviceInfo()
+title: System:deviceInfo()
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-CollectionView:insertRowsAtSection(number a, number b, number c, boolean d)
+title: CollectionView:insertRowsAtSection(number a, number b, number c, boolean d)
+comments: false
 ---
 
 # 简介

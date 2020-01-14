@@ -1,4 +1,5 @@
-TableView:setStartDeceleratingCallback(function a)
+title: TableView:setStartDeceleratingCallback(function a)
+comments: false
 ---
 
 # 简介

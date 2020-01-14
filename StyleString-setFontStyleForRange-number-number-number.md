@@ -1,4 +1,5 @@
-StyleString:setFontStyleForRange(number a, number b, number c)
+title: StyleString:setFontStyleForRange(number a, number b, number c)
+comments: false
 ---
 
 # 简介

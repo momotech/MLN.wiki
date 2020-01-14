@@ -1,4 +1,5 @@
-LinearLayout(LinearType a)
+title: LinearLayout(LinearType a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-Array:exchange(number a, number b)
+title: Array:exchange(number a, number b)
+comments: false
 ---
 
 # 简介

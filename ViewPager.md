@@ -12,7 +12,7 @@
  构造方法
 
 # API
-#### [adapter](https://github.com/momotech/MLN/wiki/ViewPager-self-adapter-ViewPagerAdapter)([ViewPagerAdapter](https://github.com/momotech/MLN/wiki/ViewPagerAdapter) a)
+#### [adapter](https://github.com/momotech/MLN/wiki/ViewPager-self-adapter-ViewPagerAdapter)([ViewPagerAdapter](https://github.com/momotech/MLN/wiki/ViewPagerAdapter) adapter)
  设置数据和事件的适配器
 
 ⚠️  鉴于设置adapter时会触发刷新，尽量初始化完毕后再进行设置

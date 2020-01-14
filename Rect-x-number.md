@@ -1,4 +1,5 @@
-Rect:x(number a)
+title: Rect:x(number a)
+comments: false
 ---
 
 # 简介

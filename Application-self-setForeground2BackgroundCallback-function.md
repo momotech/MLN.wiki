@@ -1,5 +1,5 @@
 # 简介
 前台切换后台回调
 
-- @param a function function...end 
+- @param frontToBackCallback function function...end 
  前台切换后台回调

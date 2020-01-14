@@ -1,4 +1,5 @@
-FrameAnimation:needAutoreverseRepeat()
+title: FrameAnimation:needAutoreverseRepeat()
+comments: false
 ---
 
 # 简介

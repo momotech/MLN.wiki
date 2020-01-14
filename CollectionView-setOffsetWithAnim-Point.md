@@ -1,4 +1,5 @@
-CollectionView:setOffsetWithAnim(Point a)
+title: CollectionView:setOffsetWithAnim(Point a)
+comments: false
 ---
 
 # 简介

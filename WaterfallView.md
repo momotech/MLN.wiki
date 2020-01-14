@@ -10,11 +10,11 @@
 ⚠️  该控件只有布局，具体想要产生效果需要配合布局和数据源方法的类一起, iOS默认展示滚动指示，android默认不展示
 
 # 构造方法
- [WaterfallView](https://github.com/momotech/MLN/wiki/WaterfallView-self-WaterfallView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
+ [WaterfallView](https://github.com/momotech/MLN/wiki/WaterfallView-self-WaterfallView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) refreshEnable, [boolean](https://github.com/momotech/MLN/wiki/boolean) loadEnable)
  构造方法
 
 # API
-#### ~~addHeaderView(View a)~~ [❌](https://github.com/momotech/MLN/wiki/WaterfallView-self-addHeaderView-View)
+#### ~~addHeaderView(View headerView)~~ [❌](https://github.com/momotech/MLN/wiki/WaterfallView-self-addHeaderView-View)
  添加瀑布流布局的header
 
 ⚠️  header需要业务设置好尺寸，添加后不会有任何约束处理，此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](WaterfallAdapter)
@@ -24,7 +24,7 @@
 
 ⚠️  此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](WaterfallAdapter)
 
-#### [useAllSpanForLoading](https://github.com/momotech/MLN/wiki/WaterfallView-self-useAllSpanForLoading-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
+#### [useAllSpanForLoading](https://github.com/momotech/MLN/wiki/WaterfallView-self-useAllSpanForLoading-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isUse)
  设置数据加载指示器是否占用一行，默认不占用
 
 ⚠️  iOS无效

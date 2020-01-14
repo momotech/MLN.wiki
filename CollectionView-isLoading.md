@@ -1,4 +1,5 @@
-CollectionView:isLoading()
+title: CollectionView:isLoading()
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-TableViewAdapter:sectionCount(function a)
+title: TableViewAdapter:sectionCount(function a)
+comments: false
 ---
 
 # 简介

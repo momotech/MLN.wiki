@@ -1,4 +1,5 @@
-Array:get(number a)
+title: Array:get(number a)
+comments: false
 ---
 
 # 简介

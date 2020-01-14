@@ -1,4 +1,5 @@
-View:setGravity(Gravity a)
+title: View:setGravity(Gravity a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-TabSegmentView:selectScale(number a)
+title: TabSegmentView:selectScale(number a)
+comments: false
 ---
 
 # 简介

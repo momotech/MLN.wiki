@@ -1,4 +1,5 @@
-Animation:repeatCount(number a)
+title: Animation:repeatCount(number a)
+comments: false
 ---
 
 # 简介

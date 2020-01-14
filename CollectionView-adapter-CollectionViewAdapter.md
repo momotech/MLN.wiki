@@ -1,4 +1,5 @@
-CollectionView:adapter(CollectionViewAdapter a)
+title: CollectionView:adapter(CollectionViewAdapter a)
+comments: false
 ---
 
 # 简介

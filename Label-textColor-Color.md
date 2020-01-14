@@ -1,4 +1,5 @@
-Label:textColor(Color a)
+title: Label:textColor(Color a)
+comments: false
 ---
 
 # 简介

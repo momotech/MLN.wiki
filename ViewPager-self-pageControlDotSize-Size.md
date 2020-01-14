@@ -1,4 +1,5 @@
-ViewPager:pageControlDotSize(Size a)
+title: ViewPager:pageControlDotSize(Size a)
+comments: false
 ---
 
 # 简介

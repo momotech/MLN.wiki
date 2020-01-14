@@ -1,4 +1,5 @@
-File:asyncWriteFile(string a, string b, function c)
+title: File:asyncWriteFile(string a, string b, function c)
+comments: false
 ---
 
 # 简介

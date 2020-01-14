@@ -2,7 +2,7 @@
 设置回调复用ID
 
 根据组数和行数返回对应cell的复用ID
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function(number section,number row) 
  	 ---section：组数 

@@ -1,4 +1,5 @@
-View:clipToBounds(boolean a)
+title: View:clipToBounds(boolean a)
+comments: false
 ---
 
 # 简介

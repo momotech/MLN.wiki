@@ -1,4 +1,5 @@
-GlobalEvent:removeEventListener(string a)
+title: GlobalEvent:removeEventListener(string a)
+comments: false
 ---
 
 # 简介

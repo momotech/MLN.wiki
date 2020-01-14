@@ -1,4 +1,5 @@
-CollectionViewAdapter:fillCellData(function a)
+title: CollectionViewAdapter:fillCellData(function a)
+comments: false
 ---
 
 # 简介

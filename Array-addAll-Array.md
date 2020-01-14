@@ -1,4 +1,5 @@
-Array:addAll(Array a)
+title: Array:addAll(Array a)
+comments: false
 ---
 
 # 简介

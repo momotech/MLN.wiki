@@ -1,4 +1,5 @@
-ViewPager:adapter(ViewPagerAdapter a)
+title: ViewPager:adapter(ViewPagerAdapter a)
+comments: false
 ---
 
 # 简介

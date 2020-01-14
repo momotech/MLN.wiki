@@ -1,4 +1,5 @@
-File:syncReadArray(string a)
+title: File:syncReadArray(string a)
+comments: false
 ---
 
 # 简介

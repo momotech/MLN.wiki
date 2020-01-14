@@ -1,4 +1,5 @@
-Label:fontNameSize(string a, number b)
+title: Label:fontNameSize(string a, number b)
+comments: false
 ---
 
 # 简介

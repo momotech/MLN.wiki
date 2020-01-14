@@ -1,4 +1,5 @@
-TableView:reloadAtSection(number a, boolean b)
+title: TableView:reloadAtSection(number a, boolean b)
+comments: false
 ---
 
 # 简介

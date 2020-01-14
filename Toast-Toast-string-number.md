@@ -1,4 +1,5 @@
-Toast(string a, number b)
+title: Toast(string a, number b)
+comments: false
 ---
 
 # 简介

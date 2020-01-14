@@ -1,4 +1,5 @@
-View:hidden(boolean a)
+title: View:hidden(boolean a)
+comments: false
 ---
 
 # 简介

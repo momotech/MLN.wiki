@@ -1,4 +1,5 @@
-CollectionView:resetLoading()
+title: CollectionView:resetLoading()
+comments: false
 ---
 
 # 简介

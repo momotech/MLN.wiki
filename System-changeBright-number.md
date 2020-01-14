@@ -1,4 +1,5 @@
-System:changeBright(number a)
+title: System:changeBright(number a)
+comments: false
 ---
 
 # 简介

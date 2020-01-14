@@ -1,4 +1,5 @@
-MBit:neg(number a)
+title: MBit:neg(number a)
+comments: false
 ---
 
 # 简介

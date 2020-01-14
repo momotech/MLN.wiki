@@ -1,4 +1,5 @@
-TableViewAutoFitAdapter:heightForCellByReuseId(string a, function b)
+title: TableViewAutoFitAdapter:heightForCellByReuseId(string a, function b)
+comments: false
 ---
 
 # 简介

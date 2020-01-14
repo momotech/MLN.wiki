@@ -1,4 +1,5 @@
-TableView:refreshEnable(boolean a)
+title: TableView:refreshEnable(boolean a)
+comments: false
 ---
 
 # 简介

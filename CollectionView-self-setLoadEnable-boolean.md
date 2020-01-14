@@ -1,4 +1,5 @@
-CollectionView:setLoadEnable(boolean a)
+title: CollectionView:setLoadEnable(boolean a)
+comments: false
 ---
 
 # 简介

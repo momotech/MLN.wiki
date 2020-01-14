@@ -1,4 +1,5 @@
-View:alpha(number a)
+title: View:alpha(number a)
+comments: false
 ---
 
 # 简介

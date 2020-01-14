@@ -1,4 +1,5 @@
-Animator:setRepeatCallback(function a)
+title: Animator:setRepeatCallback(function a)
+comments: false
 ---
 
 # 简介

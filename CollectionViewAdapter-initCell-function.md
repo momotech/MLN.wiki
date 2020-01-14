@@ -1,4 +1,5 @@
-CollectionViewAdapter:initCell(function a)
+title: CollectionViewAdapter:initCell(function a)
+comments: false
 ---
 
 # 简介

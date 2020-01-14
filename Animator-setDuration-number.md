@@ -1,4 +1,5 @@
-Animator:setDuration(number a)
+title: Animator:setDuration(number a)
+comments: false
 ---
 
 # 简介

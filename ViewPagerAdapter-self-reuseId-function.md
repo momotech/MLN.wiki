@@ -2,7 +2,7 @@
 回调某个页面的复用ID
 
 根据页面索引回调复用ID
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function(number position) 
  	 ---根据页面索引返回对应的复用ID 

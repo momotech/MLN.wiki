@@ -1,4 +1,5 @@
-Animator:setRepeat(RepeatType a, number b)
+title: Animator:setRepeat(RepeatType a, number b)
+comments: false
 ---
 
 # 简介

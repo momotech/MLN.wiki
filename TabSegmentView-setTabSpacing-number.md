@@ -1,4 +1,5 @@
-TabSegmentView:setTabSpacing(number a)
+title: TabSegmentView:setTabSpacing(number a)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-Animation:setRepeat(number a, number b)
+title: Animation:setRepeat(number a, number b)
+comments: false
 ---
 
 # 简介

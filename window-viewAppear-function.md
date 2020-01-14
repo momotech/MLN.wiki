@@ -1,4 +1,5 @@
-window:viewAppear(function a)
+title: window:viewAppear(function a)
+comments: false
 ---
 
 # 简介

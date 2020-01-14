@@ -1,4 +1,5 @@
-ViewPager:cellDidDisappear(function a)
+title: ViewPager:cellDidDisappear(function a)
+comments: false
 ---
 
 # 简介

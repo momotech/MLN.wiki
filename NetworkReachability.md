@@ -14,6 +14,6 @@
 #### [networkState](https://github.com/momotech/MLN/wiki/NetworkReachability-NetworkState-networkState)()
  获取网络状态
 
-#### [setOnNetworkStateChange](https://github.com/momotech/MLN/wiki/NetworkReachability-self-setOnNetworkStateChange-function)(function a)
+#### [setOnNetworkStateChange](https://github.com/momotech/MLN/wiki/NetworkReachability-self-setOnNetworkStateChange-function)(function callback)
  设置监听网络状态改变回调
 

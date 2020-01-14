@@ -1,4 +1,5 @@
-Switch:on()
+title: Switch:on()
+comments: false
 ---
 
 # 简介

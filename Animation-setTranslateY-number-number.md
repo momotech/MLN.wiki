@@ -1,4 +1,5 @@
-Animation:setTranslateY(number a, number b)
+title: Animation:setTranslateY(number a, number b)
+comments: false
 ---
 
 # 简介

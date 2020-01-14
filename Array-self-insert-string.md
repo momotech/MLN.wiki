@@ -1,4 +1,5 @@
-Array:insert(string a)
+title: Array:insert(string a)
+comments: false
 ---
 
 # 简介

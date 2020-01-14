@@ -1,4 +1,5 @@
-EditTextView:placeholderColor(Color a)
+title: EditTextView:placeholderColor(Color a)
+comments: false
 ---
 
 # 简介

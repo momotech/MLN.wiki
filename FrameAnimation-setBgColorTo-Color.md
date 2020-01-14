@@ -1,4 +1,5 @@
-FrameAnimation:setBgColorTo(Color a)
+title: FrameAnimation:setBgColorTo(Color a)
+comments: false
 ---
 
 # 简介

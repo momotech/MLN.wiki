@@ -1,4 +1,5 @@
-CollectionView:isRefreshing()
+title: CollectionView:isRefreshing()
+comments: false
 ---
 
 # 简介

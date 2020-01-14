@@ -1,4 +1,5 @@
-window:getStatusBarStyle()
+title: window:getStatusBarStyle()
+comments: false
 ---
 
 # 简介

@@ -32,7 +32,7 @@
 #### [loadThreshold](https://github.com/momotech/MLN/wiki/TableView-number-loadThreshold)()
  获取当前预加载的阈值
 
-#### [contentOffset](https://github.com/momotech/MLN/wiki/TableView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
+#### [contentOffset](https://github.com/momotech/MLN/wiki/TableView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) offset)
  设置内容偏移量
 
 ⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
@@ -127,7 +127,7 @@
 #### [setRefreshingCallback](https://github.com/momotech/MLN/wiki/TableView-self-setRefreshingCallback-function)(function callback)
  设置触发了下拉刷新的回调
 
-#### [loadEnable](https://github.com/momotech/MLN/wiki/TableView-self-loadEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
+#### [loadEnable](https://github.com/momotech/MLN/wiki/TableView-self-loadEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) enable)
  设置是否开启上拉加载更多
 
 ⚠️  默认false，需要增加刷新对应的handler处理,在加载过程中关闭会导致视图抖动
@@ -150,7 +150,7 @@
 #### [loadError](https://github.com/momotech/MLN/wiki/TableView-self-loadError)()
  触发加载失败
 
-#### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/TableView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
+#### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/TableView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) offset)
  滚动到指定位置
 
 ⚠️  iOS可用, android sdk version >= 1.5.0可用

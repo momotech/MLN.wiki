@@ -1,4 +1,5 @@
-CollectionView:reloadAtSection(number a, boolean b)
+title: CollectionView:reloadAtSection(number a, boolean b)
+comments: false
 ---
 
 # 简介

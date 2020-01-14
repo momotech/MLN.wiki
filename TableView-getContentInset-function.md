@@ -1,4 +1,5 @@
-TableView:getContentInset(function a)
+title: TableView:getContentInset(function a)
+comments: false
 ---
 
 # 简介

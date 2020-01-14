@@ -1,4 +1,5 @@
-View:addBlurEffect()
+title: View:addBlurEffect()
+comments: false
 ---
 
 # 简介

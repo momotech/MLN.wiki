@@ -1,4 +1,5 @@
-Array(number a)
+title: Array(number a)
+comments: false
 ---
 
 # 简介

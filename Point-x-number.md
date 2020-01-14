@@ -1,4 +1,5 @@
-Point:x(number a)
+title: Point:x(number a)
+comments: false
 ---
 
 # 简介

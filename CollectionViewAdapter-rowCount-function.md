@@ -1,4 +1,5 @@
-CollectionViewAdapter:rowCount(function a)
+title: CollectionViewAdapter:rowCount(function a)
+comments: false
 ---
 
 # 简介

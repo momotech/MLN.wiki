@@ -1,4 +1,5 @@
-TableViewAdapter:cellDidDisappearByReuseId(string a, function b)
+title: TableViewAdapter:cellDidDisappearByReuseId(string a, function b)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-Animation:setInterpolator(number a)
+title: Animation:setInterpolator(number a)
+comments: false
 ---
 
 # 简介

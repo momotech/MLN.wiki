@@ -1,4 +1,5 @@
-File:asyncWriteArray(string a, Array b, function c)
+title: File:asyncWriteArray(string a, Array b, function c)
+comments: false
 ---
 
 # 简介

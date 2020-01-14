@@ -1,4 +1,5 @@
-TabSegmentView:setTapBadgeNumAtIndex(number a, number b)
+title: TabSegmentView:setTapBadgeNumAtIndex(number a, number b)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-TableView:deleteCellAtRow(number a, number b)
+title: TableView:deleteCellAtRow(number a, number b)
+comments: false
 ---
 
 # 简介

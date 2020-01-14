@@ -1,4 +1,5 @@
-StyleString:setText(string a)
+title: StyleString:setText(string a)
+comments: false
 ---
 
 # 简介

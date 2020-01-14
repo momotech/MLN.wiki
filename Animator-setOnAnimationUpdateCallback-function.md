@@ -1,4 +1,5 @@
-Animator:setOnAnimationUpdateCallback(function a)
+title: Animator:setOnAnimationUpdateCallback(function a)
+comments: false
 ---
 
 # 简介

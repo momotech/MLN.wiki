@@ -1,4 +1,5 @@
-CollectionView:showScrollIndicator()
+title: CollectionView:showScrollIndicator()
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-Dialog:cancelable()
+title: Dialog:cancelable()
+comments: false
 ---
 
 # 简介

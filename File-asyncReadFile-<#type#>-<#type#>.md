@@ -1,4 +1,5 @@
-File:asyncReadFile(<#type#> a, <#type#> b)
+title: File:asyncReadFile(<#type#> a, <#type#> b)
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-Label:textAlign()
+title: Label:textAlign()
+comments: false
 ---
 
 # 简介

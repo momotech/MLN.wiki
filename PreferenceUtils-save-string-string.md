@@ -1,4 +1,5 @@
-PreferenceUtils:save(string a, string b)
+title: PreferenceUtils:save(string a, string b)
+comments: false
 ---
 
 # 简介

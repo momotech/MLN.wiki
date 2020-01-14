@@ -1,4 +1,5 @@
-View:setGradientColor(Color a, Color b, boolean c)
+title: View:setGradientColor(Color a, Color b, boolean c)
+comments: false
 ---
 
 # 简介

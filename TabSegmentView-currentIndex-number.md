@@ -1,4 +1,5 @@
-TabSegmentView:currentIndex(number a)
+title: TabSegmentView:currentIndex(number a)
+comments: false
 ---
 
 # 简介

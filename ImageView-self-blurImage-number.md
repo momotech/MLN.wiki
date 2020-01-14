@@ -1,4 +1,5 @@
-ImageView:blurImage(number a)
+title: ImageView:blurImage(number a)
+comments: false
 ---
 
 # 简介

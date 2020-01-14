@@ -1,4 +1,5 @@
-System:hideStatusBar()
+title: System:hideStatusBar()
+comments: false
 ---
 
 # 简介

@@ -1,4 +1,5 @@
-Color:setHexA(number a, number b)
+title: Color:setHexA(number a, number b)
+comments: false
 ---
 
 # 简介

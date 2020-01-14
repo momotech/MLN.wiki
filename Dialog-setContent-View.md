@@ -1,4 +1,5 @@
-Dialog:setContent(View a)
+title: Dialog:setContent(View a)
+comments: false
 ---
 
 # 简介

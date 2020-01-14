@@ -1,4 +1,5 @@
-Navigator:closeToLuaPageFinished(string a)
+title: Navigator:closeToLuaPageFinished(string a)
+comments: false
 ---
 
 # 简介

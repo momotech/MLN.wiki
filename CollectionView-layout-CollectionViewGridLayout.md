@@ -1,4 +1,5 @@
-CollectionView:layout(CollectionViewGridLayout a)
+title: CollectionView:layout(CollectionViewGridLayout a)
+comments: false
 ---
 
 # 简介

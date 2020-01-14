@@ -1,4 +1,5 @@
-View:removeAllSubviews()
+title: View:removeAllSubviews()
+comments: false
 ---
 
 # 简介

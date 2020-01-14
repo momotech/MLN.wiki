@@ -1,4 +1,5 @@
-window:getLuaSource()
+title: window:getLuaSource()
+comments: false
 ---
 
 # 简介

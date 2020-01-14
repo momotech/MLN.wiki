@@ -1,4 +1,5 @@
-TableViewAdapter:pressedColor(Color a)
+title: TableViewAdapter:pressedColor(Color a)
+comments: false
 ---
 
 # 简介

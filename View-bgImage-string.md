@@ -1,4 +1,5 @@
-View:bgImage(string a)
+title: View:bgImage(string a)
+comments: false
 ---
 
 # 简介

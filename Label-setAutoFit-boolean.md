@@ -1,4 +1,5 @@
-Label:setAutoFit(boolean a)
+title: Label:setAutoFit(boolean a)
+comments: false
 ---
 
 # 简介

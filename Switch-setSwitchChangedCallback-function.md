@@ -1,4 +1,5 @@
-Switch:setSwitchChangedCallback(function a)
+title: Switch:setSwitchChangedCallback(function a)
+comments: false
 ---
 
 # 简介

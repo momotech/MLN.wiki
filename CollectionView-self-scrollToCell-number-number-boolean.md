@@ -1,6 +1,6 @@
 # 简介
 滚动到指定cell
 
-- @param a number row: 指定cell的索引
-- @param b number section:指定cell的section
-- @param c boolean animate：是否展现动画
+- @param row number row: 指定cell的索引
+- @param section number section:指定cell的section
+- @param animate boolean animate：是否展现动画
