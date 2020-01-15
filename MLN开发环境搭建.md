@@ -52,7 +52,7 @@
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/w1.png)
 2. 根据您的开发设备系统，从Devices Info下对应的选项中找到并选中您的设备，如果无法找到或是连接不成功，请尝试重启IDEA，重新插拔手机。  
 3. 在src目录下，选择一个lua文件作为入口(注：入口文件必须在src目录下)，如我们可以选中index.lua，右键点击Make As Entry File选项。   
-![](https://s.momocdn.com/w/u/others/custom/LuaNative/w2.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/temp.png)
 4. 「EntryFile」选项卡中入口文件就更新为index.lua，粘贴下方测试代码到入口文件中，并且点击「EntryFile」选项卡下的刷新按钮，手机界面便会同步更新UI。
 
     ```lua
