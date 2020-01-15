@@ -11,7 +11,7 @@ Setting up development environment through the following steps:
 #### 1. Install IntelliJ IDEA     
 
 ##### 1.1  Download IDEA   
-&emsp;&emsp;[IDEA download address](https://www.jetbrains.com/idea/download/other.html)(version 2019.1 or 2018.3 version is recommended, the hot-reload plugin may fail to connect to Android phones in version 2019.3).Just install by default after downloading the installation package.  
+&emsp;&emsp;[IDEA download address](https://www.jetbrains.com/idea/download/other.html). Just install by default after downloading the installation package.  
 ##### 1.2 Install Lua plugin  
 &emsp;&emsp;(i) Download [EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)   
 &emsp;&emsp;(ii) Open IDEA and click `Configure`, then select Preferences-> Plugins-> ⚙-> Install Plugin from Disk. Find the downloaded archive and restart IDEA.   
