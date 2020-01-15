@@ -77,4 +77,4 @@
 ```
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint3.png)
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint4.png)
-4. 由于MomoKit不断补充与完善，[点击这里下载最新版MomoKit](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MomoKit文件夹复制到您的工程根目录下，代码提示功能即可使用。
+4. 由于MomoKit不断补充与完善，[点击这里下载最新版MomoKit](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MomoKit文件夹复制到您的工程根目录下，代码提示功能即可使用。⚠️如代码提示仍不生效，请尝试重启IDEA后再试。
