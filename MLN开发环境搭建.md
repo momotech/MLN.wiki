@@ -66,4 +66,15 @@
 
 更多热重载问题请前往[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)
 #### 五.MomoKit代码提示工具
-下载[MomoKit.zip](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MomoKit文件夹复制到工程根目录下，代码提示功能即可使用。
+1. 步骤二的模版工程中，`MLNCodeHint/MomoKit`目录即为代码提示工具包。
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint.png)
+2. 类名、方法名自动补全
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint1.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint2.png)
+3. 函数参数智能补全
+```
+通过键入`closure`配合回车，完成自动补全
+```
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint3.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint4.png)
+4. 由于MomoKit不断补充与完善，[点击这里下载最新版MomoKit](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MomoKit文件夹复制到您的工程根目录下，代码提示功能即可使用。
