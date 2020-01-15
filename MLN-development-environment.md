@@ -49,7 +49,7 @@ In step 1, the LuaNative plugin is installed, and now we can officially start de
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/w1.png)       
 &emsp;&emsp;(ii) According to your development device system, find and select your device from the corresponding options under `Devices Info`. If you cannot find your phone or the connection is unsuccessful, try restarting IDEA and replugging the phone.     
 &emsp;&emsp;(iii) In the src directory, select a lua file as the entry (the entry file must be in the src directory). For example, we can select index.lua and right-click the `Make As Entry File` option.  
-![](https://s.momocdn.com/w/u/others/custom/LuaNative/w2.png)     
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/temp.png)
 &emsp;&emsp;(iv) The entry file in the "EntryFile" tab is updated to index.lua. Paste the test code below into the entry file, and click the refresh button under the "EntryFile" tab. The mobile phone will update the UI interface synchronously.  
      
     label = Label()
@@ -63,6 +63,17 @@ In step 1, the LuaNative plugin is installed, and now we can officially start de
 For more hot-reload issues, please go to [Hot-Reload](https://github.com/momotech/MLN/wiki/Hot-Reload)  
 
 #### 5. MomoKit Code Tip Tool  
-Download [MomoKit.zip](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip) and unzip, then copy the MomoKit folder to the project root directory, and then the code prompt function can be used.
+1. In the template project of step 2, the `MLNCodeHint/MomoKit` directory is the code hinting toolkit.
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint.png)
+2. Class name, method name completion
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint1.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint2.png)
+3. Intelligent completion of function parameters
+```
+Complete the auto-completion by typing `closure` with Enter
+```
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint3.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint4.png)
+4. As MomoKit is continuously added and improved, [click here to download the latest version of MomoKit] (https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip), after decompression, copy the MomoKit folder to your project In the root directory, the code hint function can be used. ⚠️ If the code prompt still does not take effect, please try to restart IDEA and try again.
      
 
