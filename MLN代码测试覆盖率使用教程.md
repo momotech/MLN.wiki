@@ -1,4 +1,3 @@
----
 ### 一、安装
 #### 1. LuaNative插件更新
 更新新版LuaNative插件，具体请参考[插件安装步骤](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD#%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4)
