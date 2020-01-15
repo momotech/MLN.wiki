@@ -133,7 +133,13 @@ pod 'MLN','1.0.0.2'
 ```
 3. 创建一个MLN Lua页面
 ```
-//在工程里新建一个lua页面，命名为demo.lua，然后在启动页中加载demo.lua
+//在工程里新建一个.lua文件，命名为demo.lua。键入如下lua代码
+label = Label()
+label:setGravity(Gravity.CENTER)
+label:text("Hello World!")
+window:addView(label)
+
+//然后在启动页中加载demo.lua
 NSString *entryfile = @"demo.lua";
 MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
 ```
