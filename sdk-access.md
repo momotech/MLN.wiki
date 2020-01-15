@@ -132,7 +132,13 @@ pod 'MLN','1.0.0.2'
 ```
 (iii) Create a MLN Lua page  
 ```
-//Create a new lua page in the project, name it demo.lua, and load demo.lua in the startup page
+// Create a new .lua file in the project and name it demo.lua. Type the following lua code
+label = Label()
+label:setGravity(Gravity.CENTER)
+label:text("Hello World!")
+window:addView(label)
+
+// then load demo.lua in the startup page
 NSString *entryfile = @"demo.lua";
 MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
 ```  
