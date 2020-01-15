@@ -74,6 +74,6 @@ Complete the auto-completion by typing `closure` with Enter
 ```
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint3.png)
 ![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint4.png)
-4. As MomoKit is continuously added and improved, [click here to download the latest version of MomoKit] (https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip), after decompression, copy the MomoKit folder to your project In the root directory, the code hint function can be used. ⚠️ If the code prompt still does not take effect, please try to restart IDEA and try again.
+4. As MomoKit is continuously added and improved, [click here to download the latest version of MomoKit](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip), after decompression, copy the MomoKit folder to your project In the root directory, the code hint function can be used. ⚠️ If the code prompt still does not take effect, please try to restart IDEA and try again.
      
 
