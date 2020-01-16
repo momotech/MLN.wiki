@@ -10,7 +10,7 @@
 `pip install pycobertura --user`
 
 #### 3. 覆盖率Lua源码安装
-使用 **luapod** 将 **MLNCodeCoverage** 最新版本的库集成到项目中即可。(**需要在`src`文件目录下进行**)
+[下载MLNCodeCoverage.zip](https://github.com/momotech/MLN/raw/master/Tools/MLNCodeCoverage.zip)，解压后将MLNCodeCoverage文件夹复制到您的工程**src**目录下。(**注意：请务必放到`src`目录下**)
 
 #### 4. 更新扫码包
 具体请参考[安装最新扫码包](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD#%E5%AE%89%E8%A3%85%E6%9C%80%E6%96%B0%E6%89%AB%E7%A0%81%E5%8C%85)
