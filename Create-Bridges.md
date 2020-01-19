@@ -189,3 +189,238 @@ end)
     MLNHotReloadViewController *hotVC = [[MLNHotReloadViewController alloc] initWithRegisterClasses:@[[MLNTestView class]] extraInfo:nil navigationBarTransparent:YES];
     [self.navigationController pushViewController:hotVC animated:YES];
 ```
+
+### 2.2 Bridge OC Object
+#### 1.Create a new MLNTestObject class, inheriting from NSObject, and following the protocol MLNEntityExportProtocol, the code is as follows:
+```
+#import <Foundation/Foundation.h>
+#import <MLNCore.h>
+
+NS_ASSUME_NONNULL_BEGIN
+
+@interface MLNTestObject : NSObject <MLNEntityExportProtocol>
+
+@end
+
+NS_ASSUME_NONNULL_END
+
+```
+#### 2.Bridge instance properties and methods
+```
+#import "MLNTestObject.h"
+#import "MLNBlock.h"
+
+@interface MLNTestObject()
+
+@property (nonatomic, copy) NSString *message;
+
+@end
+
+@implementation MLNTestObject
+
+#pragma mark - Test received data
+- (void)testReceive:(NSString *)msg
+{
+    _message = msg;
+    NSLog(@"received：%@",msg);
+}
+
+#pragma mark - Test connection returns data
+- (NSInteger)testAdd:(NSInteger)numberA numberB:(NSInteger)numberB
+{
+    return numberA + numberB;
+}
+
+#pragma mark - Test callback data
+- (void)testAddWithCallback:(NSInteger)numberA numberB:(NSInteger)numberB callback:(MLNBlock *)callback
+{
+    if (callback) {
+        //Adding parameters
+        [callback addIntegerArgument:numberA + numberB];
+        //Callback to Lua
+        [callback callIfCan];
+    }
+}
+
+#pragma mark - Register method to lua
+LUA_EXPORT_BEGIN(MLNTestObject)
+LUA_EXPORT_PROPERTY(message, "setMessage:", "message", MLNTestObject)
+LUA_EXPORT_METHOD(testReceive, "testReceive:", MLNTestObject)
+LUA_EXPORT_METHOD(testAdd, "testAdd:numberB:", MLNTestObject)
+LUA_EXPORT_METHOD(testAddWithCallback, "testAddWithCallback:numberB:callback:", MLNTestObject)
+LUA_EXPORT_END(MLNTestObject, TestObject, NO, NULL, NULL)
+
+@end
+```
+#### 3.Register and test
+1. Register to Lua
+```objc
+ [viewController regClasses:@[[MLNTestObject class]]];
+```
+2. Lua test code
+```lua
+test = TestObject()
+--Send data to native
+test:testReceive("hello")
+--Read natively received and recorded values
+print("message:", test:message())
+--Call native addition, return value
+print("11 + 22 = ", test:testAdd(11,22))
+test:testAddWithCallback(11, 22, function(sum)
+--Get calculation results asynchronously
+print("callback sum:", sum)
+end)
+```
+### 2.3 Static class method
+#### 1.Create a new MLNStaticObject class, inherit from NSObject, and follow the protocol MLNStaticExportProtocol, the code is as follows:
+```
+#import <Foundation/Foundation.h>
+#import <MLNCore.h>
+
+NS_ASSUME_NONNULL_BEGIN
+
+@interface MLNStaticObject : NSObject <MLNStaticExportProtocol>
+
+@end
+
+NS_ASSUME_NONNULL_END
+```
+2.Bridge static class methods
+```
+#import "MLNStaticObject.h"
+
+@implementation MLNStaticObject
+
++ (void)test:(NSString *)msg
+{
+    NSLog(@"static test: %@", msg);
+}
+
+LUA_EXPORT_STATIC_BEGIN(MLNStaticObject)
+LUA_EXPORT_STATIC_METHOD(test, "test:", MLNStaticObject)
+LUA_EXPORT_STATIC_END(MLNStaticObject, StaticObject, NO, NULL)
+
+@end
+
+```
+3.Register and test
+1. registered
+```objc
+    MLNLuaPageViewController *viewController = [[MLNLuaPageViewController alloc] initWithEntryFilePath:entryFile];
+    [viewController regClasses:@[[MLNStaticObject class]]];
+```
+2. test
+```lua
+StaticObject:test("Testing static class methods")
+```
+### 2.4 Objects with variable initialization parameters
+```
+There are some cases of bridged objects with different number of parameters. At this time, you need to have the ability to handle multiple parameters. The following describes how to bridge this type of object.
+```
+#### 1.Create a class MLNMultiParamObject, inherited from NSObject, and follow the protocol MLNEntityExportProtocol, the code is as follows:
+```objc
+#import <Foundation/Foundation.h>
+#import "MLNEntityExportProtocol.h"
+
+NS_ASSUME_NONNULL_BEGIN
+
+@interface MLNMultiParamObject : NSObject <MLNEntityExportProtocol>
+
+@end
+
+NS_ASSUME_NONNULL_END
+```
+#### 2.Initialize according to the number of parameters
+```
+#import "MLNMultiParamObject.h"
+#import "MLNLuaCore.h"
+#import "MLNKitHeader.h"
+
+@interface MLNMultiParamObject()
+@property (nonatomic, assign) NSInteger a;
+@property (nonatomic, assign) NSInteger b;
+@property (nonatomic, assign) NSInteger c;
+@end
+
+@implementation MLNMultiParamObject
+
+- (instancetype)initWith:(NSInteger)a b:(NSInteger)b c:(NSInteger)c
+{
+    if (self = [super init]) {
+        _a = a;
+        _b = b;
+        _c = c;
+    }
+    return self;
+}
+
+static int lua_multi_param_init(lua_State *L) {
+    MLNMultiParamObject *object = nil;
+    NSUInteger argCount = lua_gettop(L);
+    switch (argCount) {
+        case 3: {
+            NSUInteger a = lua_tonumber(L, 1);
+            NSUInteger b = lua_tonumber(L, 2);
+            NSUInteger c = lua_tonumber(L, 3);
+            object = [[MLNMultiParamObject alloc] initWith:a b:b c:c];
+        }
+            break;
+        case 2: {
+            NSUInteger a = lua_tonumber(L, 1);
+            NSUInteger b = lua_tonumber(L, 2);
+            object = [[MLNMultiParamObject alloc] initWith:a b:b c:-1];
+        }
+            break;
+        case 1: {
+            NSUInteger a = lua_tonumber(L, 1);
+            object = [[MLNMultiParamObject alloc] initWith:a b:-1 c:-1];
+        }
+            break;
+        default: {
+            object = [[MLNMultiParamObject alloc] init];
+            object.a = -1;
+            object.b = -1;
+            object.c = -1;
+            break;
+        }
+    }
+    
+    if (object) {
+        // Mark created for Lua
+        object.mln_isLuaObject = YES;
+        [MLN_LUA_CORE(L) pushNativeObject:object error:NULL];
+        return 1;
+    }
+    return 0;
+}
+
+- (void)lua_descript
+{
+    NSLog(@"a:%ld, b:%ld, c:%ld", _a, _b, _c);
+}
+
+#pragma mark - Export To Lua
+LUA_EXPORT_BEGIN(MLNMultiParamObject)
+LUA_EXPORT_METHOD(descript, "lua_descript", MLNTestObject)
+LUA_EXPORT_END_WITH_CFUNC(MLNMultiParamObject, MultiParamObject, NO, NULL, lua_multi_param_init)
+@end
+
+```
+#### 3.Register and test
+1. registered
+```objc
+    MLNLuaPageViewController *viewController = [[MLNLuaPageViewController alloc] initWithEntryFilePath:entryFile];
+    [viewController regClasses:@[[MLNMultiParamObject class]]];
+```
+2. test
+```lua
+multi1 =  MultiParamObject(1,2,3)
+multi2 =  MultiParamObject(1,2)
+multi3 =  MultiParamObject(1)
+multi4 =  MultiParamObject()
+
+multi1:descript()
+multi2:descript()
+multi3:descript()
+multi4:descript()
+```
