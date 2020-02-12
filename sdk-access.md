@@ -111,7 +111,7 @@ if (HotReloadHelper.isIPPortString(result)) {
 #### 2.1 Access SDK  
 (i) pod configuration:   
 ```
-pod 'MLN','1.0.0.2'
+pod 'MLN','1.0.0.3'
 ```  
 (ii) Environment configuration     
 ```
