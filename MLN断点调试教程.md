@@ -1,30 +1,31 @@
 
-温馨提示：断点功能需要配合[最新版本扫码工具包](https://github.com/momotech/MLN)使用。
-
----
 
 ## 一、 启用断点调试步骤：
 
-#### 1. LuaNative插件更新 (若已更新，忽略该步骤)
+#### 1. 客户端代码更新 (若已更新，忽略该步骤)
+- iOS：将工程中的调试库更新到0.1.0.4版本(`pod 'MLNDevTool', '0.1.0.4'`)，或者[点击这里](https://github.com/momotech/MLN)直接下载demo工程来使用断点功能
+- Anroid：
+
+#### 2. LuaNative插件更新 (若已更新，忽略该步骤)
 更新包含断点调试功能的新版LuaNative插件，具体请参考[插件安装步骤](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD#%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4)
 
-#### 2. 首先在 IntelliJ IDEA 中配置 `Lua Remote` Configuration。(若已配置，可忽略该步骤) 
+#### 3. 首先在 IntelliJ IDEA 中配置 `Lua Remote` Configuration。(若已配置，可忽略该步骤) 
 ![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899415885-br_config.png)![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899415996-br_configf2.png)![](https://s.momocdn.com/w/u/others/2020/02/05/1580899416124-br_config3.png)
 
-#### 3. 在 IntelliJ IDEA 上开启调试服务
+#### 4. 在 IntelliJ IDEA 上开启调试服务
 ![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899417274-br_server.png)
 
 **注意：** 如果发现`Lua Remote` **Configurations** 上有个❌，需要打开 IntelliJ IDEA -> File -> ProjectStructure -> Modules -> Sources，然后右键`src`目录，选择`Sources`，然后点击`OK`即可。如下图：
 ![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899417051-br_configfix.png)
 
 
-#### 4. 真机进入HotReload页面，设置IP地址和端口号。
+#### 5. 真机进入HotReload页面，设置IP地址和端口号。
 需要填写电脑的IP地址，也可通过扫描 IntelliJ IDEA 上的二维码来获取 (如下图)；端口号即上述**2**步骤中的端口号，默认8172。（**ip和端口设置之后，会存储在本地，下次无需设置。若ip或者端口发生变化，请重新设置**）
 ![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899417213-br_ipport.png)
 ![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899417274-br_ipport2.png)
 
 
-#### 5. 点击刷新，运行项目即可。
+#### 6. 点击刷新，运行项目即可。
 
 项目 run 起来之后，会默认在第一行命中断点，以便可以在后续代码中添加断点并调试。如下图：
 ![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899416638-br_display.png)
