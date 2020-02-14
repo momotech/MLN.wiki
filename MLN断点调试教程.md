@@ -20,10 +20,18 @@
 
 
 #### 5. 真机进入HotReload页面，设置IP地址和端口号。
-需要填写电脑的IP地址，也可通过扫描 IntelliJ IDEA 上的二维码来获取 (如下图)；端口号即上述**2**步骤中的端口号，默认8172。（**ip和端口设置之后，会存储在本地，下次无需设置。若ip或者端口发生变化，请重新设置**）
-![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899417213-br_ipport.png)
-![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899417274-br_ipport2.png)
+需要填写电脑的IP地址，也可通过扫描 IntelliJ IDEA 上的二维码来获取；端口号即上述**2**步骤中的端口号，默认8172。     
+   
+* iOS端设置IP和端口  
 
+  ![image.png](https://s.momocdn.com/w/u/others/custom/momo/luanative/debug/debug_ios.png)  
+* Android端设置IP和端口  
+
+  ![image.png](https://s.momocdn.com/w/u/others/custom/momo/luanative/debug/debug_android.png)
+
+**注意事项：**  
+1. ip和端口设置之后，会存储在本地，下次无需设置。若ip或者端口发生变化，请重新设置；  
+2. 两端通过扫码获取debug ip的位置不太一致，详细操作见上图；  
 
 #### 6. 点击刷新，运行项目即可。
 
