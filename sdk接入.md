@@ -151,7 +151,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 #### 接入热重载 
 1. pod配置：
 ```
-pod 'MLNDevTool' , '0.1.1'
+pod 'MLNDevTool' , '0.1.8'
 ```
 2. 创建一个支持的HotReload的MLN Lua页面 
 ```  

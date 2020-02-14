@@ -151,7 +151,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 #### 2.2 Access hot reload  
 (i) pod configuration  
 ```
-pod 'MLNDevTool' , '0.1.1'
+pod 'MLNDevTool' , '0.1.8'
 ```  
 (ii) Create a MLN Lua page that supports HotReload  
 ```  

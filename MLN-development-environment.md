@@ -2,7 +2,7 @@
 
 ```    
 Setting up development environment through the following steps:
-1. Install IDEA, Lua plugin and hot-reload plugin;
+1. Install IDEA, and hot-reload plugin;
 2. Download MLN template project;
 3. Download and install the hot-reload application;
 4. Start to develop. 
@@ -12,13 +12,10 @@ Setting up development environment through the following steps:
 
 ##### 1.1  Download IDEA   
 &emsp;&emsp;[IDEA download address](https://www.jetbrains.com/idea/download/other.html). Just install by default after downloading the installation package.  
-##### 1.2 Install Lua plugin  
-&emsp;&emsp;(i) Download [EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)   
-&emsp;&emsp;(ii) Open IDEA and click `Configure`, then select Preferences-> Plugins-> ⚙-> Install Plugin from Disk. Find the downloaded archive and restart IDEA.   
-##### 1.3 Install hot-reload plugin  
+##### 1.2 Install hot-reload plugin  
 &emsp;&emsp;(i) Download [LuaNative](https://github.com/momotech/MLN/raw/master/Tools/MomoLuaNative.zip), The compressed file extension must be zip.  
-&emsp;&emsp;(ii) The steps are the same as (ii) above. </br>
-![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图2.png)
+&emsp;&emsp;(ii) Open IDEA and click `Configure`, then select Preferences-> Plugins-> ⚙-> Install Plugin from Disk. Find the downloaded archive and restart IDEA.   </br>
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/%E6%8F%92%E4%BB%B6.png)
 
 #### 2. Download MLN template project  
 ##### 2.1 Clone MLN template project  
