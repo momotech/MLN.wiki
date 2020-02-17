@@ -40,7 +40,7 @@ private void init() {
             SD_CARD_PATH += "LUAVIEW/";
         } catch (Exception e) {
         }
-    }  
+}  
 
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
