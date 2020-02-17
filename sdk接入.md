@@ -30,25 +30,13 @@ dependencies {
 #### 2.Application中初始化Lua Engine:
 新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
 ```java   
-public String SD_CARD_PATH;  
-private void init() {
-        try {
-            SD_CARD_PATH = Environment.getExternalStorageDirectory().getAbsolutePath();
-            if (!SD_CARD_PATH.endsWith("/")) {
-                SD_CARD_PATH += "/";
-            }
-            SD_CARD_PATH += "LUAVIEW/";
-        } catch (Exception e) {
-        }
-}  
-
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
-                        .setSdcardDir(SD_CARD_PATH)  //设置sdcard目录
-                        .setRootDir(SD_CARD_PATH)    //设置lua根目录
-                        .setImageDir(SD_CARD_PATH + "image")  //设置lua图片根目录
-                        .setCacheDir(SD_CARD_PATH + "cache")  //设置lua缓存目录
-                        .setGlobalResourceDir(SD_CARD_PATH + "g_res")    //设置资源文件目录
+                        .setSdcardDir(sdcardDir)  //设置sdcard目录
+                        .setRootDir(rootDir)    //设置lua根目录
+                        .setImageDir(imageDir)  //设置lua图片根目录
+                        .setCacheDir(cacheDir)  //设置lua缓存目录
+                        .setGlobalResourceDir(gResDir)    //设置资源文件目录
                         .build())
                 .setImageProvider(new GlideImageProvider())//lua加载图片工具，不实现的话，图片无法展示
                 .build(true);
@@ -61,8 +49,7 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 
 * 记得在AndroidManifest.xml中注册该Application。  
 #### 3.AndroidManifest.xml配置文件中申请权限   
-```java   
-<uses-permission android:name="android.permission.CAMERA" />
+```java     
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
