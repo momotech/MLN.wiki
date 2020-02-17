@@ -15,27 +15,40 @@ dependencies {
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
 
     // 核心库
-    implementation "com.immomo.mlncore:core:1.0.0"
+    implementation "com.immomo.mlncore:core:1.0.1"
     // view、工具桥接库
-    implementation "com.immomo.mls:mln:1.0.0"
+    implementation "com.immomo.mls:mln:1.0.1"
     // 代码生成库
     annotationProcessor "com.immomo.mls:processor:1.0.0"
     // 热重载，配合IDEA插件使用
-    debugImplementation "com.immomo.luanative:hotreload:1.0.0"
-    releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.0"
+    debugImplementation "com.immomo.luanative:hotreload:1.0.1"
+    releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.1"
     // 配合热重载使用
     debugImplementation "com.google.protobuf:protobuf-lite:3.0.1"
 }
 ```
 #### 2.Application中初始化Lua Engine:
 新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
-```java
+```java   
+public String SD_CARD_PATH;  
+private void init() {
+        try {
+            SD_CARD_PATH = Environment.getExternalStorageDirectory().getAbsolutePath();
+            if (!SD_CARD_PATH.endsWith("/")) {
+                SD_CARD_PATH += "/";
+            }
+            SD_CARD_PATH += "LUAVIEW/";
+        } catch (Exception e) {
+        }
+    }  
+
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
-                        .setRootDir(rootDir)    //设置lua根目录
-                        .setImageDir(imageDir)  //设置lua图片根目录
-                        .setCacheDir(cacheDir)  //设置lua缓存目录
-                        .setGlobalResourceDir(gResDir)    //设置资源文件目录
+                        .setSdcardDir(SD_CARD_PATH)  //设置sdcard目录
+                        .setRootDir(SD_CARD_PATH)    //设置lua根目录
+                        .setImageDir(SD_CARD_PATH + "image")  //设置lua图片根目录
+                        .setCacheDir(SD_CARD_PATH + "cache")  //设置lua缓存目录
+                        .setGlobalResourceDir(SD_CARD_PATH + "g_res")    //设置资源文件目录
                         .build())
                 .setImageProvider(new GlideImageProvider())//lua加载图片工具，不实现的话，图片无法展示
                 .build(true);
@@ -46,8 +59,18 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 
   可执行命令：`git clone https://github.com/momotech/MLN`，参考项目中MLN-Android的`GlideImageProvider`类实现。
 
-* 记得在AndroidManifest.xml中注册该Application。
-#### 3.在Activity、Fragment或任意view中显示LuaView:
+* 记得在AndroidManifest.xml中注册该Application。  
+#### 3.AndroidManifest.xml配置文件中申请权限   
+```java   
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
+```   
+注意：  
+* 运行app时，需要在手机端手动开启存储和相机权限。 
+
+#### 4.在Activity、Fragment或任意view中显示LuaView:
 ```java
 FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
@@ -68,7 +91,7 @@ instance.onDestroy();
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
 * 屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
 
-#### 4.如果需要支持热重载，并能够通过wifi连接，则增加以下代码：
+#### 5.如果需要支持热重载，并能够通过wifi连接，则增加以下代码：
 ```java
 // 1. 在MLSEngine初始化中设置QrCaptureAdapter，设置后可看到lua悬浮窗多出一个扫码图标
 MLSEngine.init(mApplication, BuildConfig.DEBUG)
@@ -86,7 +109,7 @@ if (HotReloadHelper.isIPPortString(result)) {
 }
 
 ```
-#### 5.混淆设置
+#### 6.混淆设置
 ```java
 # 注解和被注解类不混淆
 -keepattributes *Annotation*
