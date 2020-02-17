@@ -15,27 +15,39 @@ dependencies {
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
 
     // core library
-    implementation "com.immomo.mlncore:core:1.0.0"
+    implementation "com.immomo.mlncore:core:1.0.1"
     // view、tool bridge library
-    implementation "com.immomo.mls:mln:1.0.0"
+    implementation "com.immomo.mls:mln:1.0.1"
     // code generation library
     annotationProcessor "com.immomo.mls:processor:1.0.0"
     // hotreload
-    debugImplementation "com.immomo.luanative:hotreload:1.0.0"
-    releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.0"
+    debugImplementation "com.immomo.luanative:hotreload:1.0.1"
+    releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.1"
     // use with hot reload
     debugImplementation "com.google.protobuf:protobuf-lite:3.0.1"
 }
 ```  
 #### 1.2 Initialize Lua Engine    
 Create a new global class to inherit Application and initialize Lua Engine in `onCreate` as follows:  
-```java
+```java  
+public String SD_CARD_PATH;  
+private void init() {
+        try {
+            SD_CARD_PATH = Environment.getExternalStorageDirectory().getAbsolutePath();
+            if (!SD_CARD_PATH.endsWith("/")) {
+                SD_CARD_PATH += "/";
+            }
+            SD_CARD_PATH += "LUAVIEW/";
+        } catch (Exception e) {
+        }
+}  
 MLSEngine.init(application, BuildConfig.DEBUG)
-                .setLVConfig(new LVConfigBuilder(application)
-                        .setRootDir(rootDir)    //set lua root directory
-                        .setImageDir(imageDir)  //set lua picture root directory
-                        .setCacheDir(cacheDir)  //set lua cache directory
-                        .setGlobalResourceDir(gResDir)    //set the resource file directory
+                .setLVConfig(new LVConfigBuilder(application)  
+                        .setSdcardDir(SD_CARD_PATH)  // set sdcard directory
+                        .setRootDir(SD_CARD_PATH)    //set lua root directory
+                        .setImageDir(SD_CARD_PATH + "image")  //set lua picture root directory
+                        .setCacheDir(SD_CARD_PATH + "cache")  //set lua cache directory
+                        .setGlobalResourceDir(SD_CARD_PATH + "g_res")    //set the resource file directory
                         .build())
                 .setImageProvider(new GlideImageProvider())//lua loading image tool, if it is not implemented, the image cannot be displayed
                 .build(true);
@@ -45,7 +57,17 @@ Note：
 * ImageProvider needs to define its own image loading class.(see the implementation in [MLN-Android](https://github.com/momotech/MLN/tree/master/MLN-Android))    
 * Remember to register the Application in AndroidManifest.xml.  
 
-####  1.3 Show LuaView   
+####  1.3 Request for Access in AndroidManifest.xml  
+```java  
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
+```  
+Note:  
+* When running the app, you need to manually enable the storage and camera permissions on the mobile phone.   
+
+####  1.4 Show LuaView   
 ```java  
 // can edit in Activity, Fragment or any view  
 FrameLayout frameLayout = new FrameLayout(this);
@@ -67,7 +89,7 @@ Note：
 * The lua path is passed in the InitData initialization, and the project can run to display the corresponding lua interface.  
 * There will be an additional lua logo on the screen, we can use [hot reload](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD) for more convenient development.   
 
-#### 1.4 Connect via wifi   
+#### 1.5 Connect via wifi   
 ```java
 // 1. Set QrCaptureAdapter in the MLSEngine initialization. After setting, you can see an additional scan code icon in the lua floating window.
 MLSEngine.init(mApplication, BuildConfig.DEBUG)
@@ -85,7 +107,7 @@ if (HotReloadHelper.isIPPortString(result)) {
 }
 
 ```  
-#### 1.5 Obfuscation settings  
+#### 1.6 Obfuscation settings  
 ```java
 # Annotated and annotated classes are not confused
 -keepattributes *Annotation*
