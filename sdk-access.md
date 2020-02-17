@@ -29,25 +29,14 @@ dependencies {
 ```  
 #### 1.2 Initialize Lua Engine    
 Create a new global class to inherit Application and initialize Lua Engine in `onCreate` as follows:  
-```java  
-public String SD_CARD_PATH;  
-private void init() {
-        try {
-            SD_CARD_PATH = Environment.getExternalStorageDirectory().getAbsolutePath();
-            if (!SD_CARD_PATH.endsWith("/")) {
-                SD_CARD_PATH += "/";
-            }
-            SD_CARD_PATH += "LUAVIEW/";
-        } catch (Exception e) {
-        }
-}  
+```java    
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)  
-                        .setSdcardDir(SD_CARD_PATH)  // set sdcard directory
-                        .setRootDir(SD_CARD_PATH)    //set lua root directory
-                        .setImageDir(SD_CARD_PATH + "image")  //set lua picture root directory
-                        .setCacheDir(SD_CARD_PATH + "cache")  //set lua cache directory
-                        .setGlobalResourceDir(SD_CARD_PATH + "g_res")    //set the resource file directory
+                        .setSdcardDir(sdcardDir)  // set sdcard directory
+                        .setRootDir(rootDir)    //set lua root directory
+                        .setImageDir(imageDir)  //set lua picture root directory
+                        .setCacheDir(cacheDir)  //set lua cache directory
+                        .setGlobalResourceDir(gResDir)    //set the resource file directory
                         .build())
                 .setImageProvider(new GlideImageProvider())//lua loading image tool, if it is not implemented, the image cannot be displayed
                 .build(true);
@@ -58,8 +47,7 @@ Note：
 * Remember to register the Application in AndroidManifest.xml.  
 
 ####  1.3 Request for Access in AndroidManifest.xml  
-```java  
-<uses-permission android:name="android.permission.CAMERA" />
+```java    
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
