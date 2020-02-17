@@ -63,8 +63,8 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 #### 3.AndroidManifest.xml配置文件中申请权限   
 ```java   
 <uses-permission android:name="android.permission.CAMERA" />
-<uses-permission android:name="android.permission.INTERNET"/>
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
 ```   
 注意：  
