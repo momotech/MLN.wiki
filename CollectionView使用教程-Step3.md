@@ -1,7 +1,7 @@
 ### **CollectionView(网格布局)**  
-  完整Demo：[CollectionViewDemo.lua](https://s.momocdn.com/w/u/others/custom/momo/CollectionViewDemo.lua)
+  完整Demo：[CollectionViewDemo.lua](https://s.momocdn.com/w/u/others/custom/momo/CollectionViewDemo2.lua)
 
-> CollectionView是MomoLua中对网格布局的封装，他的使用包括CollectionView、CollectionViewGridLayout和Adapter三个部分。其中CollectionView决定整个网格布局的显示位置，大小。CollectionViewGridLayout指定adapter中每个视图之间的间隔，大小。Adapter说明数据（Data）和单元视图（ItemView）的绑定关系，以及每个单元视图（ItemView）的渲染方式。
+> CollectionView是MomoLua中对网格布局的封装，他的使用包括CollectionView、CollectionViewLayout和Adapter三个部分。其中CollectionView决定整个网格布局的显示位置，大小。CollectionViewLayout指定adapter中每个视图之间的间隔，大小。Adapter说明数据（Data）和单元视图（ItemView）的绑定关系，以及每个单元视图（ItemView）的渲染方式。
 
 ### 一、CollectionView
 CollectionView决定整个网格布局的显示位置，大小。此处将介绍其初始化及常用事件和方法。
@@ -49,8 +49,8 @@ end)
 collectionView:setScrollEndCallback(function()
     print("结束滑动")
 end)
---初始化CollectionViewGridLayout，具体实现稍后会介绍
-collectionLayout = initCollectionViewGridLayout()
+--初始化CollectionViewLayout，具体实现稍后会介绍
+collectionLayout = initCollectionViewLayout()
 collectionView:layout(collectionLayout)
 --adapter初始化方法，具体实现稍后会介绍
 adapter = initAdapter()
@@ -72,12 +72,12 @@ collectionView:adapter(adapter)
 至此CollectionView的初始化操作基本完成。
 <br>
 
-### 二、CollectionViewGridLayout
-CollectionViewGridLayout指定adapter中每个视图（ItemView）之间的间隔大小、行数或列数。
+### 二、CollectionViewLayout
+CollectionViewLayout指定adapter中每个视图（ItemView）之间的间隔大小、行数或列数。
 
 ```lua
---初始化CollectionViewGridLayout
-collectionLayout = CollectionViewGridLayout()
+--初始化CollectionViewLayout
+collectionLayout = CollectionViewLayout()
 collectionLayout:itemSpacing(5)--间隔大小
                 :lineSpacing(5)
 --竖直滑动代表显示列数；水平滑动代表显示行数
@@ -187,10 +187,10 @@ end
 以上代码完成了adapter初始化，之后调用collectionView:adapter(adapter)方法实现适配器绑定即可完成网格布局的一个简单实现。
 
 ### 总结
-CollectionView、CollectionViewGridLayout和CollectionViewAdapter三者的关系如下代码所示：
+CollectionView、CollectionViewLayout和CollectionViewAdapter三者的关系如下代码所示：
 
 ```lua
-collectionView:layout(collectionViewGridLayout)
+collectionView:layout(collectionViewLayout)
 collectionView:adapter(adapter)
 ```
 <br>
