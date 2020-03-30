@@ -6,6 +6,6 @@
 ![](https://s.momocdn.com/w/u/others/custom/momo/20200330/MMPaas.png)
   
 ## 三、快速开发     
-  新建LLua工程，并在src目录下创建xx.llua文件，在这个文件里编辑声明式代码，`preview视图区`会自动更新视图的渲染。</br>  
-![mlnuidemo.gif](https://s.momocdn.com/w/u/others/custom/momo/20200330/mlnuidemo.gif)
+  新建LLua工程，并在src目录下创建xx.llua文件，在这个文件里编辑声明式代码，`preview视图区`会自动更新视图的渲染。    
+  ![](https://s.momocdn.com/w/u/others/custom/momo/20200330/demo.gif)  
 
