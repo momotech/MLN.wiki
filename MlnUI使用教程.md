@@ -7,5 +7,5 @@
   
 ## 三、快速开发     
   新建LLua工程，并在src目录下创建xx.llua文件，在这个文件里编辑声明式代码，`preview视图区`会自动更新视图的渲染。    
-  ![image](https://s.momocdn.com/w/u/others/custom/momo/20200330/demo2.gif)  
+  ![image](https://raw.githubusercontent.com/wiki/momotech/MLN/demo.gif)  
 
