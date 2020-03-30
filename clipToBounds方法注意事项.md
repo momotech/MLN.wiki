@@ -1,11 +1,13 @@
 ## View:clipToBounds(true/false)
 
-clipToBounds的含义：子View是否在父View的边界内进行绘制，如果设置为true，则子View超出父View的部分会被切割，如果设置为false，则不会被切割。iOS端为了提升性能，clipToBounds默认为false，Android端clipToBounds默认为true。  
-1⃣️（增加检测两端是否clipToBounds参数不同，导致的UI显示不一致）
-⚠️注意事项：  
-* Android端只能对parent的parent使用2⃣️（有错误），parent会遍历子View，让所有子View都统一clipToBounds，iOS端只能对parent使用，并且不会遍历子View；     
+clipToBounds的含义：子View是否在父View的边界内进行绘制，如果设置为true，则子View超出父View的部分会被切割，如果设置为false，则不会被切割。iOS端为了提升性能，clipToBounds默认为false，Android端clipToBounds默认为true。   
+   
+如果两端UI显示不一致，可以检查下两端clipToBounds方法是否相同。    
 
-下面对以上两个注意事项举例说明。  
+⚠️注意事项：  
+* Android端clipToBounds方法不仅能对子视图的父视图使用，还能对父视图的父视图使用，父视图的父视图会遍历子View，让所有子View都统一clipToBounds，iOS端只能对父视图使用，并且不会遍历子视图；        
+
+下面对上述注意事项举例说明。  
 
 ### 1. clipToBounds在两端如何使用  
 

@@ -2,7 +2,7 @@
 初始化cell的回调
 
 默认的初始化cell的回调方法
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function(table cell,number position) 
  	 ---cell:视图cell 

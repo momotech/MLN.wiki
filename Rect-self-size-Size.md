@@ -1,4 +1,4 @@
 # 简介
 设置宽高
 
-- @param a Size 包含宽和高，详情见[Size](Size)
+- @param size Size 包含宽和高，详情见[Size](Size)

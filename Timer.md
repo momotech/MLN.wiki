@@ -12,19 +12,19 @@
  构造方法
 
 # API
-#### [interval](https://github.com/momotech/MLN/wiki/Timer-self-interval-number)(number a)
+#### [interval](https://github.com/momotech/MLN/wiki/Timer-self-interval-number)(number interval)
  设置时间间隔
 
 #### [interval](https://github.com/momotech/MLN/wiki/Timer-number-interval)()
  获取时间间隔
 
-#### [repeatCount](https://github.com/momotech/MLN/wiki/Timer-self-repeatCount-number)(number a)
+#### [repeatCount](https://github.com/momotech/MLN/wiki/Timer-self-repeatCount-number)(number count)
  设置重复次数，默认无限次（0）
 
 #### [repeatCount](https://github.com/momotech/MLN/wiki/Timer-number-repeatCount)()
  获取重复次数
 
-#### [start](https://github.com/momotech/MLN/wiki/Timer-self-start-function)(function a)
+#### [start](https://github.com/momotech/MLN/wiki/Timer-self-start-function)(function callback)
  开始计时
 
 ⚠️  当前Timer结束前，反复调用start方法只生效一次

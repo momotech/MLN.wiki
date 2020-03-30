@@ -1,4 +1,4 @@
 # 简介
 尾部追加StyleString
 
-- @param a StyleString 追加的富文本字符串
+- @param styleString StyleString 追加的富文本字符串

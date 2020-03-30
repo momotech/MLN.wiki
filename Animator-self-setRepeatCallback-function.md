@@ -1,7 +1,7 @@
 # 简介
 设置动画重复回调
 
-- @param callback function 动画重复时回调,格式为：
+- @param repeatCallback function 动画重复时回调,格式为：
 ```
 function()
 	--- do something

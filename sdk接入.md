@@ -15,23 +15,24 @@ dependencies {
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
 
     // 核心库
-    implementation "com.immomo.mlncore:core:1.0.0"
+    implementation "com.immomo.mlncore:core:1.0.1"
     // view、工具桥接库
-    implementation "com.immomo.mls:mln:1.0.0"
+    implementation "com.immomo.mls:mln:1.0.1"
     // 代码生成库
     annotationProcessor "com.immomo.mls:processor:1.0.0"
     // 热重载，配合IDEA插件使用
-    debugImplementation "com.immomo.luanative:hotreload:1.0.0"
-    releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.0"
+    debugImplementation "com.immomo.luanative:hotreload:1.0.1"
+    releaseImplementation "com.immomo.luanative:hotreload_empty:1.0.1"
     // 配合热重载使用
     debugImplementation "com.google.protobuf:protobuf-lite:3.0.1"
 }
 ```
 #### 2.Application中初始化Lua Engine:
 新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
-```java
+```java   
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
+                        .setSdcardDir(sdcardDir)  //设置sdcard目录
                         .setRootDir(rootDir)    //设置lua根目录
                         .setImageDir(imageDir)  //设置lua图片根目录
                         .setCacheDir(cacheDir)  //设置lua缓存目录
@@ -46,8 +47,17 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 
   可执行命令：`git clone https://github.com/momotech/MLN`，参考项目中MLN-Android的`GlideImageProvider`类实现。
 
-* 记得在AndroidManifest.xml中注册该Application。
-#### 3.在Activity、Fragment或任意view中显示LuaView:
+* 记得在AndroidManifest.xml中注册该Application。  
+#### 3.AndroidManifest.xml配置文件中申请权限   
+```java     
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
+```   
+注意：  
+* 运行app时，需要在手机端手动开启存储和相机权限。 
+
+#### 4.在Activity、Fragment或任意view中显示LuaView:
 ```java
 FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
@@ -68,7 +78,7 @@ instance.onDestroy();
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
 * 屏幕上会多出一个lua标识，此时我们便可以通过[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)进行更加便捷的开发。
 
-#### 4.如果需要支持热重载，并能够通过wifi连接，则增加以下代码：
+#### 5.如果需要支持热重载，并能够通过wifi连接，则增加以下代码：
 ```java
 // 1. 在MLSEngine初始化中设置QrCaptureAdapter，设置后可看到lua悬浮窗多出一个扫码图标
 MLSEngine.init(mApplication, BuildConfig.DEBUG)
@@ -86,7 +96,7 @@ if (HotReloadHelper.isIPPortString(result)) {
 }
 
 ```
-#### 5.混淆设置
+#### 6.混淆设置
 ```java
 # 注解和被注解类不混淆
 -keepattributes *Annotation*
@@ -133,7 +143,13 @@ pod 'MLN','1.0.0.2'
 ```
 3. 创建一个MLN Lua页面
 ```
-//在工程里新建一个lua页面，命名为demo.lua，然后在启动页中加载demo.lua
+//在工程里新建一个.lua文件，命名为demo.lua。键入如下lua代码
+label = Label()
+label:setGravity(Gravity.CENTER)
+label:text("Hello World!")
+window:addView(label)
+
+//然后在启动页中加载demo.lua
 NSString *entryfile = @"demo.lua";
 MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:entryfile];
 ```
@@ -145,7 +161,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 #### 接入热重载 
 1. pod配置：
 ```
-pod 'MLNDevTool' , '0.1.1'
+pod 'MLNDevTool' , '0.1.8'
 ```
 2. 创建一个支持的HotReload的MLN Lua页面 
 ```  

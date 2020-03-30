@@ -1,8 +1,0 @@
-ScrollView:contentSize(Size a)
----
-
-# 简介
-设置contentSize
-
-- @param a Size sz: 尺寸
-- @note  该方法已经弃用

@@ -5,36 +5,37 @@
 指定每个视图之间的间隔以及大小
 
 
-⚠️  CollectionViewLayout已废弃, 请使用[CollectionViewGridLayout](CollectionViewGridLayout)
-
 # 构造方法
  [CollectionViewLayout](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-CollectionViewLayout)()
  构造方法
 
 # API
-#### [lineSpacing](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-lineSpacing-number)(number a)
- 设置cell之间的垂直距离
+#### [layoutInset](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-layoutInset-number-number-number-number)(number top, number left, number bottom, number right)
+ 设置网格布局的内边距
 
-⚠️  cell之间的垂直距离，如：竖向滚动，cell行之间的距离；横向滚动，cell列之间的距离
+#### [lineSpacing](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-lineSpacing-number)(number lineSpace)
+ 设置cell之间的纵向间隔
+
+⚠️  无论滚动方向是横向还是纵向，lineSpacing都代表cell之间的纵向间隔
 
 #### [lineSpacing](https://github.com/momotech/MLN/wiki/CollectionViewLayout-number-lineSpacing)()
- 获取cell之间的垂直距离
+ 获取cell之间的纵向间隔
 
-⚠️  cell之间的水平距离，如：竖向滚动，cell列之间的距离；横向滚动，cell行之间的距离
+⚠️  无论滚动方向是横向还是纵向，lineSpacing都代表cell之间的纵向间隔
 
-#### [itemSpacing](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-itemSpacing-number)(number a)
- 设置cell之间的水平距离
+#### [itemSpacing](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-itemSpacing-number)(number itemSpace)
+ 设置cell之间的横向间隔
 
-⚠️  cell之间的水平距离，如：竖向滚动，cell列之间的距离；横向滚动，cell行之间的距离
+⚠️  无论滚动方向是横向还是纵向，lineSpacing都代表cell之间的横向间隔
 
 #### [itemSpacing](https://github.com/momotech/MLN/wiki/CollectionViewLayout-number-itemSpacing)()
- 获取cell之间的水平距离
+ 获取cell之间的横向间隔
 
-⚠️  cell之间的水平距离，如：竖向滚动，cell列之间的距离；横向滚动，cell行之间的距离
+⚠️  无论滚动方向是横向还是纵向，lineSpacing都代表cell之间的横向间隔
 
-#### [itemSize](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-itemSize-Size)([Size](https://github.com/momotech/MLN/wiki/Size) a)
- 设置cell的尺寸
+#### [spanCount](https://github.com/momotech/MLN/wiki/CollectionViewLayout-self-spanCount-number)(number spanCount)
+ 设置列数(竖向滚动)、行数(横向滚动)
 
-#### [itemSize](https://github.com/momotech/MLN/wiki/CollectionViewLayout-Size-itemSize)()
- 获取cell的尺寸
+#### [spanCount](https://github.com/momotech/MLN/wiki/CollectionViewLayout-number-spanCount)()
+ 获取列数(竖向滚动)、行数(横向滚动)
 

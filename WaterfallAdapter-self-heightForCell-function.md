@@ -2,7 +2,7 @@
 回调cell高度
 
 根据组数和行数，回调每个Item的高度
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function(number section, number row) 
  	 ---section: 分组数 

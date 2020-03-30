@@ -1,4 +1,4 @@
 # 简介
 设置滚动中的回调
 
-- @param a function function()...end
+- @param scrollingCallback function function()...end

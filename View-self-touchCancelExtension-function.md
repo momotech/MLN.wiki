@@ -2,7 +2,7 @@
 触摸取消时的回调
 
 增强版触摸取消时的回调，会在回调中返回额外的信息
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function(map)  
  	 ---map参数如下：
@@ -12,5 +12,5 @@
  	 ---screenY:触摸时相对屏幕Y坐标 
  	 ---target:触摸到的view 
  	 ---timeStamp:触摸时间（单位s）
- end
-```
+ end 
+ ```

@@ -1,7 +1,7 @@
 # 简介
 设置初始化cell数据的回调
 
-- @param a function function(table cell, number section, number row) ... end 
+- @param fillCellDataCallback function function(table cell, number section, number row) ... end 
  cell: 视图cell 
  section&row:cell的section以及row
 

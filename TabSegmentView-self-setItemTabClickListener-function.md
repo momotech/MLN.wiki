@@ -1,7 +1,7 @@
 # 简介
 设置标签点击的回调
 
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function(number index) 
  	 ---index:被点击的标签索引 

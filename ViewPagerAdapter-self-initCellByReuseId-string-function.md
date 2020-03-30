@@ -2,8 +2,8 @@
 初始化一个cell，根据复用ID
 
 根据复用ID初始化对应的cell，该方法建议只做初始化控件操作
-- @param a string reuseID：复用ID
-- @param b function 回调格式：
+- @param reuseId string 复用ID
+- @param callback function 回调格式：
  ``` 
  function(table cell,number position) 
  	 ---cell：视图cell，包含了contentView的一个表 

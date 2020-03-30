@@ -7,7 +7,7 @@
 
 该控件使用复用的方式加载列表数据，根据数据源组数个数进行回调。支持上拉加载更多，下拉刷新数据。在上拉加载更多数据时，建议必要使用reloadData进行数据刷新，要采用局部刷新的方式进行刷新，效率会更高。
 
-⚠️  当cell的样式一致时，使用默认初始化方法即可，当cell样式较多时，要采用复用ID的形式进行初始化和赋值操作。下拉刷新和上拉加载功能两端需要做桥接[RefreshHandler](../docs/iOS_ScrollView_RefreshHandler桥接步骤)，另外，iOS默认展示滚动指示条，android默认不展示
+⚠️  当cell的样式一致时，使用默认初始化方法即可，当cell样式较多时，要采用复用ID的形式进行初始化和赋值操作。另外，iOS默认展示滚动指示条，android默认不展示
 
 # 构造方法
  [TableView](https://github.com/momotech/MLN/wiki/TableView-self-TableView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) refreshEnable, [boolean](https://github.com/momotech/MLN/wiki/boolean) loadEnable)
@@ -32,7 +32,7 @@
 #### [loadThreshold](https://github.com/momotech/MLN/wiki/TableView-number-loadThreshold)()
  获取当前预加载的阈值
 
-#### [contentOffset](https://github.com/momotech/MLN/wiki/TableView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
+#### [contentOffset](https://github.com/momotech/MLN/wiki/TableView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) offset)
  设置内容偏移量
 
 ⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
@@ -127,7 +127,7 @@
 #### [setRefreshingCallback](https://github.com/momotech/MLN/wiki/TableView-self-setRefreshingCallback-function)(function callback)
  设置触发了下拉刷新的回调
 
-#### [loadEnable](https://github.com/momotech/MLN/wiki/TableView-self-loadEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
+#### [loadEnable](https://github.com/momotech/MLN/wiki/TableView-self-loadEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) enable)
  设置是否开启上拉加载更多
 
 ⚠️  默认false，需要增加刷新对应的handler处理,在加载过程中关闭会导致视图抖动
@@ -150,7 +150,7 @@
 #### [loadError](https://github.com/momotech/MLN/wiki/TableView-self-loadError)()
  触发加载失败
 
-#### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/TableView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
+#### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/TableView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) offset)
  滚动到指定位置
 
 ⚠️  iOS可用, android sdk version >= 1.5.0可用

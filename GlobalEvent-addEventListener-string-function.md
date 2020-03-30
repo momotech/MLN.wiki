@@ -1,9 +1,0 @@
-GlobalEvent:addEventListener(string a, function b)
----
-
-# 简介
-在lua中添加一个事件监听回调
-
-- @param a string event：事件名字
-- @param b function function(map) ... end 数据回调
-- @note  该方法已弃用

@@ -1,5 +1,5 @@
 # 简介
 将Value为number的键值对存入集合
 
-- @param a string Key，不可为空
-- @param b number value
+- @param key string Key，不可为空
+- @param value number value

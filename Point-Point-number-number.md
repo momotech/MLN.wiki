@@ -1,8 +1,0 @@
-Point(number a, number b)
----
-
-# 简介
-创建绝对坐标点对象
-
-- @param a number 横坐标点
-- @param b number 纵坐标点

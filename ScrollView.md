@@ -10,14 +10,14 @@
  [ScrollView](https://github.com/momotech/MLN/wiki/ScrollView-ScrollView-ScrollView)()
  无参构造方法
 
- [ScrollView](https://github.com/momotech/MLN/wiki/ScrollView-ScrollView-ScrollView-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
+ [ScrollView](https://github.com/momotech/MLN/wiki/ScrollView-ScrollView-ScrollView-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isHorizontal)
  1个参数构造方法
 
- [ScrollView](https://github.com/momotech/MLN/wiki/ScrollView-ScrollView-ScrollView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a, [boolean](https://github.com/momotech/MLN/wiki/boolean) b)
+ [ScrollView](https://github.com/momotech/MLN/wiki/ScrollView-ScrollView-ScrollView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isHorizontal, [boolean](https://github.com/momotech/MLN/wiki/boolean) isLinear)
  2个参数构造方法
 
 # API
-#### ~~contentSize(Size a)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-contentSize-Size)
+#### ~~contentSize(Size size)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-contentSize-Size)
  设置contentSize
 
 ⚠️  该方法已经弃用
@@ -25,7 +25,7 @@
 #### [contentSize](https://github.com/momotech/MLN/wiki/ScrollView-Size-contentSize)()
  获取scrollView可滚动区域尺寸
 
-#### [contentOffset](https://github.com/momotech/MLN/wiki/ScrollView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
+#### [contentOffset](https://github.com/momotech/MLN/wiki/ScrollView-self-contentOffset-Point)([Point](https://github.com/momotech/MLN/wiki/Point) offset)
  设置内容偏移量
 
 ⚠️  contentOffset，即内容偏移量，我们把scrollView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
@@ -35,50 +35,50 @@
 
 ⚠️  contentOffset，即内容偏移量，我们把scrollView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
 
-#### [showsHorizontalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-self-showsHorizontalScrollIndicator-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
+#### [showsHorizontalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-self-showsHorizontalScrollIndicator-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isShow)
  设置是否显示水平滚动指示器
 
 #### [showsHorizontalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-boolean-showsHorizontalScrollIndicator)()
  获取是否显示水平滚动指示器状态
 
-#### [showsVerticalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-self-showsVerticalScrollIndicator-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
+#### [showsVerticalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-self-showsVerticalScrollIndicator-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isShow)
  设置是否显示竖直滚动指示器
 
 #### [showsVerticalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-boolean-showsVerticalScrollIndicator)()
  获取是否显示竖直滚动指示器
 
-#### [setScrollBeginCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollBeginCallback-function)(function a)
+#### [setScrollBeginCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollBeginCallback-function)(function callback)
  设置开始滚动回调
 
-#### [setScrollingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollingCallback-function)(function a)
+#### [setScrollingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollingCallback-function)(function callback)
  设置滚动中回调
 
-#### [setEndDraggingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setEndDraggingCallback-function)(function a)
+#### [setEndDraggingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setEndDraggingCallback-function)(function callback)
  设置拖拽结束回调，即拖动结束手指离开屏幕的瞬间
 
-#### [setStartDeceleratingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setStartDeceleratingCallback-function)(function a)
+#### [setStartDeceleratingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setStartDeceleratingCallback-function)(function callback)
  设置滚动开始减速的回调
 
-#### [setScrollEndCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollEndCallback-function)(function a)
+#### [setScrollEndCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollEndCallback-function)(function callback)
  设置滚动结束回调
 
-#### [setContentInset](https://github.com/momotech/MLN/wiki/ScrollView-self-setContentInset-number-number-number-number)(number a, number b, number c, number d)
+#### [setContentInset](https://github.com/momotech/MLN/wiki/ScrollView-self-setContentInset-number-number-number-number)(number top, number right, number bottom, number left)
  设置内边距
 
 ⚠️  iOS 有效，安卓空实现
 
-#### [getContentInset](https://github.com/momotech/MLN/wiki/ScrollView-self-getContentInset-function)(function a)
+#### [getContentInset](https://github.com/momotech/MLN/wiki/ScrollView-self-getContentInset-function)(function callback)
  获取内边距回调
 
-#### ~~setScrollIndicatorInset(number a, number b, number c, number d)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollIndicatorInset-number-number-number-number)
+#### ~~setScrollIndicatorInset(number top, number right, number bottom, number left)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollIndicatorInset-number-number-number-number)
  设置滚动指示器边距，当有需求处理指示器的上下左右边偏移量时使用
 
 ⚠️  iOS 有效，安卓空实现
 
-#### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/ScrollView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) a)
+#### [setOffsetWithAnim](https://github.com/momotech/MLN/wiki/ScrollView-self-setOffsetWithAnim-Point)([Point](https://github.com/momotech/MLN/wiki/Point) offset)
  滚动到指定位置
 
-#### [setScrollEnable](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) a)
+#### [setScrollEnable](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) canScroll)
  设置是否可以滚动
 
 #### [i_bounces](https://github.com/momotech/MLN/wiki/ScrollView-self-i_bounces-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) bounces)

@@ -17,7 +17,7 @@
 
 # API
 #### [setBaseUrl](https://github.com/momotech/MLN/wiki/Http-self-setBaseUrl-string)(string baseURL)
- 配置根地址，可以避免每次都拼接重复的基础地址,[自定义设置BaseUrl的实现](../docs/自定义设置BaseUrl的实现)
+ 配置根地址，可以避免每次都拼接重复的基础地址
 
 ⚠️  目前不支持使用此方法设置BaseUrl，如需设置baseUrl，可继承Http在协议方法中自行实现
 
@@ -36,7 +36,7 @@
 
 ⚠️  url必须去掉host，host必须通过setBaseUrl设置
 
-#### [download](https://github.com/momotech/MLN/wiki/Http-self-download-string-Map-function-function)(string url, [Map](https://github.com/momotech/MLN/wiki/Map) param, function progressCallback, function finishedCallback)
+#### [download](https://github.com/momotech/MLN/wiki/Http-self-download-string-Map-function-function)(string url, [Map](https://github.com/momotech/MLN/wiki/Map) param, function callback, function callback)
  下载数据请求
 
 ⚠️  url必须去掉host，host必须通过setBaseUrl设置

@@ -2,20 +2,17 @@
 
 ```
 经过以下几步操作，搭建我们的开发环境。
-1.安装IDE，并安装Lua插件和热重载插件  
+1.安装IDE，并安装热重载插件  
 2.下载MLN模板工程
 3.下载安装热重载工具app
 4.热重载方式进行开发 
 ```
 #### 一.安装IDE
-1. 下载IDEA(推荐使用2019.1版本或是2018.3版本，2019.3版本可能会出现热重载插件无法连接Android手机的现象)，[IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。
-2. 在IDEA上安装Lua插件  
-	* 2.1. 下载[EmmyLua](https://ci.appveyor.com/api/buildjobs/0u2iewk7su5uwe60/artifacts/build%2Fdistributions%2FIntelliJ-EmmyLua-1.3.0.135-neggaqnw-IDEA182.zip)  
-	* 2.2. 打开安装好的IDEA，在启动页面右下角，点击Configure，然后依次选择Preferences->Plugins->⚙->Install Plugin from Disk，选择下载好的压缩包，重启IDEA。
-3. 在IDEA上安装热重载插件
-	* 3.1. 下载热重载插件[LuaNative](https://github.com/momotech/MLN/raw/master/Tools/MomoLuaNative.zip)，注意是zip包才能正确安装
-	* 3.2. 同上述2.2步骤，依次选择IDEA->Preferences->Plugins->⚙->Install plugin from disk，选择下载好的压缩包，重启IDEA。</br>
-![](https://s.momocdn.com/w/u/others/custom/20191206/插件/插件截图.png)
+1. 下载IDEA，[IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。
+2. 在IDEA上安装热重载插件
+	* 2.1. 下载热重载插件[LuaNative](https://github.com/momotech/MLN/raw/master/Tools/MomoLuaNative.zip)，注意是zip包才能正确安装
+	* 2.2. 依次选择IDEA->Preferences->Plugins->⚙->Install plugin from disk，选择下载好的压缩包，重启IDEA。</br>
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/%E6%8F%92%E4%BB%B6.png)
 
 #### 二.下载模板工程
 1. 克隆MLN模板工程
@@ -52,7 +49,7 @@
 ![](https://s.momocdn.com/w/u/others/custom/20191206/插件/w1.png)
 2. 根据您的开发设备系统，从Devices Info下对应的选项中找到并选中您的设备，如果无法找到或是连接不成功，请尝试重启IDEA，重新插拔手机。  
 3. 在src目录下，选择一个lua文件作为入口(注：入口文件必须在src目录下)，如我们可以选中index.lua，右键点击Make As Entry File选项。   
-![](https://s.momocdn.com/w/u/others/custom/LuaNative/w2.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/temp.png)
 4. 「EntryFile」选项卡中入口文件就更新为index.lua，粘贴下方测试代码到入口文件中，并且点击「EntryFile」选项卡下的刷新按钮，手机界面便会同步更新UI。
 
     ```lua
@@ -66,4 +63,15 @@
 
 更多热重载问题请前往[热重载](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD)
 #### 五.MomoKit代码提示工具
-下载[MomoKit.zip](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MomoKit文件夹复制到工程根目录下，代码提示功能即可使用。
+1. 步骤二的模版工程中，`MLNCodeHint/MomoKit`目录即为代码提示工具包。
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint.png)
+2. 类名、方法名自动补全
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint1.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint2.png)
+3. 函数参数智能补全
+```
+通过键入`closure`配合回车，完成自动补全
+```
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint3.png)
+![](https://s.momocdn.com/w/u/others/custom/LuaNative/hint4.png)
+4. 由于MomoKit不断补充与完善，[点击这里下载最新版MomoKit](https://github.com/momotech/MLN/raw/master/Tools/MomoKit.zip)，解压后将MomoKit文件夹复制到您的工程根目录下，代码提示功能即可使用。⚠️如代码提示仍不生效，请尝试重启IDEA后再试。

@@ -1,4 +1,4 @@
 # 简介
 将指定Map中的所有映射复制到此Map
 
-- @param a Map Map集合
+- @param maps Map Map集合

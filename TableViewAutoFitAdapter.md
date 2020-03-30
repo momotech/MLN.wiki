@@ -12,6 +12,6 @@
  构造方法
 
 # API
-#### ~~heightForCellByReuseId(string a, function b)~~ [❌](https://github.com/momotech/MLN/wiki/TableViewAutoFitAdapter-self-heightForCellByReuseId-string-function)
+#### ~~heightForCellByReuseId(string reuseId, function callback)~~ [❌](https://github.com/momotech/MLN/wiki/TableViewAutoFitAdapter-self-heightForCellByReuseId-string-function)
  根据复用ID回调高度
 

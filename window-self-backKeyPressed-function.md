@@ -3,7 +3,7 @@
 设置返回键监听方法
 
 安卓中 Activity 或ViewGroup 中可用，Fragment中还不行
-- @param a function 回调格式：
+- @param callback function 回调格式：
  ``` 
  function() 
  end

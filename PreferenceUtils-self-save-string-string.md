@@ -1,5 +1,5 @@
 # 简介
 保存键值对存储数据
 
-- @param a string 数据的key
-- @param b string 数据的value
+- @param key string 数据的key
+- @param value string 数据的value

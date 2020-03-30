@@ -2,9 +2,9 @@
 设置内边距
 
 <# Discussion #>
-- @param a number top：上
-- @param b number right：右
-- @param c number bottom：下 
-- @param d number left：左
+- @param top number top：上
+- @param right number right：右
+- @param bottom number bottom：下 
+- @param left number left：左
 
 ⚠️  iOS 有效，安卓空实现

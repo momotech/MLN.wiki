@@ -1,6 +1,6 @@
 # 简介
-设置cell之间的水平距离
+设置cell之间的横向间隔
 
-- @param a number cell之间的水平距离，如：竖向滚动，cell列之间的距离；横向滚动，cell行之间的距离
+- @param itemSpace number cell之间的横向间隔
 
-⚠️  cell之间的水平距离，如：竖向滚动，cell列之间的距离；横向滚动，cell行之间的距离
+⚠️  无论滚动方向是横向还是纵向，lineSpacing都代表cell之间的横向间隔

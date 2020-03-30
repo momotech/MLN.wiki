@@ -29,7 +29,7 @@
 #### [Android](https://github.com/momotech/MLN/wiki/System-boolean-Android)()
  是否为Android
 
-#### [asyncDoInMain](https://github.com/momotech/MLN/wiki/System-self-asyncDoInMain-function)(function a)
+#### [asyncDoInMain](https://github.com/momotech/MLN/wiki/System-self-asyncDoInMain-function)(function callback)
  在主线程下次渲染前执行操作
 
 #### [scale](https://github.com/momotech/MLN/wiki/System-number-scale)()
@@ -61,12 +61,12 @@
 
 ⚠️  废弃，使用[window](window)中相关接口
 
-#### [setTimeOut](https://github.com/momotech/MLN/wiki/System-self-setTimeOut-function-number)(function a, number b)
+#### [setTimeOut](https://github.com/momotech/MLN/wiki/System-self-setTimeOut-function-number)(function callback, number delay)
  延迟执行任务
 
 ⚠️  虚拟机和window销毁，就会释放
 
-#### ~~switchFullscreen(boolean a)~~ [❌](https://github.com/momotech/MLN/wiki/System-self-switchFullscreen-boolean)
+#### ~~switchFullscreen(boolean fullscreen)~~ [❌](https://github.com/momotech/MLN/wiki/System-self-switchFullscreen-boolean)
  Android切换全屏或非全屏
 
 ⚠️  废弃，使用[window](window)中相关接口
@@ -77,7 +77,7 @@
 #### [hideStatusBar](https://github.com/momotech/MLN/wiki/System-self-hideStatusBar)()
  移除状态栏
 
-#### [changeBright](https://github.com/momotech/MLN/wiki/System-self-changeBright-number)(number a)
+#### [changeBright](https://github.com/momotech/MLN/wiki/System-self-changeBright-number)(number brightness)
  设置屏幕亮度，brightness:亮度, 在 1 至 255 之间
 
 #### [getBright](https://github.com/momotech/MLN/wiki/System-number-getBright)()
