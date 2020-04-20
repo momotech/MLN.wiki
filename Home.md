@@ -32,4 +32,4 @@
 * [枚举](https://github.com/momotech/MLN/wiki/枚举)
 
 ## MlnUI
-* [布局](https://github.com/momotech/MLN/wiki/视图)
+* [布局](https://github.com/momotech/MLN/wiki/MlnUI布局)
