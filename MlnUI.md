@@ -102,9 +102,10 @@ ui = {
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_evenly.jpg" width = "600" />
 
 
-**通过`crossAxisAlignment(int crossAxisAlignment)`设置子view在交叉轴方向的对齐方式。参数是CrossAxisAlignment枚举类型。**
+**通过`crossAxisAlignment(int crossAxisAlignment)`设置子view在交叉轴方向的对齐方式。当子View的高度小于HStack的高度时才有意义。参数是CrossAxisAlignment枚举类型。**
 
 上述demo1中，我们为HStack设置一个固定高度，来观察CrossAxisAlignment的枚举效果。
+⚠️CrossAxisAlignment表示子View在HStack所占用的水平空间内对齐方式。。
 
 交叉轴默认是`CrossAxisAlignment.START` 向起始方向对齐。
 
