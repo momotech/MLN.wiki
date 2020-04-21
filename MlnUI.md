@@ -11,7 +11,7 @@ MLNUI推出新布局啦，快来体验吧～
 ## HStack
 `HStack`是横向线性布局，对于它而言，主轴即指水平方向，交叉轴指竖直方向。
    
-#### 1. 主轴上默认`MATCH_PARENT`撑满，交叉轴默认`WRAP_CONTENT`自适应。即宽撑满，高自适应。
+#### 1. 主轴上默认`MATCH_PARENT`撑满，交叉轴默认`WRAP_CONTENT`自适应。即宽度撑满，高度自适应。
  
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_start.jpg" width = "600" />
 
@@ -178,6 +178,13 @@ HStack().height(50)
     )
 ```
 
-#### 4. wrap 布局显示暂时有问题，等开发修改后再编写。！！！
+#### 4. wrap 布局显示暂时有问题，等开发修改后再编写。
 
-#### 5. ellipsize 布局显示暂时有问题，等开发修改后再编写。！！！
+#### 5. ellipsize 布局显示暂时有问题，等开发修改后再编写。
+
+
+
+> 总结：
+1. 之前的LinearLayout想要实现类似等间隔布局，需要为每个子view设置margin属性，重复工作较多，现在直接设置HStack的MainAxisAlignment即可快速实现；
+1. 之前的LinearLayout想要实现子view保持一致的对齐方式，需要为每个子view设置gravity，现在直接设置HStack的MainAxisAlignment、CrossAxisAlignment即可快速实现；
+
