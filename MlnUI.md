@@ -1,5 +1,5 @@
 MLNUI推出新布局啦，快来体验吧～
-### 一、新布局概述
+## 新布局概述
 ```
 分为以下几种布局，下面将通过demo示例逐步讲解。
 1. HStack 横向线性布局 
@@ -8,10 +8,10 @@ MLNUI推出新布局啦，快来体验吧～
 4. Spacer 占位布局 
 5. Overlay 遮盖层
 ```
-### 二、HStack
+## HStack
 `HStack`是横向线性布局，对于它而言，主轴即指水平方向，交叉轴指竖直方向。
    
-**1. 主轴上默认`MATCH_PARENT`撑满，交叉轴默认`WRAP_CONTENT`自适应。** 
+#### 1. 主轴上默认`MATCH_PARENT`撑满，交叉轴默认`WRAP_CONTENT`自适应。即宽撑满，高自适应。
  
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_start.jpg" width = "600" />
 
@@ -43,9 +43,9 @@ ui = {
     )
 }
 ```
-**2. 通过mainAxisAlignment、crossAxisAlignment设置子View的对齐方式。**  
+<br></br>
 
-**通过`mainAxisAlignment(int mainAxisAlignment)`设置子view在主轴方向的对齐方式。参数是MainAxisAlignment枚举类型。**
+#### 2. 通过`mainAxisAlignment(int mainAxisAlignment)`设置子view在主轴方向的对齐方式。参数是MainAxisAlignment枚举类型。
 
 主轴默认是`MainAxisAlignment.START` 向起始方向对齐。
 
@@ -86,24 +86,34 @@ ui = {
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_center.jpg" width = "600" />
 
+<br></br>
+
 `MainAxisAlignment.END` 向结束方向对齐。将demo1中MainAxisAlignment枚举值改为END，ui显示如下
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_end.jpg" width = "600" />
+
+<br></br>
 
 `MainAxisAlignment.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_between.jpg" width = "600" />
 
+<br></br>
+
 `MainAxisAlignment.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_around.jpg" width = "600" />
+
+<br></br>
 
 `MainAxisAlignment.SPACE_EVENLY` 空闲区域在子view之间，等间距分布space，头尾各占1space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_evenly.jpg" width = "600" />
 
 
-**通过`crossAxisAlignment(int crossAxisAlignment)`设置子view在交叉轴方向的对齐方式。当子View的高度小于HStack的高度时才有意义。参数是CrossAxisAlignment枚举类型。**
+<br></br>
+
+#### 3. 通过`crossAxisAlignment(int crossAxisAlignment)`设置子view在交叉轴方向的对齐方式。当子View的高度小于HStack的高度时才有意义。参数是CrossAxisAlignment枚举类型。
 
 上述demo1中，我们为HStack设置一个固定高度，来观察CrossAxisAlignment的枚举效果。
 
@@ -116,19 +126,27 @@ HStack().height(50)
             .crossAxisAlignment(CrossAxisAlignment.START)
 ```
 
+<br></br>
+
 `CrossAxisAlignment.CENTER` 向中心对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_center.jpg" width = "600" />
+
+<br></br>
 
 `CrossAxisAlignment.END` 向结束方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_end.jpg" width = "600" />
 
-```
-注意：MainAxisAlignment，CrossAxisAlignment会和现有子View的setGravity兼容，主轴上以HStack容器为主，交叉轴以子View的Gravity为主。
+<br></br>
+
+
+**⚠️注意：MainAxisAlignment，CrossAxisAlignment会和现有子View的setGravity兼容，主轴上以HStack容器为主，交叉轴以子View的Gravity为主**。
+
 下面我们为demo中子view设置gravity来观察效果。
-```
+
 设置子view的gravity是`LEFT`或`RIGHT`，我们看到主轴生效的仍是`MainAxisAlignment.END`。
+
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_left.jpg" width = "600" />
 
 ```
@@ -141,6 +159,8 @@ HStack().height(50)
                     .gravity(Gravity.LEFT)--Gravity.RIGHT
     )
 ```
+
+<br></br>
 
 设置子view的gravity是`TOP`或`CENTER`，我们看到交叉轴生效的是子view的gravity。
 
@@ -157,3 +177,7 @@ HStack().height(50)
                     .gravity(Gravity.TOP)--Gravity.CENTER
     )
 ```
+
+#### 4. wrap 布局显示暂时有问题，等开发修改后再编写。！！！
+
+#### 5. ellipsize 布局显示暂时有问题，等开发修改后再编写。！！！
