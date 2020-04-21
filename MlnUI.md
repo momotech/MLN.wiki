@@ -123,4 +123,36 @@ HStack().height(50)
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_end.jpg" width = "600" />
 
+```
+注意：MainAxisAlignment，CrossAxisAlignment会和现有子View的setGravity兼容，主轴上以HStack容器为主，交叉轴以子View的Gravity为主。
+下面我们为demo中子view设置gravity来观察效果。
+```
+设置子view的gravity是`LEFT`或`RIGHT`，我们看到主轴生效的仍是`MainAxisAlignment.END`。
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_left.jpg" width = "600" />
 
+```
+HStack().height(50)
+            .crossAxisAlignment(CrossAxisAlignment.END)
+            .mainAxisAlignment(MainAxisAlignment.END)
+            .bgColor(Color(220, 230, 200, 1))
+            .subs(
+            mLabel("0元配送", Color(100, 100, 200, 0.8))
+                    .gravity(Gravity.LEFT)--Gravity.RIGHT
+    )
+```
+
+设置子view的gravity是`TOP`或`CENTER`，我们看到交叉轴生效的是子view的gravity。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_top.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_center.jpg" width = "600" />
+
+```
+HStack().height(50)
+            .crossAxisAlignment(CrossAxisAlignment.END)
+            .mainAxisAlignment(MainAxisAlignment.END)
+            .bgColor(Color(220, 230, 200, 1))
+            .subs(
+            mLabel("0元配送", Color(100, 100, 200, 0.8))
+                    .gravity(Gravity.TOP)--Gravity.CENTER
+    )
+```
