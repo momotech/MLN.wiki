@@ -187,7 +187,8 @@ HStack().height(50)
 > 总结：
 1. 之前的LinearLayout想要实现类似等间隔布局，需要通过计算设置每个子view的margin值，现在直接设置HStack的MainAxisAlignment即可快速实现；
 1. 之前的LinearLayout想要实现子view保持一致的对齐方式，需要为每个子view设置gravity，重复工作较多，现在直接设置HStack的MainAxisAlignment、CrossAxisAlignment即可快速实现；
-
+1. wrap待总结
+1. ellipsize待总结
 
 ## VStack
 
