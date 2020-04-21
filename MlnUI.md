@@ -6,7 +6,7 @@ MLNUI推出新布局啦，快来体验吧～
 2. VStack 纵向线性布局 
 3. ZStack 层叠布局 
 4. Spacer 占位布局 
-5. Overlay
+5. Overlay 遮盖层
 ```
 ### 二、HStack
 `HStack`是横向线性布局，对于它而言，主轴即指水平方向，交叉轴指竖直方向。
