@@ -6,6 +6,7 @@ MLNUI推出新布局啦，快来体验吧～
 2. VStack 纵向线性布局 
 3. ZStack 层叠布局 
 4. Spacer 占位布局 
+5. Overlay
 ```
 ### 二、HStack
 `HStack`是横向线性布局，对于它而言，主轴即指水平方向，交叉轴指竖直方向。
@@ -123,13 +124,11 @@ HStack().height(50)
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_end.jpg" width = "600" />
 
-
-**注意：MainAxisAlignment，CrossAxisAlignment会和现有子View的setGravity兼容，主轴上以HStack容器为主，交叉轴以子View的Gravity为主。**
-
+```
+注意：MainAxisAlignment，CrossAxisAlignment会和现有子View的setGravity兼容，主轴上以HStack容器为主，交叉轴以子View的Gravity为主。
 下面我们为demo中子view设置gravity来观察效果。
-
+```
 设置子view的gravity是`LEFT`或`RIGHT`，我们看到主轴生效的仍是`MainAxisAlignment.END`。
-
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_left.jpg" width = "600" />
 
 ```
