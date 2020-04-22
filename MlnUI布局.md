@@ -490,7 +490,7 @@ ui = {
 
 **⚠️注意：ZStack的childGravity与现有的View的gravity兼容。同一方向上，子View的gravity优先级高于容器的childGravity。**
 
-我们将demo中子view的gravity注释去掉，ui显示如下图。
+我们将demo中设置 ZStack().childGravity(Gravity.CENTER)，再将子view的gravity设置还原，ui显示如下图。
 
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_gravity.jpg" width = "600" />
