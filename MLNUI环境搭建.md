@@ -1,10 +1,10 @@
 ## iOS接入
 #### 接入SDK
-1. pod配置：
+- pod配置：
 ```
 pod 'MLN','1.0.0.5'
 ```
-2. 将`MMPaaS`插件生成的`lua`文件导入到工程里。客户端代码如下：
+- 将`MMPaaS`插件生成的`lua`文件导入到工程里。客户端代码如下：
 ``` c++
 // 1. 创建一个MLNKitViewController示例
     NSString *demoName = @"layout_DataBindView.lua";
