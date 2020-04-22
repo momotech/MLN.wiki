@@ -276,6 +276,121 @@ HStack().bgColor(Color(220, 230, 200, 0.2))
 1. ellipsize待总结
 ### VStack
 
+`VStack`是纵向线性布局，对于它而言，主轴即指竖直方向，交叉轴指水平方向。VStack使用与HStack类似。
+#### 1. 主轴上默认`MATCH_PARENT`撑满，交叉轴默认`WRAP_CONTENT`自适应。即高度撑满，宽度自适应。
+#### 2. 通过`mainAxisAlignment(int mainAxisAlignment)`设置子view在主轴方向（即竖直方向）的对齐方式。参数是MainAxisAlignment枚举类型。
+
+主轴默认是`MainAxisAlignment.START` 向起始方向对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_start.jpg" width = "600" />
+
+```
+mLabel(str, bgColor) {
+    Label(str)
+            .textColor(Color(255, 255, 255, 0.8))
+            .padding(3, 5, 3, 5)
+            .bgColor(bgColor)
+            .fontSize(10)
+
+}
+colorLabel(str, color, size) {
+    Label(str)
+            .textColor(color)
+            .fontSize(size)
+}
+
+---
+--- UI
+ui = {
+    --- layout views
+    VStack()
+            .width(MeasurementType.MATCH_PARENT)
+            .height(100)
+            .bgColor(Color(220, 230, 200, 1))
+            .subs(
+            colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
+    ,
+            colorLabel("评分4.5 ", Color(250, 60, 100, 1), 12)
+    ,
+            colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
+    ,
+            HStack()
+                    .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
+                    .bgColor(Color(220, 230, 200, 1))
+                    .subs(
+                    mLabel("0元配送", Color(100, 100, 200, 0.8))
+            ,
+                    mLabel("支持自取", Color(100, 120, 200, 0.8))
+            ,
+                    mLabel("食无忧", Color(140, 120, 200, 0.8))
+            ,
+                    mLabel("津贴2元", Color(180, 150, 100, 0.8))
+            ,
+                    mLabel("会员专享", Color(180, 100, 100, 0.8))
+            ,
+                    mLabel("首单立减", Color(150, 60, 100, 0.8))
+            )
+    )
+
+}
+``` 
+`MainAxisAlignment.CENTER` 向中心对齐。将demo1中MainAxisAlignment枚举值改为CENTER，ui显示如下
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_center.jpg" width = "600" />
+
+<br></br>
+
+`MainAxisAlignment.END` 向结束方向对齐。将demo1中MainAxisAlignment枚举值改为END，ui显示如下
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_end.jpg" width = "600" />
+
+<br></br>
+
+`MainAxisAlignment.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_between.jpg" width = "600" />
+
+<br></br>
+
+`MainAxisAlignment.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_around.jpg" width = "600" />
+
+<br></br>
+
+`MainAxisAlignment.SPACE_EVENLY` 空闲区域在子view之间，等间距分布space，头尾各占1space。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_evenly.jpg" width = "600" />
+
+
+<br></br>
+
+#### 3. 通过`crossAxisAlignment(int crossAxisAlignment)`设置子view在交叉轴方向(水平方向)的对齐方式。参数是CrossAxisAlignment枚举类型。
+
+交叉轴默认是`CrossAxisAlignment.START` 向起始方向对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/.jpg" width = "600" />
+
+```
+    VStack()
+            .crossAxisAlignment(CrossAxisAlignment.START)
+```
+
+<br></br>
+
+`CrossAxisAlignment.CENTER` 向中心对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/.jpg" width = "600" />
+
+<br></br>
+
+`CrossAxisAlignment.END` 向结束方向对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/.jpg" width = "600" />
+
+<br></br>
+
+
 ### overlay
 
 ### 层叠布局-ZStack
