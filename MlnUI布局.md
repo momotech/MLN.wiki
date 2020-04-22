@@ -396,4 +396,13 @@ ui = {
 
 ### 层叠布局-ZStack
 
+`ZStack`与`Frame`布局相似，允许子组件堆叠起来。
+#### 1. 使用`childGravity(int gravity)`方法统一控制子view的对齐方式，参数是`Gravity`枚举。
+默认 `Gravity.LEFT` 子view统一向初始方向对齐。
+
+`Gravity.RIGHT` 子view统一向结束方向对齐。
+
+`Gravity.CENTER` 子view统一居中对齐。
+
+
 ### Spacer
