@@ -32,7 +32,7 @@
 * [枚举](https://github.com/momotech/MLN/wiki/枚举)
 
 ## MlnUI使用指南
-* [MLNUI环境搭建(待补充)]()
+* [MLNUI环境搭建](https://github.com/momotech/MLN/wiki/MLNUI环境搭建)
 * [布局](https://github.com/momotech/MLN/wiki/MlnUI布局)
 * [Style(待补充)]()
 * [子模块(待补充)]()
