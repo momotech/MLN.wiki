@@ -180,8 +180,91 @@ HStack().height(50)
     )
 ```
 
-#### 4. wrap 布局显示暂时有问题，等开发修改后再编写。
+#### 4. 通过wrap(int wrapType)设置子view是否换行排列。参数是WrapType枚举类型。
 
+默认`WrapType.NOT_WRAP` 不换行。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/nowrap2.jpg" width = "600" />
+
+```
+--wrap_demo
+mLayout(str, imgBool) {
+    HStack()
+            .width(MeasurementType.WRAP_CONTENT)
+            .padding(0, 5, 0, 5)
+            .bgColor(Color(220, 220, 220, 0.5))
+            .cornerRadius(5)
+            .height(28)
+            .crossAxisAlignment(CrossAxisAlignment.CENTER)
+            .left(3)
+            .right(3)
+            .top(3)
+            .bottom(3)
+            .subs(
+            ImageView()
+                    .width(18)
+                    .height(18)
+                    .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
+                    .bind(function()
+                if imgBool then
+                    self.gone(false)
+                else
+                    self.gone(true)
+                end
+            end)
+    ,
+            Label(str)
+                    .fontSize(12)
+    )
+
+}
+
+---
+--- UI
+ui = {
+    --- layout views
+    HStack()
+            .wrap(WrapType.WRAP)
+            .subs(
+            mLayout("汉堡", true)
+    ,
+            mLayout("龙虾饭", true)
+    ,
+            mLayout("番茄米线", false)
+    ,
+            mLayout("健康蔬菜沙拉", true)
+    ,
+            mLayout("车厘子优选", true)
+    ,
+            mLayout("藤椒麻辣香锅", false)
+    )
+
+}
+```
+<br />
+
+`WrapType.WRAP` 自动换行。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap2.jpg" width = "600" />
+
+```
+--wrap_demo中wrap方法参数改为WrapType.WRAP枚举
+HStack().wrap(WrapType.WRAP)
+```
+
+<br />
+
+**⚠️注意：设置MainAxisAlignment后，主轴上对齐方式每行单独生效。设置CrossAxisAlignment，以所有行为一个整体生效，每行的子View不受其控制。**
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap3.jpg" width = "600" />
+
+```
+HStack().bgColor(Color(220, 230, 200, 0.2))
+            .height(100)
+            .mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
+            .crossAxisAlignment(CrossAxisAlignment.CENTER)
+            .wrap(WrapType.WRAP)
+```
 #### 5. ellipsize 布局显示暂时有问题，等开发修改后再编写。
 
 
@@ -189,7 +272,7 @@ HStack().height(50)
 > 总结：
 1. 之前的LinearLayout想要实现类似等间隔布局，需要通过计算设置每个子view的margin值，现在直接设置HStack的MainAxisAlignment即可快速实现；
 1. 之前的LinearLayout想要实现子view保持一致的对齐方式，需要为每个子view设置gravity，重复工作较多，现在直接设置HStack的MainAxisAlignment、CrossAxisAlignment即可快速实现；
-1. wrap待总结
+1. 我们经常会遇到如下业务场景，多个子view长度不等，按行排列，放不下的标签折行继续排列。之前的做法，我们需要计算剩余空间能否放下子view，然后再进行布局，现在只需要设置HStack的wrap属性即可轻松实现。
 1. ellipsize待总结
 ### VStack
 
