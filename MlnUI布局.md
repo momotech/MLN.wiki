@@ -472,22 +472,29 @@ ui = {
 }
 
 ```
-<br />
+
+<br></br>
+
 `Gravity.RIGHT` 子view统一向结束方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_right.jpg" width = "600" />
 
-<br />
+
+<br></br>
+
 `Gravity.CENTER` 子view统一居中对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_center.jpg" width = "600" />
 
-<br />
+<br></br>
+
 **⚠️注意：ZStack的childGravity与现有的View的gravity兼容。同一方向上，子View的gravity优先级高于容器的childGravity。**
 
-我们将demo中子view的gravity方法注释去掉，ui显示如下图。
+我们将demo中子view的gravity注释去掉，ui显示如下图。
+
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_gravity.jpg" width = "600" />
 
-<br />
+<br></br>
+
 ### Spacer
