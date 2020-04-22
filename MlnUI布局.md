@@ -400,9 +400,94 @@ ui = {
 #### 1. 使用`childGravity(int gravity)`方法统一控制子view的对齐方式，参数是`Gravity`枚举。
 默认 `Gravity.LEFT` 子view统一向初始方向对齐。
 
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_left.jpg" width = "600" />
+
+```
+mLabel(str, bgColor) {
+    Label(str)
+            .textColor(Color(255, 255, 255, 0.8))
+            .padding(3, 5, 3, 5)
+            .bgColor(bgColor)
+            .fontSize(10)
+}
+
+colorLabel(str, color, size) {
+    Label(str)
+            .textColor(color)
+            .fontSize(size)
+}
+---
+--- UI
+ui = {
+    --- layout views
+    ZStack()
+            .bgColor(Color(200, 200, 0, 0.3))
+            .childGravity(Gravity.LEFT)
+            .width(MeasurementType.MATCH_PARENT)
+            .subs(
+            VStack()
+                    .mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
+                    .crossAxisAlignment(CrossAxisAlignment.START)
+                    .width(250)
+                    .height(100)
+                    .bgColor(Color(220, 230, 200, 1))
+                    .subs(
+                    colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
+            ,
+                    colorLabel("评分4.5 ", Color(250, 60, 100, 1), 12)
+            ,
+                    colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
+            ,
+                    HStack()
+                            .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
+                            .bgColor(Color(220, 230, 200, 1))
+                            .subs(
+                            mLabel("支持自取", Color(100, 120, 200, 0.8))
+                    ,
+                            mLabel("食无忧", Color(140, 120, 200, 0.8))
+                    ,
+                            mLabel("津贴2元", Color(180, 150, 100, 0.8))
+                    ,
+                            mLabel("会员专享", Color(180, 100, 100, 0.8))
+                    ,
+                            mLabel("首单立减", Color(150, 60, 100, 0.8))
+                    )
+            )
+    ,
+
+            ImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
+                    .width(50)
+                    .height(50)
+                    .cornerRadius(50)
+                    .contentMode(ContentMode.SCALE_ASPECT_FILL)
+                    --.gravity(Gravity.LEFT)
+    ,
+
+            mLabel("分享", Color(100, 100, 200, 1), 12)
+                    --.gravity(MBit.bor(Gravity.RIGHT, Gravity.TOP))
+    ,
+            mLabel("赞", Color(150, 60, 100, 1), 12)
+                    --.gravity(MBit.bor(Gravity.RIGHT, Gravity.BOTTOM))
+    )
+}
+
+```
+<br />
 `Gravity.RIGHT` 子view统一向结束方向对齐。
 
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_right.jpg" width = "600" />
+
+<br />
 `Gravity.CENTER` 子view统一居中对齐。
 
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_center.jpg" width = "600" />
 
+<br />
+**⚠️注意：ZStack的childGravity与现有的View的gravity兼容。同一方向上，子View的gravity优先级高于容器的childGravity。**
+
+我们将demo中子view的gravity方法注释去掉，ui显示如下图。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_gravity.jpg" width = "600" />
+
+<br />
 ### Spacer
