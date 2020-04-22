@@ -6,7 +6,7 @@ MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里�
 1. [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#HStack)
 2. [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#VStack)
 5. [Overlay 遮盖层](https://github.com/momotech/MLN/wiki/MlnUI布局#overlay)
-3. [ZStack 层叠布局](https://github.com/momotech/MLN/wiki/MlnUI布局#层叠布局(ZStack))
+3. [ZStack 层叠布局](https://github.com/momotech/MLN/wiki/MlnUI布局#层叠布局-ZStack)
 4. [Spacer 占位布局](https://github.com/momotech/MLN/wiki/MlnUI布局#Spacer)
 
 ### HStack
@@ -195,6 +195,6 @@ HStack().height(50)
 
 ### overlay
 
-### 层叠布局(ZStack)
+### 层叠布局-ZStack
 
 ### Spacer
