@@ -304,6 +304,7 @@ colorLabel(str, color, size) {
 ui = {
     --- layout views
     VStack()
+            .mainAxisAlignment(MainAxisAlignment.START)
             .width(MeasurementType.MATCH_PARENT)
             .height(100)
             .bgColor(Color(220, 230, 200, 1))
@@ -369,7 +370,7 @@ ui = {
 
 交叉轴默认是`CrossAxisAlignment.START` 向起始方向对齐。
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_evenly.jpg" width = "600" />
 
 ```
     VStack()
@@ -380,13 +381,13 @@ ui = {
 
 `CrossAxisAlignment.CENTER` 向中心对齐。
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_c_center.jpg" width = "600" />
 
 <br></br>
 
 `CrossAxisAlignment.END` 向结束方向对齐。
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_c_end.jpg" width = "600" />
 
 <br></br>
 
