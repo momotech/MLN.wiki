@@ -642,6 +642,151 @@ HStack()
 ```
 
 <br></br>
+
+完整demo如下 ：
+```
+mLabel(str, bgColor) {
+    Label(str)
+            .textColor(Color(255, 255, 255, 0.8))
+            .padding(3, 5, 3, 5)
+            .bgColor(bgColor)
+            .fontSize(10)
+}
+
+colorLabel(str, color, size) {
+    Label(str)
+            .textColor(color)
+            .fontSize(size)
+}
+mLayout(str, imgBool) {
+    HStack()
+            .width(MeasurementType.WRAP_CONTENT)
+            .padding(0, 5, 0, 5)
+            .bgColor(Color(220, 220, 220, 0.5))
+            .cornerRadius(5)
+            .height(28)
+            .crossAxisAlignment(CrossAxisAlignment.CENTER)
+            .left(3)
+            .right(3)
+            .top(3)
+            .bottom(3)
+            .subs(
+            ImageView()
+                    .width(18)
+                    .height(18)
+                    .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
+                    .bind(function()
+                if imgBool then
+                    self.gone(false)
+                else
+                    self.gone(true)
+                end
+            end)
+    ,
+            Label(str)
+                    .fontSize(12)
+    )
+
+}
+---
+--- UI
+ui = {
+    --- layout views
+    VStack().width(MeasurementType.MATCH_PARENT)
+            .subs(
+            colorLabel("热门搜索", Color(20, 20, 20, 1), 14)
+
+    ,
+            HStack().bgColor(Color(220, 230, 200, 0.2))
+                    .wrap(WrapType.WRAP)
+                    .subs(
+                    mLayout("汉堡", true)
+            ,
+                    mLayout("龙虾饭", true)
+            ,
+                    mLayout("番茄米线", false)
+            ,
+                    mLayout("健康蔬菜沙拉", true)
+            ,
+                    mLayout("车厘子优选", true)
+            ,
+                    mLayout("藤椒麻辣香锅", false)
+            )
+
+    ,
+            ZStack()
+                    .bgColor(Color(220, 230, 200, 1))
+                    .childGravity(Gravity.CENTER)
+                    .width(MeasurementType.MATCH_PARENT)
+                    .subs(
+                    VStack().mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
+                            .crossAxisAlignment(CrossAxisAlignment.START)
+                            .width(250)
+                            .height(100)
+                            .subs(
+                            colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
+                    ,
+                            colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
+                    ,
+                            HStack()
+                                    .subs(
+
+                                    colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
+                            ,
+                                    colorLabel(" 销量66", Color(50, 50, 50, 1), 12)
+                            ,
+                                    Spacer()
+                            ,
+                                    colorLabel("35分钟", Color(50, 150, 50, 1), 12)
+                            ,
+                                    colorLabel(" 1.2km", Color(50, 50, 150, 1), 12)
+                            )
+                    ,
+                            HStack()
+                                    .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
+                                    .subs(
+                                    mLabel("支持自取", Color(100, 120, 200, 0.8))
+                            ,
+                                    mLabel("食无忧", Color(140, 120, 200, 0.8))
+                            ,
+                                    mLabel("津贴2元", Color(180, 150, 100, 0.8))
+                            ,
+                                    mLabel("会员专享", Color(180, 100, 100, 0.8))
+                            ,
+                                    mLabel("首单立减", Color(150, 60, 100, 0.8))
+                            )
+                    )
+            ,
+
+                    ImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
+                            .width(50)
+                            .height(50)
+                            .cornerRadius(50)
+                            .contentMode(ContentMode.SCALE_ASPECT_FILL)
+                            .gravity(Gravity.LEFT)
+            ,
+
+                    mLabel("分享", Color(100, 100, 200, 1), 12)
+                            .gravity(MBit.bor(Gravity.RIGHT, Gravity.TOP))
+            ,
+                    mLabel("赞", Color(150, 60, 100, 1), 12)
+                            .gravity(MBit.bor(Gravity.RIGHT, Gravity.BOTTOM))
+            )
+                    .overlay(
+
+                    Label("\"已售空\"")
+                            .textColor(Color(255, 255, 255, 0.8))
+                            .bgColor(Color(120, 120, 120, 0.6))
+                            .cornerRadius(50)
+                            .width(80)
+                            .height(80)
+                            .textAlign(TextAlign.CENTER)
+                            .gravity(Gravity.CENTER)
+            )
+    )
+}
+```
+
 使用过程中，如有任何问题，欢迎反馈～
 
 
