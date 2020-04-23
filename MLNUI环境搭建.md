@@ -8,8 +8,7 @@ pod 'MLN','1.0.0.5.beta'
 客户端代码如下：
 ``` objective-c
 // 1. 创建一个MLNKitViewController示例
-NSString *demoName = @"layout_DataBindView.lua";
-MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:demoName];
+MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"layout_DataBindView.lua"];
 MLNLuaBundle *bundle = [MLNLuaBundle mainBundleWithPath:@"inner_demo.bundle"];
 [viewController changeCurrentBundle:bundle];
 
