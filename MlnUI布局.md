@@ -9,7 +9,7 @@ MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里�
 3. [ZStack 层叠布局](https://github.com/momotech/MLN/wiki/MlnUI布局#层叠布局-ZStack)
 4. [Spacer 占位布局](https://github.com/momotech/MLN/wiki/MlnUI布局#Spacer)
 
-将我们用新布局来完成了一个简单的入门demo。效果图如下：
+我们将用新布局来完成一个简单的入门demo。效果图如下：
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new.jpg" width = "600" />
 
