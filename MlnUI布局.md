@@ -9,6 +9,10 @@ MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里�
 3. [ZStack 层叠布局](https://github.com/momotech/MLN/wiki/MlnUI布局#层叠布局-ZStack)
 4. [Spacer 占位布局](https://github.com/momotech/MLN/wiki/MlnUI布局#Spacer)
 
+将我们用新布局来完成了一个简单的入门demo。效果图如下：
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new.jpg" width = "600" />
+
 ### HStack
 
 `HStack`是横向线性布局，对于它而言，主轴即指水平方向，交叉轴指竖直方向。
@@ -638,11 +642,6 @@ HStack()
 ```
 
 <br></br>
-将我们的上述教程整合起来，我们就用新布局完成了一个简单的入门demo。效果图如下：
-
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new.jpg" width = "600" />
-
 使用过程中，如有任何问题，欢迎反馈～
 
 
