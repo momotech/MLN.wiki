@@ -393,7 +393,39 @@ ui = {
 
 
 ### overlay
+View新增`overlay(View view)`方法，实现view叠加效果。
 
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/overlay.jpg" width = "600" />
+
+```
+mLabel(str, bgColor) {
+    Label(str)
+            .textColor(Color(255, 255, 255, 0.8))
+            .padding(3, 5, 3, 5)
+            .bgColor(bgColor)
+            .fontSize(10)
+}
+
+---
+--- UI
+ui = {
+    --- layout views
+    View().width(MeasurementType.MATCH_PARENT)
+          .height(100)
+          .bgColor(Color(220, 230, 200, 1))
+          .overlay(
+
+            Label("\"已售空\"")
+                    .textColor(Color(255, 255, 255, 0.8))
+                    .bgColor(Color(120, 120, 120, 0.6))
+                    .cornerRadius(50)
+                    .width(80)
+                    .height(80)
+                    .textAlign(TextAlign.CENTER)
+    )
+
+}
+```
 ### 层叠布局-ZStack
 
 `ZStack`与`Frame`布局相似，允许子组件堆叠起来。
@@ -604,3 +636,12 @@ HStack()
             colorLabel("1.2km", Color(50, 50, 150, 1), 12)
     )
 ```
+
+将我们的上述教程整合起来，我们就用新布局完成了一个简单的入门demo。效果图如下：
+
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new.jpg" width = "600" />
+
+使用过程中，如有任何问题，欢迎反馈～
+
+
