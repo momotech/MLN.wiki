@@ -397,7 +397,7 @@ ui = {
 
 
 ### overlay
-View新增`overlay(View view)`方法，实现view叠加效果。
+新增`overlay(View view)`方法，实现view叠加效果。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/overlay.jpg" width = "600" />
 
