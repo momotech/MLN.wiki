@@ -490,7 +490,7 @@ ui = {
 
 **⚠️注意：ZStack的childGravity与现有的View的gravity兼容。同一方向上，子View的gravity优先级高于容器的childGravity。**
 
-我们将demo中设置 ZStack().childGravity(Gravity.CENTER)，再将子view的gravity设置还原，ui显示如下图。
+我们将demo中设置 `ZStack().childGravity(Gravity.CENTER)`，再将子view的gravity设置还原，ui显示如下图。
 
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_gravity.jpg" width = "600" />
@@ -502,12 +502,105 @@ ui = {
 
 我们以下图布局为例，开始使用Spacer。
 
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer1.jpg" width = "600" />
+
 #### 1. 不设置宽高，Spacer会占用所有剩余空间。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer2.jpg" width = "600" />
+
+```
+colorLabel(str, color, size) {
+    Label(str)
+            .textColor(color)
+            .fontSize(size)
+}
+---
+--- UI
+ui = {
+    --- layout views
+    HStack()
+            .subs(
+
+            colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
+    ,
+            colorLabel("销量66", Color(50, 50, 50, 1), 12)
+    ,
+            Spacer()
+    ,
+            colorLabel("35分钟", Color(50, 150, 50, 1), 12)
+    ,
+            colorLabel("1.2km", Color(50, 50, 150, 1), 12)
+    )
+
+}
+```
+<br></br>
 
 #### 2. 设置宽高，Spacer只占用设置的尺寸。
 
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer3.jpg" width = "600" />
+
+```
+HStack()
+            .subs(
+
+            colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
+    ,
+            colorLabel("销量66", Color(50, 50, 50, 1), 12)
+    ,
+            Spacer().width(20).height(20)
+    ,
+            colorLabel("35分钟", Color(50, 150, 50, 1), 12)
+    ,
+            colorLabel("1.2km", Color(50, 50, 150, 1), 12)
+    )
+```
+<br></br>
+
 #### 3. 存在多个未设置宽高的Spacer，剩余空间由多个Spacer平分。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer4.jpg" width = "600" />
+
+```
+HStack()
+            .subs(
+
+            colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
+    ,
+            colorLabel("销量66", Color(50, 50, 50, 1), 12)
+    ,
+            Spacer()
+    ,
+            colorLabel("35分钟", Color(50, 150, 50, 1), 12)
+    ,
+            Spacer()
+    ,
+            colorLabel("1.2km", Color(50, 50, 150, 1), 12)
+    )
+```
+
+<br></br>
 
 #### 4. 存在多个 设置宽高 和 未设置宽高 的Spacer混合使用时，设置宽高的Spacer占用设置的尺寸，剩余空间由多个未设置宽高的Spacer平分。
 
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer5.jpg" width = "600" />
 
+```
+HStack()
+            .subs(
+
+            colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
+    ,
+            Spacer().width(20).height(20)
+    ,
+            colorLabel("销量66", Color(50, 50, 50, 1), 12)
+    ,
+            Spacer()
+    ,
+            colorLabel("35分钟", Color(50, 150, 50, 1), 12)
+    ,
+            Spacer()
+    ,
+            colorLabel("1.2km", Color(50, 50, 150, 1), 12)
+    )
+```
