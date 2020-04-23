@@ -35,9 +35,10 @@ end
 MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"layout_HelloWorld.lua"];
 MLNLuaBundle *bundle = [MLNLuaBundle mainBundleWithPath:@"inner_demo.bundle"];
 [viewController changeCurrentBundle:bundle];
-
+    
 // 2. 创建数据流，并做绑定
-self.model = [MLNUIHELLOWORLDUserData testModel];
+self.model = [[MLNUIHELLOWORLDUserData alloc] init];
+self.model.title = @"Hello World";
 [viewController bindData:self.model forKey:@"userData"];
 
 // 3.1 通过push展示
