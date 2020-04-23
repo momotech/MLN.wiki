@@ -27,7 +27,7 @@ function preview()
 end
 ```
 
-- 使用`MMPaaS`插件的打包功能可以生成对应的`lua`文件及`OC`代码。将`lua`文件和`OC`代码导入到工程里。假设文件名是`layout_HelloWorld.lua`,位置在工程的`inner_demo.bundle `里.
+- 使用`MMPaaS`插件的打包功能可以生成对应的`lua`文件及`OC`类。将`lua`文件和`OC`类导入到工程里。假设文件名是`layout_HelloWorld.lua`,位置在工程的`inner_demo.bundle `里。 `OC`类名是`MLNUIHELLOWORLDUserData`
 
 客户端代码如下：
 ``` objective-c
