@@ -28,15 +28,12 @@ function preview()
 end
 ```
 
-- 使用`MMPaaS`插件的打包功能可以生成对应的`lua`文件及`OC`类，将`lua`文件和`OC`类导入到工程里。假设`lua`文件名是`layout_HelloWorld.lua`,导入到工程的`inner_demo.bundle`里。 `OC`类名是`MLNUIHelloWorldUserData`
+- 使用`MMPaaS`插件的打包功能可以生成对应的`lua`文件及`OC`类，将`lua`文件和`OC`类导入到工程里。假设`lua`文件名是`layout_HelloWorld.lua`, `OC`类名是`MLNUIHelloWorldUserData`
 
 客户端代码如下：
 ``` objective-c
 // 1. 创建一个MLNKitViewController示例
 MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"layout_HelloWorld.lua"];
-MLNLuaBundle *bundle = [MLNLuaBundle mainBundleWithPath:@"inner_demo.bundle"];
-[viewController changeCurrentBundle:bundle];
-    
 // 2. 创建数据流，并做绑定
 self.model = [[MLNUIHelloWorldUserData alloc] init];
 self.model.title = @"Hello World";
