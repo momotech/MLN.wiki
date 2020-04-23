@@ -23,3 +23,6 @@ self.model = [MLNDataBindModel testModel];
 // 3.2 或者作为childViewController展示
 [viewController mln_addToSuperViewController:self frame:self.view.bounds];
 ```
+
+#### 接入热重载
+[接入方法](https://github.com/momotech/MLN/wiki/sdk接入#接入热重载)
