@@ -75,5 +75,5 @@
 ```  
 
 效果图：  
-![](https://s.momocdn.com/w/u/others/custom/mlnui/20200424/mlnui6.gif)
+![](https://s.momocdn.com/w/u/others/custom/mlnui/20200424/mlnui7.gif)
 
