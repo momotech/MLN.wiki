@@ -44,7 +44,7 @@
 * [数据流(待补充)](https://github.com/momotech/MLN/wiki/数据流)
 * [列表](https://github.com/momotech/MLN/wiki/列表)
     * [List](https://github.com/momotech/MLN/wiki/列表#List)
-    * [CollectionView](https://github.com/momotech/MLN/wiki/列表#CollectionView)
+    * [CollectionView(待补充)](https://github.com/momotech/MLN/wiki/列表#CollectionView)
 * [动画(待补充)]()
 * [Stream(待补充)]()
 * [安全区域(待补充)]()
