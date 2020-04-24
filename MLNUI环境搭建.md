@@ -52,56 +52,25 @@
 ## 五、客户端加载和通信  
 在ViewController.m中添加如下代码： 
 ```  objective-c
+#import "HELLOWORLDUserData.h"
+#import <MLNKit.h>
 
-```
+@property(nonatomic, strong) HELLOWORLDUserData *model;
 
-## iOS接入
-#### 接入SDK
-- pod配置：
-```
-pod 'MLN','1.0.0.5.beta'
-```
-
-- 在`IDEA`中新建一个`llua`文件，假设文件名是`HelloWorld.llua`
-
-```lua
--- HelloWorld.llua
-
-model(userData)
-
----
---- UI
-ui = {
-    --- layout views
-    Label(userData.title)
-    .gravity(Gravity.CENTER)
-    .fontSize(40)
-}
-
----
---- preview
-function preview()
-    userData.title = "hello world"
-end
-```
-
-- 使用`MMPaaS`插件的打包功能可以生成对应的`lua`文件及`OC`类，将`lua`文件和`OC`类导入到工程里。假设`lua`文件名是`layout_HelloWorld.lua`, `OC`类名是`MLNUIHelloWorldUserData`
-
-客户端代码如下：
-``` objective-c
 // 1. 创建一个MLNKitViewController示例
-MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"layout_HelloWorld.lua"];
-// 2. 创建数据流，并做绑定
-self.model = [[MLNUIHelloWorldUserData alloc] init];
-self.model.title = @"Hello World";
-[viewController bindData:self.model forKey:@"userData"];
+    MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"HelloWorld.lua"];
 
-// 3.1 通过push展示
-[self.navigationController pushViewController:viewController animated:YES];
+    // 2. 创建数据流，并做绑定
+    self.model = [[HELLOWORLDUserData alloc] init];
+    self.model.title = @"Hello World";
+    [viewController bindData:self.model forKey:@"userData"];
 
-// 3.2 或者作为childViewController展示
-[viewController mln_addToSuperViewController:self frame:self.view.bounds];
+    // 3. 通过push展示
+    [self.navigationController pushViewController:viewController animated:YES];
+
+    // 4. 设置定时器，
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+        self.model.title = @"welcome";
+    });
 ```
 
-#### 接入热重载
-[接入方法](https://github.com/momotech/MLN/wiki/sdk接入#接入热重载)
