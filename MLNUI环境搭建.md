@@ -47,7 +47,7 @@
 1. 在Xcode中新建iOS工程
 2. 配置  
 1）在Podfile中添加 `pod 'MLN','1.0.0.5.beta'`  
-2）将第三步生成的`lua`文件和`OC`类拖到iOS工程目录中，`Added folders`选择`Greate groups`。
+2）将第三步生成的`lua`文件和`OC`类(iOSViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 
 ## 五、客户端加载和通信  
 在ViewController.m中添加如下代码： 
