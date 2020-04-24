@@ -10,14 +10,14 @@
 
 ## 一、安装IDE  
 
-#### 1.1 IntelliJ IDEA
+#### 1.1 IntelliJ IDEA. 
 
 1. 下载IDEA，[IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
-2. 安装EmmyLua插件(该步骤可能要省略，MMPaas里集成了EmmyLua)   
+2. 安装EmmyLua插件(该步骤可能要省略，MMPaas里集成了EmmyLua)     
 [EmmyLua下载地址](https://plugins.jetbrains.com/plugin/9768-emmylua/versions)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的EmmyLua，然后重启Idea即可。  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png) 
 ![](http://cdnst.momocdn.com/w/u/others/custom/meeui/20200424/emmylua2.png)
-3. 安装MMPaas插件
+3. 安装MMPaas插件.  
 [下载MMPaas]()，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png)  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mmpaas.png)
@@ -46,7 +46,7 @@
 
 1. 在Xcode中新建iOS工程
 2. 配置  
-1）在Podfile中添加 `pod 'MLN','1.0.0.5.beta'`
+1）在Podfile中添加 `pod 'MLN','1.0.0.5.beta'`  
 2）将第三步生成的`lua`文件和`OC`类拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 
 ## 五、客户端加载和通信  
@@ -68,9 +68,12 @@
     // 3. 通过push展示
     [self.navigationController pushViewController:viewController animated:YES];
 
-    // 4. 设置定时器，
+    // 4. 设置定时器，5秒后文字由 Hello World 变成 welcome
     dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
         self.model.title = @"welcome";
     });
-```
+```  
+
+效果图：  
+
 
