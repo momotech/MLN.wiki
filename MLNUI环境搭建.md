@@ -35,7 +35,12 @@
 2. 创建 .llua 文件  
 在 `src` 目录下，右键 -> New -> New LLua File，文件名命名为 `HelloWorld`。
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui3.png)  
-此时，`src` 目录下会生成`HelloWorld.llua`和对应的`HelloWorld.lua`文件，其中，在`.llua`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。
+此时，`src` 目录下会生成`HelloWorld.llua`和对应的`HelloWorld.lua`文件，其中，在`.llua`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`HelloWorld.llua`文件后，在模拟器里可以看到效果。  
+![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui4.png)  
+
+## 三、打包 `LLua` 工程  
+打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类。  
+![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui5.png)
 
 
 ## iOS接入
