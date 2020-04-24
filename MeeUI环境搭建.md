@@ -68,8 +68,8 @@
     // 3. 通过push展示
     [self.navigationController pushViewController:viewController animated:YES];
 
-    // 4. 设置定时器，5秒后文字由 Hello World 变成 welcome
-    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+    // 4. 设置定时器，5秒后文字由 hello World 变成 welcome
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(2 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
         self.model.title = @"welcome";
     });
 ```  
