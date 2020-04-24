@@ -55,9 +55,15 @@
 #import "HELLOWORLDUserData.h"
 #import <MLNKit.h>
 
+@interface ViewController ()
+
 @property(nonatomic, strong) HELLOWORLDUserData *model;
 
-// 1. 创建一个MLNKitViewController示例
+@end
+
+- (void)viewDidAppear:(BOOL)animated {
+    [super viewDidAppear:animated];
+    // 1. 创建一个MLNKitViewController示例
     MLNKitViewController *viewController = [[MLNKitViewController alloc] initWithEntryFilePath:@"HelloWorld.lua"];
 
     // 2. 创建数据流，并做绑定
@@ -65,13 +71,14 @@
     self.model.title = @"Hello World";
     [viewController bindData:self.model forKey:@"userData"];
 
-    // 3. 通过push展示
-    [self.navigationController pushViewController:viewController animated:YES];
+    // 3.1 通过present展示
+    [self presentViewController:viewController animated:YES completion:nil];
 
-    // 4. 设置定时器，5秒后文字由 hello World 变成 welcome
-    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(2 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+    // 4. 设置定时器，
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
         self.model.title = @"welcome";
     });
+}
 ```  
 
 效果图：  
