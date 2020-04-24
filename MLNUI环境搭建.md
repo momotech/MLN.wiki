@@ -42,6 +42,11 @@
 打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类。  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui5.png)
 
+## 四、客户端工程配置  
+
+1. 在Xcode中新建iOS工程
+2. 配置  
+将第三步生成的`lua`文件和`OC`类拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 
 ## iOS接入
 #### 接入SDK
