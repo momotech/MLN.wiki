@@ -18,7 +18,7 @@
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png) 
 ![](http://cdnst.momocdn.com/w/u/others/custom/meeui/20200424/emmylua2.png)
 3. 安装MMPaas插件.  
-[下载MMPaas]()，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。  
+[下载MMPaas](https://github.com/momotech/MLN/blob/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png)  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mmpaas.png)
 
