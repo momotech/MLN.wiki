@@ -434,7 +434,7 @@ ui = {
 
 `ZStack`与`Frame`布局相似，允许子组件堆叠起来。
 #### 1. 使用`childGravity(int gravity)`方法统一控制子view的对齐方式，参数是`Gravity`枚举。
-默认 `Gravity.LEFT` 子view统一向初始方向对齐。
+`Gravity.LEFT` 子view统一左对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_left.jpg" width = "600" />
 
@@ -511,10 +511,33 @@ ui = {
 
 <br></br>
 
-`Gravity.RIGHT` 子view统一向结束方向对齐。
+`Gravity.RIGHT` 子view统一右对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_right.jpg" width = "600" />
 
+<br></br>
+
+`Gravity.TOP` 子view统一顶部对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_left.jpg" width = "600" />
+
+<br></br>
+
+`Gravity.BOTTOM` 子view统一底部对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_bottom.jpg" width = "600" />
+
+<br></br>
+
+`Gravity.CENTER_HORIZONTAL` 子view统一水平居中对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_centerhor.jpg" width = "600" />
+
+<br></br>
+
+`Gravity.CENTER_VERTICAL` 子view统一垂直居中对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_centerver.jpg" width = "600" />
 
 <br></br>
 
@@ -522,7 +545,7 @@ ui = {
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_center.jpg" width = "600" />
 
-<br></br>
+
 
 **⚠️注意：ZStack的childGravity与现有的View的gravity兼容。同一方向上，子View的gravity优先级高于容器的childGravity。**
 
