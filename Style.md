@@ -146,7 +146,7 @@ ui = {
     Label("叠加原则").style(style2)
 }
 ```
-2个`style`中都有`textColor`，无关先后顺序，冲突属性都以`style2`为准，其他无冲突属性正常生效。
+2个`style`中都有`textColor`，无关先后顺序，冲突属性都以`style2`为准，因此字体应该为黑色，其他无冲突属性正常生效。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/rule3.jpg" width="400"/>
 <br><br/>
