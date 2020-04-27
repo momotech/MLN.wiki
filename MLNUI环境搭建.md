@@ -41,7 +41,7 @@
 
 ### 2.2 打包   
 打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类及`java`类。  
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui5.png)
+![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui5.png)
 
 ## 三、客户端实现 
 
@@ -50,7 +50,7 @@
 1. 在Xcode中新建iOS工程
 2. 配置  
 1）在Podfile中添加 `pod 'MLN','1.0.0.5.beta'`  
-2）将第三步生成的`lua`文件和`OC`类(iOSViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
+2）将打包生成的`lua`文件和`OC`类(iOSViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 3. 加载和通信  
 在ViewController.m中添加如下代码： 
 ```  objective-c
@@ -90,5 +90,137 @@
 
 1. 在Android Studio中新建Android工程  
 2. 配置 
+1）添加 `mln-plugin-databinding` Gradle依赖  
+在项目根目录的 `build.gradle`（注意：不是 `app/build.gradle`)
+``` java  
+buildscript {
+    buildscript {
+        repositories{
+	//如无配置maven库添加以下配置
+            maven {
+                url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
+                credentials {
+                    username ”用户名“
+                    password ”密码“
+                }
+            }
+        }
+        dependencies{
+            ....
+	    //gradle 依赖
+            classpath 'com.immomo.mln.plugin:databinding:mm_0.0.1'
+        }
+    }
 
+}
+
+//如无配置maven库添加以下配置
+allprojects {
+    repositories {
+        maven {
+            url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
+            credentials {
+                  username ”用户名“
+                  password ”密码“
+            }
+        }
+    }
+}  
+```
+2）加 `mln-Library` 依赖  
+在 `app/build.gradle` 中应用 `mln-plugin-databinding` 插件，并添加mln核心库依赖：
+``` java 
+....
+apply plugin: 'com.immomo.mln.plugin.databinding'
+
+/**
+ * 插件应用配置白名单
+ * 添加ViewModel所属的包名，以“,”隔开
+ * 增加编译速度
+ */
+DataBindingExt {
+    whitelist = ["包名1, 包名2"]
+}
+
+dependencies {
+ 	implementation "com.immomo.mlncore:core:mm_1.5.0_4"
+        implementation "com.immomo.mls:mln:mm_1.5.1_5_4"
+        debugImplementation "com.immomo.luanative:hotreload:mm_1.0.0_5"
+        releaseImplementation"com.immomo.luanative:hotreload_empty:mm_1.0.0_5"
+        annotationProcessor "com.immomo.mls:processor:mm_1.0.0_4"
+}  
+3）在application初始化时初始化 `Lua Engine`  
+新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
+``` java  
+MLSEngine.init(application, BuildConfig.DEBUG)
+                .setLVConfig(new LVConfigBuilder(application)
+                        .setSdcardDir(sdcardDir)  //设置sdcard目录
+                        .setRootDir(rootDir)    //设置lua根目录
+                        .setImageDir(imageDir)  //设置lua图片根目录
+                        .setCacheDir(cacheDir)  //设置lua缓存目录
+                        .setGlobalResourceDir(gResDir)    //设置资源文件目录
+                        .build())
+                .setImageProvider(new GlideImageProvider())//lua加载图片工具，不实现的话，图片无法展示
+                .build(true);  
+```  
+注意：
+* 需正确配置LVConfig中各目录地址。
+* ImageProvider需自行定义图片加载类。
+
+  可执行命令：`git clone https://github.com/momotech/MLN`，参考项目中MLN-Android的`GlideImageProvider`类实现。
+
+* 记得在AndroidManifest.xml中注册该Application。  
+4）AndroidManifest.xml配置文件中申请权限  
+```java     
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
+```   
+注意：  
+* 运行app时，需要在手机端手动开启存储和相机权限。
+5) 将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下   
+6）在Activity、Fragment或任意view中显示LuaView及Databingding使用  
+```java
+FrameLayout frameLayout = new FrameLayout(this);
+setContentView(frameLayout);
+instance = new MLSInstance(this, true, true);
+instance.setContainer(frameLayout);
+InitData initData = new InitData("file://android_asset/layout_HelloWorld.lua"); //MLSBundleUtils.parseFromBundle(bundle);MLSBundleUtils.createBundle(url)
+instance.setData(initData);
+if (!instance.isValid()) {
+   //非法url
+}
+
+//Databinding 实例
+        MLNBinding binding = new MLNBinding(instance);
+
+        //绑定数据
+        final UserDataViewModel viewModel = new UserDataViewModel();
+        viewModel.setTitle("Hello World");
+        binding.bind("userData",viewModel);
+
+        //监听数据
+        viewModel.subscribe("userData.title", new IPropertyCallback() {
+            @Override
+            public void callBack(Object old, Object news) {
+                Log.i("zhangxin", "内容改变了");
+
+            }
+        });
+
+        new Handler().postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                viewModel.setTitle("welcome");
+            }
+        }, 3000);
+
+// instance三个生命周期记得调用:
+instance.onResume();
+instance.onPause();
+instance.onDestroy();
+```
+注意：
+* instance三个生命周期记得调用
+* 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
 3. 加载和通信
