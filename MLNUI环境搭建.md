@@ -39,7 +39,7 @@
 此时，`src` 目录下会生成`HelloWorld.llua`和对应的`HelloWorld.lua`文件，其中，在`.llua`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`HelloWorld.llua`文件后，在模拟器里可以看到效果。  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui4.png)  
 
-### 2.2 打包   
+### 2.2 打包
 打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类及`java`类。  
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui5.png/mlnui5.png)
 
@@ -228,4 +228,6 @@ instance.onDestroy();
 * 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。  
 
 效果图：  
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui8.gif)
+<p>
+    <img src="https://s.momocdn.com/w/u/others/custom/meeui/20200427/2/mlnui8.gif" width="250"/>
+</p> 
