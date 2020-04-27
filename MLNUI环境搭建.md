@@ -9,22 +9,25 @@
 
 ## 一、安装IDE  
 
-#### 1.1 IntelliJ IDEA. 
+* ### IntelliJ IDEA 
 
-1. 下载IDEA，[IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
+1. #### 下载IDEA
+    [IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
 
-2. 安装MMPaas插件(并不是功能全的，过后要更新)  
-[下载MMPaas](https://github.com/momotech/MLN/raw/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。 **注：MMPaas插件中已经集成了EmmyLua，如果安装了EmmyLua，需要先将其卸载。**
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png)
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mmpaas.png)
+2. #### 安装MMPaas插件(并不是功能全的，过后要更新)  
+     [下载MMPaas](https://github.com/momotech/MLN/raw/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。 **注：MMPaas插件中已经集成了EmmyLua，如果安装了EmmyLua，需要先将其卸载。** 
 
-#### 1.2 Xcode  
+    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png)
 
-可从AppStore中自行下载。
+    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mmpaas.png)
 
-#### 1.3 Android Studio  
+* ### Xcode  
 
-[下载地址](https://developer.android.com/studio/?gclid=EAIaIQobChMIoceaiI-q5gIVwWkqCh3nmAMREAAYASAAEgLoYfD_BwE) ，推荐使用3.5版本。  
+      可从AppStore中自行下载。
+
+* ### Android Studio  
+
+    [下载地址](https://developer.android.com/studio/?gclid=EAIaIQobChMIoceaiI-q5gIVwWkqCh3nmAMREAAYASAAEgLoYfD_BwE) ，推荐使用3.5版本。  
 
 ## 二、新建LLua工程&打包 
 
