@@ -37,25 +37,25 @@ Label("我是style2").style(style2)
 
 
 * 写法3：选择器方式设置`style`。(mlnui暂不支持，后续补充wiki)
-1. id选择器： 为某id组件设置style
+1. id选择器： 为某id组件设置style。
 ```
 写法： [id名]([style名])
 示例： label1(style1)  --为id名为label1的组件设置style1
 ```
 
-2. 后代选择器：为某id容器的子class组件设置style。方便把容器内的一类组件，统一设置成某种style
+2. 后代选择器：为某id容器的子class组件设置style。方便把容器内的一类组件，统一设置成某种style。
 ```
 写法： [id名].[class名]([style名]) 
 示例： vstack1.Label(style1)   --为id名为vstack1的组件的子Label设置style1。"."出子view。
 ```
 
-3. 类选择器：为一类组件统一设置style
+3. 类选择器：为一类组件统一设置style。
 ```
 写法： [class名]([style名]) 
 示例： ImageView(imgStyle)   --为所有ImageView设置imgStyle
 ```
 
-4. 多元素选择器：为多个id组件设置style
+4. 多元素选择器：为多个id组件设置style。
 ```
 写法： [id名],[id名]([style名]) 
 示例： label1, label2(style1)  --为id名为label1、label2的组件设置style1，","分隔。
