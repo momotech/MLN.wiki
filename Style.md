@@ -4,7 +4,7 @@ MlnUI新布局支持`Style`写法，可以达到同一样式多次复用的效�
 
 ### 1. `style`写法
 
-* 写法1：style中仅包含常规的视图属性
+* **写法1：style中仅包含常规的视图属性**
 
 ```lua
 --style定义
@@ -21,7 +21,7 @@ Label("我是style1").style(style1)
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/style11.jpg" width="400"/>
 <br><br/>
 
-* 写法2：style叠加使用：style中除了包含常规的视图属性之外，还包含其他style。
+* **写法2：style叠加使用：style中除了包含常规的视图属性之外，还包含其他style。**
 ```lua
 --style定义
 local style2 = {
@@ -36,7 +36,7 @@ Label("我是style2").style(style2)
 <br><br/>
 
 
-* 写法3：选择器方式设置`style`。(mlnui暂不支持，后续补充wiki)
+* **写法3：选择器方式设置`style`。**(mlnui暂不支持，后续补充wiki)
 1. id选择器： 为某id组件设置style。
 ```
 写法： [id名]([style名])
@@ -91,7 +91,7 @@ ui = {
 }
 ```
 ### 2. `style`规则
-* 就近原则
+* **就近原则**
 ```
 直接设置属性 > 通过style设置 （直接设置属性优先生效）
 ```
@@ -124,7 +124,7 @@ ui = {
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/rule2.jpg" width="400"/>
 <br><br/>
 
-* 叠加原则
+* **叠加原则**
 
 例如：
 ```lua
