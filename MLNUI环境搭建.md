@@ -13,7 +13,7 @@
 
 1. 下载IDEA，[IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
 
-2. 安装MMPaas插件  
+2. 安装MMPaas插件(并不是功能全的，过后要更新)  
 [下载MMPaas](https://github.com/momotech/MLN/raw/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。 **注：MMPaas插件中已经集成了EmmyLua，如果安装了EmmyLua，需要先将其卸载。**
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png)
 ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mmpaas.png)
@@ -89,9 +89,9 @@
 ### 3.2 Android端实现
 
 1. 在Android Studio中新建Android工程  
-2. 配置 
+2. 配置   
 1）添加 `mln-plugin-databinding` Gradle依赖  
-在项目根目录的 `build.gradle`（注意：不是 `app/build.gradle`)
+在项目根目录的 `build.gradle`（注意：不是 `app/build.gradle`) 
 ``` java  
 buildscript {
     buildscript {
@@ -126,9 +126,9 @@ allprojects {
         }
     }
 }  
-```
+```   
 2）加 `mln-Library` 依赖  
-在 `app/build.gradle` 中应用 `mln-plugin-databinding` 插件，并添加mln核心库依赖：
+在 `app/build.gradle` 中应用 `mln-plugin-databinding` 插件，并添加mln核心库依赖：  
 ``` java 
 ....
 apply plugin: 'com.immomo.mln.plugin.databinding'
@@ -148,7 +148,9 @@ dependencies {
         debugImplementation "com.immomo.luanative:hotreload:mm_1.0.0_5"
         releaseImplementation"com.immomo.luanative:hotreload_empty:mm_1.0.0_5"
         annotationProcessor "com.immomo.mls:processor:mm_1.0.0_4"
-}  
+}   
+```  
+
 3）在application初始化时初始化 `Lua Engine`  
 新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
 ``` java  
@@ -170,16 +172,15 @@ MLSEngine.init(application, BuildConfig.DEBUG)
   可执行命令：`git clone https://github.com/momotech/MLN`，参考项目中MLN-Android的`GlideImageProvider`类实现。
 
 * 记得在AndroidManifest.xml中注册该Application。  
+  
 4）AndroidManifest.xml配置文件中申请权限  
 ```java     
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
 ```   
-注意：  
-* 运行app时，需要在手机端手动开启存储和相机权限。
-5) 将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下   
-
+注意：运行app时，需要在手机端手动开启存储和相机权限。   
+5) 将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下  
 3. 加载和通信
 
 在Activity、Fragment或任意view中显示LuaView及Databingding使用  
