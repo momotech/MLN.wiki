@@ -41,7 +41,7 @@
 
 ### 2.2 打包   
 打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类及`java`类。  
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui5.png)
+![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui5.png/mlnui5.png)
 
 ## 三、客户端实现 
 
@@ -179,7 +179,10 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 注意：  
 * 运行app时，需要在手机端手动开启存储和相机权限。
 5) 将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下   
-6）在Activity、Fragment或任意view中显示LuaView及Databingding使用  
+
+3. 加载和通信
+
+在Activity、Fragment或任意view中显示LuaView及Databingding使用  
 ```java
 FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
@@ -222,5 +225,7 @@ instance.onDestroy();
 ```
 注意：
 * instance三个生命周期记得调用
-* 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。
-3. 加载和通信
+* 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。  
+
+效果图：  
+![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui8.gif)
