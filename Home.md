@@ -32,7 +32,7 @@
 * [枚举](https://github.com/momotech/MLN/wiki/枚举)
 
 ## MlnUI使用指南
-* [MLNUI环境搭建(待补充)](https://github.com/momotech/MLN/wiki/MLNUI环境搭建)
+* [MLNUI环境搭建](https://github.com/momotech/MLN/wiki/MLNUI环境搭建)
 * [布局](https://github.com/momotech/MLN/wiki/MlnUI布局)
     * [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#HStack)
     * [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#VStack)
