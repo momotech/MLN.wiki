@@ -21,9 +21,9 @@
 
     ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mmpaas.png)
 
-* ### Xcode  
-
-      可从AppStore中自行下载。
+* ### Xcode
+    
+    可从AppStore中自行下载。
 
 * ### Android Studio  
 
@@ -31,31 +31,38 @@
 
 ## 二、新建LLua工程&打包 
 
-### 2.1 新建LLua工程 
-1. 在Idea中，依次选择 File -> New -> Project，工程类型选择 `LLua` ，点击 `Next`，工程命名为 `HelloWorld`，点击 `Finish`。
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui1.png)
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui2.png)
+* ### 新建LLua工程
+1. #### 创建HelloWorld工程
+    在Idea中，依次选择 File -> New -> Project，工程类型选择 `LLua` ，点击 `Next`，工程命名为 `HelloWorld`，点击 `Finish`。
 
-2. 创建 .llua 文件  
-在 `src` 目录下，右键 -> New -> New LLua File，文件名命名为 `HelloWorld`。
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui3.png)  
-此时，`src` 目录下会生成`HelloWorld.llua`和对应的`HelloWorld.lua`文件，其中，在`.llua`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`HelloWorld.llua`文件后，在模拟器里可以看到效果。  
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui4.png)  
+    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui1.png)
+  
+    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui2.png)
 
-### 2.2 打包
-打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类及`java`类。  
-![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui5.png/mlnui5.png)
+2. #### 创建 .llua 文件  
+    在 `src` 目录下，右键 -> New -> New LLua File，文件名命名为 `HelloWorld`。
+    
+    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui3.png)
+  
+    此时，`src` 目录下会生成`HelloWorld.llua`和对应的`HelloWorld.lua`文件，其中，在`.llua`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`HelloWorld.llua`文件后，在模拟器里可以看到效果。
+
+    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui4.png)  
+
+* ### 打包
+    打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类及`java`类。
+
+    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui5.png/mlnui5.png)
 
 ## 三、客户端实现 
 
-### 3.1 iOS端实现 
+* ### iOS端实现 
 
-1. 在Xcode中新建iOS工程
-2. 配置  
-1）在Podfile中添加 `pod 'MLN','1.0.0.5.beta'`  
-2）将打包生成的`lua`文件和`OC`类(iOSViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
-3. 加载和通信  
-在ViewController.m中添加如下代码： 
+1. #### 新建iOS工程
+2. #### 配置  
+    1）在Podfile中添加 `pod 'MLN','1.0.0.5.beta'`  
+    2）将打包生成的`lua`文件和`OC`类(iOSViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
+3. #### 加载和通信  
+    在ViewController.m中添加如下代码： 
 ```  objective-c
 #import "HELLOWORLDUserData.h"
 #import <MLNKit.h>
@@ -89,10 +96,10 @@
 效果图：  
 ![](https://s.momocdn.com/w/u/others/custom/mlnui/20200424/mlnui7.gif)  
 
-### 3.2 Android端实现
+* ### Android端实现
 
-1. 在Android Studio中新建Android工程  
-2. 配置   
+1. #### 新建Android工程  
+2. #### 配置   
 1）添加 `mln-plugin-databinding` Gradle依赖  
 在项目根目录的 `build.gradle`（注意：不是 `app/build.gradle`) 
 ``` java  
@@ -129,10 +136,12 @@ allprojects {
         }
     }
 }  
-```   
+```  
+   
 2）加 `mln-Library` 依赖  
 在 `app/build.gradle` 中应用 `mln-plugin-databinding` 插件，并添加mln核心库依赖：  
-``` java 
+```java   
+
 ....
 apply plugin: 'com.immomo.mln.plugin.databinding'
 
@@ -155,7 +164,7 @@ dependencies {
 ```  
 
 3）在application初始化时初始化 `Lua Engine`  
-新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
+    新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
 ``` java  
 MLSEngine.init(application, BuildConfig.DEBUG)
                 .setLVConfig(new LVConfigBuilder(application)
@@ -182,11 +191,12 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
 ```   
-注意：运行app时，需要在手机端手动开启存储和相机权限。   
-5) 将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下  
-3. 加载和通信
+注意：运行app时，需要在手机端手动开启存储和相机权限。  
+5）将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下  
 
-在Activity、Fragment或任意view中显示LuaView及Databingding使用  
+3. #### 加载和通信
+
+    在Activity、Fragment或任意view中显示LuaView及Databingding使用  
 ```java
 FrameLayout frameLayout = new FrameLayout(this);
 setContentView(frameLayout);
