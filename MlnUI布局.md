@@ -11,7 +11,7 @@ MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里�
 
 我们将用新布局来完成一个简单的入门demo。效果图如下：
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new2.jpg" width = "600" />
 
 ### HStack
 
@@ -666,7 +666,9 @@ HStack()
 
 <br></br>
 
-完整demo如下 ：
+<details>
+<summary>点击查看完整demo</summary>
+
 ```
 mLabel(str, bgColor) {
     Label(str)
@@ -804,11 +806,12 @@ ui = {
                             .width(80)
                             .height(80)
                             .textAlign(TextAlign.CENTER)
-                            .gravity(Gravity.CENTER)
+                            .gravity(MBit.bor(Gravity.CENTER_VERTICAL, Gravity.RIGHT))
             )
     )
 }
 ```
+</details>
 
 使用过程中，如有任何问题，欢迎反馈～
 
