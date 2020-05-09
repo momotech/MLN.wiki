@@ -56,7 +56,7 @@
 ---
 
 
-### 三、数据流使用：(pod版本、插件包稍后待更新，敬请期待)
+### 三、数据流使用：(pod版本、插件包稍后更新，敬请期待)
 1. 在`var/folders/XX/T/mlnui/当前debug工程名`目录下，找到json文件，查看可打断点的行情况。
 ![](https://s.momocdn.com/w/u/others/custom/MLNUI/databinding_debug.png)
 1. 原生加载lua的方式，也可使用debug功能。
