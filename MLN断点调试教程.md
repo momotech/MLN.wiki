@@ -53,9 +53,19 @@
 3. 查看全局表`_G`中的内容。
 ![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899416306-br_G.png)
 
-
 ---
 
-### 三、注意
+
+### 三、数据流使用：
+1. 在`var/folders/XX/T/mlnui/当前debug工程名`目录下，找到json文件，查看可打断点的行情况。
+![](https://s.momocdn.com/w/u/others/custom/MLNUI/databinding_debug.png)
+1. 原生加载lua的方式，也可使用debug功能。
+* 1、[原生加载lua](https://github.com/momotech/MLN/wiki/%E6%95%B0%E6%8D%AE%E6%B5%81#%E4%B8%89model%E4%B8%8E%E5%8E%9F%E7%94%9F%E4%BA%92%E9%80%9A)
+*  2、开启debug，然后app进入到lua页面，即可开始断点调试。
+
+
+--- 
+
+### 四、注意
 1. 断点模式下暂不支持赋值操作。
 2. 断点调试功能和测试覆盖率功能不可以同时使用，否则断点调试不会生效。
