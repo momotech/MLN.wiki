@@ -103,19 +103,6 @@
 1）加 `mln-Library` 依赖  
 在 `app/build.gradle` 添加mln核心库依赖：  
 ```java   
-
-....
-apply plugin: 'com.immomo.mln.plugin.databinding'
-
-/**
- * 插件应用配置白名单
- * 添加ViewModel所属的包名，以“,”隔开
- * 增加编译速度
- */
-DataBindingExt {
-    whitelist = ["包名1, 包名2"]
-}
-
 dependencies {
  	implementation "com.immomo.mlncore:core:mm_1.5.0_4"
         implementation "com.immomo.mls:mln:mm_1.5.1_5_4"
@@ -125,7 +112,7 @@ dependencies {
 }   
 ```  
 
-3）在application初始化时初始化 `Lua Engine`  
+2）在application初始化时初始化 `Lua Engine`  
     新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
 ``` java  
 MLSEngine.init(application, BuildConfig.DEBUG)
@@ -147,14 +134,14 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 
 * 记得在AndroidManifest.xml中注册该Application。  
   
-4）AndroidManifest.xml配置文件中申请权限  
+3）AndroidManifest.xml配置文件中申请权限  
 ```java     
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
 ```   
 注意：运行app时，需要在手机端手动开启存储和相机权限。  
-5）将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下  
+4）将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下  
 
 3. #### 加载和通信
 
