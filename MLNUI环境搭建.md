@@ -147,23 +147,26 @@ MLSEngine.init(application, BuildConfig.DEBUG)
 
     在Activity、Fragment或任意view中显示LuaView及Databingding使用  
 ```java
-FrameLayout frameLayout = new FrameLayout(this);
-setContentView(frameLayout);
-instance = new MLSInstance(this, true, true);
-instance.setContainer(frameLayout);
-InitData initData = new InitData("file://android_asset/layout_HelloWorld.lua"); //MLSBundleUtils.parseFromBundle(bundle);MLSBundleUtils.createBundle(url)
-instance.setData(initData);
-if (!instance.isValid()) {
-   //非法url
-}
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        FrameLayout frameLayout = new FrameLayout(this);
+        setContentView(frameLayout);
+        instance = new MLSInstance(this, true, true);
+        instance.setContainer(frameLayout);
+        InitData initData = new InitData("file://android_asset/layout_HelloWorld.lua"); //MLSBundleUtils.parseFromBundle(bundle);MLSBundleUtils.createBundle(url)
+        instance.setData(initData);
+        if (!instance.isValid()) {
+            //非法url
+        }
 
-//Databinding 实例
+        //Databinding 实例
         MLNBinding binding = new MLNBinding(instance);
 
         //绑定数据
         final UserDataViewModel viewModel = new UserDataViewModel();
         viewModel.setTitle("Hello World");
-        binding.bind("userData",viewModel);
+        binding.bind("userData", viewModel);
 
         //监听数据
         viewModel.subscribe("userData.title", new IPropertyCallback() {
@@ -180,22 +183,31 @@ if (!instance.isValid()) {
                 viewModel.setTitle("welcome");
             }
         }, 3000);
+    }
 
-   // instance三个生命周期记得调用:
     @Override
     protected void onResume() {
         super.onResume();
         instance.onResume();
     }
+
     @Override
     protected void onPause() {
         super.onPause();
         instance.onPause();
     }
+
     @Override
     protected void onDestroy() {
         super.onDestroy();
         instance.onDestroy();
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        if (instance.onActivityResult(requestCode, resultCode, data))
+            return;
+        super.onActivityResult(requestCode, resultCode, data);
     }
 ```
 注意：
