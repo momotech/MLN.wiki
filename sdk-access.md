@@ -68,9 +68,24 @@ if (!instance.isValid()) {
    //illegal url
 }
 // remember to call the three life cycles of instance
-instance.onResume();
-instance.onPause();
-instance.onDestroy();
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        instance.onResume();
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        instance.onPause();
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        instance.onDestroy();
+    }
 ```   
 Note：  
 * Remember to call the three life cycles of instance;  
