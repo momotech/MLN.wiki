@@ -69,9 +69,24 @@ if (!instance.isValid()) {
    //非法url
 }
 // instance三个生命周期记得调用:
-instance.onResume();
-instance.onPause();
-instance.onDestroy();
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        instance.onResume();
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        instance.onPause();
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        instance.onDestroy();
+    }
 ```
 注意：
 * instance三个生命周期记得调用
