@@ -100,46 +100,8 @@
 
 1. #### 新建Android工程  
 2. #### 配置   
-1）添加 `mln-plugin-databinding` Gradle依赖  
-在项目根目录的 `build.gradle`（注意：不是 `app/build.gradle`) 
-``` java  
-buildscript {
-    buildscript {
-        repositories{
-	//如无配置maven库添加以下配置
-            maven {
-                url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
-                credentials {
-                    username ”用户名“
-                    password ”密码“
-                }
-            }
-        }
-        dependencies{
-            ....
-	    //gradle 依赖
-            classpath 'com.immomo.mln.plugin:databinding:mm_0.0.1'
-        }
-    }
-
-}
-
-//如无配置maven库添加以下配置
-allprojects {
-    repositories {
-        maven {
-            url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
-            credentials {
-                  username ”用户名“
-                  password ”密码“
-            }
-        }
-    }
-}  
-```  
-   
-2）加 `mln-Library` 依赖  
-在 `app/build.gradle` 中应用 `mln-plugin-databinding` 插件，并添加mln核心库依赖：  
+1）加 `mln-Library` 依赖  
+在 `app/build.gradle` 添加mln核心库依赖：  
 ```java   
 
 ....
@@ -232,10 +194,22 @@ if (!instance.isValid()) {
             }
         }, 3000);
 
-// instance三个生命周期记得调用:
-instance.onResume();
-instance.onPause();
-instance.onDestroy();
+   // instance三个生命周期记得调用:
+    @Override
+    protected void onResume() {
+        super.onResume();
+        instance.onResume();
+    }
+    @Override
+    protected void onPause() {
+        super.onPause();
+        instance.onPause();
+    }
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        instance.onDestroy();
+    }
 ```
 注意：
 * instance三个生命周期记得调用
