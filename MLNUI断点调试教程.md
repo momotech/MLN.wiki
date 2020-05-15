@@ -48,7 +48,7 @@
 ![image.png](https://s.momocdn.com/w/u/others/custom/MLNUI/debug1.jpg)
 
 2. 查看全局表`_G`中的内容。
-![image.png](https://s.momocdn.com/w/u/others/2020/02/05/1580899416306-br_G.png)
+![image.png](https://s.momocdn.com/w/u/others/custom/MLNUI/debug3.jpg)
 
 3. 在`var/folders/XX/T/mlnui/当前debug工程名`目录下，找到json文件，查看可打断点的行情况。
 ![](https://s.momocdn.com/w/u/others/custom/MLNUI/databinding_debug.png)
