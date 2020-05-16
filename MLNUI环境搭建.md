@@ -51,7 +51,9 @@
 * ### 打包
     打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类及`java`类。
 
-    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200427/mlnui5.png/mlnui5.png)
+    ![android打包](https://s.momocdn.com/w/u/others/custom/mlnui/20200516/android平台打包.png)  
+
+    ![ios打包](https://s.momocdn.com/w/u/others/custom/mlnui/20200516/ios平台打包.png)
 
 ## 三、客户端实现 
 
