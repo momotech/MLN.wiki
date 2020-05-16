@@ -66,12 +66,12 @@
 3. #### 加载和通信  
     在ViewController.m中添加如下代码： 
 ```  objective-c
-#import "HELLOWORLDUserData.h"
+#import "UserData.h"
 #import <MLNKit.h>
 
 @interface ViewController ()
 
-@property(nonatomic, strong) HELLOWORLDUserData *model;
+@property(nonatomic, strong) UserData *model;
 
 @end
 
@@ -81,7 +81,7 @@
     MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"HelloWorld.lua"];
 
     // 2. 创建数据流，并做绑定
-    self.model = [[HELLOWORLDUserData alloc] init];
+    self.model = [[UserData alloc] init];
     self.model.title = @"Hello World";
     [viewController bindData:self.model forKey:@"userData"];
 
