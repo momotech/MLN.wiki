@@ -137,7 +137,7 @@ if (HotReloadHelper.isIPPortString(result)) {
 #### 接入SDK
 1. pod配置：
 ```
-pod 'MLN','1.0.0.2'
+pod 'MLN','1.0.0.10.beta'
 ```
 2. 环境处理配置
 ```
@@ -176,7 +176,7 @@ MLNKitViewController *kvc = [[MLNKitViewController alloc] initWithEntryFilePath:
 #### 接入热重载 
 1. pod配置：
 ```
-pod 'MLNDevTool' , '0.1.8'
+pod 'MLNDevTool' , '0.1.9'
 ```
 2. 创建一个支持的HotReload的MLN Lua页面 
 ```  
