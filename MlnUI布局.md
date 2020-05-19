@@ -11,7 +11,7 @@ MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里�
 
 我们将用新布局来完成一个简单的入门demo。效果图如下：
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new2.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ui_new4.jpg" width = "600" />
 
 ### HStack
 
@@ -184,7 +184,47 @@ HStack().height(50)
     )
 ```
 
-#### 4. 通过wrap(int wrapType)设置子view是否换行排列。参数是WrapType枚举类型。
+#### 4. 通过weight(int weight)设置子view在主轴方向的权重占比。
+```
+HStack的子view若在主轴方向上未设置固定宽度时，weight才生效。（即：同时设置固定宽度和权重，固定宽度生效）  
+Spacer默认weight为1，和其他weight生效的子view平分剩余空间。  
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/weight2.jpg" width="600" />
+
+```
+mLabel(str, bgColor) {
+    Label(str)
+        .textColor(Color(255, 255, 255, 0.8))
+        .padding(3, 5, 3, 5)
+        .bgColor(bgColor)
+        .fontSize(10)
+}
+
+---
+--- UI
+ui {
+    --- layout views
+    HStack().subs(
+        mLabel("\"吃货强推\"", Color(200, 100, 0, 0.5))
+            .width(60)
+    ,
+        mLabel("\"人气飙升\"", Color(100, 100, 0, 0.5))
+            .width(60)
+            .weight(2)
+    ,
+        Spacer()
+    ,
+        mLabel("\"就很棒哇\"", Color(100, 100, 0, 0.5))
+            .width(MeasurementType.WRAP_CONTENT)
+            .weight(2)
+    ,
+        mLabel("\"吃货强推啊啊啊啊\"", Color(200, 100, 0, 0.5))
+            .weight(3)
+    )
+
+}
+```
+#### 5. 通过wrap(int wrapType)设置子view是否换行排列。参数是WrapType枚举类型。
 
 默认`WrapType.NOT_WRAP` 不换行。
 
@@ -269,7 +309,7 @@ HStack().bgColor(Color(220, 230, 200, 0.2))
             .crossAxisAlignment(CrossAxisAlignment.CENTER)
             .wrap(WrapType.WRAP)
 ```
-#### 5. ellipsize 布局显示暂时有问题，等开发修改后再编写。
+#### 6. ellipsize 布局显示暂时有问题，等开发修改后再编写。
 
 
 
@@ -277,7 +317,9 @@ HStack().bgColor(Color(220, 230, 200, 0.2))
 1. 之前的LinearLayout想要实现类似等间隔布局，需要通过计算设置每个子view的margin值，现在直接设置HStack的MainAxisAlignment即可快速实现；
 1. 之前的LinearLayout想要实现子view保持一致的对齐方式，需要为每个子view设置gravity，重复工作较多，现在直接设置HStack的MainAxisAlignment、CrossAxisAlignment即可快速实现；
 1. 我们经常会遇到如下业务场景，多个子view长度不等，按行排列，放不下的标签折行继续排列。之前的做法，我们需要计算剩余空间能否放下子view，然后再进行布局，现在只需要设置HStack的wrap属性即可轻松实现。
-1. ellipsize待总结
+1. stack的子view 若在主轴方向设置了固定的尺寸，走固定尺寸，未设置固定尺寸再走weight。
+spacer默认为weight=1，和其他weight生效的子view平分剩余空间。
+1. HStack(默认宽度占满)嵌套子HStack，子HStack的宽度效果默认自适应；VStack（默认高度占满）嵌套子VStack，子vstack的高度效果默认自适应。
 ### VStack
 
 `VStack`是纵向线性布局，对于它而言，主轴即指竖直方向，交叉轴指水平方向。VStack使用与HStack类似。
@@ -399,10 +441,11 @@ ui = {
 ### overlay
 `OverImageView、OverLabel` 新增`overlay(View view)`方法，实现view叠加效果。
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/overlay2.jpg" width = "600" />
+<img src="http://s.momocdn.com/w/u/others/custom/MLNUI/overlay2.jpg" width = "600" />
+
 
 ```
---被overlay的view可以使用View的基本方法去设置对齐方式等。
+--被overlay的view可通过View的基本方法去实现布局吸附等效果。
 ui {
     --- layout views
     OverImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
@@ -661,44 +704,44 @@ HStack()
 ```
 mLabel(str, bgColor) {
     Label(str)
-            .textColor(Color(255, 255, 255, 0.8))
-            .padding(3, 5, 3, 5)
-            .bgColor(bgColor)
-            .fontSize(10)
+        .textColor(Color(255, 255, 255, 0.8))
+        .padding(3, 5, 3, 5)
+        .bgColor(bgColor)
+        .fontSize(10)
 }
 
 colorLabel(str, color, size) {
     Label(str)
-            .textColor(color)
-            .fontSize(size)
+        .textColor(color)
+        .fontSize(size)
 }
 mLayout(str, imgBool) {
     HStack()
-            .width(MeasurementType.WRAP_CONTENT)
-            .padding(0, 5, 0, 5)
-            .bgColor(Color(220, 220, 220, 0.5))
-            .cornerRadius(5)
-            .height(28)
-            .crossAxisAlignment(CrossAxisAlignment.CENTER)
-            .left(3)
-            .right(3)
-            .top(3)
-            .bottom(3)
-            .subs(
-            ImageView()
-                    .width(18)
-                    .height(18)
-                    .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
-                    .bind(function()
-                if imgBool then
-                    self.gone(false)
-                else
-                    self.gone(true)
-                end
-            end)
+        .width(MeasurementType.WRAP_CONTENT)
+        .padding(0, 5, 0, 5)
+        .bgColor(Color(220, 220, 220, 0.5))
+        .cornerRadius(5)
+        .height(28)
+        .crossAxisAlignment(CrossAxisAlignment.CENTER)
+        .left(3)
+        .right(3)
+        .top(3)
+        .bottom(3)
+        .subs(
+        ImageView()
+            .width(18)
+            .height(18)
+            .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
+            .bind(function()
+            if imgBool then
+                self.gone(false)
+            else
+                self.gone(true)
+            end
+        end)
     ,
-            Label(str)
-                    .fontSize(12)
+        Label(str)
+            .fontSize(12)
     )
 
 }
@@ -708,97 +751,114 @@ ui = {
     --- layout views
     VStack().width(MeasurementType.MATCH_PARENT)
             .subs(
-            colorLabel("热门搜索", Color(20, 20, 20, 1), 14)
+        colorLabel("热门搜索", Color(20, 20, 20, 1), 14)
 
     ,
-            HStack().bgColor(Color(220, 230, 200, 0.2))
-                    .wrap(WrapType.WRAP)
-                    .subs(
-                    mLayout("汉堡", true)
-            ,
-                    mLayout("龙虾饭", true)
-            ,
-                    mLayout("番茄米线", false)
-            ,
-                    mLayout("健康蔬菜沙拉", true)
-            ,
-                    mLayout("车厘子优选", true)
-            ,
-                    mLayout("藤椒麻辣香锅", false)
-            )
+        HStack().bgColor(Color(220, 230, 200, 0.2))
+                .wrap(WrapType.WRAP)
+                .subs(
+            mLayout("汉堡", true)
+        ,
+            mLayout("龙虾饭", true)
+        ,
+            mLayout("番茄米线", false)
+        ,
+            mLayout("健康蔬菜沙拉", true)
+        ,
+            mLayout("车厘子优选", true)
+        ,
+            mLayout("藤椒麻辣香锅", false)
+        )
 
     ,
-            ZStack()
-                    .bgColor(Color(220, 230, 200, 1))
-                    .childGravity(Gravity.CENTER)
-                    .width(MeasurementType.MATCH_PARENT)
+        ZStack()
+            .bgColor(Color(220, 230, 200, 1))
+            .childGravity(Gravity.CENTER)
+            .width(MeasurementType.MATCH_PARENT)
+            .subs(
+            VStack().mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
+                    .crossAxisAlignment(CrossAxisAlignment.START)
+                    .width(250)
+                    .height(100)
                     .subs(
-                    VStack().mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
-                            .crossAxisAlignment(CrossAxisAlignment.START)
-                            .width(250)
-                            .height(100)
-                            .subs(
-                            colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
-                    ,
-                            colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
-                    ,
-                            HStack()
-                                    .subs(
-
-                                    colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
-                            ,
-                                    colorLabel(" 销量66", Color(50, 50, 50, 1), 12)
-                            ,
-                                    Spacer()
-                            ,
-                                    colorLabel("35分钟", Color(50, 150, 50, 1), 12)
-                            ,
-                                    colorLabel(" 1.2km", Color(50, 50, 150, 1), 12)
-                            )
-                    ,
-                            HStack()
-                                    .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
-                                    .subs(
-                                    mLabel("支持自取", Color(100, 120, 200, 0.8))
-                            ,
-                                    mLabel("食无忧", Color(140, 120, 200, 0.8))
-                            ,
-                                    mLabel("津贴2元", Color(180, 150, 100, 0.8))
-                            ,
-                                    mLabel("会员专享", Color(180, 100, 100, 0.8))
-                            ,
-                                    mLabel("首单立减", Color(150, 60, 100, 0.8))
-                            )
-                    )
+                colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
             ,
-
-                    ImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
-                            .width(50)
-                            .height(50)
-                            .cornerRadius(50)
-                            .contentMode(ContentMode.SCALE_ASPECT_FILL)
-                            .gravity(Gravity.LEFT)
+                colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
             ,
+                HStack()
+                    .subs(
 
-                    mLabel("分享", Color(100, 100, 200, 1), 12)
-                            .gravity(MBit.bor(Gravity.RIGHT, Gravity.TOP))
+                    colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
+                ,
+                    colorLabel(" 销量66", Color(50, 50, 50, 1), 12)
+                ,
+                    Spacer()
+                ,
+                    colorLabel("35分钟", Color(50, 150, 50, 1), 12)
+                ,
+                    colorLabel(" 1.2km", Color(50, 50, 150, 1), 12)
+                )
             ,
-                    mLabel("赞", Color(150, 60, 100, 1), 12)
-                            .gravity(MBit.bor(Gravity.RIGHT, Gravity.BOTTOM))
+                HStack()
+                    .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
+                    .subs(
+                    mLabel("支持自取", Color(100, 120, 200, 0.8))
+                ,
+                    mLabel("食无忧", Color(140, 120, 200, 0.8))
+                ,
+                    mLabel("津贴2元", Color(180, 150, 100, 0.8))
+                ,
+                    mLabel("会员专享", Color(180, 100, 100, 0.8))
+                ,
+                    mLabel("首单立减", Color(150, 60, 100, 0.8))
+                )
             )
-                    .overlay(
-
-                    Label("\"已售空\"")
-                            .textColor(Color(255, 255, 255, 0.8))
-                            .bgColor(Color(120, 120, 120, 0.6))
-                            .cornerRadius(50)
-                            .width(80)
-                            .height(80)
-                            .textAlign(TextAlign.CENTER)
-                            .gravity(MBit.bor(Gravity.CENTER_VERTICAL, Gravity.RIGHT))
+        ,
+            OverImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
+                .width(50)
+                .height(50)
+                .gravity(Gravity.LEFT)
+                .contentMode(ContentMode.SCALE_ASPECT_FILL)
+                .cornerRadius(40)
+                .overlay(ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/hot2.png")
+                             .width(15)
+                             .height(15)
+                             .gravity(Gravity.RIGHT)
             )
+        ,
+
+            mLabel("分享", Color(100, 100, 200, 1), 12)
+                .gravity(MBit.bor(Gravity.RIGHT, Gravity.TOP))
+        ,
+            mLabel("赞", Color(150, 60, 100, 1), 12)
+                .gravity(MBit.bor(Gravity.RIGHT, Gravity.BOTTOM))
+        )
+    ,
+        HStack().subs(
+            mLabel("\"吃货强推\"", Color(200, 100, 0, 0.5))
+                .width(60)
+        ,
+            mLabel("\"人气飙升\"", Color(100, 100, 0, 0.5))
+                .width(60)
+                .weight(2)
+        ,
+            mLabel("\"赞\"", Color(200, 100, 0, 0.5))
+                .weight(1)
+        ,
+            mLabel("\"就很棒哇\"", Color(100, 100, 0, 0.5))
+                .width(MeasurementType.WRAP_CONTENT)
+                .weight(2)
+        ,
+            mLabel("\"吃货强推啊啊啊啊\"", Color(200, 100, 0, 0.5))
+                .weight(3)
+        )
     )
 }
+
+---
+--- preview
+function preview()
+end
 ```
 </details>
 
