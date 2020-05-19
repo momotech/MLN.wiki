@@ -397,39 +397,28 @@ ui = {
 
 
 ### overlay
-新增`overlay(View view)`方法，实现view叠加效果。
+`OverImageView、OverLabel` 新增`overlay(View view)`方法，实现view叠加效果。
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/overlay.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/overlay2.jpg" width = "600" />
 
 ```
-mLabel(str, bgColor) {
-    Label(str)
-            .textColor(Color(255, 255, 255, 0.8))
-            .padding(3, 5, 3, 5)
-            .bgColor(bgColor)
-            .fontSize(10)
-}
-
----
---- UI
-ui = {
+--被overlay的view可以使用View的基本方法去设置对齐方式等。
+ui {
     --- layout views
-    View().width(MeasurementType.MATCH_PARENT)
-          .height(100)
-          .bgColor(Color(220, 230, 200, 1))
-          .overlay(
-
-            Label("\"已售空\"")
-                    .textColor(Color(255, 255, 255, 0.8))
-                    .bgColor(Color(120, 120, 120, 0.6))
-                    .cornerRadius(50)
-                    .width(80)
-                    .height(80)
-                    .textAlign(TextAlign.CENTER)
+    OverImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
+        .width(80)
+        .height(80)
+        .margin(10, 10, 10, 10)
+        .contentMode(ContentMode.SCALE_ASPECT_FILL)
+        .cornerRadius(40)
+        .overlay(ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/hot2.png")
+                     .width(20)
+                     .height(20)
+                     .gravity(Gravity.RIGHT)
     )
-
 }
 ```
+
 ### 层叠布局-ZStack
 
 `ZStack`与`Frame`布局相似，允许子组件堆叠起来。
