@@ -319,6 +319,7 @@ HStack().bgColor(Color(220, 230, 200, 0.2))
 1. 我们经常会遇到如下业务场景，多个子view长度不等，按行排列，放不下的标签折行继续排列。之前的做法，我们需要计算剩余空间能否放下子view，然后再进行布局，现在只需要设置HStack的wrap属性即可轻松实现。
 1. stack的子view 若在主轴方向设置了固定的尺寸，走固定尺寸，未设置固定尺寸再走weight。
 spacer默认为weight=1，和其他weight生效的子view平分剩余空间。
+1. 想让布局优先显示其他view,view1省略显示，单独给view1设置weight即可实现效果。     
 1. HStack(默认宽度占满)嵌套子HStack，子HStack的宽度效果默认自适应；VStack（默认高度占满）嵌套子VStack，子vstack的高度效果默认自适应。
 ### VStack
 
