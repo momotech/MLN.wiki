@@ -224,6 +224,13 @@ ui {
 
 }
 ```
+```
+注意：
+1. weight是分配线性布局的剩余空间，wrap_content和固定宽高，会优先计算分配空间。剩余的才由weight分配。
+2. stack的子view 若在主轴方向设置了固定的尺寸，即使设置了weight，也按固定尺寸处理。
+3. spacer默认weight=1，和其他weight生效的子view平分剩余空间。  
+4. 如果想要优先显示某个view，为其设置wrap_content或者固定宽高。低优先的view，使用weight来分配剩余的空间。
+```
 #### 5. 通过wrap(int wrapType)设置子view是否换行排列。参数是WrapType枚举类型。
 
 默认`WrapType.NOT_WRAP` 不换行。
@@ -316,10 +323,7 @@ HStack().bgColor(Color(220, 230, 200, 0.2))
 > 总结：
 1. 之前的LinearLayout想要实现类似等间隔布局，需要通过计算设置每个子view的margin值，现在直接设置HStack的MainAxisAlignment即可快速实现；
 1. 之前的LinearLayout想要实现子view保持一致的对齐方式，需要为每个子view设置gravity，重复工作较多，现在直接设置HStack的MainAxisAlignment、CrossAxisAlignment即可快速实现；
-1. 我们经常会遇到如下业务场景，多个子view长度不等，按行排列，放不下的标签折行继续排列。之前的做法，我们需要计算剩余空间能否放下子view，然后再进行布局，现在只需要设置HStack的wrap属性即可轻松实现。
-1. stack的子view 若在主轴方向设置了固定的尺寸，走固定尺寸，未设置固定尺寸再走weight。
-spacer默认为weight=1，和其他weight生效的子view平分剩余空间。
-1. 想让布局优先显示其他view,view1省略显示，单独给view1设置weight即可实现效果。     
+1. 我们经常会遇到如下业务场景，多个子view长度不等，按行排列，放不下的标签折行继续排列。之前的做法，我们需要计算剩余空间能否放下子view，然后再进行布局，现在只需要设置HStack的wrap属性即可轻松实现。 
 1. HStack(默认宽度占满)嵌套子HStack，子HStack的宽度效果默认自适应；VStack（默认高度占满）嵌套子VStack，子vstack的高度效果默认自适应。
 ### VStack
 
