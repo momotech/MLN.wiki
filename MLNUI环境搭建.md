@@ -67,7 +67,7 @@
     在ViewController.m中添加如下代码： 
 ```  objective-c
 #import "UserData.h"
-#import <MLNKit.h>
+#import <MLNUIKit.h>
 
 @interface ViewController ()
 
@@ -77,7 +77,7 @@
 
 - (void)viewDidAppear:(BOOL)animated {
     [super viewDidAppear:animated];
-    // 1. 创建一个MLNKitViewController示例
+    // 1. 创建一个MLNUIViewController示例
     MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"HelloWorld.lua"];
 
     // 2. 创建数据流，并做绑定
