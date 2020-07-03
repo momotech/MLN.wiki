@@ -369,7 +369,21 @@ HStack()
 <br />
 <br />
 
-**总结：未设置自动换行时通过`crossAxis`方法设置子view在交叉轴方向的对齐方式。若设置自动换行，使用`crossContent`方法。**    
+**总结：未设置自动换行时通过`crossAxis`方法设置子view在交叉轴方向的对齐方式。若设置自动换行，使用`crossContent`方法。** 
+
+**⚠️注意：设置MainAxis后，主轴上对齐方式每行单独生效。设置CrossAxis，以所有行为一个整体生效，每行的子View不受其控制。**
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap3.jpg" width = "600" />
+
+```
+HStack()
+    .height(100)
+    .bgColor(Color(220, 230, 200, 0.2))
+    .wrap(Wrap.WRAP)
+    .mainAxis(MainAxis.SPACE_EVENLY) 
+    .crossContent(CrossAxis.CENTER)
+```
+   
 
 #### 6. HStack的子view通过`crossSelf(int crossAxis)`设置子view自身在交叉轴的对齐方式。   
 下面我们为demo中子view设置`crossSelf`来观察效果。   
@@ -469,12 +483,12 @@ end
 <br></br>
 
 
-**grow：填充拉伸。所有设置grow的子View，先走自身尺寸，剩余多出来的空间，再由grow比例分配加到每个子View上。**
+**grow：填充拉伸。所有设置grow的子View，先走自身尺寸，剩余多出来的空间，再由grow比例分配加到每个子View上。**     
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/grow.jpg" width="600" />
 
 
-**shrink：压缩。当空间不足以放下所有子View时，按照shrink比例对每个子View进行压缩。**
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/shrink.jpg" width="600" />
+**shrink：压缩。当空间不足以放下所有子View时，按照shrink比例对每个子View进行压缩。**     
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/shrink.jpg" width="600" />   
 ```
 mLabel(str, bgColor) {
     Label(str)
@@ -514,7 +528,9 @@ end
 #### 8. display、hidden
 **通过`display(boolean display)`设置View是否可见。设置false后View不占空间。**    
 **通过`hidden(boolean hidden)`设置View是否可见。设置true后View不可见，但仍占空间。**   
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/display.jpg" width="600" />
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/display.jpg" width="600" /> 
+
 ```
 mLabel(str, bgColor) {
     Label(str)
@@ -554,310 +570,216 @@ ui {
 local function preview()
 end
 ```
+
+
+#### 9. position定位
+**`positionType(int positionType)`，参数为PositionType枚举。**   
+
+`PositionType.RELATIVE`：相对定位。相对父View的偏移。   
+`PositionType.ABSOLUTE`：绝对定位。相对自身原位置进行偏移。   
+
+**通过`position(top, right,bottom,left)/positionLeft(left)`等设置偏移量。**    
+
+初始ui如下：   
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/crosself2.jpg" width = "600" />    
+如下代码中设置`PositionType.ABSOLUTE`相关后：   
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/position1.jpg" width = "600" />    
 ```
-注意：
-1. weight是分配线性布局的剩余空间，wrap_content和固定宽高，会优先计算分配空间。剩余的才由weight分配。
-2. stack的子view 若在主轴方向设置了固定的尺寸，即使设置了weight，也按固定尺寸处理。
-3. spacer默认weight=1，和其他weight生效的子view平分剩余空间。  
-4. 如果想要优先显示某个view，为其设置wrap_content或者固定宽高。低优先的view，使用weight来分配剩余的空间。
+--为Label设置position如下
+mLabel("津贴2元", Color(180, 150, 100, 0.8))
+        .positionType(PositionType.ABSOLUTE)
+        .positionLeft(10)
+        .positionTop(10)
 ```
 
-**⚠️注意：设置MainAxis后，主轴上对齐方式每行单独生效。设置CrossAxis，以所有行为一个整体生效，每行的子View不受其控制。**
+<br></br>
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap3.jpg" width = "600" />
+
+如下代码中设置`PositionType.RELATIVE`相关后：   
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/position2.jpg" width = "600" />    
+```
+mLabel("津贴2元", Color(180, 150, 100, 0.8))
+        .positionType(PositionType.RELATIVE)
+        .positionLeft(10)
+        .positionTop(10)
+```
 
 ```
-HStack()
-    .height(100)
-    .bgColor(Color(220, 230, 200, 0.2))
-    .wrap(Wrap.WRAP)
-    .mainAxis(MainAxis.SPACE_EVENLY) 
-    .crossContent(CrossAxis.CENTER)
-```
+--完整demo
+mLabel(str, bgColor) {
+    Label(str)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
+}
+---
+--- UI
+ui {
+    --- layout views
+    HStack().height(50)
+    .widthPercent(100)
+    .bgColor(Color(220, 230, 200, 1))
+    .subs(
+        mLabel("0元配送", Color(100, 100, 200, 0.8))
+        ,
+        mLabel("支持自取", Color(100, 120, 200, 0.8))
+        ,
+        mLabel("食无忧", Color(140, 120, 200, 0.8))
+        ,
+        mLabel("津贴2元", Color(180, 150, 100, 0.8))
+        .positionType(PositionType.ABSOLUTE)
+        .positionLeft(10)
+        .positionTop(10)
+        ,
+        mLabel("会员专享", Color(180, 100, 100, 0.8))
+        ,
+        mLabel("首单立减", Color(150, 60, 100, 0.8))
+    )
+}.safeArea(SafeArea.TOP)
 
+---
+--- preview
+local function preview()
+end
+```   
 
 
 > 总结：
-1. 之前的LinearLayout想要实现类似等间隔布局，需要通过计算设置每个子view的margin值，现在直接设置HStack的MainAxisAlignment即可快速实现；
-1. 之前的LinearLayout想要实现子view保持一致的对齐方式，需要为每个子view设置gravity，重复工作较多，现在直接设置HStack的MainAxisAlignment、CrossAxisAlignment即可快速实现；
-1. 我们经常会遇到如下业务场景，多个子view长度不等，按行排列，放不下的标签折行继续排列。之前的做法，我们需要计算剩余空间能否放下子view，然后再进行布局，现在只需要设置HStack的wrap属性即可轻松实现。 
-1. HStack(默认宽度占满)嵌套子HStack，子HStack的宽度效果默认自适应；VStack（默认高度占满）嵌套子VStack，子vstack的高度效果默认自适应。
+1. 之前想要实现类似等间隔布局，需要通过计算设置每个子view的margin值，现在直接设置HStack的MainAxis即可快速实现；
+1. 之前想要实现子view保持一致的对齐方式，需要为每个子view设置gravity，重复工作较多，现在直接设置HStack的MainAxis、CrossAxis即可快速实现；
+1. 我们经常会遇到如下业务场景，多个子view长度不等，按行排列，放不下的标签折行继续排列。之前的做法，我们需要计算剩余空间能否放下子view，然后再进行布局，现在只需要设置HStack的wrap属性即可轻松实现。   
 ### VStack
 
-`VStack`是纵向线性布局，对于它而言，主轴即指竖直方向，交叉轴指水平方向。VStack使用与HStack类似。
-#### 1. 主轴上默认`MATCH_PARENT`撑满，交叉轴默认`WRAP_CONTENT`自适应。即高度撑满，宽度自适应。
-#### 2. 通过`mainAxisAlignment(int mainAxisAlignment)`设置子view在主轴方向（即竖直方向）的对齐方式。参数是MainAxisAlignment枚举类型。
+`VStack`是纵向线性布局，对于它而言，主轴即指竖直方向，交叉轴指水平方向。VStack使用与HStack类似。 
+#### 1. 通过`mainAxis(int mainAxis)`设置子view在主轴方向（即竖直方向）的对齐方式。参数是MainAxis枚举类型。
 
-主轴默认是`MainAxisAlignment.START` 向起始方向对齐。
+主轴默认是`MainAxis.START` 向起始方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_start.jpg" width = "600" />
 
 ```
 mLabel(str, bgColor) {
     Label(str)
-            .textColor(Color(255, 255, 255, 0.8))
-            .padding(3, 5, 3, 5)
-            .bgColor(bgColor)
-            .fontSize(10)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
 
 }
 colorLabel(str, color, size) {
     Label(str)
-            .textColor(color)
-            .fontSize(size)
+    .textColor(color)
+    .fontSize(size)
 }
 
 ---
 --- UI
-ui = {
+ui {
     --- layout views
     VStack()
-            .mainAxisAlignment(MainAxisAlignment.START)
-            .width(MeasurementType.MATCH_PARENT)
-            .height(100)
-            .bgColor(Color(220, 230, 200, 1))
-            .subs(
-            colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
-    ,
-            colorLabel("评分4.5 ", Color(250, 60, 100, 1), 12)
-    ,
-            colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
-    ,
-            HStack()
-                    .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
-                    .bgColor(Color(220, 230, 200, 1))
-                    .subs(
-                    mLabel("0元配送", Color(100, 100, 200, 0.8))
+    .mainAxis(MainAxis.START)
+    .widthPercent(100)
+    .height(100)
+    .bgColor(Color(220, 230, 200, 1))
+    .subs(
+        colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
+        ,
+        colorLabel("评分4.5 ", Color(250, 60, 100, 1), 12)
+        ,
+        colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
+        ,
+        HStack()
+        .widthPercent(100)
+        .mainAxis(MainAxis.SPACE_BETWEEN)
+        .bgColor(Color(220, 230, 200, 1))
+        .subs(
+            mLabel("0元配送", Color(100, 100, 200, 0.8))
             ,
-                    mLabel("支持自取", Color(100, 120, 200, 0.8))
+            mLabel("支持自取", Color(100, 120, 200, 0.8))
             ,
-                    mLabel("食无忧", Color(140, 120, 200, 0.8))
+            mLabel("食无忧", Color(140, 120, 200, 0.8))
             ,
-                    mLabel("津贴2元", Color(180, 150, 100, 0.8))
+            mLabel("津贴2元", Color(180, 150, 100, 0.8))
             ,
-                    mLabel("会员专享", Color(180, 100, 100, 0.8))
+            mLabel("会员专享", Color(180, 100, 100, 0.8))
             ,
-                    mLabel("首单立减", Color(150, 60, 100, 0.8))
-            )
+            mLabel("首单立减", Color(150, 60, 100, 0.8))
+        )
     )
 
 }
+---
+--- preview
+local function preview()
+end
 ``` 
-`MainAxisAlignment.CENTER` 向中心对齐。将demo1中MainAxisAlignment枚举值改为CENTER，ui显示如下
+`MainAxis.CENTER` 向中心对齐。将demo1中MainAxis枚举值改为CENTER，ui显示如下
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_center.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.END` 向结束方向对齐。将demo1中MainAxisAlignment枚举值改为END，ui显示如下
+`MainAxis.END` 向结束方向对齐。将demo1中MainAxis枚举值改为END，ui显示如下
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_end.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
+`MainAxis.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_between.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
+`MainAxis.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_around.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.SPACE_EVENLY` 空闲区域在子view之间，等间距分布space，头尾各占1space。
+`MainAxis.SPACE_EVENLY` 空闲区域在子view之间，等间距分布space，头尾各占1space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_evenly.jpg" width = "600" />
 
 
 <br></br>
 
-#### 3. 通过`crossAxisAlignment(int crossAxisAlignment)`设置子view在交叉轴方向(水平方向)的对齐方式。参数是CrossAxisAlignment枚举类型。
+#### 3. 通过`crossAxis(int crossAxis)`设置子view在交叉轴方向(水平方向)的对齐方式。参数是CrossAxis枚举类型。
 
-交叉轴默认是`CrossAxisAlignment.START` 向起始方向对齐。
+交叉轴默认是`CrossAxis.START` 向起始方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_main_evenly.jpg" width = "600" />
 
 ```
     VStack()
-            .crossAxisAlignment(CrossAxisAlignment.START)
+            .crossAxis(CrossAxis.START)
 ```
 
 <br></br>
 
-`CrossAxisAlignment.CENTER` 向中心对齐。
+`CrossAxis.CENTER` 向中心对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_c_center.jpg" width = "600" />
 
 <br></br>
 
-`CrossAxisAlignment.END` 向结束方向对齐。
+`CrossAxis.END` 向结束方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/v_c_end.jpg" width = "600" />
 
 <br></br>
 
-
-### overlay
-`OverImageView、OverLabel` 新增`overlay(View view)`方法，实现view叠加效果。
-
-<img src="http://s.momocdn.com/w/u/others/custom/MLNUI/overlay2.jpg" width = "600" />
-
-
-```
---被overlay的view可通过View的基本方法去实现布局吸附等效果。
-ui {
-    --- layout views
-    OverImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
-        .width(80)
-        .height(80)
-        .margin(10, 10, 10, 10)
-        .contentMode(ContentMode.SCALE_ASPECT_FILL)
-        .cornerRadius(40)
-        .overlay(ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/hot2.png")
-                     .width(20)
-                     .height(20)
-                     .gravity(Gravity.RIGHT)
-    )
-}
-```
-
-### 层叠布局-ZStack
-
-`ZStack`与`Frame`布局相似，允许子组件堆叠起来。
-#### 1. 使用`childGravity(int gravity)`方法统一控制子view的对齐方式，参数是`Gravity`枚举。
-`Gravity.LEFT` 子view统一左对齐。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_left.jpg" width = "600" />
-
-```
-mLabel(str, bgColor) {
-    Label(str)
-            .textColor(Color(255, 255, 255, 0.8))
-            .padding(3, 5, 3, 5)
-            .bgColor(bgColor)
-            .fontSize(10)
-}
-
-colorLabel(str, color, size) {
-    Label(str)
-            .textColor(color)
-            .fontSize(size)
-}
----
---- UI
-ui = {
-    --- layout views
-    ZStack()
-            .bgColor(Color(200, 200, 0, 0.3))
-            .childGravity(Gravity.LEFT)
-            .width(MeasurementType.MATCH_PARENT)
-            .subs(
-            VStack()
-                    .mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
-                    .crossAxisAlignment(CrossAxisAlignment.START)
-                    .width(250)
-                    .height(100)
-                    .bgColor(Color(220, 230, 200, 1))
-                    .subs(
-                    colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
-            ,
-                    colorLabel("评分4.5 ", Color(250, 60, 100, 1), 12)
-            ,
-                    colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
-            ,
-                    HStack()
-                            .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
-                            .bgColor(Color(220, 230, 200, 1))
-                            .subs(
-                            mLabel("支持自取", Color(100, 120, 200, 0.8))
-                    ,
-                            mLabel("食无忧", Color(140, 120, 200, 0.8))
-                    ,
-                            mLabel("津贴2元", Color(180, 150, 100, 0.8))
-                    ,
-                            mLabel("会员专享", Color(180, 100, 100, 0.8))
-                    ,
-                            mLabel("首单立减", Color(150, 60, 100, 0.8))
-                    )
-            )
-    ,
-
-            ImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
-                    .width(50)
-                    .height(50)
-                    .cornerRadius(50)
-                    .contentMode(ContentMode.SCALE_ASPECT_FILL)
-                    --.gravity(Gravity.LEFT)
-    ,
-
-            mLabel("分享", Color(100, 100, 200, 1), 12)
-                    --.gravity(MBit.bor(Gravity.RIGHT, Gravity.TOP))
-    ,
-            mLabel("赞", Color(150, 60, 100, 1), 12)
-                    --.gravity(MBit.bor(Gravity.RIGHT, Gravity.BOTTOM))
-    )
-}
-
-```
-
-<br></br>
-
-`Gravity.RIGHT` 子view统一右对齐。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_right.jpg" width = "600" />
-
-<br></br>
-
-`Gravity.TOP` 子view统一顶部对齐。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_left.jpg" width = "600" />
-
-<br></br>
-
-`Gravity.BOTTOM` 子view统一底部对齐。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_bottom.jpg" width = "600" />
-
-<br></br>
-
-`Gravity.CENTER_HORIZONTAL` 子view统一水平居中对齐。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_centerhor.jpg" width = "600" />
-
-<br></br>
-
-`Gravity.CENTER_VERTICAL` 子view统一垂直居中对齐。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_centerver.jpg" width = "600" />
-
-<br></br>
-
-`Gravity.CENTER` 子view统一居中对齐。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_center.jpg" width = "600" />
-
-
-
-**⚠️注意：ZStack的childGravity与现有的View的gravity兼容。同一方向上，子View的gravity优先级高于容器的childGravity。**
-
-我们将demo中设置 `ZStack().childGravity(Gravity.CENTER)`，再将子view的gravity设置还原，ui显示如下图。
-
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/z_c_gravity.jpg" width = "600" />
-
-<br></br>
+VStack使用与HStack类似，其他用法说明请参考HStack。   
 
 ### Spacer
-占位布局，需配合`HStack`、`VStack`使用。通过设置`width`、`height`，来达到想要的效果。
+占位布局，需配合`HStack`、`VStack`使用。
 
 我们以下图布局为例，开始使用Spacer。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer1.jpg" width = "600" />
 
-#### 1. 不设置宽高，Spacer会占用所有剩余空间。
+#### 1. Spacer会占用所有剩余空间。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer2.jpg" width = "600" />
 
@@ -888,29 +810,7 @@ ui = {
 }
 ```
 <br></br>
-
-#### 2. 设置宽高，Spacer只占用设置的尺寸。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer3.jpg" width = "600" />
-
-```
-HStack()
-            .subs(
-
-            colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
-    ,
-            colorLabel("销量66", Color(50, 50, 50, 1), 12)
-    ,
-            Spacer().width(20).height(20)
-    ,
-            colorLabel("35分钟", Color(50, 150, 50, 1), 12)
-    ,
-            colorLabel("1.2km", Color(50, 50, 150, 1), 12)
-    )
-```
-<br></br>
-
-#### 3. 存在多个未设置宽高的Spacer，剩余空间由多个Spacer平分。
+#### 2. 存在多个Spacer时，剩余空间由多个Spacer平分。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer4.jpg" width = "600" />
 
@@ -934,76 +834,50 @@ HStack()
 
 <br></br>
 
-#### 4. 存在多个 设置宽高 和 未设置宽高 的Spacer混合使用时，设置宽高的Spacer占用设置的尺寸，剩余空间由多个未设置宽高的Spacer平分。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/spacer5.jpg" width = "600" />
-
-```
-HStack()
-            .subs(
-
-            colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
-    ,
-            Spacer().width(20).height(20)
-    ,
-            colorLabel("销量66", Color(50, 50, 50, 1), 12)
-    ,
-            Spacer()
-    ,
-            colorLabel("35分钟", Color(50, 150, 50, 1), 12)
-    ,
-            Spacer()
-    ,
-            colorLabel("1.2km", Color(50, 50, 150, 1), 12)
-    )
-```
-
-<br></br>
-
 <details>
 <summary>点击查看完整demo</summary>
 
 ```
 mLabel(str, bgColor) {
     Label(str)
-        .textColor(Color(255, 255, 255, 0.8))
-        .padding(3, 5, 3, 5)
-        .bgColor(bgColor)
-        .fontSize(10)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
 }
 
 colorLabel(str, color, size) {
     Label(str)
-        .textColor(color)
-        .fontSize(size)
+    .textColor(color)
+    .fontSize(size)
 }
 mLayout(str, imgBool) {
     HStack()
-        .width(MeasurementType.WRAP_CONTENT)
-        .padding(0, 5, 0, 5)
-        .bgColor(Color(220, 220, 220, 0.5))
-        .cornerRadius(5)
-        .height(28)
-        .crossAxisAlignment(CrossAxisAlignment.CENTER)
-        .left(3)
-        .right(3)
-        .top(3)
-        .bottom(3)
-        .subs(
+    --.width(MeasurementType.WRAP_CONTENT)
+    .padding(0, 5, 0, 5)
+    .bgColor(Color(220, 220, 220, 0.5))
+    .cornerRadius(5)
+    .height(28)
+    .crossAxis(CrossAxis.CENTER)
+    .left(3)
+    .right(3)
+    .top(3)
+    .bottom(3)
+    .subs(
         ImageView()
-            .width(18)
-            .height(18)
-            .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
-            .bind(function()
+        .width(18)
+        .height(18)
+        .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
+        .bind(function()
             if imgBool then
-                self.gone(false)
+                self.display(true)
             else
-                self.gone(true)
+                self.display(false)
             end
         end)
-    ,
+        ,
         Label(str)
-            .fontSize(12)
+        .fontSize(12)
     )
 
 }
@@ -1011,108 +885,115 @@ mLayout(str, imgBool) {
 --- UI
 ui = {
     --- layout views
-    VStack().width(MeasurementType.MATCH_PARENT)
-            .subs(
+    VStack().widthPercent(100)
+    .subs(
         colorLabel("热门搜索", Color(20, 20, 20, 1), 14)
-
-    ,
+        ,
         HStack().bgColor(Color(220, 230, 200, 0.2))
-                .wrap(WrapType.WRAP)
-                .subs(
+        .wrap(Wrap.WRAP)
+        .subs(
             mLayout("汉堡", true)
-        ,
+            ,
             mLayout("龙虾饭", true)
-        ,
+            ,
             mLayout("番茄米线", false)
-        ,
+            ,
             mLayout("健康蔬菜沙拉", true)
-        ,
+            ,
             mLayout("车厘子优选", true)
-        ,
+            ,
             mLayout("藤椒麻辣香锅", false)
         )
 
-    ,
-        ZStack()
-            .bgColor(Color(220, 230, 200, 1))
-            .childGravity(Gravity.CENTER)
-            .width(MeasurementType.MATCH_PARENT)
+        ,
+        HStack()
+        .bgColor(Color(220, 230, 200, 1))
+        .crossAxis(CrossAxis.CENTER)
+        .widthPercent(100)
+        .subs(
+            ImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
+            .width(50)
+            .height(50)
+            .contentMode(ContentMode.SCALE_ASPECT_FILL)
+            .cornerRadius(40)
+            ,
+            ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/hot2.png")
+            .width(15)
+            .height(15)
+            .positionType(PositionType.RELATIVE)
+            .positionLeft(-15)
+            .positionBottom(15)
+            ,
+            VStack()
+            .width(250)
+            .mainAxis(MainAxis.SPACE_EVENLY)
+            .crossAxis(CrossAxis.START)
+            .height(100)
             .subs(
-            VStack().mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
-                    .crossAxisAlignment(CrossAxisAlignment.START)
-                    .width(250)
-                    .height(100)
-                    .subs(
                 colorLabel("小龙虾饭 ", Color(20, 20, 20, 1), 14)
-            ,
+                ,
                 colorLabel("起送 ¥20", Color(120, 120, 120, 1), 12)
-            ,
+                ,
                 HStack()
-                    .subs(
+                .widthPercent(100)
+                .subs(
 
                     colorLabel("评分4.5", Color(250, 60, 100, 1), 12)
-                ,
+                    ,
                     colorLabel(" 销量66", Color(50, 50, 50, 1), 12)
-                ,
+                    ,
                     Spacer()
-                ,
+                    ,
                     colorLabel("35分钟", Color(50, 150, 50, 1), 12)
-                ,
+                    ,
                     colorLabel(" 1.2km", Color(50, 50, 150, 1), 12)
                 )
-            ,
+                ,
                 HStack()
-                    .mainAxisAlignment(MainAxisAlignment.SPACE_BETWEEN)
-                    .subs(
+                .widthPercent(100)
+                .mainAxis(MainAxis.SPACE_BETWEEN)
+                .subs(
                     mLabel("支持自取", Color(100, 120, 200, 0.8))
-                ,
+                    ,
                     mLabel("食无忧", Color(140, 120, 200, 0.8))
-                ,
+                    ,
                     mLabel("津贴2元", Color(180, 150, 100, 0.8))
-                ,
+                    ,
                     mLabel("会员专享", Color(180, 100, 100, 0.8))
-                ,
+                    ,
                     mLabel("首单立减", Color(150, 60, 100, 0.8))
                 )
             )
-        ,
-            OverImageView("https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658")
-                .width(50)
-                .height(50)
-                .gravity(Gravity.LEFT)
-                .contentMode(ContentMode.SCALE_ASPECT_FILL)
-                .cornerRadius(40)
-                .overlay(ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/hot2.png")
-                             .width(15)
-                             .height(15)
-                             .gravity(Gravity.RIGHT)
-            )
-        ,
-
+            ,
             mLabel("分享", Color(100, 100, 200, 1), 12)
-                .gravity(MBit.bor(Gravity.RIGHT, Gravity.TOP))
-        ,
+            .positionType(PositionType.ABSOLUTE)
+            .positionRight(0)
+            .positionTop(0)
+            ,
             mLabel("赞", Color(150, 60, 100, 1), 12)
-                .gravity(MBit.bor(Gravity.RIGHT, Gravity.BOTTOM))
+            .crossSelf(CrossAxis.END)
+            .positionType(PositionType.ABSOLUTE)
+            .positionRight(0)
         )
-    ,
-        HStack().subs(
+        ,
+        HStack()
+        .widthPercent(100)
+        .subs(
             mLabel("\"吃货强推\"", Color(200, 100, 0, 0.5))
-                .width(60)
-        ,
+            .width(60)
+            ,
             mLabel("\"人气飙升\"", Color(100, 100, 0, 0.5))
-                .width(60)
-                .weight(2)
-        ,
+            .width(60)
+            .basis(2)
+            ,
             mLabel("\"赞\"", Color(200, 100, 0, 0.5))
-                .weight(1)
-        ,
+            .basis(1)
+            ,
             mLabel("\"就很棒哇\"", Color(100, 100, 0, 0.5))
-                .width(MeasurementType.WRAP_CONTENT)
-                .weight(2)
-        ,
+            .basis(2)
+            ,
             mLabel("\"吃货强推啊啊啊啊\"", Color(200, 100, 0, 0.5))
-                .weight(3)
+            .basis(3)
         )
     )
 }
