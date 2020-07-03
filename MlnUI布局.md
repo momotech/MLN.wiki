@@ -198,13 +198,13 @@ end
 
 <br></br>
 
-`CrossAxis.BASELINE` 沿基线对齐。
-
+`CrossAxis.BASELINE` 沿基线对齐。为demo中子view设置不同的高度，ui显示如下：   
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_baseline.jpg" width = "600" />
 
 <br></br>
 
-`CrossAxis.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
+`CrossAxis.SPACE_BETWEEN` 交叉轴方向上空闲区域在子view之间，等间距分布space，头尾不占space。   
+我们为HStck设置多行，来观察效果：  
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_baseline.jpg" width = "600" />
 
