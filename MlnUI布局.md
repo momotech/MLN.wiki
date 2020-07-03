@@ -770,7 +770,7 @@ end
 
 <br></br>
 
-VStack使用与HStack类似，其他用法说明请参考HStack。   
+VStack使用与HStack类似，其他用法说明请参考[HStack](https://github.com/momotech/MLN/wiki/MlnUI%E5%B8%83%E5%B1%80#hstack)。   
 
 ### Spacer
 占位布局，需配合`HStack`、`VStack`使用。
