@@ -5,9 +5,7 @@ MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里�
 分为以下几种布局，下面将通过demo示例逐步讲解。
 1. [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#HStack)
 2. [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#VStack)
-5. [Overlay 遮盖层](https://github.com/momotech/MLN/wiki/MlnUI布局#overlay)
-3. [ZStack 层叠布局](https://github.com/momotech/MLN/wiki/MlnUI布局#层叠布局-ZStack)
-4. [Spacer 占位布局](https://github.com/momotech/MLN/wiki/MlnUI布局#Spacer)
+3. [Spacer 占位布局](https://github.com/momotech/MLN/wiki/MlnUI布局#Spacer)
 
 我们将用新布局来完成一个简单的入门demo。效果图如下：
 
@@ -17,43 +15,51 @@ MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里�
 
 `HStack`是横向线性布局，对于它而言，主轴即指水平方向，交叉轴指竖直方向。
    
-#### 1. 主轴上默认`MATCH_PARENT`撑满，交叉轴默认`WRAP_CONTENT`自适应。即宽度撑满，高度自适应。
+#### 1. 默认宽高自适应。可通过设置`widthPercent/heightPercent`实现宽高占父view的百分比。
+如设置`widthPercent(100)`来实现宽度占满。
  
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_start.jpg" width = "600" />
 
 ```
 mLabel(str, bgColor) {
     Label(str)
-            .textColor(Color(255, 255, 255, 0.8))
-            .padding(3, 5, 3, 5)
-            .bgColor(bgColor)
-            .fontSize(10)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
 }
 ---
 --- UI
-ui = {
+ui {
     --- layout views
-    HStack().bgColor(Color(220, 230, 200, 1))
-            .subs(
-            mLabel("0元配送", Color(100, 100, 200, 0.8))
-    ,
-            mLabel("支持自取", Color(100, 120, 200, 0.8))
-    ,
-            mLabel("食无忧", Color(140, 120, 200, 0.8))
-    ,
-            mLabel("津贴2元", Color(180, 150, 100, 0.8))
-    ,
-            mLabel("会员专享", Color(180, 100, 100, 0.8))
-    ,
-            mLabel("首单立减", Color(150, 60, 100, 0.8))
+    HStack()
+    .widthPercent(100)
+    .bgColor(Color(220, 230, 200, 1))
+    .subs(
+        mLabel("0元配送", Color(100, 100, 200, 0.8))
+        ,
+        mLabel("支持自取", Color(100, 120, 200, 0.8))
+        ,
+        mLabel("食无忧", Color(140, 120, 200, 0.8))
+        ,
+        mLabel("津贴2元", Color(180, 150, 100, 0.8))
+        ,
+        mLabel("会员专享", Color(180, 100, 100, 0.8))
+        ,
+        mLabel("首单立减", Color(150, 60, 100, 0.8))
     )
 }
+
+---
+--- preview
+local function preview()
+end
 ```
 <br></br>
 
-#### 2. 通过`mainAxisAlignment(int mainAxisAlignment)`设置子view在主轴方向的对齐方式。参数是MainAxisAlignment枚举类型。
+#### 2. 通过`mainAxis(int mainAxis)`设置子view在主轴方向的对齐方式。参数是MainAxis枚举类型。
 
-主轴默认是`MainAxisAlignment.START` 向起始方向对齐。
+主轴默认是`MainAxis.START` 向起始方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_start.jpg" width = "600" />
 
@@ -61,88 +67,152 @@ ui = {
 --demo1
 mLabel(str, bgColor) {
     Label(str)
-            .textColor(Color(255, 255, 255, 0.8))
-            .padding(3, 5, 3, 5)
-            .bgColor(bgColor)
-            .fontSize(10)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
 }
 ---
 --- UI
-ui = {
+ui {
     --- layout views
-    HStack().mainAxisAlignment(MainAxisAlignment.START)
-            .bgColor(Color(220, 230, 200, 1))
-            .subs(
-            mLabel("0元配送", Color(100, 100, 200, 0.8))
-    ,
-            mLabel("支持自取", Color(100, 120, 200, 0.8))
-    ,
-            mLabel("食无忧", Color(140, 120, 200, 0.8))
-    ,
-            mLabel("津贴2元", Color(180, 150, 100, 0.8))
-    ,
-            mLabel("会员专享", Color(180, 100, 100, 0.8))
-    ,
-            mLabel("首单立减", Color(150, 60, 100, 0.8))
+    HStack()
+    .mainAxis(MainAxis.START)
+    .widthPercent(100)
+    .bgColor(Color(220, 230, 200, 1))
+    .subs(
+        mLabel("0元配送", Color(100, 100, 200, 0.8))
+        ,
+        mLabel("支持自取", Color(100, 120, 200, 0.8))
+        ,
+        mLabel("食无忧", Color(140, 120, 200, 0.8))
+        ,
+        mLabel("津贴2元", Color(180, 150, 100, 0.8))
+        ,
+        mLabel("会员专享", Color(180, 100, 100, 0.8))
+        ,
+        mLabel("首单立减", Color(150, 60, 100, 0.8))
     )
 }
+
+---
+--- preview
+local function preview()
+end
 ```
 
-`MainAxisAlignment.CENTER` 向中心对齐。将demo1中MainAxisAlignment枚举值改为CENTER，ui显示如下
+`MainAxis.CENTER` 向中心对齐。将demo1中MainAxis枚举值改为CENTER，ui显示如下
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_center.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.END` 向结束方向对齐。将demo1中MainAxisAlignment枚举值改为END，ui显示如下
+`MainAxis.END` 向结束方向对齐。将demo1中MainAxis枚举值改为END，ui显示如下
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_end.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
+`MainAxis.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_between.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
+`MainAxis.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_around.jpg" width = "600" />
 
 <br></br>
 
-`MainAxisAlignment.SPACE_EVENLY` 空闲区域在子view之间，等间距分布space，头尾各占1space。
+`MainAxis.SPACE_EVENLY` 空闲区域在子view之间，等间距分布space，头尾各占1space。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_evenly.jpg" width = "600" />
 
 
 <br></br>
 
-#### 3. 通过`crossAxisAlignment(int crossAxisAlignment)`设置子view在交叉轴方向的对齐方式。当子View的高度小于HStack的高度时才有意义。参数是CrossAxisAlignment枚举类型。
+#### 3. 通过`crossAxis(int crossAxis)`设置子view在交叉轴方向的对齐方式。当子View的高度小于HStack的高度时才有意义。参数是CrossAxis枚举类型。
 
-上述demo1中，我们为HStack设置一个固定高度，来观察CrossAxisAlignment的枚举效果。
+我们为HStack设置一个固定高度，来观察CrossAxis的枚举效果。
 
-交叉轴默认是`CrossAxisAlignment.START` 向起始方向对齐。
+交叉轴默认是`CrossAxis.START` 向起始方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_start.jpg" width = "600" />
 
 ```
-HStack().height(50)
-            .crossAxisAlignment(CrossAxisAlignment.START)
+mLabel(str, bgColor) {
+    Label(str)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
+}
+---
+--- UI
+ui {
+    --- layout views 
+    HStack().height(50)
+    .crossAxis(CrossAxis.START)
+    .mainAxis(MainAxis.SPACE_EVENLY)
+    .widthPercent(100)
+    .bgColor(Color(220, 230, 200, 1))
+    .subs(
+        mLabel("0元配送", Color(100, 100, 200, 0.8))
+        ,
+        mLabel("支持自取", Color(100, 120, 200, 0.8))
+        ,
+        mLabel("食无忧", Color(140, 120, 200, 0.8))
+        ,
+        mLabel("津贴2元", Color(180, 150, 100, 0.8))
+        ,
+        mLabel("会员专享", Color(180, 100, 100, 0.8))
+        ,
+        mLabel("首单立减", Color(150, 60, 100, 0.8))
+    )
+}
+
+---
+--- preview
+local function preview()
+end
 ```
 
 <br></br>
 
-`CrossAxisAlignment.CENTER` 向中心对齐。
+`CrossAxis.CENTER` 向中心对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_center.jpg" width = "600" />
 
 <br></br>
 
-`CrossAxisAlignment.END` 向结束方向对齐。
+`CrossAxis.END` 向结束方向对齐。
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_end.jpg" width = "600" />
+
+<br></br>
+
+`CrossAxis.STRETCH` 交叉轴上拉伸。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_stretch.jpg" width = "600" />
+
+<br></br>
+
+`CrossAxis.BASELINE` 沿基线对齐。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_baseline.jpg" width = "600" />
+
+<br></br>
+
+`CrossAxis.SPACE_BETWEEN` 空闲区域在子view之间，等间距分布space，头尾不占space。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_baseline.jpg" width = "600" />
+
+<br></br>
+
+`CrossAxis.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_baseline.jpg" width = "600" />
 
 <br></br>
 
