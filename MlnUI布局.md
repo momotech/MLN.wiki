@@ -132,7 +132,7 @@ end
 
 <br></br>
 
-#### 3. 通过`crossAxis(int crossAxis)`设置子view在交叉轴方向的对齐方式。当子View的高度小于HStack的高度时才有意义。参数是CrossAxis枚举类型。
+#### 3. 未设置自动换行时，通过`crossAxis(int crossAxis)`设置子view在交叉轴方向的对齐方式。当子View的高度小于HStack的高度时才有意义。参数是CrossAxis枚举类型。
 
 我们为HStack设置一个固定高度，来观察CrossAxis的枚举效果。
 
@@ -192,7 +192,7 @@ end
 
 <br></br>
 
-`CrossAxis.STRETCH` 交叉轴上拉伸。
+`CrossAxis.STRETCH` 交叉轴上拉伸。注意：子view未设置高度时才会拉伸。  
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_stretch.jpg" width = "600" />
 
@@ -204,54 +204,214 @@ end
 <br></br>
 
 `CrossAxis.SPACE_BETWEEN` 交叉轴方向上空闲区域在子view之间，等间距分布space，头尾不占space。   
-我们为HStck设置多行，来观察效果：  
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_baseline.jpg" width = "600" />
-
 <br></br>
 
-`CrossAxis.SPACE_AROUND` 空闲区域在子view之间，等间距分布space，头尾各占1/2space。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_baseline.jpg" width = "600" />
+`CrossAxis.SPACE_AROUND` 交叉轴方向上空闲区域在子view之间，等间距分布space，头尾各占1/2space。
 
 <br></br>
+ 
+#### 4. 若设置自动换行，需通过`crossContent(int crossAxis)`设置子view在交叉轴方向的对齐方式。参数是CrossAxis枚举类型。下面介绍wrap时会详细说明。  
 
+#### 5. 通过wrap(int wrap)设置子view是否换行排列。参数是Wrap枚举类型。 
 
-**⚠️注意：MainAxisAlignment，CrossAxisAlignment会和现有子View的setGravity兼容，主轴上以HStack容器为主，交叉轴以子View的Gravity为主**。
+**默认`Wrap.NO_WRAP` 不换行。**
 
-下面我们为demo中子view设置gravity来观察效果。
-
-设置子view的gravity是`LEFT`或`RIGHT`，我们看到主轴生效的仍是`MainAxisAlignment.END`。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_left.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap11.jpg" width = "600" />
 
 ```
-HStack().height(50)
-            .crossAxisAlignment(CrossAxisAlignment.END)
-            .mainAxisAlignment(MainAxisAlignment.END)
-            .bgColor(Color(220, 230, 200, 1))
-            .subs(
-            mLabel("0元配送", Color(100, 100, 200, 0.8))
-                    .gravity(Gravity.LEFT)--Gravity.RIGHT
+--wrap_demo
+mLayout(str, imgBool) {
+    HStack()
+    .padding(0, 5, 0, 5)
+    .bgColor(Color(220, 220, 220, 0.5))
+    .cornerRadius(5)
+    .height(28)
+    .crossAxis(CrossAxis.CENTER)
+    .left(3)
+    .right(3)
+    .top(3)
+    .bottom(3)
+    .subs(
+        ImageView()
+        .width(18)
+        .height(18)
+        .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
+        .bind(function()
+            if imgBool then
+                self.display(true)
+            else
+                self.display(false)
+            end
+        end)
+        ,
+        Label(str)
+        .fontSize(12)
     )
+
+}
+---
+--- UI
+ui {
+    --- layout views
+    HStack()
+    .height(100)
+    .bgColor(Color(220, 230, 200, 0.2))
+    .wrap(Wrap.NO_WRAP)
+    .subs(
+        mLayout("汉堡", true)
+        ,
+        mLayout("龙虾饭", true)
+        ,
+        mLayout("番茄米线", false)
+        ,
+        mLayout("健康蔬菜沙拉", true)
+        ,
+        mLayout("车厘子优选", true)
+        ,
+        mLayout("藤椒麻辣香锅", false)
+    )
+
+}
+---
+--- preview
+function preview()
+end
+```
+<br />
+
+设置`wrap(Wrap.NO_WRAP)`后，我们分别设置`crossAxis(CrossAxis.CENTER)`、`crossContent(CrossAxis.CENTER)`：  
+
+```
+--未设置自动换行时，设置crossAxis有效
+HStack()
+    .wrap(Wrap.NO_WRAP)
+    .crossAxis(CrossAxis.CENTER)
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap12.jpg" width = "600" />
+
+<br />
+<br />
+
+<br />
+
+```
+--未设置自动换行时，设置crossContent无效
+HStack()
+    .wrap(Wrap.NO_WRAP)
+    .crossContent(CrossAxis.CENTER)
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap11.jpg" width = "600" />
+
+<br />
+
+**`Wrap.WRAP` 自动换行。**
+
+```
+--设置自动换行时，设置crossAxis无效
+HStack()
+    .wrap(Wrap.WRAP)
+    .crossAxis(CrossAxis.CENTER)
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap21.jpg" width = "600" />
+
+<br />
+<br />
+<br />
+
+```
+--设置自动换行时，设置crossContent有效
+HStack().wrap(Wrap.WRAP)
+    .crossContent(CrossAxis.CENTER)
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap22.jpg" width = "600" />
+
+
+<br />
+
+**`Wrap.WRAP_REVERSE` 反方向自动换行。**
+
+```
+--设置自动换行时，设置crossAxis无效
+HStack()
+    .wrap(Wrap.WRAP_REVERSE)
+    .crossAxis(CrossAxis.CENTER)
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap31.jpg" width = "600" />
+
+<br />
+
+<br />
+<br />
+
+```
+--设置自动换行时，设置crossContent有效
+HStack()
+    .wrap(Wrap.WRAP_REVERSE)
+    .crossContent(CrossAxis.CENTER)
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap32.jpg" width = "600" />
+<br />
+<br />
+
+**总结：未设置自动换行时通过`crossAxis`方法设置子view在交叉轴方向的对齐方式。若设置自动换行，使用`crossContent`方法。**    
+
+#### 6. HStack的子view通过`crossSelf(int crossAxis)`设置子view自身在交叉轴的对齐方式。   
+下面我们为demo中子view设置`crossSelf`来观察效果。    
+初始ui如下：   
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_start.jpg" width = "600" />     
+为子view设置`crossSelf`后如下：   
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/crossself.jpg" width = "600" />    
+
+```
+mLabel(str, bgColor) {
+    Label(str)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
+}
+---
+--- UI
+ui {
+    --- layout views
+    HStack().height(50)
+    .widthPercent(100)
+    .bgColor(Color(220, 230, 200, 1))
+    .subs(
+        mLabel("0元配送", Color(100, 100, 200, 0.8))
+        ,
+        mLabel("支持自取", Color(100, 120, 200, 0.8))
+        .crossSelf(CrossAxis.CENTER)
+        ,
+        mLabel("食无忧", Color(140, 120, 200, 0.8))
+        .crossSelf(CrossAxis.END)
+        ,
+        mLabel("津贴2元", Color(180, 150, 100, 0.8))
+        .crossSelf(CrossAxis.STRETCH)
+        ,
+        mLabel("会员专享", Color(180, 100, 100, 0.8))
+        ,
+        mLabel("首单立减", Color(150, 60, 100, 0.8))
+    )
+}
+---
+--- preview
+local function preview()
+end
 ```
 
 <br></br>
 
-设置子view的gravity是`TOP`或`CENTER`，我们看到交叉轴生效的是子view的gravity。
+**⚠️注意：设置MainAxisAlignment后，主轴上对齐方式每行单独生效。设置CrossAxisAlignment，以所有行为一个整体生效，每行的子View不受其控制。**
 
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_top.jpg" width = "600" />
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hg_center.jpg" width = "600" />
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap3.jpg" width = "600" />
 
 ```
-HStack().height(50)
-            .crossAxisAlignment(CrossAxisAlignment.END)
-            .mainAxisAlignment(MainAxisAlignment.END)
-            .bgColor(Color(220, 230, 200, 1))
-            .subs(
-            mLabel("0元配送", Color(100, 100, 200, 0.8))
-                    .gravity(Gravity.TOP)--Gravity.CENTER
-    )
+HStack().bgColor(Color(220, 230, 200, 0.2))
+            .height(100)
+            .mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
+            .crossAxisAlignment(CrossAxisAlignment.CENTER)
+            .wrap(WrapType.WRAP)
 ```
 
 #### 4. 通过weight(int weight)设置子view在主轴方向的权重占比。
@@ -301,92 +461,6 @@ ui {
 3. spacer默认weight=1，和其他weight生效的子view平分剩余空间。  
 4. 如果想要优先显示某个view，为其设置wrap_content或者固定宽高。低优先的view，使用weight来分配剩余的空间。
 ```
-#### 5. 通过wrap(int wrapType)设置子view是否换行排列。参数是WrapType枚举类型。
-
-默认`WrapType.NOT_WRAP` 不换行。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/nowrap2.jpg" width = "600" />
-
-```
---wrap_demo
-mLayout(str, imgBool) {
-    HStack()
-            .width(MeasurementType.WRAP_CONTENT)
-            .padding(0, 5, 0, 5)
-            .bgColor(Color(220, 220, 220, 0.5))
-            .cornerRadius(5)
-            .height(28)
-            .crossAxisAlignment(CrossAxisAlignment.CENTER)
-            .left(3)
-            .right(3)
-            .top(3)
-            .bottom(3)
-            .subs(
-            ImageView()
-                    .width(18)
-                    .height(18)
-                    .image("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
-                    .bind(function()
-                if imgBool then
-                    self.gone(false)
-                else
-                    self.gone(true)
-                end
-            end)
-    ,
-            Label(str)
-                    .fontSize(12)
-    )
-
-}
-
----
---- UI
-ui = {
-    --- layout views
-    HStack()
-            .wrap(WrapType.WRAP)
-            .subs(
-            mLayout("汉堡", true)
-    ,
-            mLayout("龙虾饭", true)
-    ,
-            mLayout("番茄米线", false)
-    ,
-            mLayout("健康蔬菜沙拉", true)
-    ,
-            mLayout("车厘子优选", true)
-    ,
-            mLayout("藤椒麻辣香锅", false)
-    )
-
-}
-```
-<br />
-
-`WrapType.WRAP` 自动换行。
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap2.jpg" width = "600" />
-
-```
---wrap_demo中wrap方法参数改为WrapType.WRAP枚举
-HStack().wrap(WrapType.WRAP)
-```
-
-<br />
-
-**⚠️注意：设置MainAxisAlignment后，主轴上对齐方式每行单独生效。设置CrossAxisAlignment，以所有行为一个整体生效，每行的子View不受其控制。**
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap3.jpg" width = "600" />
-
-```
-HStack().bgColor(Color(220, 230, 200, 0.2))
-            .height(100)
-            .mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
-            .crossAxisAlignment(CrossAxisAlignment.CENTER)
-            .wrap(WrapType.WRAP)
-```
-#### 6. ellipsize 布局显示暂时有问题，等开发修改后再编写。
 
 
 
