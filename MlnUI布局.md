@@ -203,16 +203,29 @@ end
 
 <br></br>
 
-`CrossAxis.SPACE_BETWEEN` 交叉轴方向上空闲区域在子view之间，等间距分布space，头尾不占space。   
+`CrossAxis.SPACE_BETWEEN` 交叉轴方向上空闲区域在子view之间，等间距分布space，头尾不占space。    
+设置HStack多行，观察枚举效果（具体实现会在Wrap中介绍到）。  
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_between.jpg" width = "600" />
+```
+HStack()
+    .wrap(Wrap.WRAP)
+    .crossContent(CrossAxis.SPACE_BETWEEN)
+```       
 <br></br>
 
 `CrossAxis.SPACE_AROUND` 交叉轴方向上空闲区域在子view之间，等间距分布space，头尾各占1/2space。
-
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hc_around.jpg" width = "600" />
+```
+HStack()
+    .wrap(Wrap.WRAP)
+    .crossContent(CrossAxis.SPACE_AROUND)
+```
 <br></br>
  
 #### 4. 若设置自动换行，需通过`crossContent(int crossAxis)`设置子view在交叉轴方向的对齐方式。参数是CrossAxis枚举类型。下面介绍wrap时会详细说明。  
 
 #### 5. 通过wrap(int wrap)设置子view是否换行排列。参数是Wrap枚举类型。 
+
 
 **默认`Wrap.NO_WRAP` 不换行。**
 
@@ -302,6 +315,8 @@ HStack()
 ```
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap11.jpg" width = "600" />
 
+<br /> 
+<br />
 <br />
 
 **`Wrap.WRAP` 自动换行。**
@@ -325,7 +340,8 @@ HStack().wrap(Wrap.WRAP)
 ```
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap22.jpg" width = "600" />
 
-
+<br />
+<br />
 <br />
 
 **`Wrap.WRAP_REVERSE` 反方向自动换行。**
@@ -356,9 +372,10 @@ HStack()
 **总结：未设置自动换行时通过`crossAxis`方法设置子view在交叉轴方向的对齐方式。若设置自动换行，使用`crossContent`方法。**    
 
 #### 6. HStack的子view通过`crossSelf(int crossAxis)`设置子view自身在交叉轴的对齐方式。   
-下面我们为demo中子view设置`crossSelf`来观察效果。    
+下面我们为demo中子view设置`crossSelf`来观察效果。   
+  
 初始ui如下：   
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/h_start.jpg" width = "600" />     
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/crosself2.jpg" width = "600" />     
 为子view设置`crossSelf`后如下：   
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/crossself.jpg" width = "600" />    
 
@@ -402,57 +419,140 @@ end
 
 <br></br>
 
-**⚠️注意：设置MainAxisAlignment后，主轴上对齐方式每行单独生效。设置CrossAxisAlignment，以所有行为一个整体生效，每行的子View不受其控制。**
-
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap3.jpg" width = "600" />
-
+#### 7. basis、grow、shrink
+**basis：设置子view自身在主轴方向的权重占比。**
 ```
-HStack().bgColor(Color(220, 230, 200, 0.2))
-            .height(100)
-            .mainAxisAlignment(MainAxisAlignment.SPACE_EVENLY)
-            .crossAxisAlignment(CrossAxisAlignment.CENTER)
-            .wrap(WrapType.WRAP)
-```
-
-#### 4. 通过weight(int weight)设置子view在主轴方向的权重占比。
-```
-HStack的子view若在主轴方向上未设置固定宽度时，weight才生效。（即：同时设置固定宽度和权重，固定宽度生效）  
-Spacer默认weight为1，和其他weight生效的子view平分剩余空间。  
+HStack的子view 同时设置固定宽度和basis时，basis生效）  
+Spacer默认basis为1，和其他设置basis的子view按比例平分剩余空间。  
 ```
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/weight2.jpg" width="600" />
 
 ```
 mLabel(str, bgColor) {
     Label(str)
-        .textColor(Color(255, 255, 255, 0.8))
-        .padding(3, 5, 3, 5)
-        .bgColor(bgColor)
-        .fontSize(10)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
 }
-
 ---
 --- UI
 ui {
     --- layout views
-    HStack().subs(
+    HStack()
+    .widthPercent(100)
+    .subs(
         mLabel("\"吃货强推\"", Color(200, 100, 0, 0.5))
-            .width(60)
-    ,
+        .width(60)
+        ,
         mLabel("\"人气飙升\"", Color(100, 100, 0, 0.5))
-            .width(60)
-            .weight(2)
-    ,
+        .width(60)
+        .basis(2)
+        ,
         Spacer()
-    ,
+        ,
         mLabel("\"就很棒哇\"", Color(100, 100, 0, 0.5))
-            .width(MeasurementType.WRAP_CONTENT)
-            .weight(2)
-    ,
+        .basis(2)
+        ,
         mLabel("\"吃货强推啊啊啊啊\"", Color(200, 100, 0, 0.5))
-            .weight(3)
+        .basis(3)
     )
 
+}.safeArea(SafeArea.TOP) 
+
+---
+--- preview
+local function preview()
+end
+```
+
+<br></br>
+
+
+**grow：填充拉伸。所有设置grow的子View，先走自身尺寸，剩余多出来的空间，再由grow比例分配加到每个子View上。**
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/grow.jpg" width="600" />
+
+
+**shrink：压缩。当空间不足以放下所有子View时，按照shrink比例对每个子View进行压缩。**
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/shrink.jpg" width="600" />
+```
+mLabel(str, bgColor) {
+    Label(str)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
 }
+---
+--- UI
+ui {
+    --- layout views
+    HStack()
+    .widthPercent(100)
+    .subs(
+        mLabel("\"吃货强推\"", Color(200, 100, 0, 0.5))
+        .width(150).shrink(1)
+        ,
+        mLabel("\"人气飙升\"", Color(100, 100, 0, 0.5))
+        .width(150).shrink(2)
+        ,
+        mLabel("\"就很棒哇\"", Color(100, 100, 100, 0.5))
+        .width(150).shrink(3)
+        ,
+        mLabel("\"吃货强推啊啊啊啊\"", Color(200, 100, 0, 0.5))
+        .width(150).shrink(4)
+    )
+
+}.safeArea(SafeArea.TOP)
+
+---
+--- preview
+local function preview()
+end
+```
+
+#### 8. display、hidden
+**通过`display(boolean display)`设置View是否可见。设置false后View不占空间。**    
+**通过`hidden(boolean hidden)`设置View是否可见。设置true后View不可见，但仍占空间。**   
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/display.jpg" width="600" />
+```
+mLabel(str, bgColor) {
+    Label(str)
+    .textColor(Color(255, 255, 255, 0.8))
+    .padding(3, 5, 3, 5)
+    .bgColor(bgColor)
+    .fontSize(10)
+}
+---
+--- UI
+ui {
+    --- layout views
+    HStack().height(50)
+    .widthPercent(100)
+    .bgColor(Color(220, 230, 200, 1))
+    .subs(
+        mLabel("0元配送1", Color(100, 100, 200, 0.8))
+        .display(true)
+        ,
+        mLabel("支持自取2", Color(100, 120, 200, 0.8))
+        .display(false)
+        ,
+        mLabel("食无忧3", Color(140, 120, 200, 0.8))
+        ,
+        mLabel("津贴2元4", Color(180, 150, 100, 0.8))
+        .hidden(true)
+        ,
+        mLabel("会员专享5", Color(180, 100, 100, 0.8))
+        .hidden(false)
+        ,
+        mLabel("首单立减6", Color(150, 60, 100, 0.8))
+    )
+}.safeArea(SafeArea.TOP)
+
+---
+--- preview
+local function preview()
+end
 ```
 ```
 注意：
@@ -460,6 +560,19 @@ ui {
 2. stack的子view 若在主轴方向设置了固定的尺寸，即使设置了weight，也按固定尺寸处理。
 3. spacer默认weight=1，和其他weight生效的子view平分剩余空间。  
 4. 如果想要优先显示某个view，为其设置wrap_content或者固定宽高。低优先的view，使用weight来分配剩余的空间。
+```
+
+**⚠️注意：设置MainAxis后，主轴上对齐方式每行单独生效。设置CrossAxis，以所有行为一个整体生效，每行的子View不受其控制。**
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/wrap3.jpg" width = "600" />
+
+```
+HStack()
+    .height(100)
+    .bgColor(Color(220, 230, 200, 0.2))
+    .wrap(Wrap.WRAP)
+    .mainAxis(MainAxis.SPACE_EVENLY) 
+    .crossContent(CrossAxis.CENTER)
 ```
 
 
