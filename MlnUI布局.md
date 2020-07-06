@@ -1,5 +1,5 @@
 ### MlnUI新布局
-
+ 
 MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里的优秀特性。让开发人员可以用更简洁扁平的方式布局UI。
 
 分为以下几种布局，下面将通过demo示例逐步讲解。
@@ -575,8 +575,8 @@ end
 #### 9. position定位
 **`positionType(int positionType)`，参数为PositionType枚举。**   
 
-`PositionType.RELATIVE`：相对定位。相对父View的偏移。   
-`PositionType.ABSOLUTE`：绝对定位。相对自身原位置进行偏移。   
+`PositionType.ABSOLUTE`：绝对定位。相对父View的偏移，偏移后其他同级控件会受影响。   
+`PositionType.RELATIVE`：相对定位。相对自身位置的基础上进行偏移，偏移后其他同级控件位置不变。   
 
 **通过`position(top, right,bottom,left)/positionLeft(left)`等设置偏移量。**    
 
