@@ -582,7 +582,7 @@ end
 
 初始ui如下：   
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/crosself2.jpg" width = "600" />    
-如下代码中设置`PositionType.ABSOLUTE`相关后：   
+如下代码中设置`PositionType.ABSOLUTE`相关后，可以看到设置position的控件不再占位，其之后的同级控件位置会前移：   
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/position1.jpg" width = "600" />    
 ```
 --为Label设置position如下
@@ -595,7 +595,7 @@ mLabel("津贴2元", Color(180, 150, 100, 0.8))
 <br></br>
 
 
-如下代码中设置`PositionType.RELATIVE`相关后：   
+如下代码中设置`PositionType.RELATIVE`相关后，可以看到设置position的控件原位置仍保留，其同级控件位置不变：   
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/position2.jpg" width = "600" />    
 ```
 mLabel("津贴2元", Color(180, 150, 100, 0.8))
