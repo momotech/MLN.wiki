@@ -16,7 +16,10 @@ local style1 = {
 }
 
 --style使用
-Label("我是style1").style(style1)
+ui {
+    --- layout views
+    Label("我是style1").style(style1)
+}
 ```
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/style11.jpg" width="400"/>
 <br><br/>
@@ -30,7 +33,9 @@ local style2 = {
 }
 
 --style使用
-Label("我是style2").style(style2)
+ui {
+    Label("我是style2").style(style2)
+}
 ```
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/style2.jpg" width="400"/>
 <br><br/>
@@ -76,7 +81,7 @@ StyleSelector {
     vstack1.Label(labelStyle)
 }
 
-ui = {
+ui {
     --- layout views
     VStack().ID(vstack1)
             .subs(HStack().ID(hstack2)
@@ -129,7 +134,7 @@ local style1 = {
 
 ---
 --- UI
-ui = {
+ui {
     --- layout views
     HStack().subs(
             -- 直接设置字体颜色为黄色
@@ -148,6 +153,9 @@ ui = {
 
 例如：
 ```lua
+RED = Color(255, 0, 0, 0.6)
+YELLOW = Color(255, 255, 0, 1)
+PURPLE = Color(100, 100, 200, 1)
 local style1 = {
     textColor(RED),
     bgColor(PURPLE),
@@ -160,7 +168,7 @@ local style2 = {
     textColor(BLACK),
     width(100)
 }
-ui = {
+ui {
     --- layout views
     --设置style(style2)
     Label("叠加原则").style(style2)
@@ -205,7 +213,7 @@ StyleSelector {
 }
 ---
 --- UI
-ui = {
+ui {
     --- layout views
     VStack().ID(vstack1)
             .subs(
