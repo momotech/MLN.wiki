@@ -77,8 +77,12 @@
 
 - (void)viewDidAppear:(BOOL)animated {
     [super viewDidAppear:animated];
+
     // 1. 创建一个MLNUIViewController示例
-    MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"HelloWorld.lua"];
+    NSString *bundlePath = [[NSBundle mainBundle] pathForResource:@"HelloWorldMUI" ofType:@"bundle"];
+    NSBundle *mainBundle = [NSBundle bundleWithPath:bundlePath];
+
+    MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"HelloWorld.lua" bundle:mainBundle];
 
     // 2. 创建数据流，并做绑定
     self.model = [[UserData alloc] init];
