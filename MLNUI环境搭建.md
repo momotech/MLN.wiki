@@ -61,7 +61,7 @@
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1）在Podfile中添加 `pod 'ArgoUI','0.1.6'`  
+    1）在Podfile中添加 `pod 'ArgoUI','0.1.7'`  
     2）将打包生成的`lua`文件和`OC`类(ViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 3. #### 加载和通信  
     在ViewController.m中添加如下代码： 
@@ -89,8 +89,8 @@
     self.model.title = @"Hello World";
     [viewController bindData:self.model forKey:@"userData"];
 
-    // 3 通过present展示
-    [self presentViewController:viewController animated:YES completion:nil];
+    // 作为Child Controller添加到指定的Controller上.
+    [viewController mlnui_addToSuperViewController:self frame:self.view.bounds];
 
     // 4. 设置定时器，
     dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
