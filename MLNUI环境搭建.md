@@ -89,7 +89,7 @@
     self.model.title = @"Hello World";
     [viewController bindData:self.model forKey:@"userData"];
 
-    // 作为Child Controller添加到指定的Controller上.
+    // 3.添加到指定的控制器上.
     [viewController mlnui_addToSuperViewController:self frame:self.view.bounds];
 
     // 4. 设置定时器，
