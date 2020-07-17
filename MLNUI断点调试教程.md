@@ -3,7 +3,7 @@
 ## 一、 启用断点调试步骤：(pod版本、插件包稍后更新)
 
 #### 1. 客户端代码更新 (若已更新，忽略该步骤)
-- iOS：将工程中的调试库更新到0.2.3版本(`pod 'MLNDevTool', '0.2.3'`)，或者[点击这里](https://github.com/momotech/MLN)直接下载demo工程来使用断点功能   
+- iOS：将工程中的调试库更新到0.2.4版本(`pod 'MLNDevTool', '0.2.4'`)，或者[点击这里](https://github.com/momotech/MLN)直接下载demo工程来使用断点功能   
 在执行`pod install`时，若报如下错误信息，则先执行`pod repo update`再执行`pod install`即可。  
 ![image.png](https://s.momocdn.com/w/u/others/custom/momo/luanative/debug/error.png)  
 - Android：根据[Android sdk接入](https://github.com/momotech/MLN/wiki/sdk%E6%8E%A5%E5%85%A5)新建Android工程，或是或者[点击这里](https://github.com/momotech/MLN)直接下载demo工程来使用断点功能。
