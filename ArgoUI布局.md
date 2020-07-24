@@ -1,6 +1,6 @@
-### MlnUI新布局
+### ArgoUI新布局
  
-MlnUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里的优秀特性。让开发人员可以用更简洁扁平的方式布局UI。
+ArgoUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里的优秀特性。让开发人员可以用更简洁扁平的方式布局UI。
 
 分为以下几种布局，下面将通过demo示例逐步讲解。
 1. [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#HStack)
