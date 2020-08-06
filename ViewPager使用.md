@@ -1,4 +1,51 @@
+### ViewPager
+**1. 构造方法**
 ```lua
+--1.无参构造
+ViewPager()
+```
+```lua
+--2.一个参数构造，传入数据源，将数据源绑定到List
+ViewPager(homeData.list)
+```
+
+**2. 绑定`cell`**
+
+```lua
+--item的固有属性：
+--item.row：返回当前page页
+
+bindCell(function(item)
+        if item.row % 2 == 0 then
+            return txtCell(item)
+        else
+            return imgCell(item)
+        end
+    end)
+```
+
+**3. 绑定数据源**
+* 绑定数据源
+```lua
+--1.bindData方法绑定
+ViewPager().bindData(homeData.list)
+```
+```lua
+--2.构造方法传入数据源
+ViewPager(homeData.list)
+```
+> 附：完整demo如下：
+
+```lua
+--
+--  Lua - UI
+--  project[ MLNUIDemoTest ]  
+--  package[ feature_viewpager ]
+--  vp_wiki_demo.llua
+--  Created by momo on 2020/08/06 12:01.
+--  Copyright © 2020. All rights reserved.
+--
+
 model(homeData)
 
 txtCell(item) {
@@ -21,8 +68,8 @@ imgCell(item) {
 ui {
     --- layout views
     ViewPager()
-    .bgColor(Color(100, 100, 200, 1))
     .bindData(homeData.list)
+    .bgColor(Color(100, 100, 200, 1))
     .spacing(5)
     .height(180)
     .setScrollEnable(true)
