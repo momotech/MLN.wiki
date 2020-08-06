@@ -49,7 +49,7 @@
     * [CollectionView(待补充)](https://github.com/momotech/MLN/wiki/列表#CollectionView)
 * [ViewPager](https://github.com/momotech/MLN/wiki/ViewPager使用)
 * [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment使用)
-* [动画(待补充)]()
+* [动画](https://github.com/momotech/MLN/wiki/动画)
 * [安全区域(待补充)](https://github.com/momotech/MLN/wiki/安全区域)
 * [Stream(待补充)]()
 * [手势(待补充)]()
