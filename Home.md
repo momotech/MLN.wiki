@@ -47,6 +47,8 @@
 * [列表](https://github.com/momotech/MLN/wiki/列表)
     * [List](https://github.com/momotech/MLN/wiki/列表#List)
     * [CollectionView(待补充)](https://github.com/momotech/MLN/wiki/列表#CollectionView)
+* [ViewPager](https://github.com/momotech/MLN/wiki/ViewPager)
+* [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment)
 * [动画(待补充)]()
 * [安全区域(待补充)](https://github.com/momotech/MLN/wiki/安全区域)
 * [Stream(待补充)]()
