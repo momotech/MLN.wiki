@@ -160,16 +160,18 @@ MLSEngine.init(application, BuildConfig.DEBUG)
         super.onCreate(savedInstanceState);
         FrameLayout frameLayout = new FrameLayout(this);
         setContentView(frameLayout);
-        instance = new MLSInstance(this, true, true);
+
+        instance = new MMUIInstance(this, true, true);
         instance.setContainer(frameLayout);
-        InitData initData = new InitData("file://android_asset/layout_HelloWorld.lua"); //MLSBundleUtils.parseFromBundle(bundle);MLSBundleUtils.createBundle(url)
+
+        InitData initData = new InitData("file://android_asset/layout_HelloWorld.lua");
         instance.setData(initData);
         if (!instance.isValid()) {
             //非法url
         }
 
         //Databinding 实例
-        MLNBinding binding = new MLNBinding(instance);
+        MMUIBinding binding = new MMUIBinding(instance);
 
         //绑定数据
         final UserDataViewModel viewModel = new UserDataViewModel();
