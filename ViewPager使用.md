@@ -13,7 +13,7 @@ ViewPager(homeData.list)
 
 ```lua
 --item的固有属性：
---item.row：返回当前page页
+--item.row：返回当前page页数
 
 bindCell(function(item)
         if item.row % 2 == 0 then
