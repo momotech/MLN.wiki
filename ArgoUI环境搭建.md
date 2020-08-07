@@ -110,11 +110,13 @@
 在 `app/build.gradle` 添加mln核心库依赖：  
 ```java   
 dependencies {
- 	implementation "com.immomo.mlncore:core:mm_1.5.0_4"
-        implementation "com.immomo.mls:mln:mm_1.5.1_5_4"
-        debugImplementation "com.immomo.luanative:hotreload:mm_1.0.0_5"
-        releaseImplementation"com.immomo.luanative:hotreload_empty:mm_1.0.0_5"
-        annotationProcessor "com.immomo.mls:processor:mm_1.0.0_4"
+ 	implementation "com.immomo.mlncore:core: mmui_1.0.0_b3"
+        implementation "com.immomo.mls:mln: mmui_1.0.0_b3"
+        implementation "com.immomo.mmui:mmui: mmui_1.0.0_b1"
+        implementation "com.immomo.yoga:yoga: mmui_1.0.0_beta02"
+        debugImplementation "com.immomo.luanative:hotreload:mmui_1.0.0_b1"
+        releaseImplementation "com.immomo.luanative:hotreload_empty:mmui_1.0.0_b1"
+        annotationProcessor "com.immomo.mls:processor:mm_1.0.1"
 }   
 ```  
 
