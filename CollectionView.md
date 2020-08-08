@@ -13,19 +13,28 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
  构造方法
 
 # API
-#### [adapter](https://github.com/momotech/MLN/wiki/CollectionView-self-adapter-CollectionViewAdapter)([CollectionViewAdapter](https://github.com/momotech/MLN/wiki/CollectionViewAdapter) adapter)
- 设置adapter
+#### [ID](https://github.com/momotech/MLN/wiki/CollectionView-self-ID-string)(string id)
+ 设置视图id
 
-#### [adapter](https://github.com/momotech/MLN/wiki/CollectionView-CollectionViewAdapter-adapter)()
- 获取当前CollectionView绑定的adapter
+#### [bind](https://github.com/momotech/MLN/wiki/CollectionView-self-bind-function)(function func)
+ bind
 
-#### [layout](https://github.com/momotech/MLN/wiki/CollectionView-self-layout-CollectionViewLayout)([CollectionViewLayout](https://github.com/momotech/MLN/wiki/CollectionViewLayout) layout)
+#### [bindData](https://github.com/momotech/MLN/wiki/CollectionView-self-bindData-table)([table](https://github.com/momotech/MLN/wiki/table) sourceData)
+ 绑定数据
+
+#### [cell](https://github.com/momotech/MLN/wiki/CollectionView-self-cell-string-View)(string cellID, [View](https://github.com/momotech/MLN/wiki/View) cell)
+ 绑定cell
+
+#### [cell](https://github.com/momotech/MLN/wiki/CollectionView-self-cell-string-View-function)(string cellID, [View](https://github.com/momotech/MLN/wiki/View) cell, function callback)
+ 绑定cell
+
+#### [layout](https://github.com/momotech/MLN/wiki/CollectionView-self-layout-CollectionLayout)([CollectionLayout](https://github.com/momotech/MLN/wiki/CollectionLayout) layout)
  设置layout
 
-#### [layout](https://github.com/momotech/MLN/wiki/CollectionView-CollectionViewLayout-layout)()
+#### [layout](https://github.com/momotech/MLN/wiki/CollectionView-CollectionLayout-layout)()
  获取和CollectionView绑定的layout
 
-⚠️  建议使用CollectionViewLayout
+⚠️  建议使用CollectionLayout
 
 #### [openReuseCell](https://github.com/momotech/MLN/wiki/CollectionView-self-openReuseCell-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) openReuseCell)
  设置是否打开多虚拟机cell重用
@@ -66,18 +75,6 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
  获取内容偏移量坐标
 
 ⚠️  contentOffset，即内容偏移量，我们把tableView内容的左上角坐标看做原点origin(0, 0),内容偏移量即为当前实现内容的左上角坐标pt与origin之间的差值contentOffset(pt.x - origin.x, pt.y - origin.y)
-
-#### [setScrollBeginCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setScrollBeginCallback-function)(function scrollBeginCallback)
- 设置开始滚动的回调
-
-#### [setScrollingCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setScrollingCallback-function)(function scrollingCallback)
- 设置滚动中的回调
-
-#### [setEndDraggingCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setEndDraggingCallback-function)(function endDraggingCallback)
- 设置停止拖拽的回调
-
-#### [setStartDeceleratingCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setStartDeceleratingCallback-function)(function startDeceleratingCallback)
- 设置开始减速滚动回调
 
 #### [reloadData](https://github.com/momotech/MLN/wiki/CollectionView-self-reloadData)()
  刷新当前控件的所有数据
@@ -163,7 +160,7 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 #### [stopRefreshing](https://github.com/momotech/MLN/wiki/CollectionView-self-stopRefreshing)()
  停止下拉刷新动画
 
-#### [setRefreshingCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setRefreshingCallback-function)(function refreshingCallback)
+#### [refresh](https://github.com/momotech/MLN/wiki/CollectionView-self-refresh-function)(function refreshingCallback)
  设置下拉刷新触发后的回调
 
 #### [loadEnable](https://github.com/momotech/MLN/wiki/CollectionView-self-loadEnable-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) loadEnable)
@@ -189,7 +186,7 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 #### [loadError](https://github.com/momotech/MLN/wiki/CollectionView-self-loadError)()
  显示加载错误，android有效，iOS空实现
 
-#### [setLoadingCallback](https://github.com/momotech/MLN/wiki/CollectionView-self-setLoadingCallback-function)(function loadingCallback)
+#### [load](https://github.com/momotech/MLN/wiki/CollectionView-self-load-function)(function loadingCallback)
  设置上拉加载触发后的回调
 
 #### [cellWithSectionRow](https://github.com/momotech/MLN/wiki/CollectionView-table-cellWithSectionRow-number-number)(number section, number row)
@@ -235,4 +232,34 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
  获取是否开启垂直弹性效果
 
 ⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
+
+#### [cellSelected](https://github.com/momotech/MLN/wiki/CollectionView-self-cellSelected-function)(function callback)
+ 点击某行
+
+#### [cellLongPress](https://github.com/momotech/MLN/wiki/CollectionView-self-cellLongPress-function)(function callback)
+ 长按某行
+
+#### [cellWillAppear](https://github.com/momotech/MLN/wiki/CollectionView-self-cellWillAppear-function)(function callback)
+ cell将要展示的回调
+
+#### [cellDidDisappear](https://github.com/momotech/MLN/wiki/CollectionView-self-cellDidDisappear-function)(function callback)
+ cell已经消失后的回调
+
+#### [scrollBegin](https://github.com/momotech/MLN/wiki/CollectionView-self-scrollBegin-function)(function callback)
+ 设置开始滚动回调
+
+#### [scrolling](https://github.com/momotech/MLN/wiki/CollectionView-self-scrolling-function)(function callback)
+ 设置滚动中回调
+
+#### [endDragging](https://github.com/momotech/MLN/wiki/CollectionView-self-endDragging-function)(function callback)
+ 设置拖拽结束回调，即拖动结束手指离开屏幕的瞬间
+
+#### [startDecelerating](https://github.com/momotech/MLN/wiki/CollectionView-self-startDecelerating-function)(function callback)
+ 设置滚动开始减速的回调
+
+#### [scrollEnd](https://github.com/momotech/MLN/wiki/CollectionView-self-scrollEnd-function)(function callback)
+ 设置滚动结束回调
+
+#### [cellReuseId](https://github.com/momotech/MLN/wiki/CollectionView-self-cellReuseId-function)(function callback)
+ 设置回调复用ID
 

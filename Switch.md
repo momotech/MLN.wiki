@@ -13,6 +13,12 @@
  创建开关视图
 
 # API
+#### [ID](https://github.com/momotech/MLN/wiki/Switch-self-ID-string)(string id)
+ 设置视图id
+
+#### [bind](https://github.com/momotech/MLN/wiki/Switch-self-bind-function)(function func)
+ bind
+
 #### [on](https://github.com/momotech/MLN/wiki/Switch-self-on-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isOn)
  设置开关状态
 

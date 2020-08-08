@@ -12,7 +12,16 @@
  [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView-EditTextView-EditTextView)()
  构造方法
 
+ [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView-EditTextView-EditTextView-string)(string text)
+ 构造方法
+
 # API
+#### [ID](https://github.com/momotech/MLN/wiki/EditTextView-self-ID-string)(string id)
+ 设置视图id
+
+#### [bind](https://github.com/momotech/MLN/wiki/EditTextView-self-bind-function)(function func)
+ bind
+
 #### [placeholder](https://github.com/momotech/MLN/wiki/EditTextView-self-placeholder-string)(string placeholder)
  设置占位文字
 

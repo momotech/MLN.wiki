@@ -17,6 +17,12 @@
  2个参数构造方法
 
 # API
+#### [ID](https://github.com/momotech/MLN/wiki/ScrollView-self-ID-string)(string id)
+ 设置视图id
+
+#### [bind](https://github.com/momotech/MLN/wiki/ScrollView-self-bind-function)(function func)
+ bind
+
 #### ~~contentSize(Size size)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-contentSize-Size)
  设置contentSize
 
@@ -47,19 +53,19 @@
 #### [showsVerticalScrollIndicator](https://github.com/momotech/MLN/wiki/ScrollView-boolean-showsVerticalScrollIndicator)()
  获取是否显示竖直滚动指示器
 
-#### [setScrollBeginCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollBeginCallback-function)(function callback)
+#### [scrollBegin](https://github.com/momotech/MLN/wiki/ScrollView-self-scrollBegin-function)(function callback)
  设置开始滚动回调
 
-#### [setScrollingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollingCallback-function)(function callback)
+#### [scrolling](https://github.com/momotech/MLN/wiki/ScrollView-self-scrolling-function)(function callback)
  设置滚动中回调
 
-#### [setEndDraggingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setEndDraggingCallback-function)(function callback)
+#### [endDragging](https://github.com/momotech/MLN/wiki/ScrollView-self-endDragging-function)(function callback)
  设置拖拽结束回调，即拖动结束手指离开屏幕的瞬间
 
-#### [setStartDeceleratingCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setStartDeceleratingCallback-function)(function callback)
+#### [startDecelerating](https://github.com/momotech/MLN/wiki/ScrollView-self-startDecelerating-function)(function callback)
  设置滚动开始减速的回调
 
-#### [setScrollEndCallback](https://github.com/momotech/MLN/wiki/ScrollView-self-setScrollEndCallback-function)(function callback)
+#### [scrollEnd](https://github.com/momotech/MLN/wiki/ScrollView-self-scrollEnd-function)(function callback)
  设置滚动结束回调
 
 #### [setContentInset](https://github.com/momotech/MLN/wiki/ScrollView-self-setContentInset-number-number-number-number)(number top, number right, number bottom, number left)

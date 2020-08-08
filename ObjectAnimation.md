@@ -1,0 +1,81 @@
+# 继承关系 
+> [ObjectAnimation](https://github.com/momotech/MLN/wiki/ObjectAnimation) 
+
+# 简介
+动画
+
+
+# 构造方法
+ [ObjectAnimation](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-ObjectAnimation-AnimProperty-View)([AnimProperty](https://github.com/momotech/MLN/wiki/AnimProperty) property, [View](https://github.com/momotech/MLN/wiki/View) target)
+ 构造方法
+
+# API
+#### [delay](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-delay-number)(number delay)
+ 动画开始延迟时间
+
+#### [duration](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-duration-number)(number duration)
+ 控制动画时长
+
+#### [repeatCount](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-repeatCount-number)(number count)
+ 重复次数
+
+#### [repeatForever](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-repeatForever-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) forever)
+ 动画是否永远重复执行
+
+#### [autoReverses](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-autoReverses-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) reverses)
+ 动画是否翻转重复
+
+#### [startBlock](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-startBlock-function)(function startBlock)
+ 动画开始回调
+
+#### [pauseBlock](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-pauseBlock-function)(function pauseBlock)
+ 动画暂停回调
+
+#### [resumeBlock](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-resumeBlock-function)(function resumeBlock)
+ 动画恢复回调
+
+#### [repeatBlock](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-repeatBlock-function)(function repeatBlock)
+ 动画重复回调
+
+#### [finishBlock](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-finishBlock-function)(function finishBlock)
+ 动画完成回调
+
+#### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-number)(number beginVal)
+ 动画开始值
+
+#### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-number)(number endVal)
+ 动画结束值
+
+#### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-Color)([Color](https://github.com/momotech/MLN/wiki/Color) color)
+ Color动画开始值
+
+#### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-Color)([Color](https://github.com/momotech/MLN/wiki/Color) color)
+ Color动画结束值
+
+#### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-number-number)(number x, number y)
+ Position/Scale动画开始值
+
+#### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-number-number)(number x, number y)
+ Position/Scale动画开始值
+
+#### [property](https://github.com/momotech/MLN/wiki/ObjectAnimation-AnimProperty-property)()
+ 获取动画属性值
+
+#### [timing](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-timing-Timing-table)([Timing](https://github.com/momotech/MLN/wiki/Timing) type, [table](https://github.com/momotech/MLN/wiki/table) springConfig)
+ 动画配置，Spring动画参考TimingConfig
+
+#### [target](https://github.com/momotech/MLN/wiki/ObjectAnimation-View-target)()
+ 获取动画视图对象
+
+#### [start](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-start)()
+ 开始动画
+
+#### [pause](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-pause)()
+ 暂停动画
+
+#### [resume](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-resume)()
+ 恢复动画
+
+#### [stop](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-stop)()
+ 强制结束动画
+

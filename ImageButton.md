@@ -14,6 +14,12 @@
  创建图片按钮实例
 
 # API
+#### [ID](https://github.com/momotech/MLN/wiki/ImageButton-self-ID-string)(string id)
+ 设置视图id
+
+#### [bind](https://github.com/momotech/MLN/wiki/ImageButton-self-bind-function)(function func)
+ bind
+
 #### [setImage](https://github.com/momotech/MLN/wiki/ImageButton-self-setImage-string-string)(string url, string url)
  为控件设置图片，支持本地及网络图片
 

@@ -12,7 +12,16 @@
  [ImageView](https://github.com/momotech/MLN/wiki/ImageView-self-ImageView)()
  创建图片展示控件实例
 
+ [ImageView](https://github.com/momotech/MLN/wiki/ImageView-self-ImageView-string)(string url)
+ 创建图片展示控件实例
+
 # API
+#### [ID](https://github.com/momotech/MLN/wiki/ImageView-self-ID-string)(string id)
+ 设置视图id
+
+#### [bind](https://github.com/momotech/MLN/wiki/ImageView-self-bind-function)(function func)
+ bind
+
 #### [contentMode](https://github.com/momotech/MLN/wiki/ImageView-self-contentMode-ContentMode)([ContentMode](https://github.com/momotech/MLN/wiki/ContentMode) contentMode)
  设置图片的填充模式
 
@@ -33,7 +42,7 @@
 
 ⚠️  该属性为Android端特性，iOS设置时无效果
 
-#### [startAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-startAnimationImages-table-number-boolean)([table](https://github.com/momotech/MLN/wiki/table) images, number during, [boolean](https://github.com/momotech/MLN/wiki/boolean) repeat)
+#### [startAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-startAnimationImages-table-number-boolean)([table](https://github.com/momotech/MLN/wiki/table) images, number during, [boolean](https://github.com/momotech/MLN/wiki/boolean) isRepeat)
  开始播放图片的帧动画，支持本地及网络图片
 
 #### [stopAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-stopAnimationImages)()

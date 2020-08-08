@@ -13,8 +13,3 @@
 #### SCALE_ASPECT_FILL
 拉伸图片来适应View的宽或者高，可能图片不能完整展示
 
-#### CENTER
-不缩放，图片的中心点和ImageView的中心点重叠
-
-⚠️  该属性已废弃
-

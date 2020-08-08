@@ -1,5 +1,4 @@
 # 简介
-设置是否开可滚动
+设置是否可以滚动
 
-设置是否开启滚动，默认为true
-- @param enable boolean 是否开启滚动
+- @param enable boolean <# nil #>
