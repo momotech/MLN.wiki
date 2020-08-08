@@ -12,7 +12,7 @@
 * ### IntelliJ IDEA 
 
 1. #### 下载IDEA
-    [IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
+    [IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，下载Version 2020.1版本，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
 
 2. #### 安装MMPaas插件(并不是功能全的，过后要更新)  
      [下载MMPaas](https://github.com/momotech/MLN/raw/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。 **注：MMPaas插件中已经集成了EmmyLua，如果安装了EmmyLua，需要先将其卸载。** 
@@ -46,10 +46,10 @@
   
     此时，`src` 目录下会生成`HelloWorld.llua`和对应的`HelloWorld.lua`文件，其中，在`.llua`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`HelloWorld.llua`文件后，在模拟器里可以看到效果。
 
-    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui4.png)  
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/init1.png" width="680"/> 
 
 * ### 打包
-    打包成功后，会在工程目录中生成对应的`lua`文件和`OC`类及`java`类。
+    打包成功后，会在打包路径下生成对应的`lua`文件和`OC`类及`java`类。
 
     ![android打包](https://s.momocdn.com/w/u/others/custom/mlnui/20200516/android平台打包.png)  
 
@@ -61,7 +61,7 @@
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1）在Podfile中添加 `pod 'ArgoUI','0.1.7'`  
+    1）在Podfile中添加 `pod 'ArgoUI','0.1.9'`  
     2）将打包生成的`lua`文件和`OC`类(ViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 3. #### 加载和通信  
     在ViewController.m中添加如下代码： 
@@ -110,15 +110,16 @@
 在 `app/build.gradle` 添加mln核心库依赖：  
 ```java   
 dependencies {
- 	implementation "com.immomo.mlncore:core: mmui_1.0.0_b3"
-        implementation "com.immomo.mls:mln: mmui_1.0.0_b3"
-        implementation "com.immomo.mmui:mmui: mmui_1.0.0_b1"
-        implementation "com.immomo.yoga:yoga: mmui_1.0.0_beta02"
-        debugImplementation "com.immomo.luanative:hotreload:mmui_1.0.0_b1"
-        releaseImplementation "com.immomo.luanative:hotreload_empty:mmui_1.0.0_b1"
-        annotationProcessor "com.immomo.mls:processor:mm_1.0.1"
+    implementation "com.immomo.mlncore:core:1.2.0"
+    implementation "com.immomo.mls:mln:1.2.0"
+    implementation "com.immomo.mmui:mmui:1.0.0"
+    debugImplementation "com.immomo.luanative:hotreload:1.2.0"
+    releaseImplementation "com.immomo.luanative:hotreload_empty:1.2.0"
+    annotationProcessor "com.immomo.mls:processor:1.1.0"
+    implementation 'com.google.android.material:material:1.2.0'
 }   
 ```  
+ 
 
 2）在application初始化时初始化 `Lua Engine`  
     新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
@@ -179,11 +180,10 @@ MLSEngine.init(application, BuildConfig.DEBUG)
         binding.bind("userData", viewModel);
 
         //监听数据
-        viewModel.subscribe("userData.title", new IPropertyCallback() {
+        viewModel.watch(this, "title", new IPropertyCallback() {
             @Override
             public void callBack(Object old, Object news) {
-                Log.i("zhangxin", "内容改变了");
-
+                Log.i("viewModel", "内容改变了" + old + "，" + news);
             }
         });
 
