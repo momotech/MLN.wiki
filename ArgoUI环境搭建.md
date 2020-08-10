@@ -134,6 +134,9 @@ MLSEngine.init(application, BuildConfig.DEBUG)
                         .build())
                 .setImageProvider(new GlideImageProvider())//lua加载图片工具，不实现的话，图片无法展示
                 .build(true);  
+
+MMUIEngine.init(getApplicationContext());
+MMUIEngine.preInit(1);
 ```  
 注意：
 * 需正确配置LVConfig中各目录地址。
