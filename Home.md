@@ -34,7 +34,7 @@
 
 ## ArgoUI_API
 
-* [HStack](https://github.com/momotech/MLN/wiki/HStack)
+* [HStack](https://github.com/momotech/MLN/wiki/ArgoUI_API/HStack)
 * [VStack](https://github.com/momotech/MLN/wiki/VStack)
 * [MainAxis](https://github.com/momotech/MLN/wiki/MainAxis)
 * [CrossAxis](https://github.com/momotech/MLN/wiki/CrossAxis)
