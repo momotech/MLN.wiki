@@ -1,3 +1,4 @@
+[点击查看AnimatorSet的Demo](https://github.com/momotech/MLN/wiki/AnimatorSetDemo.llua)
 # 继承关系 
 > [AnimatorSet](https://github.com/momotech/MLN/wiki/AnimatorSet) 
 

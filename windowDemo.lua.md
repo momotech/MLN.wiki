@@ -29,7 +29,7 @@ end)
 -- 2.viewAppear 视图渲染完成后回调
 window:viewAppear(function()
     Toast("viewAppear",2)
-    print("window:viewAppea")
+    print("window:viewAppear")
 end)
 
 -- 3.viewDisappear 离开页面后调用，退出APP时正在展示的Lua会调用

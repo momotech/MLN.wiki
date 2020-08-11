@@ -1,3 +1,4 @@
+[点击查看ImageView的Demo](https://github.com/momotech/MLN/wiki/ImageViewDemo.llua)
 # 继承关系 
 > [ImageView](https://github.com/momotech/MLN/wiki/ImageView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

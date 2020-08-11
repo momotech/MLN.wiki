@@ -1,3 +1,4 @@
+[点击查看ObjectAnimation的Demo](https://github.com/momotech/MLN/wiki/ObjectAnimationDemo.llua)
 # 继承关系 
 > [ObjectAnimation](https://github.com/momotech/MLN/wiki/ObjectAnimation) 
 
