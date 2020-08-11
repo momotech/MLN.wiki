@@ -1,4 +1,3 @@
-[点击查看ui-self-onAppear-function的Demo](https://github.com/momotech/MLN/wiki/ui-self-onAppear-functionDemo.lua)
 # 简介
 设置页面显示时回调
 

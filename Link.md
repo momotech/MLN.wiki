@@ -1,4 +1,4 @@
-[点击查看Link的Demo](https://github.com/momotech/MLN/wiki/LinkDemo.lua)
+[点击查看Link的Demo](https://github.com/momotech/MLN/wiki/LinkDemo.llua)
 # 继承关系 
 > [Link](https://github.com/momotech/MLN/wiki/Link) 
 

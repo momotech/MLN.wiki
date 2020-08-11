@@ -1,4 +1,4 @@
-[点击查看CollectionView的Demo](https://github.com/momotech/MLN/wiki/CollectionViewDemo.lua)
+[点击查看CollectionView的Demo](https://github.com/momotech/MLN/wiki/CollectionViewDemo.llua)
 # 继承关系 
 > [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -17,7 +17,7 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
  设置视图id
 
 #### [bind](https://github.com/momotech/MLN/wiki/CollectionView-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### [bindData](https://github.com/momotech/MLN/wiki/CollectionView-self-bindData-table)([table](https://github.com/momotech/MLN/wiki/table) sourceData)
  绑定数据

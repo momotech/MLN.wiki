@@ -1,20 +1,32 @@
-[点击查看window的Demo](https://github.com/momotech/MLN/wiki/windowDemo.lua)
+[点击查看window的Demo](https://github.com/momotech/MLN/wiki/windowDemo.llua)
 # 继承关系 
 > [window](https://github.com/momotech/MLN/wiki/window) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
 # 简介
 特定的全局视图变量，作为当前lua界面的根视图
 
-在单个lua虚拟机中全局唯一，作为根布局，用来承载所有的子视图。
-window的生命周期方法调用顺序为：
-	1.sizeChanged 
-	2.viewAppear 
-	3.viewDisappear 
+生命周期方法调用顺序为：
+	1.onSizeChanged 
+	2.onAppear 
+	3.onDisappear 
 	4.onDestroy
-
-⚠️  不可修改该全局视图变量。<br>⚠️由于Android布局系统原因，建议不要使用绝对值进行相关布局，而使用相对布局（Match Parent, Wrap Content, margin, Gravity）。大多数情况下，需要使用绝对值的布局可以被相对布局代替，比如需要在距离屏幕底部100的位置有个按钮，可使用：Gravity.Bottom加marginBottom来实现。
-如果一定需要获取屏幕高度，并根据此高度布局，使用window:height()获取高度，并监听window:sizeChanged(function)，在屏幕尺寸改变时，改变相应视图
 # API
+#### [onAppear](https://github.com/momotech/MLN/wiki/window-self-onAppear-function)(function callback)
+ 设置页面显示时回调
+
+⚠️  建议写在lua代码的最后，这样所有的调用方法都已加载
+
+#### [onDisappear](https://github.com/momotech/MLN/wiki/window-self-onDisappear-function)(function callback)
+ 设置页面隐藏时回调
+
+⚠️  建议写在lua代码的最后，这样所有的调用方法都已加载
+
+#### [onSizeChanged](https://github.com/momotech/MLN/wiki/window-self-onSizeChanged-function)(function callback)
+ 设置页面宽或高变化时的回调
+
+#### [onDestroy](https://github.com/momotech/MLN/wiki/window-self-onDestroy-function)(function callback)
+ 设置页面销毁前的回调
+
 #### [getExtra](https://github.com/momotech/MLN/wiki/window-Map-getExtra)()
  获取在原生业务中为lua设置的拓展参数
 
@@ -108,4 +120,13 @@ window的生命周期方法调用顺序为：
 
 #### [statusBarColor](https://github.com/momotech/MLN/wiki/window-Color-statusBarColor)()
  获取状态栏颜色
+
+#### [keyboardOffset](https://github.com/momotech/MLN/wiki/window-self-keyboardOffset-number)(number offset)
+  对window整体上移，让当前焦点的输入框位于键盘上方
+
+#### [watchKeyboard](https://github.com/momotech/MLN/wiki/window-self-watchKeyboard-function)(function callback)
+ 监听键盘回调，自定义交互
+
+#### [keyboardDismiss](https://github.com/momotech/MLN/wiki/window-self-keyboardDismiss-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) auto)
+ 收起键盘
 

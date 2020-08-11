@@ -1,4 +1,4 @@
-[点击查看StyleString-boolean-showAsImage-Size的Demo](https://github.com/momotech/MLN/wiki/StyleString-boolean-showAsImage-SizeDemo.lua)
+[点击查看StyleString-boolean-showAsImage-Size的Demo](https://github.com/momotech/MLN/wiki/StyleString-boolean-showAsImage-SizeDemo.llua)
 # 简介
 以Image的形式展示，常用于图文混排
 

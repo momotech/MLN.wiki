@@ -1,5 +1,5 @@
 # 简介
-bind
+绑定函数
 
 bind
 - @param func function 回调格式：

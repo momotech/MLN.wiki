@@ -28,7 +28,7 @@
  添加子视图
 
 #### [bind](https://github.com/momotech/MLN/wiki/Style-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### [alpha](https://github.com/momotech/MLN/wiki/Style-self-alpha-number)(number value)
  设置视图透明度，范围 0 ~ 1
@@ -97,11 +97,6 @@
 
 #### [onLongPress](https://github.com/momotech/MLN/wiki/Style-self-onLongPress-function)(function callback)
  设置长按回调
-
-#### ~~onTouch(function callback)~~ [❌](https://github.com/momotech/MLN/wiki/Style-self-onTouch-function)
- 设置有坐标的点击回调
-
-⚠️  已废弃，在需要回调点击坐标的情况下请结合实际场景使用touchBegin或者touchEnd方法
 
 #### [cancelFocus](https://github.com/momotech/MLN/wiki/Style-self-cancelFocus)()
  取消焦点
@@ -307,21 +302,11 @@
 #### [padding](https://github.com/momotech/MLN/wiki/Style-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
  设置文字内容距边界距离
 
-#### ~~setTextBold()~~ [❌](https://github.com/momotech/MLN/wiki/Style-self-setTextBold)
- 设置文字粗体
-
-⚠️  弃用, 请使用setTextFontStyle方法
-
 #### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Style-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle) style)
  设置字体样式
 
 #### [fontNameSize](https://github.com/momotech/MLN/wiki/Style-self-fontNameSize-string-number)(string name, number size)
  设置自定义字体
-
-#### ~~setAutoFit(boolean isFit)~~ [❌](https://github.com/momotech/MLN/wiki/Style-self-setAutoFit-boolean)
- 是否使用文本自适应
-
-⚠️  该已弃用，请使用新布局的WrapContent
 
 #### [setWrapContent](https://github.com/momotech/MLN/wiki/Style-self-setWrapContent-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isWrap)
  包裹内容，即大小按照文本内容自适应, setWrapContent(true)与width(MeasurementType.WRAP_CONTENT) && height(MeasurementType.WRAP_CONTENT)等效
@@ -378,9 +363,6 @@
  设置ImageView高斯模糊效果
 
 ⚠️  iOS下为全ImageView模糊，提高效率，故需要ImageView设置填充模式
-
-#### ~~addView(View view)~~ [❌](https://github.com/momotech/MLN/wiki/Style-self-addView-View)
- 添加子视图
 
 #### [placeholder](https://github.com/momotech/MLN/wiki/Style-self-placeholder-string)(string placeholder)
  设置占位文字

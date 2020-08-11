@@ -1,4 +1,4 @@
-[点击查看ScrollView的Demo](https://github.com/momotech/MLN/wiki/ScrollViewDemo.lua)
+[点击查看ScrollView的Demo](https://github.com/momotech/MLN/wiki/ScrollViewDemo.llua)
 # 继承关系 
 > [ScrollView](https://github.com/momotech/MLN/wiki/ScrollView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -21,7 +21,7 @@
  设置视图id
 
 #### [bind](https://github.com/momotech/MLN/wiki/ScrollView-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### ~~contentSize(Size size)~~ [❌](https://github.com/momotech/MLN/wiki/ScrollView-self-contentSize-Size)
  设置contentSize

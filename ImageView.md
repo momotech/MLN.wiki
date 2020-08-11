@@ -20,7 +20,7 @@
  设置视图id
 
 #### [bind](https://github.com/momotech/MLN/wiki/ImageView-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### [contentMode](https://github.com/momotech/MLN/wiki/ImageView-self-contentMode-ContentMode)([ContentMode](https://github.com/momotech/MLN/wiki/ContentMode) contentMode)
  设置图片的填充模式
@@ -74,7 +74,4 @@
  设置ImageView高斯模糊效果
 
 ⚠️  iOS下为全ImageView模糊，提高效率，故需要ImageView设置填充模式
-
-#### ~~addView(View view)~~ [❌](https://github.com/momotech/MLN/wiki/ImageView-self-addView-View)
- 添加子视图
 

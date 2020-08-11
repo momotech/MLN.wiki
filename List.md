@@ -1,4 +1,4 @@
-[点击查看List的Demo](https://github.com/momotech/MLN/wiki/ListDemo.lua)
+[点击查看List的Demo](https://github.com/momotech/MLN/wiki/ListDemo.llua)
 # 继承关系 
 > [List](https://github.com/momotech/MLN/wiki/List) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -7,33 +7,28 @@
 
 该控件使用复用的方式加载列表数据，根据数据源组数个数进行回调。支持上拉加载更多，下拉刷新数据。在上拉加载更多数据时，建议必要使用reloadData进行数据刷新，要采用局部刷新的方式进行刷新，效率会更高。
 
-⚠️  当cell的样式一致时，使用默认初始化方法即可，当cell样式较多时，要采用复用ID的形式进行初始化和赋值操作。另外，iOS默认展示滚动指示条，android默认不展示
+⚠️  当cell的样式一致时，使用默认初始化方法即可，当cell样式较多时，要采用复用ID的形式进行初始化和赋值操作。
 
 # 构造方法
  [List](https://github.com/momotech/MLN/wiki/List-self-List)()
  构造方法
 
-⚠️  刷新功能需桥接对应的代理方法
-
  [List](https://github.com/momotech/MLN/wiki/List-self-List-table)([table](https://github.com/momotech/MLN/wiki/table) sourceData)
  构造方法
 
-⚠️  刷新功能需桥接对应的代理方法
+⚠️  绑定数据源
 
 # API
 #### [ID](https://github.com/momotech/MLN/wiki/List-self-ID-string)(string id)
  设置视图id
 
 #### [bind](https://github.com/momotech/MLN/wiki/List-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### [bindData](https://github.com/momotech/MLN/wiki/List-self-bindData-table)([table](https://github.com/momotech/MLN/wiki/table) sourceData)
  绑定数据
 
 #### [bindCell](https://github.com/momotech/MLN/wiki/List-self-bindCell-function)(function func)
- 绑定cell
-
-#### [registerCell](https://github.com/momotech/MLN/wiki/List-self-registerCell-string)(string cellType)
  绑定cell
 
 #### [loadThreshold](https://github.com/momotech/MLN/wiki/List-self-loadThreshold-number)(number threshold)

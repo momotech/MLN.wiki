@@ -1,4 +1,4 @@
-[点击查看ui-self-onDisappear-function的Demo](https://github.com/momotech/MLN/wiki/ui-self-onDisappear-functionDemo.lua)
+[点击查看ui-self-onDisappear-function的Demo](https://github.com/momotech/MLN/wiki/ui-self-onDisappear-functionDemo.llua)
 # 简介
 设置页面隐藏时回调
 

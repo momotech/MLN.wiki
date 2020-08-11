@@ -1,4 +1,4 @@
-[点击查看Label的Demo](https://github.com/momotech/MLN/wiki/LabelDemo.lua)
+[点击查看Label的Demo](https://github.com/momotech/MLN/wiki/LabelDemo.llua)
 # 继承关系 
 > [Label](https://github.com/momotech/MLN/wiki/Label) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -21,7 +21,7 @@
  设置视图id
 
 #### [bind](https://github.com/momotech/MLN/wiki/Label-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### [text](https://github.com/momotech/MLN/wiki/Label-self-text-string)(string content)
  设置文本内容
@@ -74,21 +74,11 @@
 #### [padding](https://github.com/momotech/MLN/wiki/Label-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
  设置文字内容距边界距离
 
-#### ~~setTextBold()~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setTextBold)
- 设置文字粗体
-
-⚠️  弃用, 请使用setTextFontStyle方法
-
 #### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Label-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle) style)
  设置字体样式
 
 #### [fontNameSize](https://github.com/momotech/MLN/wiki/Label-self-fontNameSize-string-number)(string name, number size)
  设置自定义字体
-
-#### ~~setAutoFit(boolean isFit)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setAutoFit-boolean)
- 是否使用文本自适应
-
-⚠️  该已弃用，请使用新布局的WrapContent
 
 #### [setWrapContent](https://github.com/momotech/MLN/wiki/Label-self-setWrapContent-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isWrap)
  包裹内容，即大小按照文本内容自适应, setWrapContent(true)与width(MeasurementType.WRAP_CONTENT) && height(MeasurementType.WRAP_CONTENT)等效

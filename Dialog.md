@@ -1,4 +1,4 @@
-[点击查看Dialog的Demo](https://github.com/momotech/MLN/wiki/DialogDemo.lua)
+[点击查看Dialog的Demo](https://github.com/momotech/MLN/wiki/DialogDemo.llua)
 # 继承关系 
 > [Dialog](https://github.com/momotech/MLN/wiki/Dialog) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 

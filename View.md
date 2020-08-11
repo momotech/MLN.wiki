@@ -1,14 +1,12 @@
-[点击查看View的Demo](https://github.com/momotech/MLN/wiki/ViewDemo.lua)
 # 继承关系 
 > [View](https://github.com/momotech/MLN/wiki/View) 
 
 # 简介
-基本的容器视图
+基类，仅为子类提供通用方法，不支持代码中使用该类
 
 基本容器视图，子类实现VStack、HStack
 
-⚠️  由于Android布局系统原因，建议不要使用绝对值进行相关布局，而使用相对布局（Match Parent, Wrap Content，mainAxis，crossAxis, margin）。大多数情况下，需要使用绝对值的布局可以被相对布局代替，
-如果需要获取屏幕高度，并根据此高度布局，使用window:height()获取高度，并监听window:sizeChanged(function)，在屏幕尺寸改变时，改变相应视图
+⚠️  
 
 # 构造方法
  [View](https://github.com/momotech/MLN/wiki/View-View-View)()
@@ -40,7 +38,7 @@
  添加子视图
 
 #### [bind](https://github.com/momotech/MLN/wiki/View-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### [superview](https://github.com/momotech/MLN/wiki/View-View-superview)()
  返回该视图的父视图对象
@@ -160,11 +158,6 @@
 
 #### [onLongPress](https://github.com/momotech/MLN/wiki/View-self-onLongPress-function)(function callback)
  设置长按回调
-
-#### ~~onTouch(function callback)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-onTouch-function)
- 设置有坐标的点击回调
-
-⚠️  已废弃，在需要回调点击坐标的情况下请结合实际场景使用touchBegin或者touchEnd方法
 
 #### [hasFocus](https://github.com/momotech/MLN/wiki/View-boolean-hasFocus)()
  获取是否有焦点
@@ -441,12 +434,6 @@
 
 #### [positionType](https://github.com/momotech/MLN/wiki/View-number-positionType)()
  获取位置的类型
-
-#### [crossSelf](https://github.com/momotech/MLN/wiki/View-self-crossSelf-CrossAxis)([CrossAxis](https://github.com/momotech/MLN/wiki/CrossAxis) align)
- 设置视图在交叉轴上对齐方式
-
-#### [crossSelf](https://github.com/momotech/MLN/wiki/View-number-crossSelf)()
- 获取视图在交叉轴上对齐方式
 
 #### [crossSelf](https://github.com/momotech/MLN/wiki/View-self-crossSelf-CrossAxis)([CrossAxis](https://github.com/momotech/MLN/wiki/CrossAxis) align)
  设置视图在交叉轴上对齐方式

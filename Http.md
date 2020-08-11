@@ -1,4 +1,4 @@
-[点击查看Http的Demo](https://github.com/momotech/MLN/wiki/HttpDemo.lua)
+[点击查看Http的Demo](https://github.com/momotech/MLN/wiki/HttpDemo.llua)
 # 继承关系 
 > [Http](https://github.com/momotech/MLN/wiki/Http) 
 

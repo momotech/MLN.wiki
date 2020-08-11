@@ -1,4 +1,4 @@
-[点击查看System的Demo](https://github.com/momotech/MLN/wiki/SystemDemo.lua)
+[点击查看System的Demo](https://github.com/momotech/MLN/wiki/SystemDemo.llua)
 # 继承关系 
 > [System](https://github.com/momotech/MLN/wiki/System) 
 

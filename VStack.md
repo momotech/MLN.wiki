@@ -1,4 +1,4 @@
-[点击查看VStack的Demo](https://github.com/momotech/MLN/wiki/VStackDemo.lua)
+[点击查看VStack的Demo](https://github.com/momotech/MLN/wiki/VStackDemo.llua)
 # 继承关系 
 > [VStack](https://github.com/momotech/MLN/wiki/VStack) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -19,7 +19,7 @@
  设置视图id
 
 #### [bind](https://github.com/momotech/MLN/wiki/VStack-self-bind-function)(function func)
- bind
+ 绑定函数
 
 #### [mainAxis](https://github.com/momotech/MLN/wiki/VStack-self-mainAxis-MainAxis)([MainAxis](https://github.com/momotech/MLN/wiki/MainAxis) align)
  设置主轴内对齐方式
@@ -38,9 +38,6 @@
 
 #### [crossContent](https://github.com/momotech/MLN/wiki/VStack-CrossAxis-crossContent)()
  获取wrap换行模式，设置多行的整体，在交叉轴内对齐方式
-
-#### [wrap](https://github.com/momotech/MLN/wiki/VStack-self-wrap-Wrap)([Wrap](https://github.com/momotech/MLN/wiki/Wrap) wrap)
- 主轴上，子View支持换行排列
 
 #### [wrap](https://github.com/momotech/MLN/wiki/VStack-self-wrap-Wrap)([Wrap](https://github.com/momotech/MLN/wiki/Wrap) wrap)
  主轴上，子View支持换行排列

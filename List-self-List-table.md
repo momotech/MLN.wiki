@@ -3,4 +3,4 @@
 
 - @param sourceData table 绑定数据
 
-⚠️  刷新功能需桥接对应的代理方法
+⚠️  绑定数据源
