@@ -1,3 +1,4 @@
+[点击查看InteractiveBehavior的Demo](https://github.com/momotech/MLN/wiki/InteractiveBehaviorDemo.llua)
 # 继承关系 
 > [InteractiveBehavior](https://github.com/momotech/MLN/wiki/InteractiveBehavior) 
 

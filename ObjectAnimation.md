@@ -47,10 +47,10 @@
 #### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-number)(number endVal)
  动画结束值
 
-#### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-Color)([Color](https://github.com/momotech/MLN/wiki/Color) color)
+#### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-number-number-number-number)(number red, number green, number blue, number alpha)
  Color动画开始值
 
-#### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-Color)([Color](https://github.com/momotech/MLN/wiki/Color) color)
+#### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-number-number-number-number)(number red, number green, number blue, number alpha)
  Color动画结束值
 
 #### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-number-number)(number x, number y)
