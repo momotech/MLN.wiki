@@ -50,7 +50,7 @@
     * [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#VStack)
     * [Spacer 占位布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#Spacer)
 * [基础语法](https://github.com/momotech/MLN/wiki/基础语法)
-* [Style](https://github.com/momotech/MLN/wiki/Style)
+* [Style](https://github.com/momotech/MLN/wiki/Style用法)
 * [子模块](https://github.com/momotech/MLN/wiki/子模块)
 * [forEach](https://github.com/momotech/MLN/wiki/forEach)
 * [数据流](https://github.com/momotech/MLN/wiki/数据流)
