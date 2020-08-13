@@ -1,11 +1,12 @@
 ### ViewPager
-**1. 构造方法**
+**1. 绑定数据源**
+* 绑定数据源
 ```lua
---1.无参构造
-ViewPager()
+--1.bindData方法绑定
+ViewPager().bindData(homeData.list)
 ```
 ```lua
---2.一个参数构造，传入数据源，将数据源绑定到List
+--2.构造方法传入数据源
 ViewPager(homeData.list)
 ```
 
@@ -24,38 +25,38 @@ bindCell(function(item)
     end)
 ```
 
-**3. 绑定数据源**
-* 绑定数据源
+**3. 事件回调**
 ```lua
---1.bindData方法绑定
-ViewPager().bindData(homeData.list)
-```
-```lua
---2.构造方法传入数据源
-ViewPager(homeData.list)
+ViewPager()
+    .onSelected(function(index)
+        --滚动停止状态，页面选中回调
+        print("onSelected-->" .. index)
+    end)
+    .onChangeSelected(function(to)
+        --滑动后选中具体页面位置回调 (如果还是在当前Page页面，则不会回调，只有页面position发生变化后才会回调)
+        print("onChangeSelected-->" .. to)
+    end)
+    .setTabScrollingListener(function(percent, fromIndex, toIndex)
+        --滚动百分比回调
+        print("setTabScrollingListener-->" .. percent, fromIndex, toIndex)
+    end)
+    .setPageClickListener(function(index)
+        --点击了某一页的回调
+        print("setPageClickListener-->", index, self.getCurrentPage())
+    end)
 ```
 > 附：完整demo如下：
 
 ```lua
---
---  Lua - UI
---  project[ MLNUIDemoTest ]  
---  package[ feature_viewpager ]
---  vp_wiki_demo.llua
---  Created by momo on 2020/08/06 12:01.
---  Copyright © 2020. All rights reserved.
---
-
 model(homeData)
 
 txtCell(item) {
-    VStack()
+    Label(item.name)
     .widthPercent(100)
     .heightPercent(100)
-    .mainAxis(MainAxis.CENTER)
-    .crossAxis(CrossAxis.CENTER).subs(
-        Label(item.name).textColor(Color(0xffffff))
-    )
+    .textColor(Color(0xffffff))
+    .bgColor(Color(100, 100, 200, 1))
+    .textAlign(TextAlign.CENTER)
 }
 imgCell(item) {
     ImageView(item.img)
@@ -68,10 +69,12 @@ imgCell(item) {
 ui {
     --- layout views
     ViewPager()
+    .ID(vpid)
     .bindData(homeData.list)
-    .bgColor(Color(100, 100, 200, 1))
+    .bgColor(Color(255, 255, 255, 1))
     .spacing(5)
     .height(180)
+    .spacing(3)
     .setScrollEnable(true)
     .bindCell(function(item)
         if item.row % 2 == 0 then
@@ -80,17 +83,28 @@ ui {
             return imgCell(item)
         end
     end)
-    .onChangeSelected(function(to)
-        print("onChangeSelected-->" .. to)
-    end)
     .onSelected(function(index)
+        --滚动停止状态，页面选中回调
         print("onSelected-->" .. index)
     end)
+    .onChangeSelected(function(to)
+        --滑动后选中具体页面位置回调 (如果还是在当前Page页面，则不会回调，只有页面position发生变化后才会回调)
+        print("onChangeSelected-->" .. to)
+    end)
     .setTabScrollingListener(function(percent, fromIndex, toIndex)
+        --滚动百分比回调
         print("setTabScrollingListener-->" .. percent, fromIndex, toIndex)
     end)
     .setPageClickListener(function(index)
-        print("setPageClickListener-->" .. index)
+        --点击了某一页的回调
+        print("setPageClickListener-->", index, self.getCurrentPage())
+    end)
+    ,
+    Label("scrollToPage(2)").padding(10, 20, 10, 20)
+    .bgColor(Color(100, 100, 200, 1))
+    .top(20)
+    .onClick(function()
+        vpid.scrollToPage(2)
     end)
 }
 
