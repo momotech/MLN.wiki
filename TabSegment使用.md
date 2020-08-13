@@ -14,38 +14,87 @@ TabSegment(texts, items, progressbar)
 ---@param toValue table  动画终止值
 setAnimation(animType, fromValue, toValue)
 ```
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab2.jpg" width=500 />
+
+```lua
+--示例如下：
+--demo1：使用默认标签样式 
+ui {
+    TabSegment({ "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }, nil, nil)
+    .setAnimation(AnimProperty.TextColor, { 150, 150, 150, 1 }, { 255, 10, 10, 1 })
+}
+---
+--- preview
+local function preview()
+end
+```
+</br>
+
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab1.jpg" width=500 />
+
+```lua
+--demo2:自定义标签样式和progressbar样式  
+mTab(str) {
+    HStack()
+    .crossAxis(CrossAxis.CENTER)
+    .subs(
+        ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
+        .width(18)
+        .height(18)
+        .contentMode(ContentMode.SCALE_ASPECT_FILL)
+        .cornerRadius(20)
+        ,
+        Label(str)
+    )
+}
+items = { mTab("推荐"), mTab("夸夸榜"), mTab("朋友圈"), mTab("同事圈"), mTab("校友圈") }
+bar = ImageView().width(20).height(5).bgColor(Color(20, 100, 220, 1)).cornerRadius(20)
+
+---
+--- UI
+ui {
+    TabSegment(nil, items, bar)
+    .setAnimation(AnimProperty.Scale, { 1, 1 }, { 1.5, 1.5 })
+}
+---
+--- preview
+local function preview()
+end
+    
+```
 
 **3. 绑定ViewPager**
 
 ```lua
+传入ViewPager的id
 bindViewPager(vpid)
 ```
 > 附：完整demo如下：
 
 ```lua
---
---  Lua - UI
---  project[ MLNUIDemoTest ]  
---  package[ feature_viewpager ]
---  tabsegment_test.llua
---  Created by momo on 2020/07/29 20.29.
---  Copyright © 2020. All rights reserved.
--- 
-
 model(homeData)
 
-preTabIndex = 1
-
-mTabLabel(str) {
-    Label(str).textColor(Color(0x999999))
+mTab(str) {
+    HStack()
+    .crossAxis(CrossAxis.CENTER)
+    .subs(
+        ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
+        .width(18)
+        .height(18)
+        .contentMode(ContentMode.SCALE_ASPECT_FILL)
+        .cornerRadius(20)
+        ,
+        Label(str)
+    )
 }
-items = { mTabLabel("推荐1").textColor(Color(0x000000)), mTabLabel("夸夸榜"), mTabLabel("朋友圈"), mTabLabel("同事圈"), mTabLabel("校友圈") }
+items = { mTab("推荐"), mTab("夸夸榜"), mTab("朋友圈"), mTab("同事圈"), mTab("校友圈") }
 bar = ImageView().width(20).height(5).bgColor(Color(20, 100, 220, 1)).cornerRadius(20)
 
 mTabsegment() {
-    --TabSegment(homeData.tabs, nil, nil)
     TabSegment(nil, items, bar)
-    .setAnimation(AnimProperty.Scale, { 0.9, 0.9 }, { 1.4, 1.4 })
+    .setAnimation(AnimProperty.Scale, { 1, 1 }, { 1.5, 1.5 })
+    --TabSegment({ "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }, nil, nil)
+    --.setAnimation(AnimProperty.TextColor, { 150, 150, 150, 1 }, { 255, 10, 10, 1 })
     .onSelected(function(index, duration)
         print("TabSegment__onSelected-->" .. index, duration)
     end)
@@ -87,10 +136,8 @@ ui {
         end
     end)
     .onChangeSelected(function(to)
-        print("vp___onChangeSelected-->", preTabIndex, to)
-        items[preTabIndex].textColor(Color(0x999999))
-        items[to].textColor(Color(0x000000))
-        preTabIndex = to
+        print("vp___onChangeSelected-->", to)
+
     end)
     .onSelected(function(index)
         print("onSelected-->" .. index)
