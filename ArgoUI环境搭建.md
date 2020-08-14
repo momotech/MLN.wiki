@@ -110,6 +110,7 @@
 在 `app/build.gradle` 添加mln核心库依赖：  
 ```java   
 dependencies {
+    implementation "com.google.protobuf:protobuf-lite:3.0.1"
     implementation "com.immomo.mlncore:core:1.2.0"
     implementation "com.immomo.mls:mln:1.2.0"
     implementation "com.immomo.mmui:mmui:1.0.0"
