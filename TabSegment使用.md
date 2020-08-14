@@ -66,7 +66,7 @@ end
 **3. 绑定ViewPager**
 
 ```lua
-传入ViewPager的id
+--传入ViewPager的id
 bindViewPager(vpid)
 ```
 > 附：完整demo如下：
