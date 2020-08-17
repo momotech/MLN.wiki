@@ -1,7 +1,6 @@
 ## ArgoUI教程
 * [ArgoUI概述（待补充）](https://github.com/momotech/MLN/wiki/ArgoUI概述)
 * [ArgoUI环境搭建](https://github.com/momotech/MLN/wiki/ArgoUI环境搭建)
-* [ArgoUI断点调试教程](https://github.com/momotech/MLN/wiki/ArgoUI断点调试教程)
 * [布局](https://github.com/momotech/MLN/wiki/ArgoUI布局)
     * [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#HStack)
     * [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#VStack)
@@ -22,7 +21,7 @@
 * [安全区域](https://github.com/momotech/MLN/wiki/安全区域)
 * [点9(待补充)](https://github.com/momotech/MLN/wiki/点9)
 * [装配ViewModel](https://github.com/momotech/MLN/wiki/装配ViewModel)
-* [手势(待补充)]()
+* [ArgoUI断点调试教程](https://github.com/momotech/MLN/wiki/ArgoUI断点调试教程)
 * [常见问题](https://github.com/momotech/MLN/wiki/常见问题)
 
 ## API
