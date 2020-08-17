@@ -1,9 +1,12 @@
 ### TabSegment
-**1. 构造方法**
+**1. 初始化**
 ```lua
 ---@param texts table  标题数组
 ---@param items table  可以为Label或者ImageView等视图数组，也可以为HStack/VStack包裹的Label/ImageView数组；
 ---@param progressbar View  自定义进度条，如果传nil，则使用默认
+--写法一：
+TabSegment().bindData(texts, items, progressbar)
+--写法二：
 TabSegment(texts, items, progressbar)
 ```
 
@@ -20,7 +23,7 @@ setAnimation(animType, fromValue, toValue)
 --示例如下：
 --demo1：使用默认标签样式 
 ui {
-    TabSegment({ "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }, nil, nil)
+    TabSegment().bindData({ "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }, nil, nil)
     .setAnimation(AnimProperty.TextColor, { 150, 150, 150, 1 }, { 255, 10, 10, 1 })
 }
 ---
@@ -53,7 +56,7 @@ bar = ImageView().width(20).height(5).bgColor(Color(20, 100, 220, 1)).cornerRadi
 ---
 --- UI
 ui {
-    TabSegment(nil, items, bar)
+    TabSegment().bindData(nil, items, bar)
     .setAnimation(AnimProperty.Scale, { 1, 1 }, { 1.5, 1.5 })
 }
 ---
@@ -91,7 +94,8 @@ items = { mTab("推荐"), mTab("夸夸榜"), mTab("朋友圈"), mTab("同事圈"
 bar = ImageView().width(20).height(5).bgColor(Color(20, 100, 220, 1)).cornerRadius(20)
 
 mTabsegment() {
-    TabSegment(nil, items, bar)
+    TabSegment()
+    .bindData(nil, items, bar)
     .setAnimation(AnimProperty.Scale, { 1, 1 }, { 1.5, 1.5 })
     --TabSegment({ "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }, nil, nil)
     --.setAnimation(AnimProperty.TextColor, { 150, 150, 150, 1 }, { 255, 10, 10, 1 })
