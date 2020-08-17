@@ -53,7 +53,7 @@
 * [Style](https://github.com/momotech/MLN/wiki/Style用法)
 * [子模块](https://github.com/momotech/MLN/wiki/子模块)
 * [forEach](https://github.com/momotech/MLN/wiki/forEach)
-* [数据流](https://github.com/momotech/MLN/wiki/数据流)
+* [数据绑定](https://github.com/momotech/MLN/wiki/数据绑定)
 * [列表](https://github.com/momotech/MLN/wiki/列表)
     * [List](https://github.com/momotech/MLN/wiki/列表#List)
     * [CollectionView(待补充)](https://github.com/momotech/MLN/wiki/列表#CollectionView)
