@@ -11,7 +11,7 @@
 
 ## [ArgoUI](https://github.com/momotech/MLN/wiki/ArgoUI)
 
-[ArgoUI](https://github.com/momotech/MLN/wiki/ArgoUI) 是一个用于Android、iOS的现代化的跨平台UI构建框架。可以用更少的代码，更强大直观的工具开发出高效的APP。
+[ArgoUI](https://github.com/momotech/MLN/wiki/ArgoUI) 是一个用于Android、iOS的现代化跨平台UI构建框架。可以用更少的代码，更强大直观的工具开发出高效的APP。
 
 ArgoUI特性：
 1. 不低于原生性能
