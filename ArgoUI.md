@@ -16,7 +16,7 @@
 * [子模块](https://github.com/momotech/MLN/wiki/子模块)
 * [forEach](https://github.com/momotech/MLN/wiki/forEach)
 * [数据绑定](https://github.com/momotech/MLN/wiki/数据绑定)
-* [动画](https://github.com/momotech/MLN/wiki/动画)
+* [动画](https://github.com/momotech/MLN/wiki/动画教程)
 * [键盘处理](https://github.com/momotech/MLN/wiki/键盘处理)
 * [安全区域](https://github.com/momotech/MLN/wiki/安全区域)
 * [手势(待补充)]()
