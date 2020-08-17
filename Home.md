@@ -29,4 +29,4 @@ ArgoUI特性：
 <br></br>
 
 4. 简单且文档丰富，易上手
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/argo3.jpg" width=400 />    
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/argo3.jpg" width=300 />    
