@@ -19,7 +19,7 @@ ArgoUI特性：
 1. 不低于原生性能
 
 2. 代码量显著减少，结构更优雅
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/argo1.jpg" width=500 />   
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/argo1.jpg" width=550 />   
 <br></br>
 <br></br>
  
