@@ -40,7 +40,7 @@
     * [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#HStack)
     * [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#VStack)
     * [Spacer 占位布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#Spacer)
-* [列表](https://github.com/momotech/MLN/wiki/列表)
+* [控件](https://github.com/momotech/MLN/wiki/列表)
     * [List](https://github.com/momotech/MLN/wiki/列表#List)
     * [CollectionView(待补充)](https://github.com/momotech/MLN/wiki/列表#CollectionView)
 * [ViewPager](https://github.com/momotech/MLN/wiki/ViewPager使用)
