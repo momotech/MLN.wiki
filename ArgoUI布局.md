@@ -526,7 +526,7 @@ end
 ```
 
 #### 8. display、hidden
-**通过`display(boolean display)`设置View是否可见。设置false后View不占空间。**    
+**通过`display(boolean display)`设置View是否可见。设置false后View不占空间。⚠️View设置`PositionType.ABSOLUTE`后，display方法会失效。**    
 **通过`hidden(boolean hidden)`设置View是否可见。设置true后View不可见，但仍占空间。**   
 
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/display.jpg" width="600" /> 
@@ -575,7 +575,7 @@ end
 #### 9. position定位
 **`positionType(int positionType)`，参数为PositionType枚举。**   
 
-`PositionType.ABSOLUTE`：绝对定位。相对父View的偏移，偏移后其他同级控件会受影响。   
+`PositionType.ABSOLUTE`：绝对定位。相对父View的偏移，偏移后其他同级控件会受影响。⚠️设置绝对定位后，display方法会失效。   
 `PositionType.RELATIVE`：相对定位。相对自身位置的基础上进行偏移，偏移后其他同级控件位置不变。   
 
 **通过`position(top, right,bottom,left)/positionLeft(left)`等设置偏移量。**    
