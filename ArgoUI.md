@@ -1,5 +1,5 @@
 ## ArgoUI教程
-* [ArgoUI概述](https://github.com/momotech/MLN/wiki/ArgoUI概述)
+* [ArgoUI是什么](https://github.com/momotech/MLN/wiki/ArgoUI概述)
 * [ArgoUI环境搭建](https://github.com/momotech/MLN/wiki/ArgoUI环境搭建)
 * [布局](https://github.com/momotech/MLN/wiki/ArgoUI布局)
     * [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#HStack)
