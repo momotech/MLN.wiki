@@ -3,9 +3,9 @@
 ArgoUI新布局以flex box 为基础，结合了线性布局、SwiftUI布局里的优秀特性。让开发人员可以用更简洁扁平的方式布局UI。
 
 分为以下几种布局，下面将通过demo示例逐步讲解。
-1. [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#HStack)
-2. [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/MlnUI布局#VStack)
-3. [Spacer 占位布局](https://github.com/momotech/MLN/wiki/MlnUI布局#Spacer)
+1. [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#HStack)
+2. [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#VStack)
+3. [Spacer 占位布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#Spacer)
 
 我们将用新布局来完成一个简单的入门demo。效果图如下：
 
