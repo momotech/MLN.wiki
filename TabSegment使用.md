@@ -12,6 +12,7 @@ TabSegment(texts, items, progressbar)
 
 **2. 自定义标题切换动画**
 ```lua
+---自定义标题切换动画,若不设置按默认动画。
 ---@param animType AnimProperty  动画类型，如AnimProperty.Scale等
 ---@param fromValue table  动画起始值
 ---@param toValue table  动画终止值
