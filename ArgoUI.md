@@ -16,7 +16,7 @@
 * [forEach](https://github.com/momotech/MLN/wiki/forEach)
 * [数据绑定](https://github.com/momotech/MLN/wiki/数据绑定)
 * [动画](https://github.com/momotech/MLN/wiki/动画教程)
-* [页面跳转（待补充）](https://github.com/momotech/MLN/wiki/页面跳转)
+* [页面跳转](https://github.com/momotech/MLN/wiki/页面跳转)
 * [基础特性](https://github.com/momotech/MLN/wiki/基础特性)
 * [键盘处理](https://github.com/momotech/MLN/wiki/键盘处理)
 * [安全区域](https://github.com/momotech/MLN/wiki/安全区域)
