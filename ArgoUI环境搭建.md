@@ -61,7 +61,7 @@
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1）在Podfile中添加 `pod 'ArgoUI','0.1.9'`  
+    1）在Podfile中添加 `pod 'ArgoUI','0.2.1'`  
     2）将打包生成的`lua`文件和`OC`类(ViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 3. #### 加载和通信  
     在ViewController.m中添加如下代码： 
@@ -79,10 +79,7 @@
     [super viewDidAppear:animated];
 
     // 1. 创建一个MLNUIViewController示例
-    NSString *bundlePath = [[NSBundle mainBundle] pathForResource:@"HelloWorldMUI" ofType:@"bundle"];
-    NSBundle *mainBundle = [NSBundle bundleWithPath:bundlePath];
-
-    MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"HelloWorld.lua" bundle:mainBundle];
+    MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"HelloWorld.lua" bundleName:@"HelloWorldMUI"];
 
     // 2. 创建数据流，并做绑定
     self.model = [[UserData alloc] init];
