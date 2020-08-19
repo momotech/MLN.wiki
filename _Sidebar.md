@@ -36,6 +36,7 @@
 ### ArgoUI教程
 * [ArgoUI是什么](https://github.com/momotech/MLN/wiki/ArgoUI是什么)
 * [ArgoUI环境搭建](https://github.com/momotech/MLN/wiki/ArgoUI环境搭建)
+* [起步](https://github.com/momotech/MLN/wiki/起步)
 * [布局](https://github.com/momotech/MLN/wiki/ArgoUI布局)
     * [HStack 横向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#HStack)
     * [VStack 纵向线性布局](https://github.com/momotech/MLN/wiki/ArgoUI布局#VStack)
@@ -50,13 +51,12 @@
 * [forEach](https://github.com/momotech/MLN/wiki/forEach)
 * [数据绑定](https://github.com/momotech/MLN/wiki/数据绑定)
 * [动画](https://github.com/momotech/MLN/wiki/动画教程)
-* [页面跳转（待补充）](https://github.com/momotech/MLN/wiki/页面跳转)
+* [页面跳转](https://github.com/momotech/MLN/wiki/页面跳转)
 * [基础特性](https://github.com/momotech/MLN/wiki/基础特性)
 * [键盘处理](https://github.com/momotech/MLN/wiki/键盘处理)
 * [安全区域](https://github.com/momotech/MLN/wiki/安全区域)
 * [点9(待补充)](https://github.com/momotech/MLN/wiki/点9)
 * [装配ViewModel](https://github.com/momotech/MLN/wiki/装配ViewModel)
-* [手势(待补充)]()
 * [ArgoUI断点调试教程](https://github.com/momotech/MLN/wiki/ArgoUI断点调试教程)
 * [常见问题](https://github.com/momotech/MLN/wiki/常见问题)
 
@@ -73,5 +73,4 @@
 ### 例子
 
 ### 特殊问题
-
 
