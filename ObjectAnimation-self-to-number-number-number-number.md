@@ -1,5 +1,5 @@
 # 简介
-Color动画结束值
+Color动画结束状态
 
 - @param red number red:红色通道的值
 - @param green number green:绿色通道的值

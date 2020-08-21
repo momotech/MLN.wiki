@@ -42,28 +42,28 @@
  动画完成回调
 
 #### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-number)(number beginVal)
- 动画开始值
+ 动画初始状态
 
 #### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-number)(number endVal)
- 动画结束值
+ 动画结束状态
 
 #### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-number-number-number-number)(number red, number green, number blue, number alpha)
- Color动画开始值
+ Color动画初始状态
 
 #### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-number-number-number-number)(number red, number green, number blue, number alpha)
- Color动画结束值
+ Color动画结束状态
 
 #### [from](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-from-number-number)(number x, number y)
- Position/Scale动画开始值
+ Position/Scale动画初始状态
 
 #### [to](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-to-number-number)(number x, number y)
- Position/Scale动画开始值
+ Position/Scale动画结束状态
 
 #### [property](https://github.com/momotech/MLN/wiki/ObjectAnimation-AnimProperty-property)()
  获取动画属性值
 
 #### [timing](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-timing-Timing-table)([Timing](https://github.com/momotech/MLN/wiki/Timing) type, [table](https://github.com/momotech/MLN/wiki/table) springConfig)
- 动画配置，Spring动画参考TimingConfig
+ 动画配置，Timing.Spring动画可设置springConfig参数
 
 #### [target](https://github.com/momotech/MLN/wiki/ObjectAnimation-View-target)()
  获取动画视图对象
