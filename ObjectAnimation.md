@@ -63,7 +63,7 @@
  获取动画属性值
 
 #### [timing](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-timing-Timing-table)([Timing](https://github.com/momotech/MLN/wiki/Timing) type, [table](https://github.com/momotech/MLN/wiki/table) springConfig)
- 动画配置，Timing.Spring动画可设置springConfig参数
+ 动画配置，Timing.Spring动画可设置[SpringConfig](SpringConfig)
 
 #### [target](https://github.com/momotech/MLN/wiki/ObjectAnimation-View-target)()
  获取动画视图对象
