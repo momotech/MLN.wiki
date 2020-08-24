@@ -3,8 +3,8 @@
 ```  
 搭建MLNUI开发环境，操作步骤如下：  
 1. 安装IDE开发环境，IntelliJ IDEA 、Xcode 、 Android Studio； 
-2. 在IDEA中新建 LLua 工程，创建 .llua 文件，打包 LLua工程；
-3. 客户端配置打包的 LLua 工程，并加载界面完成通信；
+2. 在IDEA中新建 ArgoUI 工程，创建 .Argo 文件，打包 ArgoUI工程；
+3. 客户端配置打包的 Argo 工程，并加载界面完成通信；
 ```
 
 ## 一、安装IDE  
@@ -44,7 +44,7 @@
     
     ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step3.png)
   
-    此时，`src` 目录下会生成`helloworld.ag`和对应的`helloworld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`helloworld.lua`文件后，在模拟器里可以看到效果。
+    此时，`src` 目录下会生成`helloworld.ag`和对应的`helloworld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`helloworld.ag`文件后，在模拟器里可以即时查看运行效果。
 
     ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step4.png)
 
