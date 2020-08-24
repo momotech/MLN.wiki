@@ -46,7 +46,7 @@
   
     此时，`src` 目录下会生成`helloworld.ag`和对应的`helloworld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`helloworld.lua`文件后，在模拟器里可以看到效果。
 
-    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step4.png" width="680"/> 
+    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step4.png)
 
 * ### 打包
     打包成功后，会在打包路径下生成对应的`lua`文件和`OC`类及`java`类。
