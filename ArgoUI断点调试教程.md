@@ -68,7 +68,7 @@ Android端设置IP和端口：
 
 
 ### 四、原生加载lua的方式，使用debug功能
-* 1、[原生加载lua](https://github.com/momotech/MLN/wiki/%E6%95%B0%E6%8D%AE%E6%B5%81#%E4%B8%89model%E4%B8%8E%E5%8E%9F%E7%94%9F%E4%BA%92%E9%80%9A)
+* 1、[原生加载lua](https://github.com/momotech/MLN/wiki/ArgoUI环境搭建#三客户端实现)
 *  2、开启debug，然后真机进入到lua页面，即可开始断点调试。
 
 
