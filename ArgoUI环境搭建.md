@@ -14,7 +14,7 @@
 1. #### 下载IDEA
     [IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，下载Version 2020.1版本，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
 
-2. #### 安装MMPaas插件(并不是功能全的，过后要更新)  
+2. #### 安装MMPaas插件(请下载最新版本的插件包)  
      [下载MMPaas](https://github.com/momotech/MLN/raw/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。 **注：MMPaas插件中已经集成了EmmyLua，如果安装了EmmyLua，需要先将其卸载。** 
 
     ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png)
@@ -31,27 +31,31 @@
 
 ## 二、新建LLua工程&打包 
 
-* ### 新建LLua工程
+* ### 新建ArgoUI工程
 1. #### 创建HelloWorld工程
-    在Idea中，依次选择 File -> New -> Project，工程类型选择 `LLua` ，点击 `Next`，工程命名为 `HelloWorld`，点击 `Finish`。
+    在Idea中，依次选择 File -> New -> Project，工程类型选择 `ArgoUI` ，点击 `Next`，工程命名为 `HelloWorld`，点击 `Finish`。
 
-    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui1.png)
+    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step1.png)
   
-    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui2.png)
+    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step2.png)
 
-2. #### 创建 .llua 文件  
-    在 `src` 目录下，右键 -> New -> New LLua File，文件名命名为 `HelloWorld`。
+2. #### 创建 .ag 文件  
+    在 `src` 目录下，右键 -> New -> New Argo File，文件名命名为 `helloworld`。
     
-    ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/mlnui3.png)
+    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step3.png)
   
-    此时，`src` 目录下会生成`HelloWorld.llua`和对应的`HelloWorld.lua`文件，其中，在`.llua`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`HelloWorld.llua`文件后，在模拟器里可以看到效果。
+    此时，`src` 目录下会生成`helloworld.ag`和对应的`helloworld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`helloworld.lua`文件后，在模拟器里可以看到效果。
 
-    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/init1.png" width="680"/> 
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step4.png" width="680"/> 
 
 * ### 打包
     打包成功后，会在打包路径下生成对应的`lua`文件和`OC`类及`java`类。
 
-    ![android打包](https://s.momocdn.com/w/u/others/custom/mlnui/20200516/android平台打包.png)  
+    ![android打包1](https://s.momocdn.com/w/u/others/custom/MLNUI/step5.png) 
+
+    确认打包前，可根据实际需要选择打包单个文件
+
+    ![android打包2](https://s.momocdn.com/w/u/others/custom/MLNUI/step6.png)  
 
     ![ios打包](https://s.momocdn.com/w/u/others/custom/mlnui/20200516/ios平台打包.png)
 
