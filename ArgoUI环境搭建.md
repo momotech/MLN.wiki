@@ -57,7 +57,15 @@
 
     ![android打包2](https://s.momocdn.com/w/u/others/custom/MLNUI/step6.png)  
 
-    ![ios打包](https://s.momocdn.com/w/u/others/custom/mlnui/20200516/ios平台打包.png)
+    查看本地打包的文件
+
+    ![android打包3](https://s.momocdn.com/w/u/others/custom/MLNUI/step7.png) 
+
+    ![ios打包1](https://s.momocdn.com/w/u/others/custom/MLNUI/step8.png)
+
+    ![ios打包2](https://s.momocdn.com/w/u/others/custom/MLNUI/step9.png)
+
+
 
 ## 三、客户端实现 
 
