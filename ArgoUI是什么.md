@@ -4,11 +4,8 @@ ArgoUI以提升开发体验为核心目标的UI开发框架
 
 
 `    List(weChatData.list)
-
     .bindCell(function(item)
-
         return infoCell(item)
-
     end)
 
 `
