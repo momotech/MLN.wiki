@@ -119,7 +119,13 @@
 在 `app/build.gradle` 添加mln核心库依赖：  
 ```java   
 //内部配置陌陌maven库
-url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
+maven {
+            url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
+            credentials {
+                username ""
+                password ""
+            }
+        }
 
 dependencies {
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
