@@ -80,3 +80,6 @@
 #### [stop](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-stop)()
  强制结束动画
 
+#### [addInteractiveBehavior](https://github.com/momotech/MLN/wiki/ObjectAnimation-self-addInteractiveBehavior-InteractiveBehavior)([InteractiveBehavior](https://github.com/momotech/MLN/wiki/InteractiveBehavior) behavior)
+ 给动画添加交互效果
+
