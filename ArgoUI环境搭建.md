@@ -134,22 +134,12 @@ dependencies {
 2）在application初始化时初始化 `Lua Engine`  
     新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
 ``` java  
-MLSEngine.init(application, BuildConfig.DEBUG)
-                .setLVConfig(new LVConfigBuilder(application)
-                        .setSdcardDir(sdcardDir)  //设置sdcard目录
-                        .setRootDir(rootDir)    //设置lua根目录
-                        .setImageDir(imageDir)  //设置lua图片根目录
-                        .setCacheDir(cacheDir)  //设置lua缓存目录
-                        .setGlobalResourceDir(gResDir)    //设置资源文件目录
-                        .build())
-                .setImageProvider(new GlideImageProvider())//lua加载图片工具，不实现的话，图片无法展示
-                .build(true);  
-
-MMUIEngine.init(getApplicationContext());
-MMUIEngine.preInit(1);
+ArgoEngine.init(getApplicationContext());
+ArgoEngine.setImageProvider(new GlideImageProvider()); //lua加载图片工具，根据需要自行添加
+ArgoEngine.registerActivity(
+                new ArgoEngine.LinkHolder("A", AActivity.class));//lua页面跳转需注册，根据需要自行添加
 ```  
 注意：
-* 需正确配置LVConfig中各目录地址。
 * ImageProvider需自行定义图片加载类。
 
   可执行命令：`git clone https://github.com/momotech/MLN`，参考项目中MLN-Android的`GlideImageProvider`类实现。
@@ -169,73 +159,47 @@ MMUIEngine.preInit(1);
 
     在Activity、Fragment或任意view中显示LuaView及Databingding使用  
 ```java
+    Argo argo;  
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        FrameLayout frameLayout = new FrameLayout(this);
-        setContentView(frameLayout);
 
-        instance = new MMUIInstance(this, true, true);
-        instance.setContainer(frameLayout);
-
-        InitData initData = new InitData("file://android_asset/layout_HelloWorld.lua");
-        instance.setData(initData);
-        if (!instance.isValid()) {
-            //非法url
-        }
-
-        //Databinding 实例
-        MMUIBinding binding = new MMUIBinding(instance);
-
-        //绑定数据
-        final UserDataViewModel viewModel = new UserDataViewModel();
-        viewModel.setTitle("Hello World");
-        binding.bind("userData", viewModel);
-
-        //监听数据
-        viewModel.watch(this, "title", new IPropertyCallback() {
-            @Override
-            public void callBack(Object old, Object news) {
-                Log.i("viewModel", "内容改变了" + old + "，" + news);
-            }
-        });
-
-        new Handler().postDelayed(new Runnable() {
-            @Override
-            public void run() {
-                viewModel.setTitle("welcome");
-            }
-        }, 3000);
-    }
-
-    @Override
-    protected void onResume() {
-        super.onResume();
-        instance.onResume();
+        argo = new Argo(this);
+        argo.showDebugButton(true);
+        GoodsDataViewModel goodsDataViewModel = GoodsDataViewModel.defaultUserData();
+        argo.bind(goodsDataViewModel);
+        argo.loadAssetsUI("shop_store_list.lua");
     }
 
     @Override
     protected void onPause() {
         super.onPause();
-        instance.onPause();
+        argo.onPause(); 
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        argo.onResume(); 
     }
 
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        instance.onDestroy();
+        argo.onDestroy(); 
     }
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        if (instance.onActivityResult(requestCode, resultCode, data))
+        if (argo.onActivityResult(requestCode, resultCode, data))
             return;
         super.onActivityResult(requestCode, resultCode, data);
     }
+
 ```
 注意：
 * instance三个生命周期记得调用
-* 在InitData初始化中传入lua路径，项目run起来即可展示对应lua界面。  
+* 在loadAssetsUI方法中传入lua路径，项目run起来即可展示对应lua界面。  
 
 效果图：  
 <p>
