@@ -29,7 +29,7 @@
 
     [下载地址](https://developer.android.com/studio/?gclid=EAIaIQobChMIoceaiI-q5gIVwWkqCh3nmAMREAAYASAAEgLoYfD_BwE) ，推荐使用3.5版本。  
 
-## 二、新建LLua工程&打包 
+## 二、新建ArgoUI工程&打包 
 
 * ### 新建ArgoUI工程
 1. #### 创建HelloWorld工程
