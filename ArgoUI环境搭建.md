@@ -119,25 +119,29 @@
 在 `app/build.gradle` 添加mln核心库依赖：  
 ```java   
 dependencies {
-    implementation "com.google.protobuf:protobuf-lite:3.0.1"
-    implementation "com.immomo.mlncore:core:1.2.0"
-    implementation "com.immomo.mls:mln:1.2.0"
-    implementation "com.immomo.mmui:mmui:1.0.0"
-    debugImplementation "com.immomo.luanative:hotreload:1.2.0"
-    releaseImplementation "com.immomo.luanative:hotreload_empty:1.2.0"
-    annotationProcessor "com.immomo.mls:processor:1.1.0"
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
     implementation 'com.google.android.material:material:1.2.0'
+    implementation "com.immomo.broadcastchannel:broadcastchannel:0.3.20190811.1450"
+    implementation "com.immomo.mlncore:core:mmui_1.0.0_alpha08241"
+    implementation "com.immomo.mls:mln:mmui_1.0.0_alpha08241"
+    implementation "com.immomo.mmui:mmui:mmui_1.0.0_alpha08241"
+    debugImplementation "com.immomo.luanative:hotreload:mmui_1.0.0_b1"
+    releaseImplementation "com.immomo.luanative:hotreload_empty:mmui_1.0.0_b1"
+    annotationProcessor "com.immomo.mls:processor:mm_1.0.1"
+    implementation "com.google.protobuf:protobuf-lite:3.0.1"
+    //implementation 'com.github.bumptech.glide:glide:4.6.1' //图片加载等根据需求自行添加
 }   
 ```  
  
 
 2）在application初始化时初始化 `Lua Engine`  
-    新建一个全局类继承Application，并在onCreate中初始化Lua Engine，如下：
+    新建一个全局类继承Application，并在onCreate中初始化Argo Engine，如下：
 ``` java  
+//初始化
 ArgoEngine.init(getApplicationContext());
-ArgoEngine.setImageProvider(new GlideImageProvider()); //lua加载图片工具，根据需要自行添加
-ArgoEngine.registerActivity(
-                new ArgoEngine.LinkHolder("A", AActivity.class));//lua页面跳转需注册，根据需要自行添加
+
+//lua加载图片工具，根据需要自行添加
+ArgoEngine.setImageProvider(new GlideImageProvider()); 
 ```  
 注意：
 * ImageProvider需自行定义图片加载类。
@@ -159,16 +163,18 @@ ArgoEngine.registerActivity(
 
     在Activity、Fragment或任意view中显示LuaView及Databingding使用  
 ```java
-    Argo argo;  
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
+        //声明对象
         argo = new Argo(this);
+        //是否打开debug按钮
         argo.showDebugButton(true);
+        //加载lua文件
+        argo.loadAssetsUI("shop_store_list.lua");
+        //ViewModel绑定，使用preview中的数据绑定
         GoodsDataViewModel goodsDataViewModel = GoodsDataViewModel.defaultUserData();
         argo.bind(goodsDataViewModel);
-        argo.loadAssetsUI("shop_store_list.lua");
     }
 
     @Override
@@ -198,7 +204,7 @@ ArgoEngine.registerActivity(
 
 ```
 注意：
-* instance三个生命周期记得调用
+* 三个生命周期记得调用argo相关方法。
 * 在loadAssetsUI方法中传入lua路径，项目run起来即可展示对应lua界面。  
 
 效果图：  
