@@ -94,8 +94,7 @@
     MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"HelloWorld.lua" bundleName:@"HelloWorldMUI"];
 
     // 2. 创建数据流，并做绑定
-    self.model = [[UserData alloc] init];
-    self.model.title = @"Hello World";
+    self.model = [UserData defaultUserData]; 
     [viewController bindData:self.model forKey:@"userData"];
 
     // 3.添加到指定的控制器上.
