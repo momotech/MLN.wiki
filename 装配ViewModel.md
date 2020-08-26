@@ -10,7 +10,7 @@
 
 用法：打包之后生成的`ViewModel`提供`defaultUserData`方法将`preview`的数据源作为`ViewModel`的默认数据。
 
-* **iOS自动装配**
+* **iOS手动装配**
 
 在ViewController.m中添加如下代码： 
 
@@ -42,7 +42,7 @@
 }
 ```  
 
-* **Android自动装配**
+* **Android手动装配**
 
 在Activity、Fragment或任意view中显示LuaView及Databingding使用  
 ```java
