@@ -142,7 +142,7 @@ dependencies {
 ```  
  
 
-2）在application初始化时初始化 `Lua Engine`  
+2）application初始化 
     新建一个全局类继承Application，并在onCreate中初始化Argo Engine，如下：
 ``` java  
 //初始化
