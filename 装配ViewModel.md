@@ -1,12 +1,83 @@
 我们提供自动装配和手动装配来简化ViewModel数据源的赋值。
 ## 一、自动装配
-一般情况下，我们`ViewModel`的数据源来自网络请求，因此提供自动装配，可将网络请求返回的json串自动解析作为`ViewModel`的默认数据。
+简介：一般情况下，我们`ViewModel`的数据源来自网络请求，因此提供自动装配，可将网络请求返回的json串自动解析作为`ViewModel`的默认数据。
 
 用法：
 
+1. `preview`中实现`autoWired`方法，将`json`串和`ViewModel`相关联，并返回`ViewModel`。
+```lua
+function autoWired(origin, viewModel, extra)
+        --origin：网络请求获取的json数据
+        --json串和ViewModel对应即可
+        --如下：取json串中key="data"对应的value解析为viewmodel。根据实际情况自行实现。
+        viewModel = origin.data
+        return viewModel
+    end
+```
+2. 打包之后生成的`ViewModel`提供`autoWired`方法将网络请求返回的json串自动解析作为`ViewModel`的默认数据。
+
+* **iOS手动装配**
+
+* **Android手动装配**
+
+在Activity、Fragment或任意view中显示LuaView及Databingding使用  
+```java
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        //声明对象
+        argo = new Argo(this);
+        //是否打开debug按钮
+        argo.showDebugButton(true);
+        //加载lua文件
+        argo.loadAssetsUI("VChatMovieList.lua");
+
+        //ViewModel绑定,提供autoWired方法，将网络请求返回的json串自动解析作为`ViewModel`的默认数据。
+        MovieDataViewModel viewModel = new MovieDataViewModel();
+        //传入网络请求后的json串 和 viewModel
+        viewModel.autoWired(json, viewModel, new SingleThreadExecutor.ExecuteCallback() {
+            @Override
+            public void onComplete() {
+                System.out.println("json--->onComplete");
+            }
+
+            @Override
+            public void onError(RuntimeException e) {
+                System.out.println("json--->onError=" + e.getMessage());
+            }
+        });
+        argo.bind(viewModel);
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        argo.onPause(); 
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        argo.onResume(); 
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        argo.onDestroy(); 
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        if (argo.onActivityResult(requestCode, resultCode, data))
+            return;
+        super.onActivityResult(requestCode, resultCode, data);
+    }
+
+```
 
 ## 二、手动装配
-编写`demo.ag`代码时，我们通常在`preview`中初始化数据源。[打包](https://github.com/momotech/MLN/wiki/ArgoUI环境搭建#打包)之后将`preview`的数据源作为`ViewModel`的默认数据，即为手动装配。
+简介：编写`demo.ag`代码时，我们通常在`preview`中初始化数据源。[打包](https://github.com/momotech/MLN/wiki/ArgoUI环境搭建#打包)之后将`preview`的数据源作为`ViewModel`的默认数据，即为手动装配。
 
 用法：打包之后生成的`ViewModel`提供`defaultUserData`方法将`preview`的数据源作为`ViewModel`的默认数据。
 
