@@ -93,7 +93,7 @@
     // 1. 创建一个MLNUIViewController示例
     MLNUIViewController *viewController = [[MLNUIViewController alloc] initWithEntryFileName:@"helloworld.lua" bundleName:@"HelloWorldMUI"];
 
-    // 2. 创建数据流，并做绑定。提供defaultUserData方法，将argo源文件中的preview数据作为初始数据
+    // 2. 创建数据流，并做绑定。提供defaultUserData方法，将argo源文件中的preview数据作为初始数据，即手动装配
     self.model = [UserData defaultUserData]; 
     [viewController bindData:self.model forKey:@"userData"];
 
@@ -180,7 +180,7 @@ ArgoEngine.setImageProvider(new GlideImageProvider());
         argo.showDebugButton(true);
         //加载lua文件
         argo.loadAssetsUI("helloworld.lua");
-        //ViewModel绑定，提供defaultUserData方法，将argo源文件中的preview数据作为初始数据
+        //ViewModel绑定，提供defaultUserData方法，将argo源文件中的preview数据作为初始数据,即手动装配
         UserDataViewModel viewModel = UserDataViewModel.defaultUserData();
         argo.bind(viewModel);
     }
