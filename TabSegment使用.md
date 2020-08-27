@@ -73,7 +73,9 @@ ui{
 </br>
 <img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab1.png" width=500 />
 
---自定义绿色的进度条样式
+```lua
+---自定义绿色的进度条样式
+```
 ```lua
 progressBar() {
     Label().width(20).height(5)
@@ -211,5 +213,6 @@ end
 ```
 </details>
 
-*运行效果图
-[!TabSegment](https://s.momocdn.com/w/u/others/custom/MLNUI/TabSegmentDemo.gif)
+* 运行效果图
+
+![TabSegmentDemo](https://s.momocdn.com/w/u/others/custom/MLNUI/TabSegmentDemo.gif)
