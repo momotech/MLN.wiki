@@ -75,8 +75,7 @@ ui{
 
 ```lua
 ---自定义绿色的进度条样式
-```
-```lua
+
 progressBar() {
     Label().width(20).height(5)
     .bgColor(Color(0x228B22)).cornerRadius(20)
@@ -98,7 +97,7 @@ ui {
 <img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab3.png" width=500 />
 <img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab4.png" width=500 />
 
-**3. 绑定ViewPager，实现联动效果**
+**4. 绑定ViewPager，实现联动效果**
 
 ```lua
   --传入ViewPager的ID
