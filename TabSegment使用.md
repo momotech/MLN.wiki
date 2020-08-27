@@ -1,5 +1,5 @@
 ### TabSegment
-**1. 自定义cell样式**
+**1. 自定义标签的cell样式**
 ```lua
 model(foodData)
 
@@ -37,17 +37,16 @@ local function preview()
     }
 end
 ```
-<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab1.png" width=500 />
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab2.png" width=500 />
 
 **2. 自定义tab切换动画**
 ```lua
 ---自定义tab切换动画,若不设置按默认动画。
 ---animType(type)  动画类型，如AnimProperty.Scale等
 ---from(from) 动画起始状态，table类型
----to(to) 动画终止状态 table
-注意：若要自定义动画，那么animType、from、to这三个方法必须全部调用
+---to(to) 动画终止状态，table类型
+注意：若要自定义动画，那么animType、from、to这三个方法必须同时调用
 
---自定义动画类型
 animScale() {
     type = Scale,
     from = {0.6,0.6},
@@ -72,8 +71,9 @@ ui{
 ---若不设置则按系统提供的默认进度条。
 ```
 </br>
-<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab2.png" width=500 />
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab1.png" width=500 />
 
+--自定义绿色的进度条样式
 ```lua
 progressBar() {
     Label().width(20).height(5)
@@ -99,20 +99,23 @@ ui {
 **3. 绑定ViewPager，实现联动效果**
 
 ```lua
---传入ViewPager的id
-.bindViewPager(vp_food)
-> 附：完整demo如下：
+  --传入ViewPager的ID
+  .bindViewPager(vp_food)
+```
+<br></br>
+
+<details>
+<summary>点击查看完整Demo</summary>
 
 ```lua
+
 model(foodData)
 
---自定义进度条样式
 progressBar() {
     Label().width(20).height(5)
     .bgColor(Color(0x228B22)).cornerRadius(20)
 }
 
---自定义动画类型
 animScale() {
     type = Scale,
     from = {0.6,0.6},
@@ -122,7 +125,6 @@ animScale() {
     start = true
 }
 
---自定义标签样式
 segmentCell(item) {
     HStack()
     .subs(
@@ -207,3 +209,7 @@ local function preview()
 
 end
 ```
+</details>
+
+*运行效果图
+[!TabSegment](https://s.momocdn.com/w/u/others/custom/MLNUI/TabSegmentDemo.gif)
