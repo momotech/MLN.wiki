@@ -19,7 +19,7 @@ function autoWired(origin, viewModel, extra)
 
 **3. 打包之后生成的`ViewModel`提供`autoWired`方法将网络请求返回的json串自动解析作为`ViewModel`的默认数据。**
 ```lua
---关键代码如下：
+--关键代码如下：调用autoWired方法。
 --iOS：
 [self.model autoWired:_origin extra:nil complete:^(__kindof NSObject * _Nonnull model, NSError * _Nonnull error) {
         printf("装配完毕");
@@ -147,7 +147,7 @@ viewModel.autoWired(json, viewModel, new SingleThreadExecutor.ExecuteCallback() 
 
 **3. 打包之后生成的`ViewModel`提供`defaultUserData`方法将`preview`的数据源作为`ViewModel`的默认数据。**
 ```lua
---关键代码如下：
+--关键代码如下：调用defaultUserData方法。
 --iOS：
 self.model = [MovieData defaultUserData];
 --Android:
