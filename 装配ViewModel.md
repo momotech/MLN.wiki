@@ -42,7 +42,7 @@ viewModel.autoWired(json, viewModel, new SingleThreadExecutor.ExecuteCallback() 
 
   在ViewController.m中添加如下代码： 
 
-```  objective-c
+```objective-c
 #import <MLNUIKit.h>
 #import "ViewController.h"
 #import "MovieData.h"
@@ -476,7 +476,7 @@ end
 <details>
   <summary>plist数据</summary>
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
