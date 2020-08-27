@@ -1,178 +1,209 @@
 ### TabSegment
-**1. 初始化**
+**1. 自定义cell样式**
 ```lua
----@param texts table  标题数组
----@param items table  可以为Label或者ImageView等视图数组，也可以为HStack/VStack包裹的Label/ImageView数组；
----@param progressbar View  自定义进度条，如果传nil，则使用默认
---写法一：
-TabSegment().bindData(texts, items, progressbar)
---写法二：
-TabSegment(texts, items, progressbar)
-```
+model(foodData)
 
-**2. 自定义标题切换动画**
-```lua
----自定义标题切换动画,若不设置按默认动画。
----@param animType AnimProperty  动画类型，如AnimProperty.Scale等
----@param fromValue table  动画起始值
----@param toValue table  动画终止值
-setAnimation(animType, fromValue, toValue)
-```
-<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab2.jpg" width=500 />
-
-```lua
---示例如下：
---demo1：使用默认标签样式 
-ui {
-    TabSegment().bindData({ "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }, nil, nil)
-    .setAnimation(AnimProperty.TextColor, { 150, 150, 150, 1 }, { 255, 10, 10, 1 })
-}
----
---- preview
-local function preview()
-end
-```
-</br>
-
-<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab1.jpg" width=500 />
-
-```lua
---demo2:自定义标签样式和progressbar样式  
-mTab(str) {
+segmentCell(item) {
     HStack()
-    .crossAxis(CrossAxis.CENTER)
     .subs(
-        ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
-        .width(18)
-        .height(18)
+        ImageView(foodData.segImg)
+        .width(20)
+        .height(20)
         .contentMode(ContentMode.SCALE_ASPECT_FILL)
         .cornerRadius(20)
         ,
-        Label(str)
+        Label(item.title).fontSize(15)
     )
 }
-items = { mTab("推荐"), mTab("夸夸榜"), mTab("朋友圈"), mTab("同事圈"), mTab("校友圈") }
-bar = ImageView().width(20).height(5).bgColor(Color(20, 100, 220, 1)).cornerRadius(20)
+
+ui{
+     TabSegment(foodData.segTitle)
+        .animationType(AnimType.animScale)   
+        --为TabSegment绑定cell，在回调中创建tab
+        .bindCell(function(item)
+            return segmentCell(item)
+        end)
+}
+
+local function preview()
+
+    foodData.segImg = "https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png"
+   
+    foodData.segTitle = {
+        { title = "超级暑价" },
+        { title = "今日特价" },
+        { title = "精美套餐" },
+        { title = "发现好店" }
+    }
+end
+```
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab1.png" width=500 />
+
+**2. 自定义tab切换动画**
+```lua
+---自定义tab切换动画,若不设置按默认动画。
+---animType(type)  动画类型，如AnimProperty.Scale等
+---from(from) 动画起始状态，table类型
+---to(to) 动画终止状态 table
+注意：若要自定义动画，那么animType、from、to这三个方法必须全部调用
+
+--自定义动画类型
+animScale() {
+    type = Scale,
+    from = {0.6,0.6},
+    to = {0.7,0.7},
+    duration = 2,
+    delay = 0,
+    start = true
+}
+
+ui{
+    TabSegment(foodData.segTitle)             
+        .bindCell(function(item)
+            return segmentCell(item)
+        end)
+        .animationType(AnimType.animScale)
+
+}
+```
+**3. 自定义进度条样式**
+
+```lua
+---若不设置则按系统提供的默认进度条。
+```
+</br>
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab2.png" width=500 />
+
+```lua
+progressBar() {
+    Label().width(20).height(5)
+    .bgColor(Color(0x228B22)).cornerRadius(20)
+}
 
 ---
 --- UI
 ui {
-    TabSegment().bindData(nil, items, bar)
-    .setAnimation(AnimProperty.Scale, { 1, 1 }, { 1.5, 1.5 })
-}
----
---- preview
-local function preview()
-end
-    
+   TabSegment(foodData.segTitle)
+        --用setupProgressBar()方法在其回调中设置自定义进度条
+        .setupProgressBar(function()
+            return progressBar()
+        end)
+        .bindCell(function(item)
+            return segmentCell(item)
+        end)
+}   
 ```
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab3.png" width=500 />
+<img src = "https://s.momocdn.com/w/u/others/custom/MLNUI/tab4.png" width=500 />
 
-**3. 绑定ViewPager**
+**3. 绑定ViewPager，实现联动效果**
 
 ```lua
 --传入ViewPager的id
-bindViewPager(vpid)
-```
+.bindViewPager(vp_food)
 > 附：完整demo如下：
 
 ```lua
-model(homeData)
+model(foodData)
 
-mTab(str) {
+--自定义进度条样式
+progressBar() {
+    Label().width(20).height(5)
+    .bgColor(Color(0x228B22)).cornerRadius(20)
+}
+
+--自定义动画类型
+animScale() {
+    type = Scale,
+    from = {0.6,0.6},
+    to = {0.7,0.7},
+    duration = 2,
+    delay = 0,
+    start = true
+}
+
+--自定义标签样式
+segmentCell(item) {
     HStack()
-    .crossAxis(CrossAxis.CENTER)
     .subs(
-        ImageView("https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png")
-        .width(18)
-        .height(18)
+        ImageView(foodData.segImg)
+        .width(20)
+        .height(20)
         .contentMode(ContentMode.SCALE_ASPECT_FILL)
         .cornerRadius(20)
         ,
-        Label(str)
+        Label(item.title).fontSize(15)
     )
 }
-items = { mTab("推荐"), mTab("夸夸榜"), mTab("朋友圈"), mTab("同事圈"), mTab("校友圈") }
-bar = ImageView().width(20).height(5).bgColor(Color(20, 100, 220, 1)).cornerRadius(20)
 
-mTabsegment() {
-    TabSegment()
-    .bindData(nil, items, bar)
-    .setAnimation(AnimProperty.Scale, { 1, 1 }, { 1.5, 1.5 })
-    --TabSegment({ "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }, nil, nil)
-    --.setAnimation(AnimProperty.TextColor, { 150, 150, 150, 1 }, { 255, 10, 10, 1 })
-    .onSelected(function(index, duration)
-        print("TabSegment__onSelected-->" .. index, duration)
-    end)
-}
-
-txtCell(item) {
-    VStack()
+viewpagerCell(item) {
+    HStack()
     .widthPercent(100)
-    .heightPercent(100)
-    .mainAxis(MainAxis.CENTER)
-    .crossAxis(CrossAxis.CENTER).subs(
-        Label(item.name).textColor(Color(0xffffff))
+    .padding(10, 10, 10, 10)
+    .subs(
+        ImageView(item.img1)
+        .widthPercent(48)
+        .heightPercent(100)
+        .contentMode(ContentMode.SCALE_ASPECT_FILL)
+        ,
+        Spacer()
+        ,
+        ImageView(item.img2)
+        .widthPercent(48)
+        .heightPercent(100)
+        .contentMode(ContentMode.SCALE_ASPECT_FILL)
     )
-}
-imgCell(item) {
-    ImageView(item.img)
-    .widthPercent(100)
-    .heightPercent(100)
-    .contentMode(ContentMode.SCALE_ASPECT_FILL)
 }
 ---
 --- UI
 ui {
     --- layout views
-    mTabsegment().bindViewPager(vp)
-    ,
-    ViewPager()
-    .ID(vp)
-    .bindData(homeData.list)
-    .bgColor(Color(100, 100, 200, 1))
-    .spacing(5)
-    .height(180)
-    .setScrollEnable(true)
-    .bindCell(function(item)
-        if item.row % 2 == 0 then
-            return txtCell(item)
-        else
-            return imgCell(item)
-        end
-    end)
-    .onChangeSelected(function(to)
-        print("vp___onChangeSelected-->", to)
 
-    end)
-    .onSelected(function(index)
-        print("onSelected-->" .. index)
-    end)
-    .setTabScrollingListener(function(percent, fromIndex, toIndex)
-        print("setTabScrollingListener-->" .. percent, fromIndex, toIndex)
-    end)
-    .setPageClickListener(function(index)
-        print("setPageClickListener-->" .. index)
-    end)
-
-}.safeArea(SafeArea.TOP)
+    VStack()
+    .widthPercent(100)
+    .subs(
+        TabSegment(foodData.segTitle)
+        .animationType(AnimType.animScale)
+        .setupProgressBar(function()
+            return progressBar()
+        end)
+        .bindCell(function(item)
+            return segmentCell(item)
+        end)
+        .bindViewPager(vp_food)
+        ,
+        ViewPager().ID(vp_food)
+        .setScrollEnable(true)
+        .bindData(foodData.list)
+        .bindCell(function(item)
+            return viewpagerCell(item)
+        end)
+    )
+}
 
 ---
 --- preview
 local function preview()
 
-end
----
---- preview
-local function preview()
-    homeData.tabs = { "Tab1", "Tab2", "Tab3", "Tab4", "Tab5" }
-    homeData.list = {}
-    for i = 1, 5 do
-        table.insert(homeData.list, i,
-                     {
-                         img = "https://hbimg.huabanimg.com/7c41bc5871d74c9036932ca9bba76de363727be113b6fd-NApej6_fw658",
-                         name = "哈哈哈" .. i
-                     }
-        )
-    end
+    foodData.list = {
+        { img1 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food1.jpg",
+          img2 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food2.jpg" },
+        { img1 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food3.jpg",
+          img2 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food4.jpg" },
+        { img1 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food5.jpg",
+          img2 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food6.jpg" },
+        { img1 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food7.jpg",
+          img2 = "https://s.momocdn.com/w/u/others/custom/MLNUI/food8.jpg" }
+    }
+
+    foodData.segImg = "https://s.momocdn.com/w/u/others/custom/MLNUI/icon.png"
+
+    foodData.segTitle = {
+        { title = "超级暑价" },
+        { title = "今日特价" },
+        { title = "精美套餐" },
+        { title = "发现好店" }
+    }
+
 end
 ```
