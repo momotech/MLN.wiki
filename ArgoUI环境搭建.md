@@ -79,7 +79,7 @@
 
     ⚠️注意：若出现如下图`algorithm file not found`报错信息，需将`Podfile`中`use_frameworks`此行注释掉。    
     
-    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ios2.png" width=660 />
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ios2.png" width=800 />
     <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/ios1.png" width=500 />
 
     2）将打包生成的`lua`文件和`OC`类(ViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
