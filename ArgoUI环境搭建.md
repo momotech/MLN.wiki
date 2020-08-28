@@ -12,7 +12,7 @@
 * ### IntelliJ IDEA 
 
 1. #### 下载IDEA
-    [IDEA下载地址](https://www.jetbrains.com/idea/download/other.html)，**下载Version 2020.1版本**，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
+    [IDEA下载Version 2020.1版本](https://www.jetbrains.com/idea/download/other.html)，其他版本可能存在适配问题，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
 
 2. #### 安装MMPaas插件(请下载最新版本的插件包)  
      [下载MMPaas](https://github.com/momotech/MLN/raw/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。 
