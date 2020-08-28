@@ -2,26 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="441578fe-ee2d-47a4-a5a9-d787ace680d0" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/ImageViewDemo.llua.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TabSegmentDemo.llua.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AnimatorSet.md" beforeDir="false" afterPath="$PROJECT_DIR$/AnimatorSet.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EditTextViewDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/EditTextViewDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/HStackDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/HStackDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/HStackDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/HStackDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageButtonDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageButtonDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ImageView.md" beforeDir="false" afterPath="$PROJECT_DIR$/ImageView.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LabelDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/LabelDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ListDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ListDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ListDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ListDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ObjectAnimation.md" beforeDir="false" afterPath="$PROJECT_DIR$/ObjectAnimation.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ScrollViewDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ScrollViewDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TabSegment.md" beforeDir="false" afterPath="$PROJECT_DIR$/TabSegment.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/VStackDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/VStackDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/VStackDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/VStackDemo.lua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ViewPagerDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/ViewPagerDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windowDemo.llua.md" beforeDir="false" afterPath="$PROJECT_DIR$/windowDemo.llua.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windowDemo.lua.md" beforeDir="false" afterPath="$PROJECT_DIR$/windowDemo.lua.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

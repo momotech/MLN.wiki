@@ -7,12 +7,24 @@
 
 
 # 构造方法
- [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment-self-TabSegment-table-table-View)([table](https://github.com/momotech/MLN/wiki/table) texts, [table](https://github.com/momotech/MLN/wiki/table) items, [View](https://github.com/momotech/MLN/wiki/View) progressbar)
+ [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment-self-TabSegment-table)([table](https://github.com/momotech/MLN/wiki/table) texts)
  构造方法
 
 # API
-#### [setAnimation](https://github.com/momotech/MLN/wiki/TabSegment-self-setAnimation-AnimProperty-table-table)([AnimProperty](https://github.com/momotech/MLN/wiki/AnimProperty) animType, [table](https://github.com/momotech/MLN/wiki/table) fromValue, [table](https://github.com/momotech/MLN/wiki/table) toValue)
- 设置当前的页数
+#### [setupProgressBar](https://github.com/momotech/MLN/wiki/TabSegment-self-setupProgressBar-function)(function func)
+ function类型，在回调中自定义进度条
+
+#### [from](https://github.com/momotech/MLN/wiki/TabSegment-self-from-table)([table](https://github.com/momotech/MLN/wiki/table) fromValue)
+ 自定义tab动画的起始状态
+
+#### [to](https://github.com/momotech/MLN/wiki/TabSegment-self-to-table)([table](https://github.com/momotech/MLN/wiki/table) toValue)
+ 自定义tab动画的终止状态
+
+#### [bindData](https://github.com/momotech/MLN/wiki/TabSegment-self-bindData-type)([type](https://github.com/momotech/MLN/wiki/type) type)
+ 绑定数据源
+
+#### [bindCell](https://github.com/momotech/MLN/wiki/TabSegment-self-bindCell-function)(function func)
+ 绑定cell
 
 #### [setCurrentIndex](https://github.com/momotech/MLN/wiki/TabSegment-self-setCurrentIndex-number)(number index)
  设置tabSegment当前选中下标
