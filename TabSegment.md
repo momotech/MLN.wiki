@@ -7,7 +7,7 @@
 
 
 # 构造方法
- [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment-self-TabSegment-table)([table](https://github.com/momotech/MLN/wiki/table) texts)
+ [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment-self-TabSegment-table)([table](https://github.com/momotech/MLN/wiki/table) datas)
  构造方法
 
 # API
