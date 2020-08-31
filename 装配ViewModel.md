@@ -7,10 +7,10 @@
 
 **1. ag声明式代码中，在`preview`里实现`autoWired`方法，将`json`串和`ViewModel`相关联，并返回`ViewModel`。**
 ```lua
+--origin：网络请求获取的json数据
+--json串和ViewModel对应即可
+--如下：取json串中key="data"对应的value解析为viewmodel。根据实际情况自行实现。
 function autoWired(origin, viewModel, extra)
-        --origin：网络请求获取的json数据
-        --json串和ViewModel对应即可
-        --如下：取json串中key="data"对应的value解析为viewmodel。根据实际情况自行实现。
         viewModel = origin.data
         return viewModel
     end
