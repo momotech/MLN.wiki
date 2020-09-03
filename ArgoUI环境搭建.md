@@ -124,12 +124,14 @@
 
 3）`debug`调试
 
-    在`MDVChatMovieSearchPageModel.m`文件中找到`-(BOOL)argo_compareKeyPath`方法，修改返回值为YES，表示打开测试”开关“，当服务器找不到我们所需要的数据资源时，可通过打印日志来进行提示，便于代码调试
+   在`MDVChatMovieSearchPageModel.m`文件中找到`-(BOOL)argo_compareKeyPath`方法，修改返回值为`YES`，表示打开测试”开关“，当服务器找不到我们所需要的数据资源时，可通过打印日志来进行提示，便于代码调试。默认值`NO`表示不会打印。
 
-    <img src="https://s.momocdn.com/w/u/others/custom/wiki/debug_ios(1).png" width=800 />
+<img src="https://s.momocdn.com/w/u/others/custom/wiki/debug_ios(1).png" width=800 />
 
-    <img src="https://s.momocdn.com/w/u/others/custom/wiki/debug_ios(2).png" width=600 />
+<img src="https://s.momocdn.com/w/u/others/custom/wiki/debug_ios(2).png" width=800 />
     
+
+
 * ### Android端实现
 
 1. #### 新建Android工程  
