@@ -51,22 +51,23 @@
     ![](https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png)
 
 * ### 打包
-    打包成功后，会在打包路径下生成对应的`lua`文件和`OC`类及`java`类。
+    这里以ScoreList.ag文件对打包流程进行举例。
+    打包成功后，会在工程目录下生成output包，包目录下有对应的`lua`文件和`OC`类及`java`类。
 
-    ![android打包1](https://s.momocdn.com/w/u/others/custom/MLNUI/step5.png) 
+    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(1).png" width=800 />
+    确认打包前，需要选择将要打包的ag文件
 
-    确认打包前，可根据实际需要选择打包单个文件
+    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(2).png" width=800 /> 
 
-    ![android打包2](https://s.momocdn.com/w/u/others/custom/MLNUI/step6.png)  
+    查看打包生成的文件
 
-    查看本地打包的文件
+    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(3).png" width=800 />
 
-    ![android打包3](https://s.momocdn.com/w/u/others/custom/MLNUI/step7.png) 
+    ios平台打包流程和android相同
 
-    ![ios打包1](https://s.momocdn.com/w/u/others/custom/MLNUI/step8.png)
+    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_ios(1).png" width=800 />
 
-    ![ios打包2](https://s.momocdn.com/w/u/others/custom/MLNUI/step9.png)
-
+    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_ios(2).png" width=800 />
 
 
 ## 三、客户端实现 
