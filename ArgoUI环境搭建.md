@@ -37,24 +37,25 @@
 1. #### 创建HelloWorld工程
     在Idea中，依次选择 File -> New -> Project，工程类型选择 `ArgoUI` ，点击 `Next`，工程命名为 `HelloWorld`，点击 `Finish`。
 
-    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step1.png)
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step1.png" width=800 />
   
-    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step2.png)
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step2.png" width=800 />
 
 2. #### 创建 .ag 文件  
     在 `src` 目录下，右键 -> New -> New Argo File，文件名命名为 `helloworld`。
     
-    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/step3.png)
-  
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step3.png" width=800 />
+
     此时，`src` 目录下会生成`helloworld.ag`和对应的`helloworld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`helloworld.ag`文件后，在模拟器里可以即时查看运行效果。
 
-    ![](https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png)
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png" width=800 />
 
 * ### 打包
     这里以ScoreList.ag文件对打包流程进行举例。
     打包成功后，会在工程目录下生成output包，包目录下有对应的`lua`文件和`OC`类及`java`类。
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(1).png" width=800 />
+
     确认打包前，需要选择将要打包的ag文件
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(2).png" width=800 /> 
