@@ -86,7 +86,7 @@
 
     2. 将打包生成的`lua`文件和`OC`类(ViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 3. #### 加载和通信  
-    1. 在`ViewController.m`中添加如下代码： 
+    1） 在`ViewController.m`中添加如下代码： 
 ```  objective-c
 #import "UserData.h"
 #import <MLNUIKit.h>
@@ -115,13 +115,14 @@
         self.model.title = @"welcome";
     });
 }
+
 ```  
 
-    2. 效果图 
+    2）效果图 
  
     ![](https://s.momocdn.com/w/u/others/custom/mlnui/20200424/mlnui7.gif)  
 
-    3. `debug`调试
+    3）`debug`调试
     在`MDVChatMovieSearchPageModel.m`文件中找到`-(BOOL)argo_compareKeyPath`方法，修改返回值为YES，表示打开测试”开关“，当服务器找不到我们所需要的数据资源时，可通过打印日志来进行提示，便于代码调试
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/debug_ios(1).png" width=800 />
