@@ -51,7 +51,7 @@
     <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png" width=800 />
 
 * ### 打包
-    这里以[ScoreList.ag](https://github.com/momotech/MLN/wiki/ScrollViewDemo.llua)文件对打包流程进行举例。
+    这里以[ScoreList.ag](https://github.com/momotech/MLN/wiki/ScoreList.ag)文件对打包流程进行举例。
     打包成功后，会在工程目录下生成output包，包目录下有对应的`lua`文件和`OC`类及`java`类。
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(1).png" width=800 />
