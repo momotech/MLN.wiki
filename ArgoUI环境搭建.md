@@ -51,12 +51,12 @@
     <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png" width=800 />
 
 * ### 打包
-    这里以ScoreList.ag文件对打包流程进行举例。
+    这里以[ScoreList.ag](https://github.com/momotech/MLN/wiki/ScrollViewDemo.llua)文件对打包流程进行举例。
     打包成功后，会在工程目录下生成output包，包目录下有对应的`lua`文件和`OC`类及`java`类。
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(1).png" width=800 />
 
-    确认打包前，需要选择将要打包的ag文件
+    确认打包前，需要选择将要打包的`ag`文件
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(2).png" width=800 /> 
 
@@ -64,7 +64,7 @@
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(3).png" width=800 />
 
-    ios平台打包流程和android相同
+    `ios`平台打包流程和`android`相同
 
     <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_ios(1).png" width=800 />
 
@@ -77,7 +77,7 @@
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1）在Podfile中添加 `pod 'ArgoUI','0.2.3'`  
+    1）在`Podfile`中添加 `pod 'ArgoUI','0.2.3'`  
 
     ⚠️注意：若出现如下图`algorithm file not found`报错信息，需将`Podfile`中`use_frameworks`此行注释掉。    
     
@@ -86,7 +86,7 @@
 
     2）将打包生成的`lua`文件和`OC`类(ViewModel文件夹下的内容)拖到iOS工程目录中，`Added folders`选择`Greate groups`。
 3. #### 加载和通信  
-    在ViewController.m中添加如下代码： 
+    在`ViewController.m`中添加如下代码： 
 ```  objective-c
 #import "UserData.h"
 #import <MLNUIKit.h>
@@ -229,3 +229,5 @@ ArgoEngine.setImageProvider(new GlideImageProvider());
 <p>
     <img src="https://s.momocdn.com/w/u/others/custom/meeui/20200427/2/mlnui8.gif" width="250"/>
 </p> 
+
+* ### 注意事项
