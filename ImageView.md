@@ -1,4 +1,3 @@
-[点击查看ImageView的Demo](https://github.com/momotech/MLN/wiki/ImageViewDemo.llua)
 # 继承关系 
 > [ImageView](https://github.com/momotech/MLN/wiki/ImageView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -13,16 +12,7 @@
  [ImageView](https://github.com/momotech/MLN/wiki/ImageView-self-ImageView)()
  创建图片展示控件实例
 
- [ImageView](https://github.com/momotech/MLN/wiki/ImageView-self-ImageView-string)(string url)
- 创建图片展示控件实例
-
 # API
-#### [ID](https://github.com/momotech/MLN/wiki/ImageView-self-ID-string)(string id)
- 设置视图id
-
-#### [bind](https://github.com/momotech/MLN/wiki/ImageView-self-bind-function)(function func)
- 绑定函数
-
 #### [contentMode](https://github.com/momotech/MLN/wiki/ImageView-self-contentMode-ContentMode)([ContentMode](https://github.com/momotech/MLN/wiki/ContentMode) contentMode)
  设置图片的填充模式
 
@@ -43,7 +33,7 @@
 
 ⚠️  该属性为Android端特性，iOS设置时无效果
 
-#### [startAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-startAnimationImages-table-number-boolean)([table](https://github.com/momotech/MLN/wiki/table) images, number during, [boolean](https://github.com/momotech/MLN/wiki/boolean) isRepeat)
+#### [startAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-startAnimationImages-table-number-boolean)([table](https://github.com/momotech/MLN/wiki/table) images, number during, [boolean](https://github.com/momotech/MLN/wiki/boolean) repeat)
  开始播放图片的帧动画，支持本地及网络图片
 
 #### [stopAnimationImages](https://github.com/momotech/MLN/wiki/ImageView-self-stopAnimationImages)()
@@ -75,4 +65,7 @@
  设置ImageView高斯模糊效果
 
 ⚠️  iOS下为全ImageView模糊，提高效率，故需要ImageView设置填充模式
+
+#### ~~addView(View view)~~ [❌](https://github.com/momotech/MLN/wiki/ImageView-self-addView-View)
+ 添加子视图
 

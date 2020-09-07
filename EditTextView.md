@@ -1,4 +1,4 @@
-[点击查看EditTextView的Demo](https://github.com/momotech/MLN/wiki/EditTextViewDemo.llua)
+[点击查看EditTextView的Demo](https://github.com/momotech/MLN/wiki/EditTextViewDemo.lua)
 # 继承关系 
 > [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -12,16 +12,7 @@
  [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView-EditTextView-EditTextView)()
  构造方法
 
- [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView-EditTextView-EditTextView-string)(string text)
- 构造方法
-
 # API
-#### [ID](https://github.com/momotech/MLN/wiki/EditTextView-self-ID-string)(string id)
- 设置视图id
-
-#### [bind](https://github.com/momotech/MLN/wiki/EditTextView-self-bind-function)(function func)
- 绑定函数
-
 #### [placeholder](https://github.com/momotech/MLN/wiki/EditTextView-self-placeholder-string)(string placeholder)
  设置占位文字
 

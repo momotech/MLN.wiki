@@ -1,4 +1,4 @@
-[点击查看Label的Demo](https://github.com/momotech/MLN/wiki/LabelDemo.llua)
+[点击查看Label的Demo](https://github.com/momotech/MLN/wiki/LabelDemo.lua)
 # 继承关系 
 > [Label](https://github.com/momotech/MLN/wiki/Label) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -13,16 +13,7 @@
  [Label](https://github.com/momotech/MLN/wiki/Label-Label-Label)()
  创建文本展示控件
 
- [Label](https://github.com/momotech/MLN/wiki/Label-Label-Label-string)(string text)
- 创建文本展示控件
-
 # API
-#### [ID](https://github.com/momotech/MLN/wiki/Label-self-ID-string)(string id)
- 设置视图id
-
-#### [bind](https://github.com/momotech/MLN/wiki/Label-self-bind-function)(function func)
- 绑定函数
-
 #### [text](https://github.com/momotech/MLN/wiki/Label-self-text-string)(string content)
  设置文本内容
 
@@ -74,16 +65,46 @@
 #### [padding](https://github.com/momotech/MLN/wiki/Label-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
  设置文字内容距边界距离
 
+#### ~~setTextBold()~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setTextBold)
+ 设置文字粗体
+
+⚠️  弃用, 请使用setTextFontStyle方法
+
 #### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Label-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle) style)
  设置字体样式
 
 #### [fontNameSize](https://github.com/momotech/MLN/wiki/Label-self-fontNameSize-string-number)(string name, number size)
  设置自定义字体
 
+#### ~~setAutoFit(boolean isFit)~~ [❌](https://github.com/momotech/MLN/wiki/Label-self-setAutoFit-boolean)
+ 是否使用文本自适应
+
+⚠️  该已弃用，请使用新布局的WrapContent
+
 #### [setWrapContent](https://github.com/momotech/MLN/wiki/Label-self-setWrapContent-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isWrap)
  包裹内容，即大小按照文本内容自适应, setWrapContent(true)与width(MeasurementType.WRAP_CONTENT) && height(MeasurementType.WRAP_CONTENT)等效
 
 ⚠️  当label同时设置setWrapContent方法及width(10):height(10)的情况下，展示效果取决于设置的先后顺序。如：当label设置了setWrapContent(true)之后设置width(10):height(10)，label宽度为10、高度为10；当设置width(10):height(10)固定宽高后设置WrapContent,即以setWrapContent设置为准
+
+#### [setMaxWidth](https://github.com/momotech/MLN/wiki/Label-self-setMaxWidth-number)(number maxWidth)
+ 开启自适应时最大宽度的限制
+
+⚠️  该方法仅在自适应布局下有效, 即width(MeasurementType.WRAP_CONTENT)或width(MeasurementType.MATCH_PARENT)
+
+#### [setMinWidth](https://github.com/momotech/MLN/wiki/Label-self-setMinWidth-number)(number minWidth)
+ 开启自适应时最小宽度的限制
+
+⚠️  该方法仅在自适应布局下有效, 即width(MeasurementType.WRAP_CONTENT)或width(MeasurementType.MATCH_PARENT)
+
+#### [setMaxHeight](https://github.com/momotech/MLN/wiki/Label-self-setMaxHeight-number)(number maxHeight)
+ 开启自适应时最大高度的限制
+
+⚠️  该方法仅在自适应布局下有效, 即height(MeasurementType.WRAP_CONTENT)或height(MeasurementType.MATCH_PARENT)
+
+#### [setMinHeight](https://github.com/momotech/MLN/wiki/Label-self-setMinHeight-number)(number minHeight)
+ 开启自适应时最小高度的限制
+
+⚠️  该方法仅在自适应布局下有效, 即height(MeasurementType.WRAP_CONTENT)或height(MeasurementType.MATCH_PARENT)
 
 #### [setLineSpacing](https://github.com/momotech/MLN/wiki/Label-self-setLineSpacing-number)(number spacing)
  设置多行文本之间行间距

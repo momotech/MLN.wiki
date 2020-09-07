@@ -3,4 +3,4 @@
 
 - @param images table 图片的集合
 - @param during number 播放时长
-- @param isRepeat boolean 是否重复，默认不重复
+- @param repeat boolean 是否重复，默认不重复

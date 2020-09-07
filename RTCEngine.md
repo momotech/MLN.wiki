@@ -17,10 +17,10 @@ Lua RTC,包含声网，微辣，腾讯
 #### [leaveChannel](https://github.com/momotech/MLN/wiki/RTCEngine-number-leaveChannel)()
  离开频道
 
-#### [setChannelKey](https://github.com/momotech/MLN/wiki/RTCEngine-self-setChannelKey-string)(string key)
+#### [setChannelKey](https://github.com/momotech/MLN/wiki/RTCEngine-self-setChannelKey-String)(String key)
  更新动态key
 
-#### [changeRole](https://github.com/momotech/MLN/wiki/RTCEngine-self-changeRole-string)(string role)
+#### [changeRole](https://github.com/momotech/MLN/wiki/RTCEngine-self-changeRole-String)(String role)
  切换角色
 
 #### [handleForeground](https://github.com/momotech/MLN/wiki/RTCEngine-self-handleForeground)()

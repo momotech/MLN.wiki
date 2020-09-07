@@ -1,4 +1,4 @@
-[点击查看Switch的Demo](https://github.com/momotech/MLN/wiki/SwitchDemo.llua)
+[点击查看Switch的Demo](https://github.com/momotech/MLN/wiki/SwitchDemo.lua)
 # 继承关系 
 > [Switch](https://github.com/momotech/MLN/wiki/Switch) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -13,12 +13,6 @@
  创建开关视图
 
 # API
-#### [ID](https://github.com/momotech/MLN/wiki/Switch-self-ID-string)(string id)
- 设置视图id
-
-#### [bind](https://github.com/momotech/MLN/wiki/Switch-self-bind-function)(function func)
- 绑定函数
-
 #### [on](https://github.com/momotech/MLN/wiki/Switch-self-on-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isOn)
  设置开关状态
 

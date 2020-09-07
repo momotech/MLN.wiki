@@ -1,4 +1,4 @@
-[点击查看Toast的Demo](https://github.com/momotech/MLN/wiki/ToastDemo.llua)
+[点击查看Toast的Demo](https://github.com/momotech/MLN/wiki/ToastDemo.lua)
 # 继承关系 
 > [Toast](https://github.com/momotech/MLN/wiki/Toast) 
 

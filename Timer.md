@@ -1,4 +1,4 @@
-[点击查看Timer的Demo](https://github.com/momotech/MLN/wiki/TimerDemo.llua)
+[点击查看Timer的Demo](https://github.com/momotech/MLN/wiki/TimerDemo.lua)
 # 继承关系 
 > [Timer](https://github.com/momotech/MLN/wiki/Timer) 
 

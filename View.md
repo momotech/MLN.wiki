@@ -1,44 +1,98 @@
+[点击查看View的Demo](https://github.com/momotech/MLN/wiki/ViewDemo.lua)
 # 继承关系 
 > [View](https://github.com/momotech/MLN/wiki/View) 
 
 # 简介
-基类，仅为子类提供通用方法，不支持代码中使用该类
+基本的容器视图
 
-基本容器视图，子类实现VStack、HStack
+基本容器视图，用来存放其他子视图
 
-⚠️  
+⚠️  由于Android布局系统原因，建议不要使用绝对值进行相关布局，而使用相对布局（Match Parent, Wrap Content, margin, Gravity）。大多数情况下，需要使用绝对值的布局可以被相对布局代替，比如需要在距离屏幕底部100的位置有个按钮，可使用：Gravity.Bottom加marginBottom来实现。
+如果一定需要获取屏幕高度，并根据此高度布局，使用window:height()获取高度，并监听window:sizeChanged(function)，在屏幕尺寸改变时，改变相应视图
 
 # 构造方法
  [View](https://github.com/momotech/MLN/wiki/View-View-View)()
  构造方法
 
 # API
-#### [keyboard](https://github.com/momotech/MLN/wiki/View-self-keyboard-number)(number offset)
- 对目标view位移，让其位于键盘上方。
+#### [width](https://github.com/momotech/MLN/wiki/View-self-width-number)(number size)
+ 设置视图宽度
 
-#### [keyboard](https://github.com/momotech/MLN/wiki/View-self-keyboard-number-string)(number offset, string id)
- 当前焦点id的view上移，让其位于键盘上方。
+#### [width](https://github.com/momotech/MLN/wiki/View-number-width)()
+ 获取视图宽度
 
-#### [keyboardDismiss](https://github.com/momotech/MLN/wiki/View-self-keyboardDismiss-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) auto)
- 收起键盘
+#### [height](https://github.com/momotech/MLN/wiki/View-self-height-number)(number size)
+ 设置视图高度
 
-#### [watch](https://github.com/momotech/MLN/wiki/View-self-watch-string-function)(string var, function callback)
- 观察对象
+#### [height](https://github.com/momotech/MLN/wiki/View-number-height)()
+ 获取视图高度
 
-#### [ID](https://github.com/momotech/MLN/wiki/View-self-ID-string)(string id)
- 设置视图id
+#### [marginTop](https://github.com/momotech/MLN/wiki/View-self-marginTop-number)(number value)
+ 设置视图的上外边距
 
-#### [style](https://github.com/momotech/MLN/wiki/View-self-style-table)([table](https://github.com/momotech/MLN/wiki/table) style)
- 设置视图样式
+#### [marginTop](https://github.com/momotech/MLN/wiki/View-number-marginTop)()
+ 获取视图的上外边距
 
-#### [subs](https://github.com/momotech/MLN/wiki/View-self-subs-View)([View](https://github.com/momotech/MLN/wiki/View) subview)
- 添加子视图
+#### [marginLeft](https://github.com/momotech/MLN/wiki/View-self-marginLeft-number)(number value)
+ 设置视图的左外边距
 
-#### [subviews](https://github.com/momotech/MLN/wiki/View-self-subviews-View)([View](https://github.com/momotech/MLN/wiki/View) subview)
- 添加子视图
+#### [marginLeft](https://github.com/momotech/MLN/wiki/View-number-marginLeft)()
+ 获取视图的左外边距
 
-#### [bind](https://github.com/momotech/MLN/wiki/View-self-bind-function)(function func)
- 绑定函数
+#### [marginBottom](https://github.com/momotech/MLN/wiki/View-self-marginBottom-number)(number value)
+ 设置视图的下外边距
+
+#### [marginBottom](https://github.com/momotech/MLN/wiki/View-number-marginBottom)()
+ 获取视图的下外边距
+
+#### [marginRight](https://github.com/momotech/MLN/wiki/View-self-marginRight-number)(number value)
+ 设置视图的右外边距
+
+#### [marginRight](https://github.com/momotech/MLN/wiki/View-number-marginRight)()
+ 获取视图的右外边距
+
+#### [priority](https://github.com/momotech/MLN/wiki/View-self-priority-number)(number priority)
+ 约束优先级，范围0-1000
+
+⚠️  只能在LinearLayout中有用
+
+#### [priority](https://github.com/momotech/MLN/wiki/View-number-priority)()
+ 获取约束优先级,范围0-1000
+
+⚠️  只能在LinearLayout中有用
+
+#### [weight](https://github.com/momotech/MLN/wiki/View-self-weight-number)(number weight)
+ 约束权重（百分比），范围0-1000
+
+⚠️  只能在LinearLayout中有用
+
+#### [weight](https://github.com/momotech/MLN/wiki/View-number-weight)()
+ 获取约束权重（百分比），范围0-1000
+
+⚠️  只能在LinearLayout中有用
+
+#### [padding](https://github.com/momotech/MLN/wiki/View-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
+ 设置视图的内边距
+
+#### [setMaxWidth](https://github.com/momotech/MLN/wiki/View-self-setMaxWidth-number)(number a)
+ 设置最大宽度约束
+
+⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
+
+#### [setMinWidth](https://github.com/momotech/MLN/wiki/View-self-setMinWidth-number)(number value)
+ 设置最小宽度约束
+
+⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
+
+#### [setMaxHeight](https://github.com/momotech/MLN/wiki/View-self-setMaxHeight-number)(number value)
+ 设置最大高度约束
+
+⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
+
+#### [setMinHeight](https://github.com/momotech/MLN/wiki/View-self-setMinHeight-number)(number value)
+ 设置最小高度约束
+
+⚠️  配合自适应使用，对于嵌套视图父视图设置该属性，子视图超出父视图范围的情况，可以导致效果和预期不一致，此时需要对父视图使用clipToBounds切割子视图，iOS默认不切割子视图
 
 #### [superview](https://github.com/momotech/MLN/wiki/View-View-superview)()
  返回该视图的父视图对象
@@ -67,6 +121,11 @@
 
 ⚠️  被转换的坐标来自于参考视图
 
+#### [setGravity](https://github.com/momotech/MLN/wiki/View-self-setGravity-Gravity)([Gravity](https://github.com/momotech/MLN/wiki/Gravity) gravity)
+ 布局相关
+
+⚠️  SDK>=1.0.2 只能在特殊layout中有用，eg: LinearLayout，默认吸附左上角
+
 #### [convertRelativePointTo](https://github.com/momotech/MLN/wiki/View-Point-convertRelativePointTo-View-Point)([View](https://github.com/momotech/MLN/wiki/View) otherView, [Point](https://github.com/momotech/MLN/wiki/Point) point)
  坐标转换
 
@@ -78,6 +137,18 @@
 #### [alpha](https://github.com/momotech/MLN/wiki/View-number-alpha)()
  获取视图透明度
 
+#### [hidden](https://github.com/momotech/MLN/wiki/View-self-hidden-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isHidden)
+ 设置视图是否隐藏，默认为false，不隐藏。该方法隐藏后依然占位，如果不想占位，请使用gone
+
+#### [hidden](https://github.com/momotech/MLN/wiki/View-boolean-hidden)()
+ 获取视图是否隐藏
+
+#### [gone](https://github.com/momotech/MLN/wiki/View-self-gone-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isGone)
+ 设置视图是否隐藏,开启后，视图在LinearLayout中将不占位置
+
+#### [gone](https://github.com/momotech/MLN/wiki/View-boolean-gone)()
+ 获取视图是否隐藏
+
 #### [borderWidth](https://github.com/momotech/MLN/wiki/View-self-borderWidth-number)(number value)
  设置视图的边框宽度
 
@@ -87,22 +158,10 @@
 #### [borderColor](https://github.com/momotech/MLN/wiki/View-self-borderColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) color)
  设置视图的边框颜色
 
-#### [borderColor](https://github.com/momotech/MLN/wiki/View-self-borderColor-number-number-number-number)(number red, number green, number blue, number alpha)
- 设置视图的边框颜色
-
-#### [borderColor](https://github.com/momotech/MLN/wiki/View-self-borderColor-number-number)(number hex, number alpha)
- 设置视图的边框颜色
-
 #### [borderColor](https://github.com/momotech/MLN/wiki/View-Color-borderColor)()
  获取视图的边框颜色
 
 #### [bgColor](https://github.com/momotech/MLN/wiki/View-self-bgColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color) color)
- 设置视图的背景颜色
-
-#### [bgColor](https://github.com/momotech/MLN/wiki/View-self-bgColor-number-number-number-number)(number red, number green, number blue, number alpha)
- 设置视图的背景颜色
-
-#### [bgColor](https://github.com/momotech/MLN/wiki/View-self-bgColor-number-number)(number hex, number alpha)
  设置视图的背景颜色
 
 #### [bgColor](https://github.com/momotech/MLN/wiki/View-Color-bgColor)()
@@ -111,10 +170,12 @@
 #### [cornerRadius](https://github.com/momotech/MLN/wiki/View-self-cornerRadius-number)(number radius)
  设置视图的圆角半径
 
+⚠️  iOS默认不切割，使用[CornerManager](CornerManager)开启自动切割，调用clipToBounds手动控制是否切割，Android默认切割超出部分
+
 #### [cornerRadius](https://github.com/momotech/MLN/wiki/View-number-cornerRadius)()
  获取视图的圆角半径,默认返回左上角
 
-#### [cornerRadius](https://github.com/momotech/MLN/wiki/View-self-cornerRadius-number-RectCorner)(number radius, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) corner)
+#### [setCornerRadiusWithDirection](https://github.com/momotech/MLN/wiki/View-self-setCornerRadiusWithDirection-number-RectCorner)(number radius, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) corner)
  设置圆角半径，根据不同的位置
 
 ⚠️  不能与阴影连用
@@ -122,25 +183,26 @@
 #### [getCornerRadiusWithDirection](https://github.com/momotech/MLN/wiki/View-number-getCornerRadiusWithDirection-RectCorner)([RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) corner)
  根据不同的方向获取视图圆角半径
 
-#### [clipToChildren](https://github.com/momotech/MLN/wiki/View-self-clipToChildren-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isClip)
+#### [clipToBounds](https://github.com/momotech/MLN/wiki/View-self-clipToBounds-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) isClip)
  设置子视图是否在view的边界内绘制
 
-⚠️  clipToChildren只能对parent使用，parent会遍历子View，让所有子View都统一clip。注：parent自己不生效，需要调用parent的parent才行。
+⚠️  Android：clipToBounds只能对parent使用，parent会遍历子View，让所有子View都统一clipToBounds。注：parent自己不生效，需要调用parent的parent才行。
+IOS：clipToBounds只能对View自己生效
 
 #### [notClip](https://github.com/momotech/MLN/wiki/View-self-notClip-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) noClip)
  设置圆角后，是否切割，默认切割false；优化性能使用
 
 ⚠️  iOS空实现，仅Android可用，Android sdk1.5.0 默认切割子View。可以改用addCornerMask()绘制圆角遮罩
 
-#### [cornerRadius](https://github.com/momotech/MLN/wiki/View-self-cornerRadius-number-Color-RectCorner)(number cornerRadius, [Color](https://github.com/momotech/MLN/wiki/Color) maskColor, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) corners)
+#### [addCornerMask](https://github.com/momotech/MLN/wiki/View-self-addCornerMask-number-Color-RectCorner)(number cornerRadius, [Color](https://github.com/momotech/MLN/wiki/Color) maskColor, [RectCorner](https://github.com/momotech/MLN/wiki/RectCorner) corners)
  以覆盖一张中间透明周边含有指定颜色圆角的图片的方式实现圆角效果
 
 ⚠️  这是一种提高圆角切割性能的方案，对于子视图超出父视图显示的情况，不建议使用该方式。
 
-#### [gradientColor](https://github.com/momotech/MLN/wiki/View-self-gradientColor-Color-Color-boolean)([Color](https://github.com/momotech/MLN/wiki/Color) startColor, [Color](https://github.com/momotech/MLN/wiki/Color) endColor, [boolean](https://github.com/momotech/MLN/wiki/boolean) isVertical)
+#### [setGradientColor](https://github.com/momotech/MLN/wiki/View-self-setGradientColor-Color-Color-boolean)([Color](https://github.com/momotech/MLN/wiki/Color) startColor, [Color](https://github.com/momotech/MLN/wiki/Color) endColor, [boolean](https://github.com/momotech/MLN/wiki/boolean) isVertical)
  设置线性渐变色
 
-#### [gradientColor](https://github.com/momotech/MLN/wiki/View-self-gradientColor-Color-Color-GradientType)([Color](https://github.com/momotech/MLN/wiki/Color) startColor, [Color](https://github.com/momotech/MLN/wiki/Color) endColor, [GradientType](https://github.com/momotech/MLN/wiki/GradientType) type)
+#### [setGradientColorWithDirection](https://github.com/momotech/MLN/wiki/View-self-setGradientColorWithDirection-Color-Color-GradientType)([Color](https://github.com/momotech/MLN/wiki/Color) startColor, [Color](https://github.com/momotech/MLN/wiki/Color) endColor, [GradientType](https://github.com/momotech/MLN/wiki/GradientType) type)
  设置线性渐变色，支持正向反向
 
 #### [enabled](https://github.com/momotech/MLN/wiki/View-self-enabled-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) usable)
@@ -158,6 +220,11 @@
 
 #### [onLongPress](https://github.com/momotech/MLN/wiki/View-self-onLongPress-function)(function callback)
  设置长按回调
+
+#### ~~onTouch(function callback)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-onTouch-function)
+ 设置有坐标的点击回调
+
+⚠️  已废弃，在需要回调点击坐标的情况下请结合实际场景使用touchBegin或者touchEnd方法
 
 #### [hasFocus](https://github.com/momotech/MLN/wiki/View-boolean-hasFocus)()
  获取是否有焦点
@@ -201,8 +268,23 @@
 #### [touchCancelExtension](https://github.com/momotech/MLN/wiki/View-self-touchCancelExtension-function)(function callback)
  触摸取消时的回调
 
+#### ~~setPositionAdjustForKeyboard(boolean isOpen)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-setPositionAdjustForKeyboard-boolean)
+ 设置是否开启键盘出现后视图自动位移
+
+⚠️  已废弃
+
+#### ~~setPositionAdjustForKeyboardAndOffset(boolean isOpen, number offset)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-setPositionAdjustForKeyboardAndOffset-boolean-number)
+ 是否开启键盘出现后视图自动位移，并可设置偏移量
+
+⚠️  已废弃
+
 #### [anchorPoint](https://github.com/momotech/MLN/wiki/View-self-anchorPoint-number-number)(number x, number y)
  锚点，动画作用的位置，从0~1的比例，在视图中对应位置
+
+#### ~~transform(number rotate, boolean add)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-transform-number-boolean)
+ 旋转视图,可以控制绝对旋转还是叠加旋转
+
+⚠️  已废弃，请使用rotation方法
 
 #### [rotation](https://github.com/momotech/MLN/wiki/View-self-rotation-number-boolean)(number rotate, [boolean](https://github.com/momotech/MLN/wiki/boolean) notAdding)
  旋转视图
@@ -246,15 +328,29 @@
 #### [canEndEditing](https://github.com/momotech/MLN/wiki/View-self-canEndEditing-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) open)
  设置是否开启点击收起键盘功能
 
+#### [bringSubviewToFront](https://github.com/momotech/MLN/wiki/View-self-bringSubviewToFront-View)([View](https://github.com/momotech/MLN/wiki/View) subView)
+ 将当前视图的子视图移动到所有子视图的最上层
+
+⚠️  LinearLayout不可使用该方法。️Android不能实现将某个View放入图层下方或上方，View可以做到是通过将子视图加入顺序调换实现，LinearLayout若调换顺序，将导致布局出错
+
+#### [sendSubviewToBack](https://github.com/momotech/MLN/wiki/View-self-sendSubviewToBack-View)([View](https://github.com/momotech/MLN/wiki/View) subView)
+ 将子视图放到最下层
+
+⚠️  LinearLayout不可使用该方法。️Android不能实现将某个View放入图层下方或上方，View可以做到是通过将子视图加入顺序调换实现，LinearLayout若调换顺序，将导致布局出错
+
 #### [bgImage](https://github.com/momotech/MLN/wiki/View-self-bgImage-string)(string imageName)
  给视图设置背景图片
 
 ⚠️  背景图片只支持本地资源
 
-#### [shadow](https://github.com/momotech/MLN/wiki/View-self-shadow-Size-number-number)([Size](https://github.com/momotech/MLN/wiki/Size) shadowOffset, number shadowRadius, number opacity)
+#### ~~addShadow(Color shadowColor, Size shadowOffset, number shadowRadius, number opacity, boolean isOval)~~ [❌](https://github.com/momotech/MLN/wiki/View-self-addShadow-Color-Size-number-number-boolean)
+ 给视图添加矩形或圆形阴影
+
+#### [setShadow](https://github.com/momotech/MLN/wiki/View-self-setShadow-Size-number-number)([Size](https://github.com/momotech/MLN/wiki/Size) shadowOffset, number shadowRadius, number opacity)
  设置视图阴影
 
 ⚠️  1.cornerRadius+Shadow 使用时:
+ 1)不能对同一个View用ClipToBounds()，否则无效;
  2)Android 给子View使用Shadow，子View不能充满容器，否则阴影被Parent切割
  2.setCornerRadiusWithDirection 禁止与Shadow连用;
  3.阴影的View有Z轴高度，会遮挡没有Z轴高度的同层View
@@ -272,220 +368,4 @@
  停止View里的画布动画
 
 ⚠️  非画布动画不会停止
-
-#### [width](https://github.com/momotech/MLN/wiki/View-self-width-number)(number size)
- 设置视图宽度
-
-#### [width](https://github.com/momotech/MLN/wiki/View-number-width)()
- 获取视图宽度
-
-#### [widthAuto](https://github.com/momotech/MLN/wiki/View-self-widthAuto)()
- 设置视图宽度自适应
-
-#### [widthPercent](https://github.com/momotech/MLN/wiki/View-self-widthPercent-number)(number sizePercent)
- 设置视图宽度百分比
-
-#### [widthPercent](https://github.com/momotech/MLN/wiki/View-number-widthPercent)()
- 获取视图宽度
-
-#### [maxWidth](https://github.com/momotech/MLN/wiki/View-self-maxWidth-number)(number value)
- 设置最大宽度
-
-#### [maxWidth](https://github.com/momotech/MLN/wiki/View-number-maxWidth)()
- 获取最大宽度
-
-#### [minWidth](https://github.com/momotech/MLN/wiki/View-self-minWidth-number)(number value)
- 设置最小宽度
-
-#### [minWidth](https://github.com/momotech/MLN/wiki/View-number-minWidth)()
- 获取最小宽度
-
-#### [maxWidth](https://github.com/momotech/MLN/wiki/View-self-maxWidth-number)(number value)
- 设置最大宽度
-
-#### [maxWidth](https://github.com/momotech/MLN/wiki/View-number-maxWidth)()
- 获取最大宽度
-
-#### [minWidth](https://github.com/momotech/MLN/wiki/View-self-minWidth-number)(number value)
- 设置最小宽度
-
-#### [minWidth](https://github.com/momotech/MLN/wiki/View-number-minWidth)()
- 获取最小宽度
-
-#### [height](https://github.com/momotech/MLN/wiki/View-self-height-number)(number size)
- 设置视图高度
-
-#### [height](https://github.com/momotech/MLN/wiki/View-number-height)()
- 获取视图高度
-
-#### [heightAuto](https://github.com/momotech/MLN/wiki/View-self-heightAuto)()
- 设置视图高度自适应
-
-#### [heightPercent](https://github.com/momotech/MLN/wiki/View-self-heightPercent-number)(number sizePercent)
- 设置视图高度百分比
-
-#### [heightPercent](https://github.com/momotech/MLN/wiki/View-number-heightPercent)()
- 获取视图高度
-
-#### [maxHeight](https://github.com/momotech/MLN/wiki/View-self-maxHeight-number)(number value)
- 设置最大高度
-
-#### [maxHeight](https://github.com/momotech/MLN/wiki/View-number-maxHeight)()
- 获取最大高度
-
-#### [minHeight](https://github.com/momotech/MLN/wiki/View-self-minHeight-number)(number value)
- 设置最小高度
-
-#### [minHeight](https://github.com/momotech/MLN/wiki/View-number-minHeight)()
- 获取最小高度
-
-#### [maxHeight](https://github.com/momotech/MLN/wiki/View-self-maxHeight-number)(number value)
- 设置最大高度
-
-#### [maxHeight](https://github.com/momotech/MLN/wiki/View-number-maxHeight)()
- 获取最大高度
-
-#### [minHeight](https://github.com/momotech/MLN/wiki/View-self-minHeight-number)(number value)
- 设置最小高度
-
-#### [minHeight](https://github.com/momotech/MLN/wiki/View-number-minHeight)()
- 获取最小高度
-
-#### [margin](https://github.com/momotech/MLN/wiki/View-self-margin-number-number-number-number)(number top, number right, number bottom, number left)
- 设置视图的外边距
-
-#### [top](https://github.com/momotech/MLN/wiki/View-self-top-number)(number value)
- 设置视图的上外边距
-
-#### [top](https://github.com/momotech/MLN/wiki/View-number-top)()
- 获取视图的上外边距
-
-#### [left](https://github.com/momotech/MLN/wiki/View-self-left-number)(number value)
- 设置视图的左外边距
-
-#### [left](https://github.com/momotech/MLN/wiki/View-number-left)()
- 获取视图的左外边距
-
-#### [bottom](https://github.com/momotech/MLN/wiki/View-self-bottom-number)(number value)
- 设置视图的下外边距
-
-#### [bottom](https://github.com/momotech/MLN/wiki/View-number-bottom)()
- 获取视图的下外边距
-
-#### [right](https://github.com/momotech/MLN/wiki/View-self-right-number)(number value)
- 设置视图的右外边距
-
-#### [right](https://github.com/momotech/MLN/wiki/View-number-right)()
- 获取视图的右外边距
-
-#### [padding](https://github.com/momotech/MLN/wiki/View-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
- 设置视图的内边距
-
-#### [paddingTop](https://github.com/momotech/MLN/wiki/View-self-paddingTop-number)(number value)
- 设置视图的上内边距
-
-#### [paddingTop](https://github.com/momotech/MLN/wiki/View-number-paddingTop)()
- 获取视图的上内边距
-
-#### [paddingLeft](https://github.com/momotech/MLN/wiki/View-self-paddingLeft-number)(number value)
- 设置视图的左内边距
-
-#### [paddingLeft](https://github.com/momotech/MLN/wiki/View-number-paddingLeft)()
- 获取视图的左内边距
-
-#### [paddingBottom](https://github.com/momotech/MLN/wiki/View-self-paddingBottom-number)(number value)
- 设置视图的下内边距
-
-#### [paddingBottom](https://github.com/momotech/MLN/wiki/View-number-paddingBottom)()
- 获取视图的下内边距
-
-#### [paddingRight](https://github.com/momotech/MLN/wiki/View-self-paddingRight-number)(number value)
- 设置视图的右内边距
-
-#### [paddingRight](https://github.com/momotech/MLN/wiki/View-number-paddingRight)()
- 获取视图的右内边距
-
-#### [positionTop](https://github.com/momotech/MLN/wiki/View-self-positionTop-number)(number value)
- 设置视图的上边位置
-
-#### [positionTop](https://github.com/momotech/MLN/wiki/View-number-positionTop)()
- 获取视图的上边位置
-
-#### [positionLeft](https://github.com/momotech/MLN/wiki/View-self-positionLeft-number)(number value)
- 设置视图的左边位置
-
-#### [positionLeft](https://github.com/momotech/MLN/wiki/View-number-positionLeft)()
- 获取视图的左边位置
-
-#### [positionBottom](https://github.com/momotech/MLN/wiki/View-self-positionBottom-number)(number value)
- 设置视图的下边位置
-
-#### [positionBottom](https://github.com/momotech/MLN/wiki/View-number-positionBottom)()
- 获取视图的下边位置
-
-#### [positionRight](https://github.com/momotech/MLN/wiki/View-self-positionRight-number)(number value)
- 设置视图的右边位置
-
-#### [positionRight](https://github.com/momotech/MLN/wiki/View-number-positionRight)()
- 获取视图的右边位置
-
-#### [positionType](https://github.com/momotech/MLN/wiki/View-self-positionType-PositionType)([PositionType](https://github.com/momotech/MLN/wiki/PositionType) value)
- 设置位置的类型
-
-#### [positionType](https://github.com/momotech/MLN/wiki/View-number-positionType)()
- 获取位置的类型
-
-#### [crossSelf](https://github.com/momotech/MLN/wiki/View-self-crossSelf-CrossAxis)([CrossAxis](https://github.com/momotech/MLN/wiki/CrossAxis) align)
- 设置视图在交叉轴上对齐方式
-
-#### [crossSelf](https://github.com/momotech/MLN/wiki/View-number-crossSelf)()
- 获取视图在交叉轴上对齐方式
-
-#### [basis](https://github.com/momotech/MLN/wiki/View-self-basis-number)(number value)
- 设置视图在主轴上的默认大小
-
-#### [basis](https://github.com/momotech/MLN/wiki/View-number-basis)()
- 获取视图在主轴上的默认大小
-
-#### [grow](https://github.com/momotech/MLN/wiki/View-self-grow-number)(number value)
- 视图在主轴上剩余空间的填充值
-
-#### [grow](https://github.com/momotech/MLN/wiki/View-number-grow)()
- 获取视图在主轴上剩余空间的填充值
-
-#### [shrink](https://github.com/momotech/MLN/wiki/View-self-shrink-number)(number value)
- 父级没有剩余空间，则此元素的收缩因子
-
-#### [shrink](https://github.com/momotech/MLN/wiki/View-number-shrink)()
- 获取此视图的收缩因子
-
-#### [display](https://github.com/momotech/MLN/wiki/View-self-display-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) value)
- 视图是否可见
-
-#### [display](https://github.com/momotech/MLN/wiki/View-boolean-display)()
- 获取视图是否可见
-
-#### [hidden](https://github.com/momotech/MLN/wiki/View-self-hidden-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean) value)
- 视图是否隐藏
-
-#### [hidden](https://github.com/momotech/MLN/wiki/View-boolean-hidden)()
- 获取视图是否隐藏
-
-#### [animation](https://github.com/momotech/MLN/wiki/View-self-animation-ObjectAnimation)([ObjectAnimation](https://github.com/momotech/MLN/wiki/ObjectAnimation) anim)
- 设置动画
-
-#### [animation](https://github.com/momotech/MLN/wiki/View-self-animation-AnimatorSet)([AnimatorSet](https://github.com/momotech/MLN/wiki/AnimatorSet) animSet)
- 设置动画
-
-#### [willPushCallback](https://github.com/momotech/MLN/wiki/View-self-willPushCallback-function)(function callback)
- 页面将要push的回调
-
-#### [didPushCallback](https://github.com/momotech/MLN/wiki/View-self-didPushCallback-function)(function callback)
- 页面push完成的回调
-
-#### [willPopCallback](https://github.com/momotech/MLN/wiki/View-self-willPopCallback-function)(function callback)
- 页面将要pop的回调
-
-#### [didPopCallback](https://github.com/momotech/MLN/wiki/View-self-didPopCallback-function)(function callback)
- 页面pop完成的回调
 

@@ -6,21 +6,6 @@ Color相关
 
 
 # 构造方法
- [Color](https://github.com/momotech/MLN/wiki/Color-self-Color)()
- 构造方法
-
-⚠️  Color支持Color()、Color(red, green, blue)、Color(red, green, blue, alpha)等构造方法
-
- [Color](https://github.com/momotech/MLN/wiki/Color-self-Color-number-number-number)(number red, number green, number blue)
- 构造方法
-
-⚠️  Color支持Color()、Color(red, green, blue)、Color(red, green, blue, alpha)等构造方法
-
- [Color](https://github.com/momotech/MLN/wiki/Color-self-Color-number)(number hex)
- 构造方法
-
-⚠️  Color支持Color()、Color(red, green, blue)、Color(red, green, blue, alpha)等构造方法
-
  [Color](https://github.com/momotech/MLN/wiki/Color-self-Color-number-number-number-number)(number red, number green, number blue, number alpha)
  构造方法
 

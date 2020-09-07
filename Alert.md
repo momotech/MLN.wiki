@@ -1,4 +1,4 @@
-[点击查看Alert的Demo](https://github.com/momotech/MLN/wiki/AlertDemo.llua)
+[点击查看Alert的Demo](https://github.com/momotech/MLN/wiki/AlertDemo.lua)
 # 继承关系 
 > [Alert](https://github.com/momotech/MLN/wiki/Alert) 
 

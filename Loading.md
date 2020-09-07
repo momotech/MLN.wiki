@@ -1,4 +1,4 @@
-[点击查看Loading的Demo](https://github.com/momotech/MLN/wiki/LoadingDemo.llua)
+[点击查看Loading的Demo](https://github.com/momotech/MLN/wiki/LoadingDemo.lua)
 # 继承关系 
 > [Loading](https://github.com/momotech/MLN/wiki/Loading) 
 

@@ -1,4 +1,4 @@
-[点击查看ImageButton的Demo](https://github.com/momotech/MLN/wiki/ImageButtonDemo.llua)
+[点击查看ImageButton的Demo](https://github.com/momotech/MLN/wiki/ImageButtonDemo.lua)
 # 继承关系 
 > [ImageButton](https://github.com/momotech/MLN/wiki/ImageButton) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
@@ -14,15 +14,12 @@
  创建图片按钮实例
 
 # API
-#### [ID](https://github.com/momotech/MLN/wiki/ImageButton-self-ID-string)(string id)
- 设置视图id
-
-#### [bind](https://github.com/momotech/MLN/wiki/ImageButton-self-bind-function)(function func)
- 绑定函数
-
 #### [setImage](https://github.com/momotech/MLN/wiki/ImageButton-self-setImage-string-string)(string url, string url)
  为控件设置图片，支持本地及网络图片
 
 #### [padding](https://github.com/momotech/MLN/wiki/ImageButton-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
  内容的填充
+
+#### ~~addView(View view)~~ [❌](https://github.com/momotech/MLN/wiki/ImageButton-self-addView-View)
+ 添加子视图
 
