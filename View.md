@@ -477,3 +477,15 @@
 #### [animation](https://github.com/momotech/MLN/wiki/View-self-animation-AnimatorSet)([AnimatorSet](https://github.com/momotech/MLN/wiki/AnimatorSet) animSet)
  设置动画
 
+#### [willPushCallback](https://github.com/momotech/MLN/wiki/View-self-willPushCallback-function)(function callback)
+ 页面将要push的回调
+
+#### [didPushCallback](https://github.com/momotech/MLN/wiki/View-self-didPushCallback-function)(function callback)
+ 页面push完成的回调
+
+#### [willPopCallback](https://github.com/momotech/MLN/wiki/View-self-willPopCallback-function)(function callback)
+ 页面将要pop的回调
+
+#### [didPopCallback](https://github.com/momotech/MLN/wiki/View-self-didPopCallback-function)(function callback)
+ 页面pop完成的回调
+
