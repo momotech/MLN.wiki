@@ -1,13 +1,13 @@
 
-* [MainAxis](https://github.com/momotech/MLN/wiki/MainAxis)
-* [CrossAxis](https://github.com/momotech/MLN/wiki/CrossAxis)
-* [Wrap](https://github.com/momotech/MLN/wiki/Wrap)
-* [AnimProperty](https://github.com/momotech/MLN/wiki/AnimProperty)
-* [Timing](https://github.com/momotech/MLN/wiki/Timing)
-* [InteractiveType](https://github.com/momotech/MLN/wiki/InteractiveType)
-* [InteractiveDirection](https://github.com/momotech/MLN/wiki/InteractiveDirection)
-* [TouchType](https://github.com/momotech/MLN/wiki/TouchType) 
-* [SafeArea](https://github.com/momotech/MLN/wiki/SafeArea) 
-* [StatusMode](https://github.com/momotech/MLN/wiki/StatusMode) 
+* [MainAxis](https://github.com/momotech/MLN/wiki/MainAxis.ag)
+* [CrossAxis](https://github.com/momotech/MLN/wiki/CrossAxis.ag)
+* [Wrap](https://github.com/momotech/MLN/wiki/Wrap.ag)
+* [AnimProperty](https://github.com/momotech/MLN/wiki/AnimProperty.ag)
+* [Timing](https://github.com/momotech/MLN/wiki/Timing.ag)
+* [InteractiveType](https://github.com/momotech/MLN/wiki/InteractiveType.ag)
+* [InteractiveDirection](https://github.com/momotech/MLN/wiki/InteractiveDirection.ag)
+* [TouchType](https://github.com/momotech/MLN/wiki/TouchType.ag) 
+* [SafeArea](https://github.com/momotech/MLN/wiki/SafeArea.ag) 
+* [StatusMode](https://github.com/momotech/MLN/wiki/StatusMode.ag) 
 
 
