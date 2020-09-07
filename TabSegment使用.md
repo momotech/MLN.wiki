@@ -1,8 +1,6 @@
 ### TabSegment
 **1. 自定义标签的cell样式**
 ```lua
-model(foodData)
-
 segmentCell(item) {
     HStack()
     .subs(
@@ -15,7 +13,8 @@ segmentCell(item) {
         Label(item.title).fontSize(15)
     )
 }
-
+```
+```lua
 ui{
      TabSegment(foodData.segTitle)
         .animationType(AnimType.animScale)   
@@ -46,7 +45,7 @@ end
 ---from(from) 动画起始状态，table类型
 ---to(to) 动画终止状态，table类型
 注意：若要自定义动画，那么animType、from、to这三个方法必须同时调用
-
+```lua
 animScale() {
     type = Scale,
     from = {0.6,0.6},
@@ -55,7 +54,8 @@ animScale() {
     delay = 0,
     start = true
 }
-
+```
+```lua
 ui{
     TabSegment(foodData.segTitle)             
         .bindCell(function(item)
@@ -80,7 +80,8 @@ progressBar() {
     Label().width(20).height(5)
     .bgColor(Color(0x228B22)).cornerRadius(20)
 }
-
+```
+```lua
 ---
 --- UI
 ui {
@@ -146,14 +147,14 @@ viewpagerCell(item) {
     .subs(
         ImageView(item.img1)
         .widthPercent(48)
-        .heightPercent(100)
+        .height(100)
         .contentMode(ContentMode.SCALE_ASPECT_FILL)
         ,
         Spacer()
         ,
         ImageView(item.img2)
         .widthPercent(48)
-        .heightPercent(100)
+        .height(100)
         .contentMode(ContentMode.SCALE_ASPECT_FILL)
     )
 }
