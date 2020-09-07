@@ -1,4 +1,4 @@
-[点击查看TabSegment的Demo](https://github.com/momotech/MLN/wiki/TabSegmentDemo.llua)
+[点击查看TabSegment的Demo](https://github.com/momotech/MLN/wiki/TabSegmentDemo.ag)
 # 继承关系 
 > [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment) <font color=#FF1493 >extends</font> [View](https://github.com/momotech/MLN/wiki/View) 
 
