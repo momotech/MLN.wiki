@@ -1,4 +1,4 @@
-* [HStack](https://github.com/momotech/MLN/wiki/HStack.ag.ag)
+* [HStack](https://github.com/momotech/MLN/wiki/HStack.ag)
 * [VStack](https://github.com/momotech/MLN/wiki/VStack.ag)
 * [Label](https://github.com/momotech/MLN/wiki/Label.ag)
 * [ImageView](https://github.com/momotech/MLN/wiki/ImageView.ag)
