@@ -41,9 +41,9 @@ end
 **2. 自定义tab切换动画**
 ```lua
 ---自定义tab切换动画,若不设置按默认动画。
----animType(type)  动画类型，如AnimProperty.Scale等
----from(from) 动画起始状态，table类型
----to(to) 动画终止状态，table类型
+---animationType: 动画类型，如AnimProperty.Scale等
+---from(from): 动画起始状态，table类型
+---to(to): 动画终止状态，table类型
 注意：若要自定义动画，那么animType、from、to这三个方法必须同时调用
 
 ```lua
