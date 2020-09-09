@@ -45,23 +45,14 @@ end
 ---from(from) 动画起始状态，table类型
 ---to(to) 动画终止状态，table类型
 注意：若要自定义动画，那么animType、from、to这三个方法必须同时调用
-```lua
-animScale() {
-    type = Scale,
-    from = {0.6,0.6},
-    to = {0.7,0.7},
-    duration = 2,
-    delay = 0,
-    start = true
-}
-```
+
 ```lua
 ui{
     TabSegment(foodData.segTitle)             
         .bindCell(function(item)
             return segmentCell(item)
         end)
-        .animationType(AnimType.animScale)
+        .animationType(AnimType.Scale)
 
 }
 ```
@@ -118,15 +109,6 @@ progressBar() {
     .bgColor(Color(0x228B22)).cornerRadius(20)
 }
 
-animScale() {
-    type = Scale,
-    from = {0.6,0.6},
-    to = {0.7,0.7},
-    duration = 2,
-    delay = 0,
-    start = true
-}
-
 segmentCell(item) {
     HStack()
     .subs(
@@ -167,7 +149,7 @@ ui {
     .widthPercent(100)
     .subs(
         TabSegment(foodData.segTitle)
-        .animationType(AnimType.animScale)
+        .animationType(AnimType.Scale).from({ 1, 1 }).to({ 1.5, 1.5 })
         .setupProgressBar(function()
             return progressBar()
         end)
