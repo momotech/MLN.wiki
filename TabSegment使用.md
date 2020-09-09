@@ -149,7 +149,7 @@ ui {
     .widthPercent(100)
     .subs(
         TabSegment(foodData.segTitle)
-        .animationType(AnimType.Scale).from({ 1, 1 }).to({ 1.5, 1.5 })
+        .animationType(AnimProperty.Scale).from({ 0.8, 0.8 }).to({ 1.5, 1.5 })
         .setupProgressBar(function()
             return progressBar()
         end)
@@ -159,7 +159,8 @@ ui {
         .bindViewPager(vp_food)
         ,
         ViewPager().ID(vp_food)
-        .setScrollEnable(true)
+        .widthPercent(100)
+        --.setScrollEnable(true)
         .bindData(foodData.list)
         .bindCell(function(item)
             return viewpagerCell(item)
