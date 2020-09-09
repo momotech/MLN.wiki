@@ -17,7 +17,7 @@ segmentCell(item) {
 ```lua
 ui{
      TabSegment(foodData.segTitle)
-        .animationType(AnimType.animScale)   
+        .animationType(AnimProperty.Scale).from({ 0.8, 0.8 }).to({ 1.5, 1.5 }) 
         --为TabSegment绑定cell，在回调中创建tab
         .bindCell(function(item)
             return segmentCell(item)
@@ -52,7 +52,7 @@ ui{
         .bindCell(function(item)
             return segmentCell(item)
         end)
-        .animationType(AnimType.Scale)
+        .animationType(AnimProperty.Scale).from({ 0.8, 0.8 }).to({ 1.5, 1.5 })
 
 }
 ```
