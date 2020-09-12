@@ -92,7 +92,7 @@
 
 @interface ViewController ()
 
-@property(nonatomic, strong) UserData *model;
+@property (nonatomic, strong) UserDataModel *model;
 
 @end
 
