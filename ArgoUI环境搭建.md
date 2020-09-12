@@ -77,7 +77,7 @@
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1. 在`Podfile`中添加 `pod 'ArgoUI','0.2.5'`  
+    1. 在`Podfile`中添加 `pod 'ArgoUI','0.2.7'`  
 
     ⚠️注意：若出现如下图`algorithm file not found`报错信息，需将`Podfile`中`use_frameworks`此行注释掉。    
     
@@ -88,8 +88,7 @@
 3. #### 加载和通信  
 1） 在`ViewController.m`中添加如下代码： 
 ```  objective-c
-#import "UserData.h"
-#import <ArgoKit.h>
+#import "UserDataModel.h"
 
 @interface ViewController ()
 
@@ -101,16 +100,16 @@
     [super viewDidAppear:animated];
 
     // 1. 创建一个MLNUIViewController示例
-    ArgoViewController *viewController = [[ArgoViewController alloc] initWithEntryFileName:@"helloworld.lua" bundleName:@"HelloWorldMUI"];
+    ArgoViewController *viewController = [[ArgoViewController alloc] initWithModelClass:[UserDataModel class]];
 
     // 2. 创建数据流，并做绑定。提供defaultUserData方法，将argo源文件中的preview数据作为初始数据，即手动装配
-    self.model = [UserData defaultUserData]; 
+    self.model = [UserDataModel defaultUserData];
     [viewController bindData:self.model];
 
     // 3.添加到指定的控制器上.
     [viewController argo_addToSuperViewController:self frame:self.view.bounds];
 
-    // 4. 设置定时器，
+    // 4. 设置定时器,模拟修改ViewModel
     dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
         self.model.title = @"welcome";
     });
