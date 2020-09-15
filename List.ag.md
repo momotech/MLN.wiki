@@ -227,6 +227,6 @@
 #### [setScrollWillEndDraggingCallback](https://github.com/momotech/MLN/wiki/List-self-setScrollWillEndDraggingCallback-function)(function func)
  监听手势松开，返回y方向的惯性速率。velocityY:y方向速率。正数为向上滑动、负数为向下滑动。y=0视为慢速滑动，绝对值越大速率越大
 
-#### [visibleCellsRows](https://github.com/momotech/MLN/wiki/List-self-visibleCellsRows)()
+#### [visibleCellsRows](https://github.com/momotech/MLN/wiki/List-table-visibleCellsRows)()
  获取屏幕中所有可见cell的row下标
 

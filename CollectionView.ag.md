@@ -9,6 +9,14 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 ⚠️  iOS默认展示滚动指示条，android默认不展示
 
 # 构造方法
+ [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView-self-CollectionView)()
+ 构造方法
+
+ [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView-self-CollectionView-table)([table](https://github.com/momotech/MLN/wiki/table.ag) sourceData)
+ 构造方法
+
+⚠️  绑定数据源
+
  [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView-CollectionView-CollectionView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) refreshEnable, [boolean](https://github.com/momotech/MLN/wiki/boolean.ag) loadEnable)
  构造方法
 

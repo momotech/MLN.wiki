@@ -10,6 +10,14 @@
 ⚠️  该控件只有布局，具体想要产生效果需要配合布局和数据源方法的类一起, iOS默认展示滚动指示，android默认不展示
 
 # 构造方法
+ [WaterfallView](https://github.com/momotech/MLN/wiki/WaterfallView-self-WaterfallView)()
+ 构造方法
+
+ [WaterfallView](https://github.com/momotech/MLN/wiki/WaterfallView-self-WaterfallView-table)([table](https://github.com/momotech/MLN/wiki/table.ag) sourceData)
+ 构造方法
+
+⚠️  绑定数据源
+
  [WaterfallView](https://github.com/momotech/MLN/wiki/WaterfallView-self-WaterfallView-boolean-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) refreshEnable, [boolean](https://github.com/momotech/MLN/wiki/boolean.ag) loadEnable)
  构造方法
 
