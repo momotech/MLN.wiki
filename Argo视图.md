@@ -6,6 +6,8 @@
 * [EditTextView](https://github.com/momotech/MLN/wiki/EditTextView.ag)
 * [ScrollView](https://github.com/momotech/MLN/wiki/ScrollView.ag)
 * [List](https://github.com/momotech/MLN/wiki/List.ag)
+* [CollectionView](https://github.com/momotech/MLN/wiki/CollectionView.ag)
+* [WaterfallView](https://github.com/momotech/MLN/wiki/WaterfallView.ag)
 * [TabSegment](https://github.com/momotech/MLN/wiki/TabSegment.ag)
 * [ViewPager](https://github.com/momotech/MLN/wiki/ViewPager.ag)
 * [window](https://github.com/momotech/MLN/wiki/window.ag) 
