@@ -14,15 +14,14 @@
  构造方法
 
 # API
-#### ~~addHeaderView(View headerView)~~ [❌](https://github.com/momotech/MLN/wiki/WaterfallView-self-addHeaderView-View)
+#### [bindData](https://github.com/momotech/MLN/wiki/WaterfallView-self-bindData-table)([table](https://github.com/momotech/MLN/wiki/table.ag) sourceData)
+ 绑定数据
+
+#### [bindCell](https://github.com/momotech/MLN/wiki/WaterfallView-self-bindCell-function)(function func)
+ 绑定cell
+
+#### [bindHeader](https://github.com/momotech/MLN/wiki/WaterfallView-self-bindHeader-View)([View](https://github.com/momotech/MLN/wiki/View.ag) headerView)
  添加瀑布流布局的header
-
-⚠️  header需要业务设置好尺寸，添加后不会有任何约束处理，此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](WaterfallAdapter)
-
-#### ~~removeHeaderView()~~ [❌](https://github.com/momotech/MLN/wiki/WaterfallView-self-removeHeaderView)
- 移除已经添加的header视图
-
-⚠️  此方法已废弃，请使用WaterfallAdapter中[initHeader、fillHeaderData、headerValid等方法](WaterfallAdapter)
 
 #### [useAllSpanForLoading](https://github.com/momotech/MLN/wiki/WaterfallView-self-useAllSpanForLoading-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) isUse)
  设置数据加载指示器是否占用一行，默认不占用
@@ -63,4 +62,7 @@
  返回当前屏幕展示的所有cell
 
 ⚠️  window:destroy()回调里，获取不到visibleCells
+
+#### [layoutInset](https://github.com/momotech/MLN/wiki/WaterfallView-self-layoutInset-number-number-number-number)(number top, number left, number bottom, number right)
+ 设置布局的内边距
 

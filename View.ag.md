@@ -25,6 +25,9 @@
 #### [watch](https://github.com/momotech/MLN/wiki/View-self-watch-string-function)(string var, function callback)
  观察对象
 
+#### [watchAction](https://github.com/momotech/MLN/wiki/View-self-watchAction-string-function)(string var, function callback)
+ 观察对象,只有在var被直接赋值才会触发回调
+
 #### [ID](https://github.com/momotech/MLN/wiki/View-self-ID-string)(string id)
  设置视图id
 

@@ -14,6 +14,11 @@
 #### [setupProgressBar](https://github.com/momotech/MLN/wiki/TabSegment-self-setupProgressBar-function)(function func)
  function类型，在回调中自定义进度条
 
+#### [animationType](https://github.com/momotech/MLN/wiki/TabSegment-self-animationType-AnimProperty)([AnimProperty](https://github.com/momotech/MLN/wiki/AnimProperty.ag) type)
+ 自定义tab动画类型
+
+⚠️  如果要自定义动画必须调用该方法，以及from和to方法
+
 #### [from](https://github.com/momotech/MLN/wiki/TabSegment-self-from-table)([table](https://github.com/momotech/MLN/wiki/table.ag) fromValue)
  自定义tab动画的起始状态
 

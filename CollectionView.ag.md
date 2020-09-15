@@ -13,6 +13,24 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
  构造方法
 
 # API
+#### [spanCount](https://github.com/momotech/MLN/wiki/CollectionView-self-spanCount-number)(number count)
+ 设置列数
+
+#### [spanCount](https://github.com/momotech/MLN/wiki/CollectionView-number-spanCount)()
+ 获取列数
+
+#### [lineSpacing](https://github.com/momotech/MLN/wiki/CollectionView-self-lineSpacing-number)(number spacing)
+ 设置行间距
+
+#### [lineSpacing](https://github.com/momotech/MLN/wiki/CollectionView-number-lineSpacing)()
+ 获取行间距
+
+#### [itemSpacing](https://github.com/momotech/MLN/wiki/CollectionView-self-itemSpacing-number)(number spacing)
+ 设置列间距
+
+#### [itemSpacing](https://github.com/momotech/MLN/wiki/CollectionView-number-itemSpacing)()
+ 获取列间距
+
 #### [ID](https://github.com/momotech/MLN/wiki/CollectionView-self-ID-string)(string id)
  设置视图id
 
@@ -27,14 +45,6 @@ CollectionView, 提供列表功能组件，支持水平、竖直方向滚动，�
 
 #### [cell](https://github.com/momotech/MLN/wiki/CollectionView-self-cell-string-View-function)(string cellID, [View](https://github.com/momotech/MLN/wiki/View.ag) cell, function callback)
  绑定cell
-
-#### [layout](https://github.com/momotech/MLN/wiki/CollectionView-self-layout-CollectionLayout)([CollectionLayout](https://github.com/momotech/MLN/wiki/CollectionLayout.ag) layout)
- 设置layout
-
-#### [layout](https://github.com/momotech/MLN/wiki/CollectionView-CollectionLayout-layout)()
- 获取和CollectionView绑定的layout
-
-⚠️  建议使用CollectionLayout
 
 #### [openReuseCell](https://github.com/momotech/MLN/wiki/CollectionView-self-openReuseCell-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) openReuseCell)
  设置是否打开多虚拟机cell重用
