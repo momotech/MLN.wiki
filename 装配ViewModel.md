@@ -5,7 +5,7 @@
 
 ### 用法：
 
-**1. ag声明式代码中，在`preview`里实现`autoWired`方法，将`json`串和`ViewModel`相关联，并返回`ViewModel`。**
+**1. ag声明式代码中，在`preview`里实现`autoWired`方法（方法命名为autoWired+model名，如model名为homeData,则autoWiredhomeData），将`json`串和`ViewModel`相关联，并返回`ViewModel`。**
 ```lua
 --origin：网络请求获取的json数据
 --json串和ViewModel对应即可
@@ -88,9 +88,6 @@ viewModel.autoWired(json, viewModel, new SingleThreadExecutor.ExecuteCallback() 
         argo = new Argo(this);
         //是否打开debug按钮
         argo.showDebugButton(true);
-        //加载lua文件
-        argo.loadAssetsUI("VChatMovieList.lua");
-
         //ViewModel绑定,提供autoWired方法，将网络请求返回的json串自动解析作为`ViewModel`的默认数据。
         MovieDataViewModel viewModel = new MovieDataViewModel();
 
@@ -216,8 +213,8 @@ MovieDataViewModel viewModel = MovieDataViewModel.defaultUserData();
         argo = new Argo(this);
         //是否打开debug按钮
         argo.showDebugButton(true);
-        //加载lua文件
-        argo.loadAssetsUI("VChatMovieList.lua");
+        //加载lua文件，已经合并到bind方法中
+        //argo.loadAssetsUI("VChatMovieList.lua");
         //ViewModel绑定,提供defaultUserData方法，将argo源文件中的preview数据作为初始数据,即手动装配
         MovieDataViewModel viewModel = MovieDataViewModel.defaultUserData();
         argo.bind(viewModel); 
