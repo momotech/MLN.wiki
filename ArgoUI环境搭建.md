@@ -150,16 +150,25 @@ maven {
 dependencies {
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
     implementation 'com.google.android.material:material:1.2.0'
-    implementation "com.immomo.broadcastchannel:broadcastchannel:0.3.20190811.1450"
-    implementation "com.immomo.mlncore:core:mmui_1.0.0_alpha08241"
-    implementation "com.immomo.mls:mln:mmui_1.0.0_alpha08241"
-    implementation "com.immomo.mmui:mmui:mmui_1.0.0_alpha08241"
-    debugImplementation "com.immomo.luanative:hotreload:mmui_1.0.0_b1"
-    releaseImplementation "com.immomo.luanative:hotreload_empty:mmui_1.0.0_b1"
-    annotationProcessor "com.immomo.mls:processor:mm_1.0.1"
-    implementation "com.google.protobuf:protobuf-lite:3.0.1"
+    implementation "com.immomo.broadcastchannel:broadcastchannel:$broadcastchannel"
+    implementation "com.immomo.mlncore:core:$mlnCoreVersion"
+    implementation "com.immomo.mls:mln:$mlnsVersion"
+    implementation "com.immomo.mmui:mmui:$mmuiVersion"
+    debugImplementation "com.immomo.luanative:hotreload:$hotreloadVersion"
+    releaseImplementation "com.immomo.luanative:hotreload_empty:$hotreloadVersion"
+    annotationProcessor "com.immomo.mls:processor:$processorVersion"
+    implementation "com.google.protobuf:protobuf-lite:$protobufVersion"
     //implementation 'com.github.bumptech.glide:glide:4.6.1' //图片加载等根据需求自行添加
 }   
+
+broadcastchannel = '0.3.20190811.1450'
+mlnCoreVersion = 'mmui_1.0.0_alpha09171'
+mlnsVersion = 'mmui_1.0.0_alpha09171'
+processorVersion = 'mm_1.0.2'
+annotationVersion = 'mm_1.0.0'
+hotreloadVersion = 'mmui_1.0.0_b1'
+mmuiVersion = 'mmui_1.0.0_alpha09171'
+yogaVersion = 'mmui_1.0.0_alpha08311'
 ```  
  
 
@@ -199,8 +208,6 @@ ArgoEngine.setImageProvider(new GlideImageProvider());
         argo = new Argo(this);
         //是否打开debug按钮
         argo.showDebugButton(true);
-        //加载lua文件
-        argo.loadAssetsUI("helloworld.lua");
         //ViewModel绑定，提供defaultUserData方法，将argo源文件中的preview数据作为初始数据,即手动装配
         UserDataViewModel viewModel = UserDataViewModel.defaultUserData();
         argo.bind(viewModel);
@@ -234,7 +241,7 @@ ArgoEngine.setImageProvider(new GlideImageProvider());
 ```
 注意：
 * 三个生命周期记得调用argo相关方法。
-* 在loadAssetsUI方法中传入lua路径，项目run起来即可展示对应lua界面。  
+* argo.bind会自动加载打包的入口文件，项目run起来即可展示对应lua界面。  
 
 效果图：  
 <p>
