@@ -10,4 +10,4 @@
 
 * 闭环开发，通过工具集ArgoUI实现了内部闭环。避免传统跨平台开发调试链条过长问题；
 
-![ArgoUI_lei|100px](https://s.momocdn.com/w/u/others/2020/09/18/1600402794794-lei.jpg)
+![ArgoUI_lei](https://s.momocdn.com/w/u/others/2020/09/18/1600402794794-lei.jpg)
