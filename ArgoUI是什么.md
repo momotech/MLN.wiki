@@ -1,13 +1,11 @@
-ArgoUI以提升开发体验为核心目标的UI开发框架
+以提升开发体验为核心目标的UI开发框架
 
 ![ArgoUI](https://s.momocdn.com/w/u/others/2020/08/17/1597667730440-ArgoUI.png)
 
- List(weChatData.list).bindCell(
 
-	function(item)
+ArgoUI用高阶函数的方式实现了声明式UI，让UI描述简洁、优雅；
 
-		return infoCell(item)
+用协议式扩展取代传统的插件扩展，避免了拓展功能时的繁琐和调试困难问题；
 
-	end
-
-)
+闭环开发，通过preview函数、自动装配和支持动态功能的模拟器ArgoUI实现了
+内部闭环。避免传统跨平台开发调试链条过长问题；
