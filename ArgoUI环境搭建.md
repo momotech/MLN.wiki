@@ -160,7 +160,7 @@ dependencies {
     implementation "com.google.protobuf:protobuf-lite:$protobufVersion"
     //implementation 'com.github.bumptech.glide:glide:4.6.1' //图片加载等根据需求自行添加
 }   
-
+protobufVersion = '3.0.1'
 broadcastchannel = '0.3.20190811.1450'
 mlnCoreVersion = 'mmui_1.0.0_alpha09211'
 mlnsVersion = 'mmui_1.0.0_alpha09211'
