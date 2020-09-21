@@ -162,12 +162,12 @@ dependencies {
 }   
 
 broadcastchannel = '0.3.20190811.1450'
-mlnCoreVersion = 'mmui_1.0.0_alpha09171'
-mlnsVersion = 'mmui_1.0.0_alpha09171'
+mlnCoreVersion = 'mmui_1.0.0_alpha09211'
+mlnsVersion = 'mmui_1.0.0_alpha09211'
 processorVersion = 'mm_1.0.2'
 annotationVersion = 'mm_1.0.0'
 hotreloadVersion = 'mmui_1.0.0_b1'
-mmuiVersion = 'mmui_1.0.0_alpha09171'
+mmuiVersion = 'mmui_1.0.0_alpha09211'
 yogaVersion = 'mmui_1.0.0_alpha08311'
 ```  
  
