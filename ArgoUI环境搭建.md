@@ -77,7 +77,7 @@
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1. 在`Podfile`中添加 `pod 'ArgoUI','0.3.0'`  
+    1. 在`Podfile`中添加 `pod 'ArgoUI','0.3.1'`  
 
     ⚠️注意：若出现如下图`algorithm file not found`报错信息，需将`Podfile`中`use_frameworks`此行注释掉。    
     
