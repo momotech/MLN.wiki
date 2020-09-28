@@ -156,12 +156,12 @@ dependencies {
 }   
 protobufVersion = '3.0.1'
 broadcastchannel = '0.3.20190811.1450'
-mlnCoreVersion = 'mmui_1.0.0_alpha09211'
-mlnsVersion = 'mmui_1.0.0_alpha09211'
+mlnCoreVersion = 'mmui_1.0.0_alpha09281'
+mlnsVersion = 'mmui_1.0.0_alpha09281'
 processorVersion = 'mm_1.0.2'
 annotationVersion = 'mm_1.0.0'
 hotreloadVersion = 'mmui_1.0.0_b1'
-mmuiVersion = 'mmui_1.0.0_alpha09211'
+mmuiVersion = 'mmui_1.0.0_alpha09281'
 yogaVersion = 'mmui_1.0.0_alpha08311'
 ```  
  
