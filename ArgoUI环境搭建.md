@@ -90,28 +90,22 @@
 ```  objective-c
 #import "UserDataModel.h"
 
-@interface ViewController ()
-
-@property (nonatomic, strong) UserDataModel *model;
-
-@end
-
 - (void)viewDidAppear:(BOOL)animated {
     [super viewDidAppear:animated];
 
-    // 1. 创建一个MLNUIViewController示例
+    // 1. 创建一个ArgoViewController示例
     ArgoViewController *viewController = [[ArgoViewController alloc] initWithModelClass:[UserDataModel class]];
-
+    
     // 2. 创建数据流，并做绑定。提供defaultUserData方法，将argo源文件中的preview数据作为初始数据，即手动装配
-    self.model = [UserDataModel defaultUserData];
-    [viewController bindData:self.model];
+    UserData *model = [UserData defaultUserData];
+    [viewController bindData:model];
 
     // 3.添加到指定的控制器上.
     [viewController argo_addToSuperViewController:self frame:self.view.bounds];
 
-    // 4. 设置定时器,模拟修改ViewModel
+    // 4. 设置定时器，
     dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(5 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
-        self.model.title = @"welcome";
+        model.title = @"to welcome";
     });
 }
 
