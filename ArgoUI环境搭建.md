@@ -129,7 +129,7 @@
 
 1. #### 新建Android工程  
 2. #### 配置   
-1）配置maven库及核心依赖库       
+1）添加maven库地址      
 
 ```java   
 //内部配置陌陌maven库。在工程根目录的下`build.gradle`文件中 添加maven库地址及版本号：  
@@ -167,7 +167,10 @@ allprojects {
         yogaVersion = 'mmui_1.0.0_alpha08311'
     }
 }
+```  
 
+2）添加核心依赖库： 
+```
 //在 `app/build.gradle`文件中 添加核心依赖库： 
 dependencies {
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
@@ -182,10 +185,10 @@ dependencies {
     implementation "com.google.protobuf:protobuf-lite:$protobufVersion"
     //implementation 'com.github.bumptech.glide:glide:4.6.1' //图片加载等根据需求自行添加
 }   
-```  
- 
+```
 
-2）application初始化 
+
+3）application初始化 
     新建一个全局类继承Application，并在onCreate中初始化Argo Engine，如下：
 ``` java  
 //初始化
@@ -201,14 +204,14 @@ ArgoEngine.setImageProvider(new GlideImageProvider());
 
 * 记得在AndroidManifest.xml中注册该Application。  
   
-3）AndroidManifest.xml配置文件中申请权限  
+4）AndroidManifest.xml配置文件中申请权限  
 ```java     
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />   
 ```   
 注意：运行app时，需要在手机端手动开启存储和相机权限。  
-4）将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下  
+5）将打包生成的`lua`文件放在`assets`文件夹下，将`java`文件放在自定义的`model`目录下  
 
 3. #### 加载和通信
 
