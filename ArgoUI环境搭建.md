@@ -130,9 +130,9 @@
 1. #### 新建Android工程  
 2. #### 配置   
 1）配置maven库及核心依赖库       
-在 工程根目录的下`build.gradle`文件中 添加maven库地址及版本号：  
+
 ```java   
-//内部配置陌陌maven库
+//内部配置陌陌maven库。在工程根目录的下`build.gradle`文件中 添加maven库地址及版本号：  
 maven {
             url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
             credentials {
