@@ -129,8 +129,8 @@
 
 1. #### 新建Android工程  
 2. #### 配置   
-1）加 `mln-Library` 依赖  
-在 `app/build.gradle` 添加mln核心库依赖：  
+1）配置maven库及核心依赖库       
+在 工程根目录的下`build.gradle`文件中 添加maven库地址及版本号：  
 ```java   
 //内部配置陌陌maven库
 maven {
@@ -141,6 +141,41 @@ maven {
             }
         }
 
+allprojects {
+    repositories {
+        maven {
+            url getProperty('apppkg.artifactory.url')
+            credentials {
+                username NEXUS_USERNAME
+                password NEXUS_PASSWORD
+            }
+        }
+    }
+
+    ext {
+        lua_debug = false
+        implementation_debug = true
+
+        compileSdkVersion = 28
+        buildToolsVersion = "28.0.3"
+        minSdkVersion = 19
+        targetSdkVersion = 26
+        androidxVersion = "1.1.0-alpha01"
+        protobufVersion = '3.0.1'
+
+        broadcastchannel = '0.3.20190811.1450'
+
+        mlnCoreVersion = 'mmui_1.0.0_alpha10101'
+        mlnsVersion = 'mmui_1.0.0_alpha10101'
+        processorVersion = 'mm_1.0.2'
+        annotationVersion = 'mm_1.0.0'
+        hotreloadVersion = 'mmui_1.0.0_b1'
+        mmuiVersion = 'mmui_1.0.0_alpha10101'
+        yogaVersion = 'mmui_1.0.0_alpha08311'
+    }
+}
+
+//在 `app/build.gradle`文件中 添加核心依赖库： 
 dependencies {
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
     implementation 'com.google.android.material:material:1.2.0'
@@ -154,27 +189,6 @@ dependencies {
     implementation "com.google.protobuf:protobuf-lite:$protobufVersion"
     //implementation 'com.github.bumptech.glide:glide:4.6.1' //图片加载等根据需求自行添加
 }   
---内部版本号
-protobufVersion = '3.0.1'
-broadcastchannel = '0.3.20190811.1450'
-mlnCoreVersion = 'mmui_1.0.0_alpha10101'
-mlnsVersion = 'mmui_1.0.0_alpha10101'
-processorVersion = 'mm_1.0.2'
-annotationVersion = 'mm_1.0.0'
-hotreloadVersion = 'mmui_1.0.0_b1'
-mmuiVersion = 'mmui_1.0.0_alpha10101'
-yogaVersion = 'mmui_1.0.0_alpha08311'
-
---外部版本号
-protobufVersion = '3.0.1'
-broadcastchannel = '0.3.20190811.1450'
-mlnCoreVersion = '1.2.1_alpha0817'
-mlnsVersion = '1.2.1_alpha0817'
-processorVersion = '1.1.0'
-annotationVersion = '1.1.0'
-hotreloadVersion = '1.2.1_alpha0817'
-mmuiVersion = '1.0.1_alpha0817'
-yogaVersion = '1.0.1_alpha0817'
 ```  
  
 
