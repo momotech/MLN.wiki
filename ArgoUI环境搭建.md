@@ -154,6 +154,7 @@ dependencies {
     implementation "com.google.protobuf:protobuf-lite:$protobufVersion"
     //implementation 'com.github.bumptech.glide:glide:4.6.1' //图片加载等根据需求自行添加
 }   
+--内部版本号
 protobufVersion = '3.0.1'
 broadcastchannel = '0.3.20190811.1450'
 mlnCoreVersion = 'mmui_1.0.0_alpha10101'
@@ -163,6 +164,17 @@ annotationVersion = 'mm_1.0.0'
 hotreloadVersion = 'mmui_1.0.0_b1'
 mmuiVersion = 'mmui_1.0.0_alpha10101'
 yogaVersion = 'mmui_1.0.0_alpha08311'
+
+--外部版本号
+protobufVersion = '3.0.1'
+broadcastchannel = '0.3.20190811.1450'
+mlnCoreVersion = '1.2.1_alpha0817'
+mlnsVersion = '1.2.1_alpha0817'
+processorVersion = '1.1.0'
+annotationVersion = '1.1.0'
+hotreloadVersion = '1.2.1_alpha0817'
+mmuiVersion = '1.0.1_alpha0817'
+yogaVersion = '1.0.1_alpha0817'
 ```  
  
 
