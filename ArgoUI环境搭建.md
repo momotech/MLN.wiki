@@ -133,18 +133,11 @@
 
 ```java   
 //内部配置陌陌maven库。在工程根目录的下`build.gradle`文件中 添加maven库地址及版本号：  
-maven {
-            url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
-            credentials {
-                username ""
-                password ""
-            }
-        }
 
 allprojects {
     repositories {
         maven {
-            url getProperty('apppkg.artifactory.url')
+            url "http://bjrw-platform-android.dev.bjrw.momo.com:8083/artifactory/momo-dev"
             credentials {
                 username NEXUS_USERNAME
                 password NEXUS_PASSWORD
