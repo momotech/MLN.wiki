@@ -14,10 +14,10 @@
 1. #### 下载IDEA
     [IDEA下载Version 2020.1版本](https://www.jetbrains.com/idea/download/other.html)，其他版本可能存在适配问题，可选择社区版本，无需注册码，下载安装包后，一路默认安装即可。  
 
-2. #### 安装MMPaas插件(请下载最新版本的插件包)  
-     [下载MMPaas](https://github.com/momotech/MLN/raw/master/Tools/MMPaas.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的MMPaas插件，然后重启Idea即可。 
+2. #### 安装ArgoUI插件(请下载最新版本的插件包)  
+     [下载ArgoUI](https://github.com/momotech/MLN/raw/master/Tools/ArgoUI.zip)，依次选择 IntelliJ IDEA -> Preferences -> Plugins -> ⚙ -> Install Plugin from Disk...，选择下载好的ArgoUI插件，然后重启Idea即可。 
 
-     **⚠️注：MMPaas插件中已经集成了EmmyLua，如果安装了EmmyLua或Lua插件，需要先将其卸载。(若已产生冲突，可进入`/Users/XXX/Library/Application Support/JetBrains/IdeaIC2020.1/plugins`目录下删除EmmyLua或Lua插件相关，重启Idea即可。)** 
+     **⚠️注：ArgoUI插件中已经集成了EmmyLua，如果安装了EmmyLua或Lua插件，需要先将其卸载。(若已产生冲突，可进入`/Users/XXX/Library/Application Support/JetBrains/IdeaIC2020.1/plugins`目录下删除EmmyLua或Lua插件相关，重启Idea即可。)** 
 
     ![](https://s.momocdn.com/w/u/others/custom/meeui/20200424/emmylua1.png)
 
