@@ -1,5 +1,5 @@
 # 简介
 设置视图id
 
-设置视图id
-- @param id string id
+视图唯一id，容器的直接子视图，不可有相同id；非直接子视图可有相同id
+- @param id string 视图唯一id，容器的直接子视图，不可有相同id；非直接子视图可有相同id

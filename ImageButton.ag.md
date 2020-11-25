@@ -14,15 +14,6 @@
  创建图片按钮实例
 
 # API
-#### [ID](https://github.com/momotech/MLN/wiki/ImageButton-self-ID-string)(string id)
- 设置视图id
-
-#### [bind](https://github.com/momotech/MLN/wiki/ImageButton-self-bind-function)(function func)
- 绑定函数
-
 #### [setImage](https://github.com/momotech/MLN/wiki/ImageButton-self-setImage-string-string)(string url, string url)
- 为控件设置图片，支持本地及网络图片
-
-#### [padding](https://github.com/momotech/MLN/wiki/ImageButton-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
- 内容的填充
+ 为控件设置图片，支持加载网络图片，本地文件图片，工程文件图片，和原生工程内图片
 

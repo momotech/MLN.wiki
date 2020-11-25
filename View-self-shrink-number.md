@@ -2,4 +2,4 @@
 父级没有剩余空间，则此元素的收缩因子
 
 父级没有剩余空间，则此元素的收缩因子
-- @param value number 缩因子
+- @param value number 缩因子，取值范围[0,∞)

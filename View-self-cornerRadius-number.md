@@ -1,6 +1,7 @@
 # 简介
-设置视图的圆角半径
+设置视图的圆角半径，取值范围[0,∞)
 
-- @param radius number 半径值
+- @param radius number 半径值，取值范围[0,∞)
 
-⚠️  iOS默认不切割，使用[CornerManager](CornerManager)开启自动切割，调用clipToBounds手动控制是否切割，Android默认切割超出部分
+⚠️  不能与阴影连用
+当设置的半径值超过视图自身宽|高一半时，会自动将半径处理为视图自身宽|高一半

@@ -6,8 +6,7 @@
 文本展示控件
 
 
-⚠️  非容器视图，不可以添加子视图。
-注意：由于iOS Label在固定高度情况下渲染空间不足时，不会渲染剩下的行数，Android会继续渲染并存在截断现象，故，如果出现iOS和Android行数不一致情况，请将高度设置为能够容下足够行数的高度
+⚠️  注意：由于iOS Label在固定高度情况下渲染空间不足时，不会渲染剩下的行数，Android会继续渲染并存在截断现象，故，如果出现iOS和Android行数不一致情况，请将高度设置为能够容下足够行数的高度
 
 # 构造方法
  [Label](https://github.com/momotech/MLN/wiki/Label-Label-Label)()
@@ -17,12 +16,6 @@
  创建文本展示控件
 
 # API
-#### [ID](https://github.com/momotech/MLN/wiki/Label-self-ID-string)(string id)
- 设置视图id
-
-#### [bind](https://github.com/momotech/MLN/wiki/Label-self-bind-function)(function func)
- 绑定函数
-
 #### [text](https://github.com/momotech/MLN/wiki/Label-self-text-string)(string content)
  设置文本内容
 
@@ -66,30 +59,17 @@
 #### [styleText](https://github.com/momotech/MLN/wiki/Label-self-styleText-StyleString)(StyleString styleString)
  设置富文本，详情参见[StyleString](StyleString)
 
-⚠️  iOS设置该属性会清空之前设置的属性
+⚠️  设置富文本会清空普通文本
 
 #### [styleText](https://github.com/momotech/MLN/wiki/Label-StyleString-styleText)()
  获取富文本，详情参见[StyleString](StyleString)
 
-#### [padding](https://github.com/momotech/MLN/wiki/Label-self-padding-number-number-number-number)(number top, number right, number bottom, number left)
- 设置文字内容距边界距离
-
-#### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Label-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle.ag) style)
- 设置字体样式
-
 #### [fontNameSize](https://github.com/momotech/MLN/wiki/Label-self-fontNameSize-string-number)(string name, number size)
  设置自定义字体
-
-#### [setWrapContent](https://github.com/momotech/MLN/wiki/Label-self-setWrapContent-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) isWrap)
- 包裹内容，即大小按照文本内容自适应, setWrapContent(true)与width(MeasurementType.WRAP_CONTENT) && height(MeasurementType.WRAP_CONTENT)等效
-
-⚠️  当label同时设置setWrapContent方法及width(10):height(10)的情况下，展示效果取决于设置的先后顺序。如：当label设置了setWrapContent(true)之后设置width(10):height(10)，label宽度为10、高度为10；当设置width(10):height(10)固定宽高后设置WrapContent,即以setWrapContent设置为准
 
 #### [setLineSpacing](https://github.com/momotech/MLN/wiki/Label-self-setLineSpacing-number)(number spacing)
  设置多行文本之间行间距
 
-#### [a_setIncludeFontPadding](https://github.com/momotech/MLN/wiki/Label-self-a_setIncludeFontPadding-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) bool)
- 设置是否在文字上面和下面添加一点额外的padding
-
-⚠️  仅android有效，ios空实现
+#### [setTextFontStyle](https://github.com/momotech/MLN/wiki/Label-self-setTextFontStyle-FontStyle)([FontStyle](https://github.com/momotech/MLN/wiki/FontStyle.ag) style)
+ 设置字体样式
 

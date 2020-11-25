@@ -36,36 +36,6 @@
 
 ⚠️  iOS无效
 
-#### [i_bounces](https://github.com/momotech/MLN/wiki/WaterfallView-self-i_bounces-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) bounces)
- 设置是否开启弹性效果
-
-⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
-
-#### [i_bounces](https://github.com/momotech/MLN/wiki/WaterfallView-boolean-i_bounces)()
- 获取是否开启弹性效果
-
-⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
-
-#### [i_bounceHorizontal](https://github.com/momotech/MLN/wiki/WaterfallView-self-i_bounceHorizontal-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) bounces)
- 设置是否开启横向弹性效果
-
-⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
-
-#### [i_bounceHorizontal](https://github.com/momotech/MLN/wiki/WaterfallView-boolean-i_bounceHorizontal)()
- 获取是否开启横向弹性效果
-
-⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
-
-#### [i_bounceVertical](https://github.com/momotech/MLN/wiki/WaterfallView-self-i_bounceVertical-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) bounces)
- 设置是否开启垂直弹性效果
-
-⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
-
-#### [i_bounceVertical](https://github.com/momotech/MLN/wiki/WaterfallView-boolean-i_bounceVertical)()
- 获取是否开启垂直弹性效果
-
-⚠️  iOS私有方法，仅在必要时使用，使用时需判断平台
-
 #### [visibleCells](https://github.com/momotech/MLN/wiki/WaterfallView-Array-visibleCells)()
  返回当前屏幕展示的所有cell
 

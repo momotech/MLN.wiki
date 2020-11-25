@@ -2,8 +2,8 @@
 缩放视图
 
 设置视图横向和纵向的缩放比例
-- @param x number x轴缩放倍数0~max
-- @param y number y轴缩放倍数0~max
-- @param add boolean 设置当前视图缩放是否从初始状态开始，默认false在当前视图缩放比例基础上进行缩放
-
-⚠️  参数c是iOS平台隐藏参数，默认不要传
+- @param x number x轴缩放倍数，取值范围[0,∞)
+- @param y number y轴缩放倍数，取值范围[0,∞)
+- @param add boolean 是否基于当前状态，叠加缩放；
+若为true，则在当前缩放倍数值上增加缩放; 
+若为false，则直接将视图的缩放值设置为给定x、y缩放值

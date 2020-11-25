@@ -1,5 +1,5 @@
 # 简介
 设置视图高度百分比
 
-view高度百分比
-- @param sizePercent number 高度百分比
+设置视图高度占父视图百分比，取值范围 [0, 100]; 0表示设置高度为0，100表示设置高度为父视图高度
+- @param sizePercent number 高度百分比，取值范围 [0, 100]

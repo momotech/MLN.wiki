@@ -1,4 +1,4 @@
-[点击查看window-self-backKeyPressed-function的Demo](https://github.com/momotech/MLN/wiki/window-self-backKeyPressed-functionDemo.lua)
+[点击查看window-self-backKeyPressed-function的Demo](https://github.com/momotech/MLN/wiki/window-self-backKeyPressed-functionDemo.ag)
 # 简介
 设置返回键监听方法
 

@@ -1,6 +1,6 @@
 # 简介
 设置富文本，详情参见[StyleString](StyleString)
 
-- @param styleString StyleString 富文本
+- @param styleString StyleString 富文本，设置富文本会清空普通文本
 
-⚠️  iOS设置该属性会清空之前设置的属性
+⚠️  设置富文本会清空普通文本

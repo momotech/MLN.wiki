@@ -1,4 +1,4 @@
 # 简介
 可以设置网络或本地图片
 
-- @param url string 网络URL、本地图片名称或本地path
+- @param url string 支持加载网络图片，本地文件图片，工程文件图片，和原生工程内图片

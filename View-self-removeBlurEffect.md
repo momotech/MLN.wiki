@@ -3,4 +3,4 @@
 
 移除当前视图上增加的高斯模糊效果
 
-⚠️  iOS有效，Android空实现
+⚠️  iOS有效，Android无效

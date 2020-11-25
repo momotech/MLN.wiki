@@ -3,4 +3,4 @@
 
 为当前视图增加高斯模糊效果
 
-⚠️  iOS有效，Android空实现
+⚠️  iOS有效，Android无效

@@ -1,6 +1,6 @@
 # 简介
 给视图设置背景图片
 
-- @param imageName string 图片名字，不带后缀
+- @param imageName string 图片名字，只能设置工程内图片、或本地图片
 
 ⚠️  背景图片只支持本地资源

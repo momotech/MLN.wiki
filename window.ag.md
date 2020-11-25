@@ -38,21 +38,30 @@
 #### [getLuaSource](https://github.com/momotech/MLN/wiki/window-string-getLuaSource)()
  获取当前加载的lua文件来源
 
-#### [keyboardShowing](https://github.com/momotech/MLN/wiki/window-self-keyboardShowing-function)(function callback)
- 设置监听键盘的展示和隐藏
-
-#### [i_keyBoardFrameChangeCallback](https://github.com/momotech/MLN/wiki/window-self-i_keyBoardFrameChangeCallback-function)(function callback)
- 键盘frame改变回调
-
-⚠️  ios支持，android空实现
-
-#### [setPageColor](https://github.com/momotech/MLN/wiki/window-self-setPageColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color.ag) pageColor)
- 设置window的背景颜色
-
 #### [statusBarHeight](https://github.com/momotech/MLN/wiki/window-number-statusBarHeight)()
  获取电池栏（状态栏）高度
 
 ⚠️  建议在非全屏，即展示状态栏的情况下使用，否则会返回0
+
+#### [statusBarMode](https://github.com/momotech/MLN/wiki/window-StatusMode-statusBarMode)()
+ 获取状态栏模式
+
+#### [statusBarMode](https://github.com/momotech/MLN/wiki/window-self-statusBarMode-StatusMode)([StatusMode](https://github.com/momotech/MLN/wiki/StatusMode.ag) mode)
+ 设置状态栏模式
+
+#### [statusBarColor](https://github.com/momotech/MLN/wiki/window-self-statusBarColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color.ag) color)
+ 设置状态栏颜色
+
+#### [statusBarColor](https://github.com/momotech/MLN/wiki/window-Color-statusBarColor)()
+ 获取状态栏颜色
+
+#### [getStatusBarStyle](https://github.com/momotech/MLN/wiki/window-StatusBarStyle-getStatusBarStyle)()
+ 获取状态栏颜色样式
+
+#### [setStatusBarStyle](https://github.com/momotech/MLN/wiki/window-self-setStatusBarStyle-StatusBarStyle)([StatusBarStyle](https://github.com/momotech/MLN/wiki/StatusBarStyle.ag) style)
+ 设置状态栏样式
+
+⚠️  记得设置后在视图消失时置回设置前的样式
 
 #### [navBarHeight](https://github.com/momotech/MLN/wiki/window-number-navBarHeight)()
  获取导航条高度
@@ -78,14 +87,6 @@
   if (event.getKeyCode() == KeyEvent.KEYCODE_BACK && event.getAction() != KeyEvent.ACTION_UP) { MLSInstance.dispatchKeyEvent(event);}
  ```
 
-#### [getStatusBarStyle](https://github.com/momotech/MLN/wiki/window-StatusBarStyle-getStatusBarStyle)()
- 获取状态栏颜色样式
-
-#### [setStatusBarStyle](https://github.com/momotech/MLN/wiki/window-self-setStatusBarStyle-StatusBarStyle)([StatusBarStyle](https://github.com/momotech/MLN/wiki/StatusBarStyle.ag) style)
- 设置状态栏样式
-
-⚠️  记得设置后在视图消失时置回设置前的样式
-
 #### [backKeyEnabled](https://github.com/momotech/MLN/wiki/window-self-backKeyEnabled-boolean)([boolean](https://github.com/momotech/MLN/wiki/boolean.ag) isEnable)
  是否执行返回到上一个页面的操作，默认值为true，当不传递参数时，是获取是否可以执行返回键操作的boolean值
 
@@ -109,17 +110,8 @@
 #### [safeAreaAdapter](https://github.com/momotech/MLN/wiki/window-self-safeAreaAdapter-SafeAreaAdapter)([SafeAreaAdapter](https://github.com/momotech/MLN/wiki/SafeAreaAdapter.ag) adapter)
  安全区域适配器,主要用于自定义安全区域的偏移
 
-#### [statusBarMode](https://github.com/momotech/MLN/wiki/window-StatusMode-statusBarMode)()
- 获取状态栏模式
-
-#### [statusBarMode](https://github.com/momotech/MLN/wiki/window-self-statusBarMode-StatusMode)([StatusMode](https://github.com/momotech/MLN/wiki/StatusMode.ag) mode)
- 设置状态栏模式
-
-#### [statusBarColor](https://github.com/momotech/MLN/wiki/window-self-statusBarColor-Color)([Color](https://github.com/momotech/MLN/wiki/Color.ag) color)
- 设置状态栏颜色
-
-#### [statusBarColor](https://github.com/momotech/MLN/wiki/window-Color-statusBarColor)()
- 获取状态栏颜色
+#### [keyboardShowing](https://github.com/momotech/MLN/wiki/window-self-keyboardShowing-function)(function callback)
+ 设置监听键盘的展示和隐藏
 
 #### [keyboardOffset](https://github.com/momotech/MLN/wiki/window-self-keyboardOffset-number)(number offset)
   对window整体上移，让当前焦点的输入框位于键盘上方
