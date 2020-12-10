@@ -27,4 +27,4 @@
 
 新建一个页面：选择 `ArgoKit View`
 
-接下来我们来完成第一个 ArgoKit  Demo
+接下来我们来完成第一个[ArgoKit  Demo](https://github.com/momotech/MLN/wiki/demo%E5%92%8C%E8%AF%B4%E6%98%8E)
