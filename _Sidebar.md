@@ -79,12 +79,12 @@
 
 ### API
 
-* [list](https://github.com/momotech/MLN/wiki/list)
-* [tabsegment](https://github.com/momotech/MLN/wiki/tabsegment) 
-* [viewpager](https://github.com/momotech/MLN/wiki/viewpager)
-* [waterfall](https://github.com/momotech/MLN/wiki/waterfall)
-* [image](https://github.com/momotech/MLN/wiki/image)
-* [text](https://github.com/momotech/MLN/wiki/text)
-* [button](https://github.com/momotech/MLN/wiki/button)
+* [list](https://github.com/momotech/MLN/wiki/list_argokit)
+* [tabsegment](https://github.com/momotech/MLN/wiki/tabsegment_argokit) 
+* [viewpager](https://github.com/momotech/MLN/wiki/viewpager_argokit)
+* [waterfall](https://github.com/momotech/MLN/wiki/waterfall_argokit)
+* [image](https://github.com/momotech/MLN/wiki/image_argokit)
+* [text](https://github.com/momotech/MLN/wiki/text_argokit)
+* [button](https://github.com/momotech/MLN/wiki/button_argokit)
 
 
