@@ -4,25 +4,25 @@
 
 # 声明
 
-###  `public class List<Data> : ScrollView where Data : ArgoKit.ArgoKitIdentifiable`
+### `public class List<Data> : ScrollView where Data : ArgoKit.ArgoKitIdentifiable`
  
 # 构造方法
 
- `init(style: UITableView.Style? = .plain, @ArgoKit.ArgoKitListBuilder content: @escaping () -> View)`
+### [`init(style: UITableView.Style? = .plain, @ArgoKit.ArgoKitListBuilder content: @escaping () -> View)`](https://github.com/momotech/MLN/wiki/list_init(style:content:)_argokit)
 
  根据给定的内容创建一个列表
 
- `init(_ style: UITableView.Style? = .plain, data: [Data], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (Data) -> View)`
+### [`init(_ style: UITableView.Style? = .plain, data: [Data], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (Data) -> View)`](https://github.com/momotech/MLN/wiki/list_init(_:data:rowContent:)_argokit)
 
  根据一个一维的数据源数组，创建一个只有一个章节的列表
 
- `init(_ style: UITableView.Style? = .plain, sectionData: [[Data]], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (Data) -> View)`
+### [`init(_ style: UITableView.Style? = .plain, sectionData: [[Data]], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (Data) -> View)`](https://github.com/momotech/MLN/wiki/list_init(_:sectionData:rowContent:)_argokit)
 
  根据一个多维的数据源数组，创建一个多个章节的列表
 
 # API
 
- `selectionStyle(_ value: UITableViewCell.SelectionStyle) -> Self`
+### [`selectionStyle(_ value: UITableViewCell.SelectionStyle) -> Self`](https://github.com/momotech/MLN/wiki/list_selectionStyle(_:)_argokit)
 
  设置每行选中的样式
 
