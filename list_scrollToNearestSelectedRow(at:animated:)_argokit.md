@@ -4,7 +4,7 @@
 
 # 声明
 
- `scrollToNearestSelectedRow(at scrollPosition: UITableView.ScrollPosition, animated: Bool) -> Self`
+ `func scrollToNearestSelectedRow(at scrollPosition: UITableView.ScrollPosition, animated: Bool) -> Self`
 
 # 参数
 
