@@ -4,7 +4,7 @@
 
 # 声明
 
- `scrollToRow(at indexPath: IndexPath, at scrollPosition: UITableView.ScrollPosition, animated: Bool) -> Self`
+ `func scrollToRow(at indexPath: IndexPath, at scrollPosition: UITableView.ScrollPosition, animated: Bool) -> Self`
 
 # 参数
 
