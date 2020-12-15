@@ -4,7 +4,7 @@
 
 # 声明
 
- `separatorInset(_ value: UIEdgeInsets) -> Self`
+ `func separatorInset(_ value: UIEdgeInsets) -> Self`
 
 # 参数
 
