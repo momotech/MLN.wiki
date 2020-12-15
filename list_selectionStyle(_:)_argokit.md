@@ -4,7 +4,7 @@
 
 # 声明
 
- `selectionStyle(_ value: UITableViewCell.SelectionStyle) -> Self`
+ `func selectionStyle(_ value: UITableViewCell.SelectionStyle) -> Self`
 
 # 参数
 
