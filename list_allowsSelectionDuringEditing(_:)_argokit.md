@@ -4,7 +4,7 @@
 
 # 声明
 
- `func allowsMultipleSelection(_ value: Bool) -> Self`
+ `func allowsSelectionDuringEditing(_ value: Bool) -> Self`
 
 # 参数
 
