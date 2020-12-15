@@ -4,7 +4,7 @@
 
 # 声明
 
- `separatorInsetReference(_ value: UITableView.SeparatorInsetReference) -> Self`
+ `func separatorInsetReference(_ value: UITableView.SeparatorInsetReference) -> Self`
 
 # 参数
 
