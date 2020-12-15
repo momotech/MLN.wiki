@@ -98,7 +98,7 @@
 
  设置列表每行分割的效果
 
- `func cellLayoutMarginsFollowReadableWidth(_ value: Bool) -> Self`
+ [`func cellLayoutMarginsFollowReadableWidth(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_cellLayoutMarginsFollowReadableWidth(_:)_argokit)
 
  设置列表每行布局的边缘是否是沿着可读部分的宽度
 
