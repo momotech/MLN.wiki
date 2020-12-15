@@ -42,59 +42,59 @@
 
  将列表滚动到距离最近的选中的一行
 
- `func setEditing(_ editing: Bool, animated: Bool) -> Self`
+ [`func setEditing(_ editing: Bool, animated: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_setEditing(_:animated:)_argokit)
 
  设置列表是否处于编辑状态
 
- `func allowsSelection(_ value: Bool) -> Self`
+ [`func allowsSelection(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_allowsSelection(_:)_argokit)
 
  设置列表是否允许被选中
 
- `func allowsSelectionDuringEditing(_ value: Bool) -> Self`
+ [`func allowsSelectionDuringEditing(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_allowsSelectionDuringEditing(_:)_argokit)
 
  设置列表是否允许在编辑状态时选中
 
- `func allowsMultipleSelection(_ value: Bool) -> Self`
+ [`func allowsMultipleSelection(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_allowsMultipleSelection(_:)_argokit)
 
  设置列表是否允许多选
  
- `func allowsMultipleSelectionDuringEditing(_ value: Bool) -> Self`
+ [`func allowsMultipleSelectionDuringEditing(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_allowsMultipleSelectionDuringEditing(_:)_argokit)
 
  设置列表是否允许在编辑状态多选
 
- `func selectRow(at indexPath: IndexPath?, animated: Bool, scrollPosition: UITableView.ScrollPosition) -> Self`
+ [`func selectRow(at indexPath: IndexPath?, animated: Bool, scrollPosition: UITableView.ScrollPosition) -> Self`](https://github.com/momotech/MLN/wiki/list_selectRow(at:animated:scrollPosition:)_argokit)
 
  选中指定行
 
- `func deselectRow(at indexPath: IndexPath, animated: Bool) -> Self`
+ [`func deselectRow(at indexPath: IndexPath, animated: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_deselectRow(at:animated:)_argokit)
 
  取消选中某一行
 
- `func sectionIndexMinimumDisplayRowCount(_ value: Int) -> Self`
+ [`func sectionIndexMinimumDisplayRowCount(_ value: Int) -> Self`](https://github.com/momotech/MLN/wiki/list_sectionIndexMinimumDisplayRowCount(_:)_argokit)
 
  设置索引的最小显示行数。当行数达到此值时，在列表右侧显示特殊索引
 
- `func sectionIndexColor(_ value: UIColor?) -> Self`
+ [`func sectionIndexColor(_ value: UIColor?) -> Self`](https://github.com/momotech/MLN/wiki/list_sectionIndexColor(_:)_argokit)
 
  设置索引的字体颜色
 
- `func sectionIndexBackgroundColor(_ value: UIColor?) -> Self`
+ [`func sectionIndexBackgroundColor(_ value: UIColor?) -> Self`](https://github.com/momotech/MLN/wiki/list_sectionIndexBackgroundColor(_:)_argokit)
 
  设置索引的背景色
 
- `func sectionIndexTrackingBackgroundColor(_ value: UIColor?) -> Self`
+ [`func sectionIndexTrackingBackgroundColor(_ value: UIColor?) -> Self`](https://github.com/momotech/MLN/wiki/list_sectionIndexTrackingBackgroundColor(_:)argokit)
 
  设置索引拖动时的背景色
 
- `func separatorStyle(_ value: UITableViewCell.SeparatorStyle) -> Self`
+ [`func separatorStyle(_ value: UITableViewCell.SeparatorStyle) -> Self`](https://github.com/momotech/MLN/wiki/list_separatorStyle(_:)_argokit)
 
  设置列表每行分割线的样式
 
- `func separatorColor(_ value: UIColor?) -> Self`
+ [`func separatorColor(_ value: UIColor?) -> Self`](https://github.com/momotech/MLN/wiki/list_separatorColor(_:)_argokit)
 
  设置列表每行分割线的颜色
 
- `func separatorEffect(_ value: UIVisualEffect?) -> Self`
+ [`func separatorEffect(_ value: UIVisualEffect?) -> Self`](https://github.com/momotech/MLN/wiki/list_separatorEffect(_:)_argokit)
 
  设置列表每行分割的效果
 
