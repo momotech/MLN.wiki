@@ -14,7 +14,7 @@
 
  **scrollPosition**
 
- 滚动到行的方位
+ 滚动方位
 
  **animated**
 
