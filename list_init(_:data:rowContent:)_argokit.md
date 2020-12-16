@@ -4,7 +4,7 @@
 
 # 声明
 
- `init(_ style: UITableView.Style? = .plain, data: [Data], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (Data) -> View)`
+ `init(_ style: UITableView.Style? = .plain, data: [D], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (D) -> View) where D : ArgoKit.ArgoKitIdentifiable`
 
 # 参数
 
