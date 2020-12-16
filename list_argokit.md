@@ -4,19 +4,19 @@
 
 # 声明
 
-> `public class List<Data> : ScrollView where Data : ArgoKit.ArgoKitIdentifiable`
+> `public class List<D>: ScrollView`
  
 # 构造方法
 
- [`init(style: UITableView.Style? = .plain, @ArgoKit.ArgoKitListBuilder content: @escaping () -> View)`](https://github.com/momotech/MLN/wiki/list_init(style:content:)_argokit)
+ [`init(style: UITableView.Style? = .plain, @ArgoKit.ArgoKitListBuilder content: @escaping () -> View) where D : ArgoKitNode`](https://github.com/momotech/MLN/wiki/list_init(style:content:)_argokit)
 
  根据给定的内容创建一个列表
 
- [`init(_ style: UITableView.Style? = .plain, data: [Data], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (Data) -> View)`](https://github.com/momotech/MLN/wiki/list_init(_:data:rowContent:)_argokit)
+ [`init(_ style: UITableView.Style? = .plain, data: [D], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (D) -> View) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_init(_:data:rowContent:)_argokit)
 
  根据一个一维的数据源数组，创建一个只有一个章节的列表
 
- [`init(_ style: UITableView.Style? = .plain, sectionData: [[Data]], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (Data) -> View)`](https://github.com/momotech/MLN/wiki/list_init(_:sectionData:rowContent:)_argokit)
+ [`init(_ style: UITableView.Style? = .plain, sectionData: [[D]], @ArgoKit.ArgoKitListBuilder rowContent: @escaping (D) -> View) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_init(_:sectionData:rowContent:)_argokit)
 
  根据一个多维的数据源数组，创建一个多个章节的列表
 
@@ -102,75 +102,75 @@
 
  设置列表每行布局的边缘是否是沿着可读部分的宽度
 
- `func insetsContentViewsToSafeArea(_ value: Bool) -> Self`
+ [`func insetsContentViewsToSafeArea(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_insetsContentViewsToSafeArea(_:)_argokit)
  
  设置列表内容是否根据安全区域缩进
 
- `func tableHeaderView(@ArgoKit.ArgoKitViewBuilder headerContent: @escaping () -> View) -> Self`
+ [`func tableHeaderView(@ArgoKit.ArgoKitViewBuilder headerContent: @escaping () -> View) -> Self`](https://github.com/momotech/MLN/wiki/list_tableHeaderView(headerContent:)_argokit)
 
  设置列表的顶部视图
 
- `func tableFooterView(@ArgoKit.ArgoKitViewBuilder footerContent: @escaping () -> View) -> Self`
+ [`func tableFooterView(@ArgoKit.ArgoKitViewBuilder footerContent: @escaping () -> View) -> Self`](https://github.com/momotech/MLN/wiki/list_tableFooterView(footerContent:)_argokit)
  
  设置列表的底部视图
 
- `func sectionHeader<T>(_ data: [T], @ArgoKit.ArgoKitListBuilder headerContent: @escaping (T) -> View) -> Self where T : ArgoKit.ArgoKitIdentifiable`
+ [`func sectionHeader<T>(_ data: [T], @ArgoKit.ArgoKitListBuilder headerContent: @escaping (T) -> View) -> Self where T : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_sectionHeader(_:headerContent:)_argokit)
 
  设置每个章节的顶部视图
 
- `func sectionFooter<T>(_ data: [T], @ArgoKit.ArgoKitListBuilder footerContent: @escaping (T) -> View) -> Self where T : ArgoKit.ArgoKitIdentifiable`
+ [`func sectionFooter<T>(_ data: [T], @ArgoKit.ArgoKitListBuilder footerContent: @escaping (T) -> View) -> Self where T : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_sectionFooter(_:footerContent:)_argokit)
  
  设置每个章节的底部视图
 
- `func remembersLastFocusedIndexPath(_ value: Bool) -> Self`
+ [`func remembersLastFocusedIndexPath(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_remembersLastFocusedIndexPath(_:)_argokit)
 
  设置是否记录最后一个聚焦的位置
 
- `func selectionFollowsFocus(_ value: Bool) -> Self`
+ [`func selectionFollowsFocus(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_selectionFollowsFocus(_:)_argokit)
 
  设置选中时是否跟随聚焦
 
- `func dragInteractionEnabled(_ value: Bool) -> Self`
+ [`func dragInteractionEnabled(_ value: Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_dragInteractionEnabled(_:)_argokit)
 
  设置是否可以拖动列表
 
- `func reloadData(_ data: [Data]? = nil, sectionHeaderData: ArgoKitIdentifiable? = nil, sectionFooterData: ArgoKitIdentifiable? = nil)`
+ [`func reloadData(_ data: [D]? = nil, sectionHeaderData: ArgoKitIdentifiable? = nil, sectionFooterData: ArgoKitIdentifiable? = nil) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_reloadData(_:sectionHeaderData:sectionFooterData:)_argokit)
 
  重新加载单章节数据
 
- `func reloadData(_ sectionData: [[Data]]? = nil, sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil)`
+ [`func reloadData(_ sectionData: [[D]]? = nil, sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_reloadData(sectionData:sectionHeaderData:sectionFooterData:)_argokit)
 
  重新加载多个章节数据
 
- `func reloadSections(_ sectionData: [[Data]]? = nil, sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil, sections: IndexSet, with animation: UITableView.RowAnimation)`
+ [`func reloadSections(_ sectionData: [[D]]? = nil, sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil, sections: IndexSet, with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_reloadSections(_:sectionHeaderData:sectionFooterData:sections:with:)_argokit)
 
  重新加载指定章节数据
 
- `func appendSections(_ data: [[Data]], sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil, with animation: UITableView.RowAnimation)`
+ [`func appendSections(_ data: [[D]], sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil, with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_appendSections(_:sectionHeaderData:sectionFooterData:with:)_argokit)
 
  在列表尾部增加新章节数据
  
- `func insertSections(_ data: [[Data]], sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil, at sections: IndexSet, with animation: UITableView.RowAnimation)`
+ [`func insertSections(_ data: [[D]], sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil, at sections: IndexSet, with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_insertSections(_:sectionHeaderData:sectionFooterData:at:with:)_argokit)
  
  在指定位置插入新章节数据
 
- `func deleteSections(_ sections: IndexSet, with animation: UITableView.RowAnimation)`
+ [`func deleteSections(_ sections: IndexSet, with animation: UITableView.RowAnimation)`](https://github.com/momotech/MLN/wiki/list_deleteSections(_:with:)_argokit)
  
  删除指定章节
 
- `func moveSection(_ section: Int, toSection newSection: Int)`
+ [`func moveSection(_ section: Int, toSection newSection: Int)`](https://github.com/momotech/MLN/wiki/list_moveSection(_:toSection:)_argokit)
 
  移动某一章节数据
 
- `func reloadRows(_ rowData: [Data]?, at indexPaths: [IndexPath], with animation: UITableView.RowAnimation)`
+ [`func reloadRows(_ rowData: [D]?, at indexPaths: [IndexPath], with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_reloadRows(_:at:with:)_argokit)
  
  重新加载指定行的数据
 
- `func appendRows(_ rowData: [Data], at section: Int = 0, with animation: UITableView.RowAnimation)`
+ [`func appendRows(_ rowData: [D], at section: Int = 0, with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`](https://github.com/momotech/MLN/wiki/list_appendRows(_:at:with:)_argokit)
 
  在指定章节尾部增加新行数据
 
- `func insertRows(_ rowData: [Data], at indexPaths: [IndexPath], with animation: UITableView.RowAnimation)`
+ `func insertRows(_ rowData: [D], at indexPaths: [IndexPath], with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`
 
  在指定位置插入新行数据
 
