@@ -4,7 +4,7 @@
 
 # 声明
 
- `func moveRow(at indexPath: IndexPath, to newIndexPath: IndexPath)`
+ `func moveRow(at indexPath: IndexPath, to newIndexPath: IndexPath) -> Self`
 
 # 参数
 
