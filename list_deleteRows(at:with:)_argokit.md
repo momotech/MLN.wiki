@@ -4,7 +4,7 @@
 
 # 声明
 
- `func deleteRows(at indexPaths: [IndexPath], with animation: UITableView.RowAnimation)`
+ `func deleteRows(at indexPaths: [IndexPath], with animation: UITableView.RowAnimation) -> Self`
 
 # 参数
 
