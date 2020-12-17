@@ -4,7 +4,7 @@
 
 # 声明
 
- `func reloadData(_ sectionData: [[D]]? = nil, sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil) where D : ArgoKit.ArgoKitIdentifiable`
+ `func reloadData(_ sectionData: [[D]]? = nil, sectionHeaderData: [ArgoKitIdentifiable]? = nil, sectionFooterData: [ArgoKitIdentifiable]? = nil) -> Self where D : ArgoKit.ArgoKitIdentifiable`
 
 # 参数
 
