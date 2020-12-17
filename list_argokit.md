@@ -182,14 +182,6 @@
 
  移动某一行数据
 
- [`func titlesForHeaderInSection(_ value: [String]?) -> Self`](https://github.com/momotech/MLN/wiki/list_titlesForHeaderInSection(_:)_argokit)
-
- 设置章节顶部标题
-
- [`func titlesForFooterInSection(_ value: [String]?) -> Self`](https://github.com/momotech/MLN/wiki/list_titlesForFooterInSection(_:)_argokit)
-
- 设置章节尾部标题
-
  [`func canEditRow(_ action: @escaping (_ data: D, _ indexPath: IndexPath) -> Bool) -> Self`](https://github.com/momotech/MLN/wiki/list_canEditRow(_:)_argokit)
 
  设置选中行是否可以编辑的闭包
