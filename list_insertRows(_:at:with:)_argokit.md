@@ -4,7 +4,7 @@
 
 # 声明
 
- `func insertRows(_ rowData: [D], at indexPaths: [IndexPath], with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`
+ `func insertRows(_ rowData: [D], at indexPaths: [IndexPath], with animation: UITableView.RowAnimation) -> Self where D : ArgoKit.ArgoKitIdentifiable`
 
 # 参数
 
