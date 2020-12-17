@@ -4,7 +4,7 @@
 
 # 声明
 
- `func moveSection(_ section: Int, toSection newSection: Int)`
+ `func moveSection(_ section: Int, toSection newSection: Int) -> Self`
 
 # 参数
 
