@@ -4,7 +4,7 @@
 
 # 声明
 
- `public func prefetchRows(_ action: @escaping (_ indexPaths: [IndexPath]) -> Void) -> Self`
+ `func prefetchRows(_ action: @escaping (_ indexPaths: [IndexPath]) -> Void) -> Self`
 
 # 参数
 
