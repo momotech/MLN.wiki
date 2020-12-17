@@ -4,7 +4,7 @@
 
 # 声明
 
- `func appendRows(_ rowData: [D], at section: Int = 0, with animation: UITableView.RowAnimation) where D : ArgoKit.ArgoKitIdentifiable`
+ `func appendRows(_ rowData: [D], at section: Int = 0, with animation: UITableView.RowAnimation) -> Self where D : ArgoKit.ArgoKitIdentifiable`
 
 # 参数
 
