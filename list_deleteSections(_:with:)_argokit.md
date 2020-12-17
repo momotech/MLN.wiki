@@ -4,7 +4,7 @@
 
 # 声明
 
- `func deleteSections(_ sections: IndexSet, with animation: UITableView.RowAnimation)`
+ `func deleteSections(_ sections: IndexSet, with animation: UITableView.RowAnimation) -> Self`
 
 # 参数
 
