@@ -38,17 +38,14 @@ bindCell(function(item)
 --item.row：返回当前行
 --item.section：返回当前section
 
---cell的固有属性：
---cellHeight(number height)，没有设置cell高度时，默认高度自适应。
-
 bindCell(function(item)
         --item.row：返回当前行
         --item.section：返回当前section
         if item.row == 1 then
-            --第一行，显示bannerCell，设置cell高度100
-            return bannerCell(item).cellHeight(100)
+            --第一行，显示bannerCell
+            return bannerCell(item)
         else
-            --其他行，显示txtCell，cell高度自适应
+            --其他行，显示txtCell
             return txtCell(item)
         end
     end)
