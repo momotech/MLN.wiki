@@ -158,12 +158,12 @@ allprojects {
 
         broadcastchannel = '0.3.20190811.1450'
 
-        mlnCoreVersion = 'mmui_1.0.0_alpha10101'
-        mlnsVersion = 'mmui_1.0.0_alpha10101'
-        processorVersion = 'mm_1.0.2'
+        mlnCoreVersion = 'mmui_1.0.0_01184'
+        mlnsVersion = 'mmui_1.0.0_01184'
+        processorVersion = 'mmui_1.0.0'
         annotationVersion = 'mm_1.0.0'
-        hotreloadVersion = 'mmui_1.0.0_b1'
-        mmuiVersion = 'mmui_1.0.0_alpha10101'
+        hotreloadVersion = 'mmui_1.0.0_01184'
+        mmuiVersion = 'mmui_1.0.0_alpha10271'
         yogaVersion = 'mmui_1.0.0_alpha08311'
     }
 }
