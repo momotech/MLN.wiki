@@ -46,7 +46,7 @@
     
     <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step3.png" width=800 />
 
-    此时，`src` 目录下会生成`HelloWorld.ag`和对应的`HelloWorld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。
+    此时，`src` 目录下会生成`HelloWorld.ag`和对应的`HelloWorld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。    
     复制如下代码到`helloworld.ag`文件后，在模拟器里可以即时查看运行效果。
 ```lua
 --HelloWorld.ag
