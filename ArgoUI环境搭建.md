@@ -74,6 +74,18 @@ end
 ```
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png" width=800 />
 
+
+    可通过热重载功能，真机同步UI效果。即PC模拟器、Android、iOS三端同时查看UI。
+
+    * 点击`Devices Info`一栏。选择可连接设备。 
+    * `src`下，将与`ag`文件同名的`preview_.lua`右键`Mark As Entry File`；
+    * 点击`Entry File`一栏，将该`preview_.lua`作为入口，点击刷新即可。（自动同步开启后，ag修改，ui会立即同步。若关闭，需手动点击刷新去同步ui）
+    
+点击前往[热重载详细教程](https://github.com/momotech/MLN/wiki/%E7%83%AD%E9%87%8D%E8%BD%BD#%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/hotreload.jpg" width=800 />
+
+
 * ### 打包
     这里以`HelloWorld.ag`为例对打包流程进行说明。
     打包成功后，会在工程目录下生成output包，包目录下有对应的`lua`文件和`OC`类及`java`类。   
