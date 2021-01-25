@@ -42,33 +42,53 @@
     <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step2.png" width=800 />
 
 2. #### 创建 .ag 文件  
-    在 `src` 目录下，右键 -> New -> New Argo File，文件名命名为 `helloworld`。
+    在 `src` 目录下，右键 -> New -> New Argo File，文件名命名为 `HelloWorld`。
     
     <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/step3.png" width=800 />
 
-    此时，`src` 目录下会生成`helloworld.ag`和对应的`helloworld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。编辑好`helloworld.ag`文件后，在模拟器里可以即时查看运行效果。
+    此时，`src` 目录下会生成`HelloWorld.ag`和对应的`HelloWorld.lua`文件，其中，在`.ag`文件里写声明式布局，`.lua`文件里会生成与声明式布局对应的lua代码。
+    复制如下代码到`helloworld.ag`文件后，在模拟器里可以即时查看运行效果。
+```lua
+--HelloWorld.ag
+model(userData)
+---
+--- UI
+ui {
+    --- layout views
+    VStack()
+    .widthPercent(100)
+    .heightPercent(100)
+    .mainAxis(MainAxis.CENTER)
+    .subs(
+        Label(userData.title)
+        .crossSelf(CrossAxis.CENTER)
+        .fontSize(40)
+    )
+}
 
-    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png" width=800 />
+---
+--- preview
+local function preview()
+    userData.title = "Hello World"
+end
+```
+<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/(效果)step4.png" width=800 />
 
 * ### 打包
-    这里以[ScoreList.ag](https://github.com/momotech/MLN/wiki/ScoreList.ag)文件对打包流程进行举例。
-    打包成功后，会在工程目录下生成output包，包目录下有对应的`lua`文件和`OC`类及`java`类。
+    这里以`HelloWorld.ag`为例对打包流程进行说明。
+    打包成功后，会在工程目录下生成output包，包目录下有对应的`lua`文件和`OC`类及`java`类。   
+    其中`lua`文件是ui部分。`OC`类是`iOS`的`model`部分。`java`类是`Android`的`model`部分。   
+    打包生成的这些文件将用于原生工程中。
 
-    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(1).png" width=800 />
+    <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/packet_android.jpg" width=800 />
 
-    确认打包前，需要选择将要打包的`ag`文件
+    * 切到`Packet`一栏，选择要打包的平台，及CPU架构（对应手机设备的32操作系统与64位的操作系统）。如图步骤3。
+    * 选择打包相关路径。如图步骤567   
+      `lua`路径：打包后生成的`lua`文件将放在该路径下。（勾选`打包packet目录`）   
+      `VM`路径：打包后生成的`ViewModel`文件将放在该路径下。   
+      入口文件：要进行打包操作的ag文件。    
 
-    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(2).png" width=800 /> 
-
-    查看打包生成的文件
-
-    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_android(3).png" width=800 />
-
-    `ios`平台打包流程和`android`相同
-
-    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_ios(1).png" width=800 />
-
-    <img src="https://s.momocdn.com/w/u/others/custom/wiki/packet_ios(2).png" width=800 />
+    设置完成后，点击打包即可。
 
 
 ## 三、客户端实现 
