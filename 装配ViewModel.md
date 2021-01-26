@@ -410,7 +410,65 @@ local function preview()
 end
 ```
 </details>
+<details>
+  <summary>json数据</summary>
 
+```java
+{
+  "code": 200,
+  "data": {
+    "title": "播放列表json",
+    "list": [
+      {
+        "groupCount": 1,
+        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
+        "tag": "搞笑",
+        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
+        "share": "你还没有梦想 快去分享吧",
+        "showDeleteBtn": false,
+        "isPlaying": true
+      },
+      {
+        "groupCount": 1,
+        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
+        "tag": "电影",
+        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
+        "share": "你还没有梦想 快去分享吧",
+        "showDeleteBtn": true,
+        "isPlaying": false
+      },
+      {
+        "groupCount": 2,
+        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
+        "tag": "综艺",
+        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
+        "share": "你还没有梦想 快去分享吧",
+        "showDeleteBtn": false,
+        "isPlaying": false
+      },
+      {
+        "groupCount": 3,
+        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
+        "tag": "剧集",
+        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
+        "share": "你还没有梦想 快去分享吧",
+        "showDeleteBtn": false,
+        "isPlaying": false
+      },
+      {
+        "groupCount": 1,
+        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
+        "tag": "电影",
+        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
+        "share": "你还没有梦想 快去分享吧",
+        "showDeleteBtn": false,
+        "isPlaying": false
+      }
+    ]
+  }
+}
+```
+</details>
 <details>
   <summary>plist数据</summary>
 
