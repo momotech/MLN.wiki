@@ -195,7 +195,7 @@ allprojects {
         processorVersion = 'mmui_1.0.0'
         annotationVersion = 'mm_1.0.0'
         hotreloadVersion = 'mmui_1.0.0_01211'
-        mmuiVersion = 'mmui_1.0.0_01211'
+        mmuiVersion = 'mmui_1.0.0_01262'
         yogaVersion = 'mmui_1.0.0_01211'
     }
 }
