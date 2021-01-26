@@ -25,7 +25,7 @@ function autoWired(origin, viewModel, extra)
         printf("装配完毕");
     }];
 --Android:
-viewModel.autoWired(json, viewModel, new SingleThreadExecutor.ExecuteCallback() {
+viewModel.autoWired(json, extra, new SingleThreadExecutor.ExecuteCallback() {
             @Override
             public void onComplete() {
                 System.out.println("json--->onComplete");
@@ -93,7 +93,7 @@ viewModel.autoWired(json, viewModel, new SingleThreadExecutor.ExecuteCallback() 
 
         String json = getJson(); 
         //传入网络请求后的json串 和 viewModel
-        viewModel.autoWired(json, viewModel, new SingleThreadExecutor.ExecuteCallback() {
+        viewModel.autoWired(json, extra, new SingleThreadExecutor.ExecuteCallback() {
             @Override
             public void onComplete() {
                 System.out.println("json--->onComplete");
