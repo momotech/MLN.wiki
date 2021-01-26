@@ -275,7 +275,8 @@ CellStyle = {
     share = {
         crossSelf(CrossAxis.CENTER),
         lines(1),
-        basis(1),
+        basis(0),
+        grow(1),
         textColor(Color(0x6e6e6e)),
         fontSize(12)
     },
@@ -298,7 +299,7 @@ TagColor = {
     ["综艺"] = { from = Color(181, 142, 255), to = Color(251, 98, 250) },
     ["搞笑"] = { from = Color(116, 210, 67), to = Color(183, 223, 127) },
 }
-NavBar(title) {
+NavBar(mark_data(title)) {
     VStack().subs(
         ImageButton()
         .width(34)
@@ -315,12 +316,8 @@ NavBar(title) {
 
     ).height(50).widthPercent(100).mainAxis(MainAxis.CENTER)
 }
-MovieListView(listVM) {
-    List(listVM).bindCell(function(item)
-        return MovieCell(item)
-    end).top(2)
-}
-MovieCell(item) {
+
+MovieCell(mark_data(item)) {
     HStack().subs(
         VStack().subs(
             ImageView(item.cover).contentMode(ContentMode.SCALE_ASPECT_FILL)
@@ -331,7 +328,7 @@ MovieCell(item) {
         ,
         VStack().subs(
         -- 标签
-            Label(item.tag).style(CellStyle.tag).ID(CellTag).bind(function()
+            Label(item.tag).style(CellStyle.tag).ID(CellTag).watch(function()
                 -- 标签颜色处理
                 local clr = TagColor[item.tag] or TagColor["电影"]
                 if clr then
@@ -343,11 +340,16 @@ MovieCell(item) {
             ,
             HStack().subs(
                 Label(item.share).style(CellStyle.share),
-                ImageButton().style(CellStyle.deleteBtn).padding(7, 7, 7, 7):display(item.showDeleteBtn)
+                ImageButton().style(CellStyle.deleteBtn).padding(7, 7, 7, 7).display(item.showDeleteBtn)
             ).top(10).widthPercent(100)
-        ).left(10).basis(1)
+        ).left(10).basis(0).grow(1)
     ).widthPercent(100).crossAxis(CrossAxis.CENTER)
     .padding(8, 10, 8, 10)
+}
+MovieListView(mark_data(listVM)) {
+    List(listVM).bindCell(function(item)
+        return MovieCell(item)
+    end).top(2)
 }
 ---
 --- UI
@@ -356,7 +358,7 @@ ui {
     VStack().subs(
         NavBar(MovieData.title)
         ,
-        MovieListView(MovieData.list).basis(1)
+        MovieListView(MovieData.list).basis(0).grow(1)
     ).widthPercent(100)
     .height(window.height() - 100)
     .cornerRadius(10, MBit.bor(RectCorner.TOP_LEFT, RectCorner.TOP_RIGHT))
@@ -406,67 +408,6 @@ local function preview()
         }
     }
 end
-```
-</details>
-
-
-<details>
-  <summary>json数据</summary>
-
-```java
-{
-  "code": 200,
-  "data": {
-    "title": "播放列表json",
-    "list": [
-      {
-        "groupCount": 1,
-        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
-        "tag": "搞笑",
-        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
-        "share": "你还没有梦想 快去分享吧",
-        "showDeleteBtn": false,
-        "isPlaying": true
-      },
-      {
-        "groupCount": 1,
-        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
-        "tag": "电影",
-        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
-        "share": "你还没有梦想 快去分享吧",
-        "showDeleteBtn": true,
-        "isPlaying": false
-      },
-      {
-        "groupCount": 2,
-        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
-        "tag": "综艺",
-        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
-        "share": "你还没有梦想 快去分享吧",
-        "showDeleteBtn": false,
-        "isPlaying": false
-      },
-      {
-        "groupCount": 3,
-        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
-        "tag": "剧集",
-        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
-        "share": "你还没有梦想 快去分享吧",
-        "showDeleteBtn": false,
-        "isPlaying": false
-      },
-      {
-        "groupCount": 1,
-        "cover": "http://s.momocdn.com/w/u/others/custom/lua/vchat/movie/tmp/3.png",
-        "tag": "电影",
-        "title": "           猫和老鼠 Jerry and Jerry and Jerry",
-        "share": "你还没有梦想 快去分享吧",
-        "showDeleteBtn": false,
-        "isPlaying": false
-      }
-    ]
-  }
-}
 ```
 </details>
 
