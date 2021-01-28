@@ -109,7 +109,7 @@ end
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1. 在`Podfile`中添加 `pod 'ArgoUI'  , :git=> 'https://github.com/momotech/MLN.git', :branch=>'dev_iOS'`  
+    1. 在`Podfile`中添加 `pod 'ArgoUI','0.4.4'`  
 
     ⚠️注意：若出现如下图`algorithm file not found`报错信息，需将`Podfile`中`use_frameworks`此行注释掉。    
     
