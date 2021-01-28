@@ -109,7 +109,7 @@ end
 
 1. #### 新建iOS工程
 2. #### 配置  
-    1. 在`Podfile`中添加 `pod 'ArgoUI','0.3.4'`  
+    1. 在`Podfile`中添加 `pod 'ArgoUI'  , :git=> 'https://github.com/momotech/MLN.git', :branch=>'dev_iOS'`  
 
     ⚠️注意：若出现如下图`algorithm file not found`报错信息，需将`Podfile`中`use_frameworks`此行注释掉。    
     
@@ -190,12 +190,12 @@ allprojects {
 
         broadcastchannel = '0.3.20190811.1450'
 
-        mlnCoreVersion = 'mmui_1.0.0_01211'
-        mlnsVersion = 'mmui_1.0.0_01211'
+        mlnCoreVersion = 'mmui_1.0.0_01272'
+        mlnsVersion = 'mmui_1.0.0_01272'
         processorVersion = 'mmui_1.0.0'
         annotationVersion = 'mm_1.0.0'
         hotreloadVersion = 'mmui_1.0.0_01211'
-        mmuiVersion = 'mmui_1.0.0_01262'
+        mmuiVersion = 'mmui_1.0.0_01274'
         yogaVersion = 'mmui_1.0.0_01211'
     }
 }
