@@ -434,95 +434,31 @@ end
 <br></br>
 
 #### 7. basis、grow、shrink
-**basis：设置子view自身在主轴方向的权重占比。**
+**basis：设置view自身在主轴方向的基础尺寸。**
 ```
-HStack的子view 同时设置固定宽度和basis时，basis生效）  
-Spacer默认basis为1，和其他设置basis的子view按比例平分剩余空间。  
+HStack的子view 同时设置固定宽度和basis时，basis生效）   
 ```
 <img src="https://s.momocdn.com/w/u/others/custom/MLNUI/weight2.jpg" width="600" />
 
-```
-mLabel(str, bgColor) {
-    Label(str)
-    .textColor(Color(255, 255, 255, 0.8))
-    .padding(3, 5, 3, 5)
-    .bgColor(bgColor)
-    .fontSize(10)
-}
----
---- UI
-ui {
-    --- layout views
-    HStack()
-    .widthPercent(100)
-    .subs(
-        mLabel("\"吃货强推\"", Color(200, 100, 0, 0.5))
-        .width(60)
-        ,
-        mLabel("\"人气飙升\"", Color(100, 100, 0, 0.5))
-        .width(60)
-        .basis(2)
-        ,
-        Spacer()
-        ,
-        mLabel("\"就很棒哇\"", Color(100, 100, 0, 0.5))
-        .basis(2)
-        ,
-        mLabel("\"吃货强推啊啊啊啊\"", Color(200, 100, 0, 0.5))
-        .basis(3)
-    )
-
-}.safeArea(SafeArea.TOP) 
-
----
---- preview
-local function preview()
-end
-```
-
 <br></br>
 
-
-**grow：填充拉伸。所有设置grow的子View，先走自身尺寸，剩余多出来的空间，再由grow比例分配加到每个子View上。**     
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/grow.jpg" width="600" />
+**grow：填充拉伸。所有设置grow的子View，先走自身尺寸或basis尺寸，剩余多出来的空间，再由grow比例分配加到每个子View上。**    
 
 
 **shrink：压缩。当空间不足以放下所有子View时，按照shrink比例对每个子View进行压缩。**     
-<img src="https://s.momocdn.com/w/u/others/custom/MLNUI/shrink.jpg" width="600" />   
 ```
-mLabel(str, bgColor) {
-    Label(str)
-    .textColor(Color(255, 255, 255, 0.8))
-    .padding(3, 5, 3, 5)
-    .bgColor(bgColor)
-    .fontSize(10)
-}
----
---- UI
-ui {
-    --- layout views
-    HStack()
+HStack().bgColor(Color(0xffff00))
     .widthPercent(100)
+    .height(50)
     .subs(
-        mLabel("\"吃货强推\"", Color(200, 100, 0, 0.5))
-        .width(150).shrink(1)
+        Label("label1").bgColor(Color(0xff0000))
+        .width(100).grow(1)
         ,
-        mLabel("\"人气飙升\"", Color(100, 100, 0, 0.5))
-        .width(150).shrink(2)
+        Label("label2").bgColor(Color(0xfff0f0))
+        .basis(50).grow(1)
         ,
-        mLabel("\"就很棒哇\"", Color(100, 100, 100, 0.5))
-        .width(150).shrink(3)
-        ,
-        mLabel("\"吃货强推啊啊啊啊\"", Color(200, 100, 0, 0.5))
-        .width(150).shrink(4)
+        Label("label3")
     )
-
-}.safeArea(SafeArea.TOP)
-
----
---- preview
-local function preview()
-end
 ```
 
 #### 8. display、hidden
